@@ -1,6 +1,6 @@
 import numpy as np
 
-from tomography import v_bethe
+from xxz_tomography.tomography import v_bethe
 
 
 def unfold(values):

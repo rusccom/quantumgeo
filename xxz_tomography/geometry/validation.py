@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.sparse.linalg import eigsh, expm_multiply
 
-from xxz import reduced_rho, xxz_sparse
+from xxz_tomography.xxz import reduced_rho, xxz_sparse
 
 from .arrival import unfold
 from .entropy import entropy_terms

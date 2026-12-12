@@ -1,6 +1,6 @@
 import numpy as np
 
-from tomography import v_bethe
+from xxz_tomography.tomography import v_bethe
 
 from .arrival import arrivals, bond_response, front_fit, time_ratio, window_trace
 from .distances import candidate_lengths, geometry_statistics, shape_rms

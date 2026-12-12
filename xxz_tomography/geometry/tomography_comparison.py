@@ -1,7 +1,7 @@
 import numpy as np
 
-from tomography import interval_velocity
-from xxz import reduced_rho
+from xxz_tomography.tomography import interval_velocity
+from xxz_tomography.xxz import reduced_rho
 
 from .spin_sector import solve_sector
 

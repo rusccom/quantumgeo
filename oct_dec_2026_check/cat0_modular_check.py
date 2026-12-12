@@ -1,10 +1,11 @@
 """Berg-Nikolaev CAT(0) check (Nov 24, 2026), Arias-Fondevila (2611.21739), Casini-Saba (2612.09766)."""
 import numpy as np
-from geometry.arrival import arrivals, bond_response, unfold, window_trace
-from geometry.distances import candidate_lengths
-from geometry.settings import PRIMARY
-from geometry.storage import load_case
 from scipy.special import k0, k1
+
+from xxz_tomography.geometry.arrival import arrivals, bond_response, unfold, window_trace
+from xxz_tomography.geometry.distances import candidate_lengths
+from xxz_tomography.geometry.settings import PRIMARY
+from xxz_tomography.geometry.storage import load_case
 
 WEIGHTS_ST = ((0.5, 0.5), (0.25, 0.5), (0.2, 0.2), (0.15, 0.85))
 

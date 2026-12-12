@@ -7,7 +7,7 @@ import numpy as np
 
 from .free_ring import free_ring
 from .response import interacting_ring
-from .settings import raw_path
+from .settings import raw_path, time_grid
 
 
 def atomic_write(path, writer):
@@ -29,7 +29,7 @@ def write_json(path, data):
 
 
 def calculate(size, delta):
-    result = free_ring(size) if delta == 0 else interacting_ring(size, delta)
+    result = free_ring(size, time_grid(size, delta)) if delta == 0 else interacting_ring(size, delta)
     if not all(np.isfinite(value).all() for value in result.values()):
         raise ArithmeticError("Non-finite model output")
     result.update(size=size, delta=delta)

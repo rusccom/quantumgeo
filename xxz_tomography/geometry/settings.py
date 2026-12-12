@@ -2,7 +2,7 @@ from pathlib import Path
 
 import numpy as np
 
-from tomography import v_bethe
+from xxz_tomography.tomography import v_bethe
 
 
 RESULTS = Path(__file__).resolve().parent / "results"

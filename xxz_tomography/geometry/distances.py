@@ -1,6 +1,6 @@
 import numpy as np
 
-from tomography import chord_length
+from xxz_tomography.tomography import chord_length
 
 from .arrival import unfold
 

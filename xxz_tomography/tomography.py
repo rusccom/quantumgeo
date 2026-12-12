@@ -4,7 +4,7 @@ CFT chord and extract velocity.  Residuals are measured modulo additive c I.
 Bethe ansatz: v = pi*sqrt(1-D^2)/(2*arccos D)."""
 import numpy as np
 
-from xxz import ground_state, reduced_rho, bond_ops_open
+from xxz_tomography.xxz import bond_ops_open, ground_state, reduced_rho
 
 
 def modular_full(rho, floor=1e-13):

@@ -1,7 +1,8 @@
 """Ju & Czech (Nov 16, 2026, arXiv:2611.21726): Non-superbalanced holographic cone."""
 import numpy as np
-from geometry.entropy import entropy_terms
-from qwz import corr_kernel
+
+from flatness_test.qwz import corr_kernel
+from xxz_tomography.geometry.entropy import entropy_terms
 
 PARTIES = ("A", "B", "C", "D", "E", "F", "G")
 LHS_TERMS = ((5, "ACDE"), (4, "BCDF"), (4, "BCEG"), (5, "ACFG"))

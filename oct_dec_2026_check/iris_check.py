@@ -1,7 +1,8 @@
 """Fröb & Lechner (Dec 2026, arXiv:2612.05431): IRIS comparison region on XXZ states."""
 import numpy as np
-from tomography import fit_profile, modular_full
-from xxz import bond_ops_open, ground_state, reduced_rho
+
+from xxz_tomography.tomography import fit_profile, modular_full
+from xxz_tomography.xxz import bond_ops_open, ground_state, reduced_rho
 
 
 def gibbs_from_bonds(beta, ops):

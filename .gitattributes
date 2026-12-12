@@ -1,0 +1,5 @@
+# Evidence manifests hash exact bytes, including historical CRLF and LF files.
+* -text
+*.npz binary
+*.pdf binary
+*.png binary

@@ -1,17 +1,21 @@
 import numpy as np
 
 from .entropy import fermion_entropy
-from .settings import time_grid
 
 
-def free_ring(size):
-    # Even fermion parity gives antiperiodic fermions on the periodic spin ring.
-    momenta = 2 * np.pi * (np.arange(size) + 0.5) / size
-    energies = np.cos(momenta)
+def momenta(size):
+    if size < 4 or size % 2:
+        raise ValueError("Half filling requires an even ring with at least four sites")
+    # The Jordan-Wigner boundary sign is fixed by the parity of the particle count.
+    shift = 0.5 if (size // 2) % 2 == 0 else 0.
+    return 2 * np.pi * (np.arange(size) + shift) / size
+
+
+def free_ring(size, times):
+    energies = np.cos(momenta(size))
     filled = energies < 0
-    if size % 4 or filled.sum() != size // 2:
-        raise ValueError("This calculation uses rings divisible by four at half filling")
-    times = time_grid(size, 0.0)
+    if filled.sum() != size // 2:
+        raise ArithmeticError("Unexpected filling in the selected parity sector")
     phases = np.exp(-1j * np.outer(times, energies))
     occupied = np.fft.ifft(phases * filled, axis=1)
     empty = np.fft.ifft(phases * ~filled, axis=1)

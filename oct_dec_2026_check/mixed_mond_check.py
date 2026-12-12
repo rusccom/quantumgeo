@@ -1,8 +1,9 @@
 """Milgrom (Oct 15, 2026, arXiv:2610.21699): Mixed modified-gravity / modified-inertia MOND."""
 import numpy as np
-import run_clusters as rc
 from scipy.optimize import minimize_scalar
-from sparc import build_rar, stacked
+
+from dm_paper.code import run_clusters as rc
+from dm_paper.code.sparc import build_rar, stacked
 
 MARS_GM = 1.3271244004127942e20
 MARS_A = 2.27939186e11

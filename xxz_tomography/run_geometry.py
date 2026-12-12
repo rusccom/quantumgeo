@@ -1,8 +1,8 @@
 import argparse
 
-from geometry.reporting import report
-from geometry.settings import cases
-from geometry.storage import calculate
+from xxz_tomography.geometry.reporting import report
+from xxz_tomography.geometry.settings import cases
+from xxz_tomography.geometry.storage import calculate
 
 
 def main():

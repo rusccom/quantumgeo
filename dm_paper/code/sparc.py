@@ -1,9 +1,10 @@
 """SPARC data loading and RAR construction (cuts as in McGaugh et al. 2016)."""
+import os
 from pathlib import Path
 
 import numpy as np
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+DATA = Path(os.getenv("SPARC_DATA_DIR", Path(__file__).resolve().parent.parent / "data"))
 K = 1e6 / 3.0857e19          # (km/s)^2/kpc -> m/s^2
 CH0 = 7.10e-10               # c*H0 for H0 = 73 km/s/Mpc (SPARC convention)
 OMEGA_L = 0.7
