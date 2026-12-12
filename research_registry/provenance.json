@@ -1,0 +1,100 @@
+{
+  "scope": "Срез локальной рабочей папки от 12 декабря 2026 года. Включает данные, которые не распространяются с кодом.",
+  "checked": "Только словари input_sha256 на верхнем уровне */results/*.json. Учитываются повторы ссылок.",
+  "checks": 435,
+  "different": 13,
+  "interpretation": "У части старых расчётов версии исходников отличаются. Старые контрольные суммы сохранены. Для точного повторения нужны соответствующие версии. Расхождение само по себе не опровергает числа.",
+  "mismatches": [
+    {
+      "report": "field_equation_check/results/results.json",
+      "report_in_git": true,
+      "source": "dm_paper/paper/main.tex",
+      "expected": "6e6dd24ba07259319b5010a4e4d638980f0b9bc26c446de45e8f41375bdcfa29",
+      "actual": "702da05c592b43072c6dddd8ac16d9f90817d6ca4c34f5526ec69667933743e5"
+    },
+    {
+      "report": "field_equation_check/results/results.json",
+      "report_in_git": true,
+      "source": "Этапы/Первый этап.md",
+      "expected": "a973ce4ea0a6fcfa27ec0fafb38836bec407777510a9f0cc152efedf1b189ba4",
+      "actual": "d9564db6d6dca73a7c750130b7d9e31ed2232fd0b41b52dab19720bf4f212cbd"
+    },
+    {
+      "report": "gqumond_joint_check/results/results.json",
+      "report_in_git": true,
+      "source": "gqumond_disk_check/multipoles.py",
+      "expected": "8cc29d1dc25b2975aca83e8f93001f1017e85b23239601f79a88aac729496e9f",
+      "actual": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d"
+    },
+    {
+      "report": "gqumond_joint_check/results/scope.json",
+      "report_in_git": true,
+      "source": "gqumond_disk_check/multipoles.py",
+      "expected": "8cc29d1dc25b2975aca83e8f93001f1017e85b23239601f79a88aac729496e9f",
+      "actual": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/config.py",
+      "expected": "650668efb035c8e20615bf7035981d7bc0a97d72f1a1a1623fbf74203c7602a1",
+      "actual": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/full_gate_run.py",
+      "expected": "e70dad694a778398302d031891d15cdb504cbe56cef4dcdac47d4643af840d29",
+      "actual": "eea23fd409d1e96d2436cfb59e12b4c35755743c2c9ff018d1f6925bd85e1594"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/kernel.py",
+      "expected": "e3cc89f487df7fcab06df0cc28fc386208f6b4ce9c7498b39dc0862c5afa9360",
+      "actual": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/provenance.py",
+      "expected": "64a1692ce49e63037c55ceb6676709dccd430da31f9267ad8b4004af814cbfd0",
+      "actual": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/quadrature_summary.py",
+      "expected": "9956c371436c82ef3076f30e367a6831c73e79a099cef08cc91041e467d2a033",
+      "actual": "990b3acdd3a6dcccc4e1b223a0cd7f532f5bdd02fa0ccd43529b07b55f4a2d56"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_evolution_check/run.py",
+      "expected": "911ea68a6b1c1134dda8f02805b71c79464bb096157fe183ea412c954a40491f",
+      "actual": "cc7323946f82a702e6f1e134b184ba4dfce652f64034fdf1734774fe0262a471"
+    },
+    {
+      "report": "ngc2403_evolution_check/results/refinement_validation_manifest.json",
+      "report_in_git": false,
+      "source": "ngc2403_gravity_response/linear.py",
+      "expected": "ee64eddc4a9e67283b44fb32842edc353f16148e02b94b17f81ea8326fd714ea",
+      "actual": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de"
+    },
+    {
+      "report": "ngc2403_gravity_response/results/results.json",
+      "report_in_git": false,
+      "source": "ngc2403_gravity_response/solver.py",
+      "expected": "98c1c1d5b22c25f6af90609701c2450486da37cd9c9972d60bc133e15df74136",
+      "actual": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1"
+    },
+    {
+      "report": "ngc2403_response_check/results/forward_quadrature_validation.json",
+      "report_in_git": true,
+      "source": "ngc2403_response_check/forward.py",
+      "expected": "7d11ee4e25f55e031e3b2c8678e3d862c541ec3c5d7f06583b32974463edb885",
+      "actual": "4d121078354634499f05aa954b14954367c29f73bf8481005e46b9b61ef36bbe"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "id": "sparc_radial_acceleration",
+    "status": "reproduced",
+    "claim": "На 2681 точке 144 галактик SPARC среднеквадратичное отклонение логарифма ускорения составило 0,1324 dex для M16, 0,1344 для ΔT, 0,1385 для полной T и 0,1452 для модели Карно.",
+    "limit": "Масштаб ускорения подобран для каждой формы на тех же данных. Сравнение без ковариаций не устанавливает физическое происхождение зависимости.",
+    "evidence": ["dm_paper/code/sparc.py", "dm_paper/code/forms.py", "dm_paper/code/run_rar.py", "dm_paper/README.md"]
+  },
+  {
+    "id": "sparc_galaxy_holdout",
+    "status": "numerical",
+    "claim": "После исключения по одной галактике ошибка по 2681 точке равна 0,13327 dex для M16, 0,13526 для ΔT и 0,13946 для полной T. У ΔT ошибка меньше, чем у M16, на 59 галактиках из 144.",
+    "limit": "При подборе масштаба данные исключённой галактики не используются. Зависимости и формы моделей уже изучались на этом каталоге. Значимость различия не оценивалась.",
+    "evidence": ["dm_paper/code/holdout.py", "dm_paper/results/galaxy_holdout.json", "dm_paper/results/galaxy_holdout.csv"]
+  },
+  {
+    "id": "muse_dark_btfr_shift",
+    "status": "reproduced",
+    "claim": "Для 95 галактик MUSE-DARK II вариант ΔT с масштабом, пропорциональным H(z), даёт медианный сдвиг по оси барионной массы −0,183 dex при измеренных скоростях на двух эффективных радиусах.",
+    "limit": "В статье проекта приведена наблюдательная оценка 0,00 ± 0,06 dex. Для проверки расхождения нужны согласованные модели радиальных профилей и локальной калибровки.",
+    "evidence": ["dm_paper/code/run_btfr.py", "dm_paper/paper/main.tex"]
+  },
+  {
+    "id": "cluster_missing_mass_profile",
+    "status": "rejected",
+    "claim": "В модельном скоплении с M₅₀₀ = 3 × 10¹⁴ масс Солнца восстановленная по ΔT плотность недостающей компоненты становится отрицательной около 0,58 r₅₀₀. К r₅₀₀ её накопленная масса падает на 29,2% от максимума.",
+    "limit": "Проверка отвергает выбранное сочетание полного и барионного профилей с ΔT. Оценивать массу частицы по этому профилю нельзя.",
+    "evidence": ["dm_paper/code/run_clusters.py", "dm_paper/paper/main.tex"]
+  },
+  {
+    "id": "algebraic_gravity_curl",
+    "status": "proved",
+    "claim": "Для точечной массы в однородном внешнем поле умножение ньютоновского поля на ν₂ даёт ненулевой ротор в точке (1, 0, 0). Такой векторный закон не всегда допускает скалярный потенциал.",
+    "limit": "Контрпример относится к прямому алгебраическому преобразованию поля. В QUMOND потенциал находят из отдельного уравнения.",
+    "evidence": ["field_equation_check/curl_calculation.py", "field_equation_check/results/results.json", "field_equation_check/results/circulation_convergence.csv"]
+  },
+  {
+    "id": "solar_dt_precession",
+    "status": "rejected",
+    "claim": "Прямое продолжение ΔT с калибровкой SPARC на орбиту Марса даёт дополнительную прецессию −1996 миллисекунд дуги за век, далеко за пределами опубликованных интервалов INPOP10a и EPM2011.",
+    "limit": "Проверен центральный закон силы без экранирования. Отношение к границе интервала не задаёт статистическую значимость.",
+    "evidence": ["solar_system_check/force_laws.py", "solar_system_check/precession.py", "solar_system_check/results/observational_comparison.csv"]
+  },
+  {
+    "id": "solar_full_t_precession",
+    "status": "numerical",
+    "claim": "Для полной T расчётная дополнительная прецессия Марса составляет −0,000279 миллисекунды дуги за век. По модулю она меньше предельных значений обеих использованных эфемерид.",
+    "limit": "Расчёт центральной силы не охватывает вклад внешнего поля Галактики. Повторной подгонки эфемерид не было.",
+    "evidence": ["solar_system_check/force_laws.py", "solar_system_check/results/observational_comparison.csv", "solar_system_check/results/integration_convergence.csv"]
+  },
+  {
+    "id": "qumond_cassini_quadrupole",
+    "status": "rejected",
+    "claim": "Для полной T в QUMOND с калибровкой SPARC минимальный солнечный квадруполь Q₂ в основном диапазоне внешнего поля равен 27,66 × 10⁻²⁷ с⁻². Он превышает обе использованные верхние границы Cassini при 3σ.",
+    "limit": "Вывод зависит от ν₂, выбранного масштаба ускорения и модели внешнего поля. Две оценки Cassini используют пересекающиеся данные.",
+    "evidence": ["qumond_efe_check/methodology.py", "qumond_efe_check/results/comparisons.csv", "qumond_efe_check/results/field_scan.csv"]
+  },
+  {
+    "id": "gqumond_screening_threshold",
+    "status": "numerical",
+    "claim": "Для выбранного действия GQUMOND при фиксированной калибровке SPARC расчётный Q₂ пересекает верхнюю границу Cassini 7 × 10⁻²⁷ с⁻² при длине экранирования около 0,073 пк.",
+    "limit": "Порог рассчитан для точечного Солнца и заданного однородного поля. Длину из наблюдений не измеряли. Действие GQUMOND принято как дополнительная гипотеза.",
+    "evidence": ["gqumond_screening_check/screened_quadrupole.py", "gqumond_screening_check/results/thresholds.csv", "gqumond_screening_check/results/results.json"]
+  },
+  {
+    "id": "gqumond_three_disk_fit",
+    "status": "numerical",
+    "claim": "При совместном поиске a₀ и длины экранирования с учётом Cassini лучший найденный вариант даёт χ² галактических данных 817,11 на 128 точках трёх дисков. На NGC 2403 приходится 628,36.",
+    "limit": "Двенадцать поправок к параметрам галактик зафиксированы. Ковариации не учтены. Найденная длина около 190 пк не имеет статуса универсальной оценки.",
+    "evidence": ["gqumond_joint_check/results/summary.json", "gqumond_joint_check/results/scope.json", "gqumond_disk_check/results/nuisance_summary.json", "gqumond_joint_check/scan.py"]
+  },
+  {
+    "id": "ngc2403_geometry_degeneracy",
+    "status": "proved",
+    "claim": "В аналитическом семействе газовых дисков разные наклоны и потенциалы со скоростями 105, 110 и 115 км/с на 3 кпк дают одинаковые спектры при выполнении уравнений Эйлера и непрерывности.",
+    "limit": "Контрпример использует гауссову плотность и гармонический потенциал. Указанные скорости не измерены в NGC 2403. Независимые данные о геометрии могут устранить неоднозначность.",
+    "evidence": ["ngc2403_recovery_check/model.py", "ngc2403_recovery_check/equations.py", "ngc2403_recovery_check/injection.py", "ngc2403_recovery_check/results/summary.json"]
+  },
+  {
+    "id": "ngc2403_heldout_velocities",
+    "status": "numerical",
+    "claim": "На отложенных секторах NGC 2403 среднеквадратичная ошибка скорости равна 7,37 км/с для фиксированного кругового движения, 6,77 при ограничении некруговых компонент до 5 км/с и 7,62 при ограничении до 20 км/с.",
+    "limit": "В сравнении 783 позиций общая модель яркости и фиксированная геометрия. Улучшение прогноза скорости не определяет закон гравитации.",
+    "evidence": ["ngc2403_bisymmetric_check/folds.py", "ngc2403_bisymmetric_check/results/summary.json"]
+  },
+  {
+    "id": "ngc2403_stationary_linear_response",
+    "status": "rejected",
+    "claim": "В стационарной линейной модели NGC 2403 уже при 5% измеренной звёздной неоднородности амплитуда относительного возмущения плотности газа достигает 1,378. На части азимутов плотность становится отрицательной.",
+    "limit": "Результат зависит от границ кольца и нулевой скорости узора. Отвергнута применимость этого приближения к измеренному источнику. Временная неустойчивость газа не доказана.",
+    "evidence": ["ngc2403_response_check/results/stage_summary.json", "ngc2403_mode_check/results/boundary_summary.json"]
+  },
+  {
+    "id": "ngc2403_evolution_convergence",
+    "status": "numerical",
+    "claim": "При усреднении по высоте газа и 0,5% измеренного звёздного воздействия сетки с 257 и 513 узлами прошли 15 из 15 сравнений на радиусах 2–4,5 кпк и 9 из 15 во всей области.",
+    "limit": "Пороги проверяют сходимость слабого линейного отклика. Они не подтверждают прогноз для наблюдаемой амплитуды.",
+    "evidence": ["ngc2403_evolution_check/config.py", "ngc2403_evolution_check/results/height_stage_summary.json", "ngc2403_evolution_check/results/height257_513_summary.json"]
+  },
+  {
+    "id": "ngc2403_physical_gas_model",
+    "status": "open",
+    "claim": "Остаётся открытым вопрос, воспроизводит ли физически допустимая нелинейная эволюция газа наблюдаемые спектры NGC 2403 при измеренной амплитуде звёздной неоднородности.",
+    "limit": "Заданный профиль газа не находится в вертикальном равновесии при изотропном изотермическом давлении со скоростью 10 км/с. Независимая вертикальная дисперсия не установлена.",
+    "evidence": ["ngc2403_evolution_check/vertical_balance_diagnostic.py", "ngc2403_evolution_check/results/height_stage_summary.json"]
+  }
+]

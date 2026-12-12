@@ -534,7 +534,7 @@
     "geometry_prediction/measurements.py": "2adead5c6c51cb10f493642c595fe06f71692e353562530f6ae369ff7633c467",
     "geometry_prediction/prediction.py": "13d3835b56763d3f6b512db7ca697c2d99fc36ddae5f9e7c404efe408d9eabd9",
     "geometry_prediction/protocol.json": "360d75f98c42b7fb6fba66c864cecbabc5c280182b625cb30dc6cffa2ebb92b6",
-    "geometry_prediction/reporting.py": "0c6163a9ea39ced629df0926a9a15ef70df75b04af1580a39ace227556d3cb7d",
+    "geometry_prediction/reporting.py": "b4693d49280e384235ae4c44f27c551e1fe269167ed89c80e2bdd051a0cd8e43",
     "geometry_prediction/run.py": "7b85417e0c2c29cc3f6961494d8644df1a8365602667dd67b020c5fb110fed27",
     "geometry_prediction/thresholds.py": "badbd732b54c9ae8c03ffe44fdb569303754d57e9de73b8f89fd1544385766f3",
     "xxz_tomography/geometry/arrival.py": "b50862b9d2c8aa36a8ce7a4a4a9996ca8e0ade13b17cfdd3e0510a12499e63e2",
