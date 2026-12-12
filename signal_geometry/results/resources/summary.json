@@ -561,6 +561,28 @@
     "numpy": "2.2.6",
     "scipy": "1.17.1"
   },
+  "grouped": {
+    "question": "При каких одновременных ошибках чтения и операций помогает предварительное вычисление чётности в коротких группах?",
+    "model": "Расширяем класс аппаратных операций. Поворот π, блок 1,…,L/2−1 и t₀ из active/parity. После двух прежних поворотов пар измерительные оси Y и X переводятся в Z однокубитными операциями. Для каждого q=1,…,b при b=L/2−1 разбить блок на q последовательных групп, размеры отличаются не более чем на один, более длинные идут первыми. Внутри групп параллельно вычислить чётность в центральном бите с помощью CNOT на соседях. Перемножить q считанных знаков.",
+    "costs": "Базисные повороты включены в ту же единицу времени, что и при прямом чтении. CNOT считается одной парной операцией, как SU(2) на паре. Все парные операции имеют одну и ту же вероятность η испортить всю попытку с заменой её результата случайным знаком. Ошибки чтения p независимы. Классическая связь, состояние среды и стоимость смены типа операции не моделируются.",
+    "scope": "CNOT не сохраняет число возбуждений. Не предполагается, что такой тип взаимодействия доступен в исходном XX-кольце. Нет оптимизации по времени и длине блока для сгруппированной схемы. Сравнение не устанавливает аппаратного преимущества и оптимума среди всех возможных схем.",
+    "comparison": "Для групп найти q с минимальным T при фиксированных времени и положении. При равенстве выбрать меньше суммарных чтений, затем меньше суммарных парных операций и меньше q. Дополнительная схема выигрывает, если T меньше нижней оценки для четырёх схем. Проигрывает, если T больше их достигнутого времени. Иначе преимущество не установлено. Указать, исключено ли улучшение за пределами окна.",
+    "derivation": [
+      "Поворотами базиса переводим измерение Y и X на краях в измерение Z. Например, сначала S† и затем H для Y, только H для X. Остальные оси уже совпадают с Z. При обратном сопряжении CNOT переводит Z на цели в произведение Z цели и управления. Поэтому геометрия в circuit.py реализует исходное произведение для любого входа блока.",
+      "Для q последовательных групп разность размеров не более единицы минимизирует максимальную длину при заданном q. Каждый сегмент длины n≥2 сворачивается с краёв за ⌈n/2⌉ слоёв. После первого слоя поворотов пар требуется b−q CNOT глубины ⌈b/(2q)⌉ при q<b и 0 при q=b.",
+      "Относительно чтения всех b знаков контраст умножается на ((1−η)/(1−2p))^(b−q). При η≥2p и q<b он не растёт, требуемое число подготовок не уменьшается, а глубина строго больше. Это сравнение при одних и тех же времени, положении и поворотах.",
+      "В grouped.csv ratio_low и ratio_high ограничивают отношение лучшего T исходных схем в окне к T группировки. Значения выше 1 выгодны группировке. Для любого времени работает более слабая нижняя оценка anytime_ratio_low. Флаг outside_excluded относится к меньшему достигнутому T. В joint.csv записаны полные параметры сравнения для четырёх исходных схем."
+    ],
+    "layouts_checked": 509,
+    "overlapping_cost_intervals": 8,
+    "cases": 24,
+    "winners": {
+      "grouped": 14,
+      "original": 10
+    },
+    "worst_gap": 0.004849660523763344,
+    "grouped_faster_any_time": 11
+  },
   "input_sha256": {
     "geometry_prediction/reporting.py": "b4693d49280e384235ae4c44f27c551e1fe269167ed89c80e2bdd051a0cd8e43",
     "signal_geometry/active/__init__.py": "9fb437c4317125a0c2351b5692aae38d5634ce37027bdbe7fbf9478e21723b34",
@@ -592,11 +614,17 @@
     "signal_geometry/resources/design.py": "f76bf1c90c83e0796fa8e12c9d27522a5e99ee94684ebf4785cb6f0dcac84143",
     "signal_geometry/resources/envelope.py": "2ce7fe03145d636c4a719dc2994b51e82a0fb61c0a1590f9e1297c63feb94693",
     "signal_geometry/resources/figure.py": "0149d71392f7b1ea56c833bfa3d6cdb5fb93f3de4806b494a3e8029b9475cbf4",
+    "signal_geometry/resources/grouped/__init__.py": "869e9bb6fd15480d0f38aeb442e099175468f8429ba2ebb7be46c3e4d504844b",
+    "signal_geometry/resources/grouped/circuit.py": "2f61a378037e7b5ee0ab1147c6da4339bdb2a9f299c8c5a02997ef1362a01a5c",
+    "signal_geometry/resources/grouped/compare.py": "c5f966afd7e4a3bd9e95e99baa90e9f576b65baa6627c6a7158bc386ed4a8248",
+    "signal_geometry/resources/grouped/figure.py": "dbbcd8ca4f3d6f34fd2819532eafbe1a481d5cd8ef3006270e58eb6686338846",
+    "signal_geometry/resources/grouped/protocol.json": "18d45fc47158cafa3ddb03436810d9490a5e84938e62f4418d6be508910875ee",
+    "signal_geometry/resources/grouped/report.py": "60c757c09884fd6856330c811fd473cd94dfcb2f57ec5e100bc41c31322e4dba",
     "signal_geometry/resources/modes.py": "68e9ff804400b93c45071104501ea4c0dd05f276ab11ba4a393fa0b85c1c9796",
     "signal_geometry/resources/plans.py": "527a3915e61bd280185525532b17684931d1756d61b2d5731fc570ab5e6fef02",
     "signal_geometry/resources/protocol.json": "6282cc641bf9764c17a56ce046bc2b3a94aa5e06596999e2658645bc0da1f843",
-    "signal_geometry/resources/run.py": "36b271eed7ca8f09943b0cd3c7c7acda1599ce5cc60b70d5d9370e81efacdb46",
-    "signal_geometry/resources/search.py": "3e89c2dd590454204fa3f861e46995a921f0a86bb50b987e8615cab83f35d0d7",
+    "signal_geometry/resources/run.py": "826c8f17e15b24143acc34561acc73ced3d2d0004dfd210d0a15a11dd5cfa7d0",
+    "signal_geometry/resources/search.py": "73c4fe33bccd9ed927792c80f27af38209ee64f11b671f6cc71e640ad4dd9ec4",
     "signal_geometry/resources/validation.py": "88bfb56fba38b683083d7e1c28bd8f4a491d64675419dc21721eb7a8113e352d"
   },
   "output_sha256": {
@@ -604,6 +632,9 @@
     "grid.csv": "89b829207e78d12c329cb9b6ea59ec2048bc1474c42a0c3c06a11e318f5c52c9",
     "fixed.csv": "1f3a112884a35df34871e63ad7d868f4b5d2d2ec20ed56888ca2495a770ea2fc",
     "perfect.csv": "1ec5df9f6a68cbc1d1e88345015b7d7b9a28e5f3e5458aa319ef6797ab426435",
-    "resources.png": "772eef92055698df7a9c0be0d4fa9f1c0d8054cebf101782fa5dd490649d8c92"
+    "joint.csv": "e66417d242c7506f1c12432395eab894c9670d5216aa5395972187e606aa011c",
+    "grouped.csv": "f62d75ade28f42e4273d36907a1cf5f8cba28ddbcf61cf3f57f5501b1f22b574",
+    "resources.png": "772eef92055698df7a9c0be0d4fa9f1c0d8054cebf101782fa5dd490649d8c92",
+    "grouped.png": "0e677048081f97e6f7dcc6fe2ae6ecb6f80377d155131f4680608de4ae5edcf2"
   }
 }

@@ -168,6 +168,34 @@
     "evidence": ["signal_geometry/results/active/parity/accuracy.csv", "signal_geometry/results/active/parity/errors.csv", "signal_geometry/results/active/parity/parity.png"]
   },
   {
+    "id": "finite_ring_perfect_readout",
+    "status": "proved",
+    "claim": "Для стационарной пары A и B в XX-кольце L=4m≥8 после одного импульса на узле 0 наилучший угол даёт следовое расстояние 2‖u‖‖v‖ на любом связном блоке длиной до L/2. Здесь u и v — ограничения столбцов эволюции из узлов 0 и L/2. В единственном нуле амплитуды возврата на (0,π) блок 1,…,L/2−1 позволяет безошибочно различить состояния с одной подготовки.",
+    "limit": "Измеряется один выход после L/2−2 парных операций в L/4 слоях. Требуются известные состояния, точно выбранные время и угол, идеальная динамика и операции. Если единственный источник ошибки — независимый переворот выходного бита с вероятностью p≤1/2, вероятность успеха равна 1−p.",
+    "evidence": ["signal_geometry/resources/argument.py", "signal_geometry/resources/modes.py", "signal_geometry/resources/circuit.py", "signal_geometry/results/resources/perfect.csv", "signal_geometry/results/resources/summary.json"]
+  },
+  {
+    "id": "readout_resource_choice",
+    "status": "numerical",
+    "claim": "Для цели 95% и ошибки каждого знака 0,1% на восьми из девяти размеров от 12 до 512 минимальное найденное время среди четырёх схем даёт произведение знаков после двух поворотов пар. На L=512 достаточно 7 подготовок по 255 чтений при t=2,109375, T=28,765625. При ошибке 1% на всех девяти размерах быстрее перенос сигнала блока на один выход.",
+    "limit": "Парные операции идеальны. Учтена одна единица на подготовку, импульс и одновременное чтение, по единице за слой операций и время ожидания. Классическая связь не учтена. В 135 сравнениях численный разрыв по T в заданном окне меньше 0,5%. Эти оценки с плавающей точкой относятся к четырём семействам, одинаковому опыту на каждой копии и большинству голосов.",
+    "evidence": ["signal_geometry/resources/protocol.json", "signal_geometry/resources/search.py", "signal_geometry/results/resources/plans.csv", "signal_geometry/results/resources/fixed.csv", "signal_geometry/results/resources/resources.png"]
+  },
+  {
+    "id": "grouped_parity_threshold",
+    "status": "proved",
+    "claim": "При разбиении b спинов на q равных по возможности групп соседние CNOT сохраняют идеальное произведение знаков. Нужны b−q дополнительных CNOT. По сравнению с прямым чтением той же строки контраст умножается на ((1−η)/(1−2p))^(b−q). При η≥2p сокращение числа чтений этим способом не может уменьшить общее время.",
+    "limit": "Сравниваются одинаковые блок, импульс и ожидание. Ошибки независимы, p<1/2 — вероятность переворота знака, η — вероятность того, что парная операция заменяет результат всей попытки случайным знаком. Чтение параллельно, добавление слоёв требует времени. CNOT меняет класс доступных операций.",
+    "evidence": ["signal_geometry/resources/grouped/protocol.json", "signal_geometry/resources/grouped/circuit.py", "signal_geometry/resources/grouped/report.py", "signal_geometry/results/resources/summary.json"]
+  },
+  {
+    "id": "joint_error_comparison",
+    "status": "numerical",
+    "claim": "В 14 из 24 режимов на кольцах из 128, 384 и 512 спинов группировка при фиксированном ожидании быстрее четырёх исходных схем в окне 0≤t≤L/2. В 11 случаях выигрыш сохраняется при любом ожидании исходных схем. На L=512 при p=1% и η=0,1% достаточно 12 групп и семи подготовок, T≈107,83 против 391,50 в окне. При p=η=1% на том же кольце исходная схема быстрее.",
+    "limit": "Отдельный расчёт после анализа первой серии. Для групп фиксированы блок и время первого нуля J₀. CNOT приравнен по цене и вероятности отказа к одному парному повороту. Универсальный оптимум и преимущество на устройстве не установлены.",
+    "evidence": ["signal_geometry/resources/grouped/compare.py", "signal_geometry/results/resources/joint.csv", "signal_geometry/results/resources/grouped.csv", "signal_geometry/results/resources/grouped.png", "signal_geometry/results/resources/summary.json"]
+  },
+  {
     "id": "modular_continuum",
     "status": "open",
     "claim": "На одной паре волновых пакетов при t=0,18 относительная ошибка на 64 узлах равна 11,67%. При t=0,50 она равна 64,60%. Общая сходимость по Моско для меняющихся пространств пока не показана.",
