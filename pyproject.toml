@@ -25,6 +25,7 @@ diamond-no-go-benchmarks = "oct_dec_2026_check.run:main"
 diamond-ibm-qpu = "null_cone_mosco_bridge.ibm_qpu_runner:main"
 quantumgeo-xxz = "xxz_tomography.run_geometry:main"
 quantumgeo-predict = "geometry_prediction.run:main"
+quantumgeo-phase = "phase_kick.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -37,6 +38,7 @@ include = [
     "xxz_tomography",
     "xxz_tomography.geometry",
     "geometry_prediction",
+    "phase_kick",
 ]
 
 [tool.setuptools.package-data]
