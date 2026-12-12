@@ -27,6 +27,7 @@ quantumgeo-xxz = "xxz_tomography.run_geometry:main"
 quantumgeo-predict = "geometry_prediction.run:main"
 quantumgeo-phase = "phase_kick.run:main"
 quantumgeo-signals = "signal_geometry.run:main"
+quantumgeo-winding = "signal_geometry.winding.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -41,11 +42,13 @@ include = [
     "geometry_prediction",
     "phase_kick",
     "signal_geometry",
+    "signal_geometry.winding",
 ]
 
 [tool.setuptools.package-data]
 geometry_prediction = ["protocol.json"]
 signal_geometry = ["protocol.json"]
+"signal_geometry.winding" = ["protocol.json"]
 "xxz_tomography.geometry" = ["results/raw/ring_*.npz"]
 
 [tool.ruff]
