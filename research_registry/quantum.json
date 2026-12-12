@@ -196,6 +196,41 @@
     "evidence": ["signal_geometry/resources/grouped/compare.py", "signal_geometry/results/resources/joint.csv", "signal_geometry/results/resources/grouped.csv", "signal_geometry/results/resources/grouped.png", "signal_geometry/results/resources/summary.json"]
   },
   {
+    "id": "noisy_single_output_bound",
+    "status": "proved",
+    "claim": "Пусть M=L/2. Для пары A и B после одного импульса и ожидания t любая глубина соседних сохраняющих число гауссовых вращений внутри блока длиной до M с одним измерением заполнения даёт |D|≤4 exp(−a(M−1)+2|t| sinh a), где a>0 и 1−e≤exp(−a). При фиксированном e>0 и t≤(1−δ)L/4 с фиксированным 0<δ<1 число независимых подготовок для 95% растёт как минимум экспоненциально по L. Для последовательного бюджета необходимо liminf T/L≥1/4.",
+    "limit": "После каждой операции каждый из двух спинов независимо с вероятностью e полностью дефазируется в Z или заменяется на I/2. Рассмотрены два канала по отдельности. Нет промежуточного чтения или свободной динамики между слоями. Оценка не охватывает CNOT, многобитные измерения, вспомогательные спины и коррекцию ошибок.",
+    "evidence": ["signal_geometry/robustness/protocol.json", "signal_geometry/robustness/bound.py", "signal_geometry/results/robustness/summary.json"]
+  },
+  {
+    "id": "inverse_width_noise_limit",
+    "status": "proved",
+    "claim": "Для идеальной моды в нуле возврата t_L на блоке b=L/2−1 и последовательного переноса к центру при b e→γ вероятность успеха на одной копии стремится к (1+(1−2p)exp(−γ))/2. При b e→∞ она стремится к 1/2. Для ошибки чтения p=1% предельное значение γ на уровне 95% равно ln(0,98/0,9)≈0,08516.",
+    "limit": "Утверждение относится к конкретному дереву соседних вращений при точных времени и угле и двух указанных моделях локального шума. Корни уравнения для конечных размеров рассчитаны численно, их единственность не предполагается.",
+    "evidence": ["signal_geometry/robustness/channel.py", "signal_geometry/robustness/bound.py", "signal_geometry/results/robustness/scaling.csv", "signal_geometry/results/robustness/scaling.png"]
+  },
+  {
+    "id": "local_grouped_parity_channels",
+    "status": "proved",
+    "claim": "Для схемы с двумя поворотами крайних пар и вычислением чётности b спинов в q группах контраст ослабляется в (1−2p)^q (1−e)^(b−q+4) при локальной деполяризации и в (1−2p)^q (1−e)² при локальной дефазировке в Z. Во втором случае операции CNOT не дают дополнительного ослабления.",
+    "limit": "После поворотов пар оси измерения переводятся в Z без ошибок. Каждый CNOT считается одной операцией. Независимый шум действует на двух выходах сразу после каждой операции. Стоимость глубины и ошибки чтения сохраняются.",
+    "evidence": ["signal_geometry/robustness/argument.py", "signal_geometry/robustness/channel.py", "signal_geometry/robustness/spin.py", "signal_geometry/results/robustness/summary.json"]
+  },
+  {
+    "id": "frozen_receiver_robustness",
+    "status": "numerical",
+    "claim": "На размерах 128, 384, 512 при p=0,1% и 1%, локальном e=0,1% и неизвестном сдвиге ожидания до ±0,05 ни один из шести прежних победителей из joint.csv при η=0,1% не сохранил 95% по всему интервалу с прежним N. При тех же условиях планы из grouped.csv достигли цели в 3 из 6 случаев с деполяризацией и в 6 из 6 с дефазировкой.",
+    "limit": "Старый η выбирает строку исходной таблицы и не входит в новый канал. Ошибки локальны и независимы. В одном из шести планов grouped читаются все знаки без CNOT. Всего проверено 2700 комбинаций с 54 исходными планами. Оценки по непрерывному времени используют арифметику с плавающей точкой.",
+    "evidence": ["signal_geometry/robustness/protocol.json", "signal_geometry/robustness/timing.py", "signal_geometry/results/robustness/cases.csv", "signal_geometry/results/robustness/comparisons.csv"]
+  },
+  {
+    "id": "timing_only_adjustment",
+    "status": "numerical",
+    "claim": "В последующей проверке увеличение ожидания на 0,03–0,06 восстановило 95% сразу для обоих каналов на всех шести исходных планах joint без изменения числа копий, углов и приёмника. На шести планах grouped также удалось достичь 95% с исходным N. Из шести схем в нуле возврата сохранить одну копию удалось лишь в двух случаях на L=128.",
+    "limit": "Выбор времени сделан после проверки исходных планов на тех же моделях. Для каждой схемы просмотрен 51 центр в пределах ±0,25 с шагом 0,01. Сначала минимизировали число копий, затем ожидание. У grouped выбрана нижняя граница диапазона. Глобальный оптимум и перенос на оборудование не установлены.",
+    "evidence": ["signal_geometry/robustness/adjustment.json", "signal_geometry/robustness/adjustment.py", "signal_geometry/results/robustness/adjusted.csv", "signal_geometry/results/robustness/adjustment.png"]
+  },
+  {
     "id": "modular_continuum",
     "status": "open",
     "claim": "На одной паре волновых пакетов при t=0,18 относительная ошибка на 64 узлах равна 11,67%. При t=0,50 она равна 64,60%. Общая сходимость по Моско для меняющихся пространств пока не показана.",
