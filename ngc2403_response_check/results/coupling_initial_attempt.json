@@ -1,0 +1,16 @@
+{
+  "converged": false,
+  "linear_system_converged": false,
+  "reason": "180_second_algorithmic_budget_reached",
+  "relative_tolerance": 0.002,
+  "probe_fraction": 0.0001,
+  "restart": 8,
+  "cycles": 4,
+  "field_calls": 78,
+  "operator_calls": 38,
+  "inner_steps": 31,
+  "last_callback_l2_residual": 0.01792125654598668,
+  "runtime_seconds": 180.1258295,
+  "original_max_density_residual_verified": false,
+  "scope": "Observed first solver attempt; callback residual is not the final physical closure check. Numerical budget failure is not proof of physical nonexistence. A better Krylov restart and exact m2 oddness are evaluated separately."
+}

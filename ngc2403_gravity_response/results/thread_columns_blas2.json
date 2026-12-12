@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "blas_threads": 2,
+  "process_id": 34828,
+  "options": {
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "radial_refinement": {
+      "inner_kpc": 0.25,
+      "outer_kpc": 12.5,
+      "step_kpc": 0.005
+    }
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "column_indices": [
+    0,
+    55,
+    226,
+    254
+  ],
+  "preparation_seconds": 6.88870390000011,
+  "serial_seconds": 21.758629199999632,
+  "workers": {
+    "2": {
+      "seconds": 14.01483080000071,
+      "process_memory": {
+        "rss_bytes": 1235361792,
+        "peak_working_set_bytes": 2776928256,
+        "private_bytes": 1332068352
+      },
+      "maximum_absolute_difference": 0.0,
+      "maximum_relative_peak_difference": 0.0,
+      "bitwise_equal": true,
+      "speedup_over_serial": 1.5525431245305175
+    },
+    "4": {
+      "seconds": 10.045514500001445,
+      "process_memory": {
+        "rss_bytes": 1245179904,
+        "peak_working_set_bytes": 4246200320,
+        "private_bytes": 1399238656
+      },
+      "maximum_absolute_difference": 0.0,
+      "maximum_relative_peak_difference": 0.0,
+      "bitwise_equal": true,
+      "speedup_over_serial": 2.166004459004713
+    }
+  },
+  "shared_arrays": 71,
+  "shared_arrays_nominal_bytes": 1042675000,
+  "initial_shared_sha256": "efc6ae90e7fd3e9e7cb0ce44530e43efe21008cea696f96b6ac6505d38c35442",
+  "serial_process_memory": {
+    "rss_bytes": 1229709312,
+    "peak_working_set_bytes": 2042355712,
+    "private_bytes": 1297879040
+  },
+  "scope": "Same prepared object shared read-only; every shared ndarray and every gas direction is write-protected. One untimed warm-up, then four identical serial and parallel directions. External background workloads remain a timing limitation.",
+  "review": "All source mappings and response work arrays are per call. Prepared inputs are only read. Cached cell weights are immutable and the bounded functools LRU structure is thread-safe.",
+  "final_shared_sha256": "efc6ae90e7fd3e9e7cb0ce44530e43efe21008cea696f96b6ac6505d38c35442",
+  "shared_unchanged": true,
+  "shared_readonly_after": true,
+  "code_sha256": {
+    "ngc2403_gravity_response\\linear.py": "ee64eddc4a9e67283b44fb32842edc353f16148e02b94b17f81ea8326fd714ea",
+    "gqumond_disk_check\\multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d"
+  },
+  "sources": [
+    "https://numpy.org/doc/stable/reference/thread_safety.html",
+    "https://docs.python.org/3/library/functools.html#functools.lru_cache"
+  ]
+}

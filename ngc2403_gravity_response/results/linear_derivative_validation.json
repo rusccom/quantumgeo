@@ -1,0 +1,55 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1001,
+    "max_degree": 80,
+    "angular_count": 128,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "records": [
+    {
+      "probe_peak_surface_fraction": 0.0001,
+      "relative_error_over_peak": {
+        "phi2_kms2": 9.02191020065616e-11,
+        "dphi2_kms2_kpc": 6.548667327309173e-10
+      },
+      "passes_1e_minus6": true,
+      "scope": "Analytic complex Re-amplitude versus symmetric full-action variation; no azimuth factor in the analytic projection.",
+      "ell_kpc": 0.0001,
+      "runtime_seconds": 4.6183188000068185,
+      "homogeneity_relative_error": {
+        "phi2_kms2": 5.925610257904193e-16,
+        "dphi2_kms2_kpc": 9.825603168513318e-16
+      },
+      "complex_phase_relative_error": {
+        "phi2_kms2": 0.0,
+        "dphi2_kms2_kpc": 0.0
+      },
+      "zero_direction_maximum": 0.0
+    },
+    {
+      "probe_peak_surface_fraction": 0.0001,
+      "relative_error_over_peak": {
+        "phi2_kms2": 1.4412958313485678e-10,
+        "dphi2_kms2_kpc": 4.947801670913404e-10
+      },
+      "passes_1e_minus6": true,
+      "scope": "Analytic complex Re-amplitude versus symmetric full-action variation; no azimuth factor in the analytic projection.",
+      "ell_kpc": 0.19,
+      "runtime_seconds": 4.498030499999004,
+      "homogeneity_relative_error": {
+        "phi2_kms2": 4.571748703084752e-16,
+        "dphi2_kms2_kpc": 2.1319409965015955e-15
+      },
+      "complex_phase_relative_error": {
+        "phi2_kms2": 0.0,
+        "dphi2_kms2_kpc": 0.0
+      },
+      "zero_direction_maximum": 0.0
+    }
+  ]
+}

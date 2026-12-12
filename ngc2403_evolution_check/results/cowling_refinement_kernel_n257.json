@@ -1,0 +1,77 @@
+{
+  "model": "Cowling_J_equal_zero",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 257,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625
+  },
+  "gravity": {
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "ell_kpc": 0.0001,
+    "a0_kms2_kpc": 5307.022501902667,
+    "radial_refinement": {
+      "inner_kpc": 0.25,
+      "outer_kpc": 12.5,
+      "step_kpc": 0.0025
+    }
+  },
+  "scope": "Cowling numerical experiment: J[S] is identically zero; the axisymmetric stellar+gas background, stellar m2 forcing, sound speed, ramp, S=0 endpoints and SBP(4,2) equations are unchanged. No conclusion about full perturbed self-gravity, nonlinear galaxy validity or a physical boundary follows.",
+  "shared_background": {
+    "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+    "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+    "source_sampling": {
+      "spacing_kpc": 0.0015625,
+      "input_nodes": 1201,
+      "derived_nodes": 19201,
+      "invariance": {
+        "star": {
+          "max_relative_surface_change_through300kpc": 6.824052434240002e-11,
+          "original_tail_slope": -0.5414663020632292,
+          "refined_tail_slope": -0.5414663020629765,
+          "relative_total_mass_change": 2.220446049250313e-16,
+          "mass_quadrature12_vs24_relative_change": 2.220446049250313e-16,
+          "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+        },
+        "gas": {
+          "max_relative_surface_change_through300kpc": 1.6551293668953804e-10,
+          "original_tail_slope": -0.2492588638498846,
+          "refined_tail_slope": -0.2492588638492716,
+          "relative_total_mass_change": 2.3314683517128287e-14,
+          "mass_quadrature12_vs24_relative_change": 0.0,
+          "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+        },
+        "stellar_ratio_max_absolute_change": 1.6883057536160646e-16
+      },
+      "scope": "Nested samples of unchanged continuous profiles; not new observations. Original CSV and metadata hashes identify provenance, not these derived arrays."
+    },
+    "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+    "arrays_file": "cowling_refinement_shared_background.npz",
+    "arrays_sha256": "8f804236e8e166fc6f030e4d5b00e8deab45abd3fb60e32d3950d54f500d9dc3",
+    "gravity": {
+      "r_min_kpc": 1e-06,
+      "r_max_kpc": 300.0,
+      "radial_count": 1801,
+      "max_degree": 512,
+      "angular_count": 768,
+      "azimuth_count": 16,
+      "a0_kms2_kpc": 5307.022501902667,
+      "ell_kpc": 0.0001,
+      "radial_refinement": {
+        "inner_kpc": 0.25,
+        "outer_kpc": 12.5,
+        "step_kpc": 0.0025
+      }
+    }
+  },
+  "kernel_is_exactly_zero": true,
+  "arrays_file": "cowling_refinement_kernel_n257.npz",
+  "arrays_sha256": "98da54bdea6d34173de32fd440d10939349da0b2404e1bdc0e7916f40b161dcf"
+}

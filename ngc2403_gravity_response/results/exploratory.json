@@ -1,0 +1,42 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "case": {
+    "name": "exploratory",
+    "settings": {
+      "r_min_kpc": 1e-06,
+      "r_max_kpc": 300.0,
+      "radial_count": 1001,
+      "max_degree": 80,
+      "angular_count": 128,
+      "azimuth_count": 16,
+      "a0_kms2_kpc": 5307.022501902667,
+      "ell_kpc": 0.0001
+    },
+    "seconds": 1.8176556999969762,
+    "physical": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "minimum_radial_force_kms2_kpc": 1350.0085011436852,
+      "minimum_kappa2_kms2_kpc2": 256.1601853388433,
+      "max_tangential_m2_over_axisymmetric_force": 0.33141570093251127,
+      "max_radial_m2_over_axisymmetric_force": 0.14844956552169988,
+      "max_tangential_m4_over_axisymmetric_force": 0.007764143164628684,
+      "max_radial_m4_over_axisymmetric_force": 0.0015903053165340624
+    },
+    "local_physical": {
+      "domain_kpc": [
+        2.0,
+        4.0
+      ],
+      "minimum_radial_force_kms2_kpc": 3272.2442975016543,
+      "minimum_kappa2_kms2_kpc2": 2010.1177559825926,
+      "max_tangential_m2_over_axisymmetric_force": 0.20252105503427026,
+      "max_radial_m2_over_axisymmetric_force": 0.04981505180335521,
+      "max_tangential_m4_over_axisymmetric_force": 0.0028659166813299183,
+      "max_radial_m4_over_axisymmetric_force": 0.0012924570826921909
+    }
+  },
+  "status": "Exploratory resolution; use primary for exported inference inputs"
+}

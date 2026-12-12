@@ -1,0 +1,200 @@
+{
+  "converged": false,
+  "linear_system_converged": true,
+  "reason": "linear_closure_or_validity_gate_failed",
+  "history": [
+    0.8723606465338913,
+    0.6002697695549706,
+    0.28153694282367675,
+    0.28061947386914265,
+    0.11868890876301369,
+    0.08773873687280478,
+    0.08472591700574272,
+    0.0614751214448151,
+    0.059541962650567826,
+    0.032521622164401215,
+    0.02622871306592234,
+    0.02409642793056147,
+    0.023070212652169738,
+    0.0218985729706059,
+    0.021643422836229914,
+    0.020001361807497862,
+    0.018740837185733036,
+    0.016509271687888533,
+    0.011573819884966547,
+    0.008377243381613992,
+    0.0032464719408926033,
+    0.0009061284248043073,
+    0.00025692574645657605,
+    7.009416719634571e-05,
+    4.434784329865218e-05,
+    3.586415523725019e-05,
+    1.5363162558034506e-05,
+    3.6496202632847806e-06,
+    8.486749734674003e-06
+  ],
+  "field_calls": 35,
+  "operator_calls": 32,
+  "runtime_seconds": 179.3901321000012,
+  "density_residual": {
+    "relative_max_density_residual": 7.414400365657088e-07,
+    "absolute_surface_fraction_residual": 1.0176293717931756e-06,
+    "gmres_info": 0
+  },
+  "diagnostics": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 110.4220526403963,
+      "minimum_kappa2": 223.818408694031,
+      "minimum_abs_shifted_frequency_kms_kpc": 21.016379577881278,
+      "domain_physical_kpc": [
+        0.5,
+        12.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 2,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_density_fraction": 1.3733359016852076,
+      "minimum_surface_fraction_all_angles": -0.3733359016852076,
+      "positive_density": false,
+      "max_velocity_fraction": 0.5493422096102328,
+      "max_radial_velocity_kms": 28.8308750111612,
+      "max_tangential_velocity_kms": 22.573012230426997
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 0.5938509993646551,
+      "minimum_surface_fraction_all_angles": 0.40614900063534487,
+      "positive_density": true,
+      "max_velocity_fraction": 0.0745642304544236,
+      "max_radial_velocity_kms": 7.174562075423204,
+      "max_tangential_velocity_kms": 6.323763871659043
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 0.0012349439251813506,
+      "max_azimuthal_euler_residual_kms2_kpc": 9.756898668968361e-13,
+      "max_continuity_residual_kms_kpc": 0.00010097359955901998
+    },
+    "nonlinear_equations": {
+      "skipped": "negative predicted density"
+    },
+    "mesh_nodes": 1650,
+    "max_collocation_residual": 9.99767545858948e-07,
+    "valid_linear_response": false
+  },
+  "options": {
+    "seconds": 600.0,
+    "relative_tolerance": 1e-05,
+    "restart": 60,
+    "cycles": 2,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 512,
+      "angular_count": 768
+    }
+  },
+  "full_field_calls": 1,
+  "linear_field_calls": 34,
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "scope": "Fixed axisymmetric equilibrium; analytic action derivative; finite-annulus linear closure, before full-action verification.",
+  "stellar_m2_strength": 0.05,
+  "series_case": "source_grid_0p0125",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "reference_case": "analytic_coupling_l512",
+  "source_grid_kpc": {
+    "old_spacing": 0.025,
+    "new_spacing": 0.0125,
+    "old_count": 1201,
+    "new_count": 2401
+  },
+  "source_invariance": {
+    "star": {
+      "max_relative_surface_change_through_300_kpc": 9.436118553196593e-12,
+      "relative_mass_change": 0.0,
+      "old_tail_slope": -0.5414663020632292,
+      "new_tail_slope": -0.5414663020632642
+    },
+    "gas": {
+      "max_relative_surface_change_through_300_kpc": 1.044575537179071e-11,
+      "relative_mass_change": -1.5543122344752192e-15,
+      "old_tail_slope": -0.2492588638498846,
+      "new_tail_slope": -0.24925886384992327
+    },
+    "star_ratio_max_absolute_change": 1.6653571243298153e-16
+  },
+  "physical_scope": "Formal stellar strength .05; physically admissible artificial control is factor .1 of this solution. No primary source file is changed.",
+  "comparison": {
+    "selected": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_complex_amplitude_change": {
+        "U": 0.025600875612790907,
+        "V": 0.016440538575659462,
+        "S": 0.0017835646740521833
+      },
+      "max_density_fraction": {
+        "reference_l512": 0.5956337849345337,
+        "refined_source_grid": 0.5938520244118851
+      },
+      "density_change_over_refined_peak": 0.0030033823254513904,
+      "within_selected_targets": true
+    },
+    "whole": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_complex_amplitude_change": {
+        "U": 0.09903849293054706,
+        "V": 0.07963005079421902,
+        "S": 0.004472300391568652
+      },
+      "max_density_fraction": {
+        "reference_l512": 1.377804920517041,
+        "refined_source_grid": 1.3733359016852076
+      },
+      "density_change_over_refined_peak": 0.0032565233211195705,
+      "within_selected_targets": false
+    },
+    "targets": {
+      "velocity_amplitude_change_kms": 0.05,
+      "density_change_over_refined_peak": 0.01
+    },
+    "scope": "Same physical-radius BVP samples; formal strength .05. Algebraic convergence and physical validity are separate."
+  },
+  "source_grid_convergence_pass": true
+}

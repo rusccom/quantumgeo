@@ -1,0 +1,4134 @@
+{
+  "status": "completed_height_projection_stage_analysis",
+  "nodes": {
+    "129": {
+      "inputs": {
+        "archived_midplane": {
+          "arrays_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 129,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n129_outer12p0_refined",
+          "metadata_file_sha256": "c3d983acface88ac22eb32dba3d97e457819518163a65008f85910b720e0b33e"
+        },
+        "height": {
+          "arrays_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 129,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625,
+            "receiver_order": 64,
+            "background_spacing_kpc": 0.005
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n129_outer12p0_height",
+          "metadata_file_sha256": "9313fa6d23b5e4bdf0b51592f043dd37ccf688b2289d360ac5e7e8dba37633ea"
+        }
+      },
+      "matching_inputs": {
+        "exact_same_gravity_options": true,
+        "shared_physical_settings_and_sampled_source": true,
+        "archived_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        },
+        "height_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        }
+      },
+      "attribution": "coherent_projection_change",
+      "height_projection": {
+        "kind": "fixed_gas_height_average_v1",
+        "receiver_height_kpc": 0.19724576426847062,
+        "receiver_order": 64,
+        "background_spacing_kpc": 0.005,
+        "height_quadrature": {
+          "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+          "height_extent": 20.0,
+          "omitted_weight": 8.496708510583178e-18,
+          "quadrature_weight_sum": 1.0000000000000224
+        },
+        "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+        "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+        "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+      },
+      "profiles": {
+        "whole_domain": {
+          "force0": {
+            "maximum_absolute_change": 392.4088260852732,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.07126637659088565,
+            "relative_over_height_peak": 0.07597041066707336,
+            "archived_peak_magnitude": 5506.226706851528,
+            "height_peak_magnitude": 5165.285045054372
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 631.1770350391556,
+            "radius_of_maximum_kpc": 0.58984375,
+            "relative_over_archived_peak": 0.25619055545921804,
+            "relative_over_height_peak": 0.21341963553642504,
+            "archived_peak_magnitude": 2463.701419077606,
+            "height_peak_magnitude": 2957.445941900836
+          },
+          "star_phi": {
+            "maximum_absolute_change": 47.59004385151624,
+            "radius_of_maximum_kpc": 0.6796875,
+            "relative_over_archived_peak": 0.047568129696274865,
+            "relative_over_height_peak": 0.048848570457468335,
+            "archived_peak_magnitude": 1000.4606898648591,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.908167921010687,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015132387615317815,
+            "relative_over_height_peak": 0.015154081120517696,
+            "archived_peak_magnitude": 126.09827143729368,
+            "height_peak_magnitude": 125.91775811646835
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.916375612974015,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015058878434262155,
+            "relative_over_height_peak": 0.01508007376445446,
+            "archived_peak_magnitude": 127.25885406006415,
+            "height_peak_magnitude": 127.07998932280702
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 3.816335842021374,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.036439194171691815,
+            "relative_over_height_peak": 0.03781722331510516,
+            "archived_peak_magnitude": 104.73162013517127,
+            "height_peak_magnitude": 100.9152842931499
+          },
+          "kappa2": {
+            "maximum_absolute_change": 1860.7084336884072,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.05275506518028792,
+            "relative_over_height_peak": 0.055693161547840556,
+            "archived_peak_magnitude": 35270.70675260328,
+            "height_peak_magnitude": 33409.99831891487
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 24.714158334853092,
+            "radius_of_maximum_kpc": 1.0390625,
+            "relative_over_archived_peak": 0.031156408809256943,
+            "relative_over_height_peak": 0.03178874871010964,
+            "archived_peak_magnitude": 793.2287217745782,
+            "height_peak_magnitude": 777.4498631647414
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 185.44045451542996,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.10265934393726991,
+            "relative_over_height_peak": 0.11439970592205892,
+            "archived_peak_magnitude": 1806.367032977958,
+            "height_peak_magnitude": 1620.9871609440277
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 175.07516204878493,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.08874184060085438,
+            "relative_over_height_peak": 0.09738386393090614,
+            "archived_peak_magnitude": 1972.8592607881897,
+            "height_peak_magnitude": 1797.7840987394047
+          }
+        },
+        "selected_region": {
+          "force0": {
+            "maximum_absolute_change": 110.15275527275298,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.023802329846001485,
+            "relative_over_height_peak": 0.024375369150696047,
+            "archived_peak_magnitude": 4627.813999109729,
+            "height_peak_magnitude": 4519.018956872189
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 119.78667761415909,
+            "radius_of_maximum_kpc": 2.4765625,
+            "relative_over_archived_peak": 0.08923496627657025,
+            "relative_over_height_peak": 0.09748320325040698,
+            "archived_peak_magnitude": 1342.373764594682,
+            "height_peak_magnitude": 1228.7929983841498
+          },
+          "star_phi": {
+            "maximum_absolute_change": 34.67061556698938,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.03465465052072425,
+            "relative_over_height_peak": 0.035587485748322545,
+            "archived_peak_magnitude": 1000.4606898648591,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.1708829906759917,
+            "radius_of_maximum_kpc": 2.20703125,
+            "relative_over_archived_peak": 0.010074747147445032,
+            "relative_over_height_peak": 0.01011849066170768,
+            "archived_peak_magnitude": 116.2195907788047,
+            "height_peak_magnitude": 115.71715879593287
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.1714818651518186,
+            "radius_of_maximum_kpc": 2.20703125,
+            "relative_over_archived_peak": 0.010032445461458591,
+            "relative_over_height_peak": 0.010075593481775787,
+            "archived_peak_magnitude": 116.76932305809913,
+            "height_peak_magnitude": 116.26926664625111
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 0.5719096142779563,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.011967688083136706,
+            "relative_over_height_peak": 0.012112648482030326,
+            "archived_peak_magnitude": 47.787810837401096,
+            "height_peak_magnitude": 47.21590122312314
+          },
+          "kappa2": {
+            "maximum_absolute_change": 145.61955245955778,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.021182825277033055,
+            "relative_over_height_peak": 0.021641248053323542,
+            "archived_peak_magnitude": 6874.415974031665,
+            "height_peak_magnitude": 6728.796421572108
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 12.577986100028873,
+            "radius_of_maximum_kpc": 2.20703125,
+            "relative_over_archived_peak": 0.06799314611025531,
+            "relative_over_height_peak": 0.0712848511850763,
+            "archived_peak_magnitude": 184.9890293299982,
+            "height_peak_magnitude": 176.44683114190343
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 34.202996474563726,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.03684689622851994,
+            "relative_over_height_peak": 0.03825589764740153,
+            "archived_peak_magnitude": 928.2463375596394,
+            "height_peak_magnitude": 894.0581342465744
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 32.491324477795274,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.034635723865105994,
+            "relative_over_height_peak": 0.03587839815637244,
+            "archived_peak_magnitude": 938.087063066376,
+            "height_peak_magnitude": 905.5957385885807
+          }
+        }
+      },
+      "gas_kernel": {
+        "relative_frobenius_over_archived": 0.04507611525161293,
+        "relative_frobenius_over_height": 0.046619918597203554,
+        "maximum_entry_change_kms2": 3.006918460489743,
+        "archived_diagonal_weighted_asymmetry": 0.01980812896486354,
+        "height_diagonal_weighted_asymmetry": 0.015477493701684969,
+        "scope": "Same natural-cubic fractional-density basis on identical nodes. These matrix and diagonal R Sigma0 dR metrics describe the model change; they establish neither operator-norm convergence nor an exact discrete gravity-energy identity."
+      },
+      "time_evolution": {
+        "static": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0015601069591507637,
+                  "V": 0.001363443826534607,
+                  "S": 2.33475439519317e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09176906096517803,
+                  "V": 0.09055684759409259,
+                  "S": 0.10752829064032395
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.015486073374346394,
+                  "V": 0.01330517873402603,
+                  "S": 0.00020729710460948544
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09625440209658677,
+                  "V": 0.0922361596740103,
+                  "S": 0.11908314716043648
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.04931230242578027,
+                  "V": 0.04014864853421487,
+                  "S": 0.0010168514805225643
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11756263290201936,
+                  "V": 0.11298549016743235,
+                  "S": 0.17041934196148967
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.13406712066125495,
+                  "V": 0.11224411500233883,
+                  "S": 0.003638360189335978
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.24652166019951072,
+                  "V": 0.24663140270962158,
+                  "S": 0.2657598251888337
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.35290849460779566,
+                  "V": 0.3076301407479989,
+                  "S": 0.00896930491698139
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.5422456691377846,
+                  "V": 0.55645424240289,
+                  "S": 0.4555260128825194
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0001501309459665736,
+                  "V": 0.00034583047669008155,
+                  "S": 2.9923642724592726e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.027895619689412104,
+                  "V": 0.03503047921240711,
+                  "S": 0.04377856175699904
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.001980994745408746,
+                  "V": 0.0020500333096045128,
+                  "S": 4.1083430170604886e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.027323001460660783,
+                  "V": 0.02988014131829821,
+                  "S": 0.04983182293553553
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.007764142765046483,
+                  "V": 0.005933992940831395,
+                  "S": 0.00020097165116122814
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.037946045245025345,
+                  "V": 0.031210740890017723,
+                  "S": 0.077731582885034
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.029911640067229944,
+                  "V": 0.021470155841982894,
+                  "S": 0.0009377902283125545
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.08675695235928252,
+                  "V": 0.0670562817550867,
+                  "S": 0.12463654966392894
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.054241148645006815,
+                  "V": 0.0382489936900043,
+                  "S": 0.0018477302208896775
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.15635237474523753,
+                  "V": 0.11785644150121218,
+                  "S": 0.167548562279656
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "04c2ce05c2be9c3a6ef7de4611b18e8eac2a457f48c8145d63bf5ef9d3392e4b",
+              "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "2d003f8f8c4654ec15bbdd9efba05eaa38de67cc3e76d300d070b1d436fc480f",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 1.525816254817968e-08,
+                  "max_V_difference": 1.0991037560204072e-08,
+                  "max_S_difference": 1.0526725931287641e-09
+                },
+                "selected_region": {
+                  "max_U_difference": 4.8033388442556655e-09,
+                  "max_V_difference": 2.0984625169216865e-09,
+                  "max_S_difference": 4.546327013541932e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_refined_static_sbp42",
+              "metadata_file_sha256": "c7c0a6fd89bf3ab2367b684fdfb21d0d5e49304785a0ec88e135c8c56f7c8dfe"
+            },
+            "height": {
+              "arrays_sha256": "95cf2f78a8f67c23b8209f6221ad81864989581896df02658e8b1b857eae18d6",
+              "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "cd294af0600452b198392813c0d0ad612c55545ae0261b540271e4f2028a944e",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 1.2686547621653963e-08,
+                  "max_V_difference": 9.33981027772312e-09,
+                  "max_S_difference": 7.647162647799973e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 4.423778254177762e-09,
+                  "max_V_difference": 1.911003650496241e-09,
+                  "max_S_difference": 4.168724919141015e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_height_static_sbp42",
+              "metadata_file_sha256": "d1af999b63f60a25695a2d79227e8d9e74312e9fba4a8ca9b7a91a4f0f05cb0d"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "tw_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0017105933499899026,
+                  "V": 0.0012923581161941946,
+                  "S": 2.6958507251264486e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09778398695847997,
+                  "V": 0.08918647766692435,
+                  "S": 0.11106779127290306
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.01782302182220088,
+                  "V": 0.014338529674350665,
+                  "S": 0.00023450645722789906
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10799818946006869,
+                  "V": 0.10289861027086081,
+                  "S": 0.11492781274588322
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.07182100021336471,
+                  "V": 0.05706452331523261,
+                  "S": 0.001299187267139943
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.15240276122962249,
+                  "V": 0.15446578710622272,
+                  "S": 0.18013082822312076
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.28033479361376645,
+                  "V": 0.22668518081677552,
+                  "S": 0.005114044388722892
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.3490560456166802,
+                  "V": 0.3459099572606141,
+                  "S": 0.35926867667318835
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.4794740758912664,
+                  "V": 0.39369682817006985,
+                  "S": 0.009100226517247569
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.5954264304658515,
+                  "V": 0.5921291834830597,
+                  "S": 0.6279009179198884
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0001802996258528109,
+                  "V": 0.00037131719181651853,
+                  "S": 3.1888854609017333e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03324425862232481,
+                  "V": 0.03649476153394177,
+                  "S": 0.04435338471487647
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.0029538022894952678,
+                  "V": 0.0019344170529328214,
+                  "S": 6.212779386204923e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03565331254981339,
+                  "V": 0.03381296889246177,
+                  "S": 0.055390424181629254
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.011337108303140645,
+                  "V": 0.006652325290091851,
+                  "S": 0.0004482289149068927
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.055877926173285984,
+                  "V": 0.046914050466707526,
+                  "S": 0.12054306063318622
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.03276985047398921,
+                  "V": 0.018884020367973056,
+                  "S": 0.0010817923260944054
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.12091873893702267,
+                  "V": 0.11429877903969766,
+                  "S": 0.24079390392353134
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.035059418261854464,
+                  "V": 0.02295252039786346,
+                  "S": 0.0011052505358475836
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.1293671036873972,
+                  "V": 0.13892407475946503,
+                  "S": 0.2295918335472499
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "cbf67e2075ca6ef9a1bd84b4fd6c171fb34b7e69bc8e5a4bf9e7df4527404801",
+              "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "42875c11a88f0c5091ba48556817cee2b0ca670372f5e02360c6880df3570611",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 8.07604740465115e-09,
+                  "max_V_difference": 7.804514729261261e-09,
+                  "max_S_difference": 5.197481112253856e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 2.828785003921642e-09,
+                  "max_V_difference": 1.2097515191496956e-09,
+                  "max_S_difference": 2.538166256897077e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_refined_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "287aa02e5e6c05d5f055fde000dbeaf3faf9f997f7e1c30c8cca51f3c6c58c8d"
+            },
+            "height": {
+              "arrays_sha256": "6ad63f4690d70ede648eeea65971c05b4b5b3f458b99b86498c79f5d4b1bf464",
+              "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "53e9125e31fab233c9421dc7fb065d5a1960cec23273d91932974e91b015e5ab",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 6.534483800334808e-09,
+                  "max_V_difference": 5.51183924571116e-09,
+                  "max_S_difference": 4.5857840102049907e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 2.5216659055306764e-09,
+                  "max_V_difference": 1.0633047794675896e-09,
+                  "max_S_difference": 2.2707532238107526e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_height_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "d66c2faad4c703e4a15bc1daab7908962d6f54209bd172c8adf7686d8c72cf69"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "offset_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.001770524828698832,
+                  "V": 0.001242132435959251,
+                  "S": 2.8458457933496178e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10078735579776225,
+                  "V": 0.08813704227947429,
+                  "S": 0.11257025961155569
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.017711466260202334,
+                  "V": 0.01383403306284008,
+                  "S": 0.00023018270534440246
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11152441299328324,
+                  "V": 0.1076303877245946,
+                  "S": 0.10669348654449437
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.06226492253040166,
+                  "V": 0.04779223553690173,
+                  "S": 0.0011598287051047687
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.17912418341338127,
+                  "V": 0.18007484505049476,
+                  "S": 0.21353945320952786
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.09750739760120655,
+                  "V": 0.07804547908835621,
+                  "S": 0.0018378137929456902
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.27697245834086043,
+                  "V": 0.28898725623010274,
+                  "S": 0.18901855764139705
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.21007869866797726,
+                  "V": 0.17076211448466938,
+                  "S": 0.004255049043093565
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.4825617624121529,
+                  "V": 0.4879805803192404,
+                  "S": 0.2262348230577489
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.00019295668556615865,
+                  "V": 0.0003808094277450086,
+                  "S": 3.2486446867891965e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03582353156000603,
+                  "V": 0.037202276072715826,
+                  "S": 0.04460896750099338
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.0033091050265397605,
+                  "V": 0.0019787168634958683,
+                  "S": 6.961904657220634e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.039200808232814285,
+                  "V": 0.03882820625268278,
+                  "S": 0.056054246187169594
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.009809104922210793,
+                  "V": 0.004947491645115924,
+                  "S": 0.0006180586424241109
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.0638290418900853,
+                  "V": 0.05439970729030336,
+                  "S": 0.12285471683194218
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.011901019159293364,
+                  "V": 0.007025642378042067,
+                  "S": 0.000682357417212689
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.07729971804792285,
+                  "V": 0.07724983007684981,
+                  "S": 0.09654941055556843
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.020329475467277345,
+                  "V": 0.012817748079317428,
+                  "S": 0.0011275230961490768
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11891272638445151,
+                  "V": 0.14093641660295886,
+                  "S": 0.14947039359630343
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "7f35f822187521cb9aa6af9ff0de4ec3d29a85d72040620fb8b35e4cf91ff4b6",
+              "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "31f1489f879c6f973ae83aa4d4c961394ee44d0a0562f1cbcb585fbbae21219e",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 8.922365974964794e-09,
+                  "max_V_difference": 5.335734205154787e-09,
+                  "max_S_difference": 5.582874150002835e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 1.8020725123022907e-09,
+                  "max_V_difference": 7.802434149049486e-10,
+                  "max_S_difference": 1.5999303413298015e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_refined_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "1341e4e08d2f0f26e34a9025e37db165b0a6cb06a3fe8ec776ca1fcd34b3b08d"
+            },
+            "height": {
+              "arrays_sha256": "12f58adc02fcfc43b00dd9869ec7c7638df51fcca575bf35e346d5926374009e",
+              "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "37572bb461ff680d57177c74a6832fef4a6bc240f043a73d06f28581a958cfd6",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 129,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 8.674186587779568e-09,
+                  "max_V_difference": 5.225102521015925e-09,
+                  "max_S_difference": 5.163907412365635e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 1.5881517628137303e-09,
+                  "max_V_difference": 6.874258206690171e-10,
+                  "max_S_difference": 1.4114163322468376e-10
+                }
+              },
+              "name": "evolution_n129_outer12p0_height_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "eac0e39f4d94ba857181120db5d788d1c8c58b4f47a1b8060cb2b86d0a3eaa9d"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        }
+      }
+    },
+    "257": {
+      "inputs": {
+        "archived_midplane": {
+          "arrays_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 257,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n257_outer12p0_refined",
+          "metadata_file_sha256": "70b0060e1b18968064a24b9a45412b52bdc777561b0b64657109f9ed48e50c69"
+        },
+        "height": {
+          "arrays_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 257,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625,
+            "receiver_order": 64,
+            "background_spacing_kpc": 0.005
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n257_outer12p0_height",
+          "metadata_file_sha256": "a30ffb47382870e21168f8f7ec0e56e8e86d1ff76a860b6ec3e2b6c59ec6f123"
+        }
+      },
+      "matching_inputs": {
+        "exact_same_gravity_options": true,
+        "shared_physical_settings_and_sampled_source": true,
+        "archived_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        },
+        "height_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        }
+      },
+      "attribution": "coherent_projection_change",
+      "height_projection": {
+        "kind": "fixed_gas_height_average_v1",
+        "receiver_height_kpc": 0.19724576426847062,
+        "receiver_order": 64,
+        "background_spacing_kpc": 0.005,
+        "height_quadrature": {
+          "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+          "height_extent": 20.0,
+          "omitted_weight": 8.496708510583178e-18,
+          "quadrature_weight_sum": 1.0000000000000224
+        },
+        "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+        "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+        "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+      },
+      "profiles": {
+        "whole_domain": {
+          "force0": {
+            "maximum_absolute_change": 392.4088260852732,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.07122711738051955,
+            "relative_over_height_peak": 0.07597041066707336,
+            "archived_peak_magnitude": 5509.261648044682,
+            "height_peak_magnitude": 5165.285045054372
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 636.8445363449227,
+            "radius_of_maximum_kpc": 0.634765625,
+            "relative_over_archived_peak": 0.2584909564988412,
+            "relative_over_height_peak": 0.2153359854603477,
+            "archived_peak_magnitude": 2463.701419077606,
+            "height_peak_magnitude": 2957.445941900836
+          },
+          "star_phi": {
+            "maximum_absolute_change": 47.59004385151624,
+            "radius_of_maximum_kpc": 0.6796875,
+            "relative_over_archived_peak": 0.04756565108772079,
+            "relative_over_height_peak": 0.048848570457468335,
+            "archived_peak_magnitude": 1000.5128230821538,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.908167921010687,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015132387615317815,
+            "relative_over_height_peak": 0.015154081120517696,
+            "archived_peak_magnitude": 126.09827143729368,
+            "height_peak_magnitude": 125.91775811646835
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.916375612974015,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015058878434262155,
+            "relative_over_height_peak": 0.01508007376445446,
+            "archived_peak_magnitude": 127.25885406006415,
+            "height_peak_magnitude": 127.07998932280702
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 3.816335842021374,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.036439194171691815,
+            "relative_over_height_peak": 0.03781722331510516,
+            "archived_peak_magnitude": 104.73162013517127,
+            "height_peak_magnitude": 100.9152842931499
+          },
+          "kappa2": {
+            "maximum_absolute_change": 1860.7084336884072,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.05275506518028792,
+            "relative_over_height_peak": 0.055693161547840556,
+            "archived_peak_magnitude": 35270.70675260328,
+            "height_peak_magnitude": 33409.99831891487
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 24.723243415660452,
+            "radius_of_maximum_kpc": 1.0390625,
+            "relative_over_archived_peak": 0.030798262532908027,
+            "relative_over_height_peak": 0.031433700905586996,
+            "archived_peak_magnitude": 802.7479923337753,
+            "height_peak_magnitude": 786.5202856615006
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 185.44045451542996,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.10265934393726991,
+            "relative_over_height_peak": 0.11439970592205892,
+            "archived_peak_magnitude": 1806.367032977958,
+            "height_peak_magnitude": 1620.9871609440277
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 174.98074000133397,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.08852138317891721,
+            "relative_over_height_peak": 0.09711844199664134,
+            "archived_peak_magnitude": 1976.7058954294384,
+            "height_peak_magnitude": 1801.7251554281045
+          }
+        },
+        "selected_region": {
+          "force0": {
+            "maximum_absolute_change": 110.15275527275298,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.02380139997921716,
+            "relative_over_height_peak": 0.024375369150696047,
+            "archived_peak_magnitude": 4627.9947973201515,
+            "height_peak_magnitude": 4519.018956872189
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 119.78667761415909,
+            "radius_of_maximum_kpc": 2.4765625,
+            "relative_over_archived_peak": 0.08923496627657025,
+            "relative_over_height_peak": 0.09748320325040698,
+            "archived_peak_magnitude": 1342.373764594682,
+            "height_peak_magnitude": 1228.7929983841498
+          },
+          "star_phi": {
+            "maximum_absolute_change": 34.67061556698938,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.03465284478831964,
+            "relative_over_height_peak": 0.035587485748322545,
+            "archived_peak_magnitude": 1000.5128230821538,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.1731044631631988,
+            "radius_of_maximum_kpc": 2.162109375,
+            "relative_over_archived_peak": 0.010080632207631684,
+            "relative_over_height_peak": 0.010123618420346701,
+            "archived_peak_magnitude": 116.3721122842954,
+            "height_peak_magnitude": 115.87798101965836
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.1735896048299708,
+            "radius_of_maximum_kpc": 2.162109375,
+            "relative_over_archived_peak": 0.010035812719992912,
+            "relative_over_height_peak": 0.010078190424191457,
+            "archived_peak_magnitude": 116.94016594111967,
+            "height_peak_magnitude": 116.44844515072003
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 0.5719096142779563,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.011967688083136706,
+            "relative_over_height_peak": 0.012112648482030326,
+            "archived_peak_magnitude": 47.787810837401096,
+            "height_peak_magnitude": 47.21590122312314
+          },
+          "kappa2": {
+            "maximum_absolute_change": 145.61955245955778,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.021182825277033055,
+            "relative_over_height_peak": 0.021641248053323542,
+            "archived_peak_magnitude": 6874.415974031665,
+            "height_peak_magnitude": 6728.796421572108
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 12.619529636834939,
+            "radius_of_maximum_kpc": 2.162109375,
+            "relative_over_archived_peak": 0.06819596563301705,
+            "relative_over_height_peak": 0.07138641222987122,
+            "archived_peak_magnitude": 185.04803795497835,
+            "height_peak_magnitude": 176.77775423422068
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 34.202996474563726,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.03684689622851994,
+            "relative_over_height_peak": 0.03825589764740153,
+            "archived_peak_magnitude": 928.2463375596394,
+            "height_peak_magnitude": 894.0581342465744
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 32.49131599202724,
+            "radius_of_maximum_kpc": 2.02734375,
+            "relative_over_archived_peak": 0.034635014406081216,
+            "relative_over_height_peak": 0.035877636876142566,
+            "archived_peak_magnitude": 938.1060337114343,
+            "height_peak_magnitude": 905.614717719407
+          }
+        }
+      },
+      "gas_kernel": {
+        "relative_frobenius_over_archived": 0.04513395110263606,
+        "relative_frobenius_over_height": 0.046681532120742275,
+        "maximum_entry_change_kms2": 1.584390056183615,
+        "archived_diagonal_weighted_asymmetry": 0.016506384449660624,
+        "height_diagonal_weighted_asymmetry": 0.011197868599662361,
+        "scope": "Same natural-cubic fractional-density basis on identical nodes. These matrix and diagonal R Sigma0 dR metrics describe the model change; they establish neither operator-norm convergence nor an exact discrete gravity-energy identity."
+      },
+      "time_evolution": {
+        "static": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0015798755371214492,
+                  "V": 0.001324019765371478,
+                  "S": 2.3863170644511554e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09246220456475575,
+                  "V": 0.08930125694109145,
+                  "S": 0.1076577274631508
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.014221483567172578,
+                  "V": 0.012245363931284886,
+                  "S": 0.00023110854350774198
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.08895629421794178,
+                  "V": 0.08785699314576272,
+                  "S": 0.1263258674421784
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.04811482996272258,
+                  "V": 0.03995401198512684,
+                  "S": 0.0010395020272966618
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11706735875371325,
+                  "V": 0.11380445864416633,
+                  "S": 0.18131855584947992
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.13541750458830382,
+                  "V": 0.10820636605641122,
+                  "S": 0.0035820087792835503
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.2579009213130676,
+                  "V": 0.24122733495428472,
+                  "S": 0.25887030700641805
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.35305341599451207,
+                  "V": 0.30225066161424285,
+                  "S": 0.008544252799249464
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.5717246583549181,
+                  "V": 0.5769172854787822,
+                  "S": 0.43135908661389327
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0001501847868450702,
+                  "V": 0.0003458194094136112,
+                  "S": 2.998259157325116e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.027903762258156883,
+                  "V": 0.03502921467356635,
+                  "S": 0.0438757313721945
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.001983518260852048,
+                  "V": 0.0020495273733724274,
+                  "S": 4.194578281132631e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.02736228856687515,
+                  "V": 0.029877039971583128,
+                  "S": 0.05091050349136979
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.0077277570333268,
+                  "V": 0.00593470329347657,
+                  "S": 0.00019983014866619957
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03778594364991573,
+                  "V": 0.031230505523135513,
+                  "S": 0.07756529325330956
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.03000509918357662,
+                  "V": 0.02139990211819768,
+                  "S": 0.000947292008521095
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.08658675085369365,
+                  "V": 0.06657411389949992,
+                  "S": 0.125568229505159
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.05468001484729065,
+                  "V": 0.0382120950338672,
+                  "S": 0.001812149171559068
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.15641393419195418,
+                  "V": 0.11723979056365019,
+                  "S": 0.16679067323419955
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "43bac51b08ea97c1320cfe53e8a2939bd67e500ee0a7804da44c2f0b8e015aa7",
+              "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "5503e0bbc4d8bd180bd3c704725167ed06382e6165a9a3b2dd25fec465c2967f",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 6.6163308830416625e-09,
+                  "max_V_difference": 2.3782995912880244e-09,
+                  "max_S_difference": 6.412653297427824e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 6.6163308830416625e-09,
+                  "max_V_difference": 2.3782995912880244e-09,
+                  "max_S_difference": 6.412653297427824e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_refined_static_sbp42",
+              "metadata_file_sha256": "6273cc72895a0603a1f2979ac833e813f85f765535d8313df389157bef5b0bef"
+            },
+            "height": {
+              "arrays_sha256": "dbdd033c68d14b3a3d37a5e910f0bc37c96f2bf8a00c29ff28a162c069339c88",
+              "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "9be1d0c6f983c830ee3ae46b52a0219af82f6942f1516651c1c4ef4ea0545ae1",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 5.697054171168941e-09,
+                  "max_V_difference": 2.29240537069775e-09,
+                  "max_S_difference": 5.504123488478325e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 5.697054171168941e-09,
+                  "max_V_difference": 2.138705763186899e-09,
+                  "max_S_difference": 5.504123488478325e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_height_static_sbp42",
+              "metadata_file_sha256": "ed9078b8e4e396405fbb565834bc90d6c4ceac45b10f8ba6f62338b1efad9296"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "tw_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0017336813501902491,
+                  "V": 0.0012372457574541557,
+                  "S": 2.7976143335650784e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.0985600778941027,
+                  "V": 0.08564367046676537,
+                  "S": 0.11295609759701632
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.017025457927254736,
+                  "V": 0.013723482411372608,
+                  "S": 0.00026000943672656275
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10185417742208035,
+                  "V": 0.10004386058183588,
+                  "S": 0.12797773568997825
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.0717826323408345,
+                  "V": 0.05739005269721398,
+                  "S": 0.001296667746758459
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.15557685126693024,
+                  "V": 0.1559251292324971,
+                  "S": 0.18138233601664913
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.2740566627183406,
+                  "V": 0.22522531353065015,
+                  "S": 0.005136518816800785
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.34367043096068944,
+                  "V": 0.34920018296648825,
+                  "S": 0.36253958854087104
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.4644839194796635,
+                  "V": 0.39222458172033653,
+                  "S": 0.00939221457052348
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.5784385786608415,
+                  "V": 0.5968678711515998,
+                  "S": 0.6566267876881342
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0001803319761119811,
+                  "V": 0.0003713058445317369,
+                  "S": 3.194572711454273e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03324917053808566,
+                  "V": 0.03649343169867248,
+                  "S": 0.044443935872632914
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.0029543597501160276,
+                  "V": 0.0019570174033452844,
+                  "S": 6.217730921243105e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.035668391515501864,
+                  "V": 0.03420857872300549,
+                  "S": 0.05548698273302713
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.0113014889604961,
+                  "V": 0.006671096790782779,
+                  "S": 0.0004537260509388424
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.055738444435098906,
+                  "V": 0.046995872581862545,
+                  "S": 0.12195232414700252
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.03274473528420511,
+                  "V": 0.01889060946680109,
+                  "S": 0.0010860342164523346
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.12085046871807957,
+                  "V": 0.1141069365632254,
+                  "S": 0.23846852384474393
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.034881499733539593,
+                  "V": 0.02289566563011638,
+                  "S": 0.0011188269297630045
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.12873659096035533,
+                  "V": 0.13829909883108266,
+                  "S": 0.22813048784948015
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "d16862fc4f36ac4a28e72351dcb55728de5d4a799758acceb0855beb359946d2",
+              "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "47d89d84edac581cdaf9314c7be88a264129cb72beb23a1853b8a08a5d941eaf",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 4.796160083969043e-09,
+                  "max_V_difference": 2.191659032257394e-09,
+                  "max_S_difference": 4.6531087381571465e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 4.796160083969043e-09,
+                  "max_V_difference": 1.5146437581759818e-09,
+                  "max_S_difference": 4.6531087381571465e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_refined_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "e6c76506b4735b752984f67a17c9e9b6653cc010503b7e0219c9add0eeb73ae1"
+            },
+            "height": {
+              "arrays_sha256": "fc2d36570464e92cb8249e7b08f652c9b028649a1b956411235b14e2181f7447",
+              "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "a1280ec06d5b99670aacd664738219bc802fd3050bcb00a19375e30d0e5c05a4",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 4.3434916948174e-09,
+                  "max_V_difference": 1.592605607626594e-09,
+                  "max_S_difference": 4.1824009147787266e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 4.3434916948174e-09,
+                  "max_V_difference": 1.3461441876811844e-09,
+                  "max_S_difference": 4.1824009147787266e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_height_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "c2b96b2c16c6ca0cb89b4b9954a3412e2d7b8a38a7f55bca4e9829e0f76672db"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "offset_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0017959141026870418,
+                  "V": 0.0011796904573310905,
+                  "S": 2.9744875859665954e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10162902343011089,
+                  "V": 0.08326240793589948,
+                  "S": 0.11519706537517257
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.017207129839455257,
+                  "V": 0.013491494412977506,
+                  "S": 0.00024949004941525596
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10742940301210652,
+                  "V": 0.10537314130343647,
+                  "S": 0.11570794961006797
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.06174054697785601,
+                  "V": 0.048180000694674804,
+                  "S": 0.001157129005841229
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.18081533470013433,
+                  "V": 0.18206430913165306,
+                  "S": 0.21283879856895493
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.09398398108096755,
+                  "V": 0.0771319832410579,
+                  "S": 0.001843061275593078
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.2712172858207644,
+                  "V": 0.2883464244902396,
+                  "S": 0.1895263760404299
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.20907199421289893,
+                  "V": 0.17478515261637884,
+                  "S": 0.004318800239910366
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.483671302244757,
+                  "V": 0.4943779982211452,
+                  "S": 0.2293025637201997
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.00019297927421006394,
+                  "V": 0.00038079840607040317,
+                  "S": 3.254177307109142e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.0358271969957733,
+                  "V": 0.0372009471162001,
+                  "S": 0.044696719798087134
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.003315428756431618,
+                  "V": 0.0020087547544560664,
+                  "S": 7.061776198909387e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.039285949192033216,
+                  "V": 0.039378039778592014,
+                  "S": 0.05690211267817657
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.009783362383884612,
+                  "V": 0.004944500678594255,
+                  "S": 0.000615134285884202
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.06365044124308687,
+                  "V": 0.054024203473440766,
+                  "S": 0.12079566860705494
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.011892326155502944,
+                  "V": 0.007021218905478803,
+                  "S": 0.0006929014520031463
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.07696172165482898,
+                  "V": 0.07671467422854056,
+                  "S": 0.09779654903553842
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.02038520942962582,
+                  "V": 0.012801118037059524,
+                  "S": 0.0010931847977949753
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.1197226020645172,
+                  "V": 0.13986654072383567,
+                  "S": 0.1453148733419854
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "70d25ef7dbbd21fb66d468aa80622cb25e752d6f4dd1537b890ef30c33cc518d",
+              "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "ef6c0c2fd247aa85ad3b7767dc4a798616b206c6d60a7b73b2c3c9b4f4ce1d83",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 4.50698805967904e-09,
+                  "max_V_difference": 1.6725662286425332e-09,
+                  "max_S_difference": 4.3208072829757195e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 4.50698805967904e-09,
+                  "max_V_difference": 1.3145835556986846e-09,
+                  "max_S_difference": 4.3208072829757195e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_refined_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "42b32c29851765f8905cc68c171a39ff9a0693e8f8e8744f5e2a0c62af5c9631"
+            },
+            "height": {
+              "arrays_sha256": "175bc1371d39447af11d5c0a31262d1b98c0b343920663da01774aa7717de0d7",
+              "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "3d11b0ceb4538b314c1619bafd2eaba4aefc10e10f229550dc368f9f68f58107",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 257,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 3.989844759899827e-09,
+                  "max_V_difference": 1.5683752485199752e-09,
+                  "max_S_difference": 3.8200770441339377e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 3.989844759899827e-09,
+                  "max_V_difference": 1.1731793225551441e-09,
+                  "max_S_difference": 3.8200770441339377e-10
+                }
+              },
+              "name": "evolution_n257_outer12p0_height_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "7dd05116f9d4e5fdc6dbb41a5c2a2f8dbba155cb332edad6b4a2b3fd8b7edbd6"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        }
+      }
+    },
+    "513": {
+      "inputs": {
+        "archived_midplane": {
+          "arrays_sha256": "7ce9b9beb9fc7def2d3d18a584b7d8e71b631e25717e8aa62d9803102fe07786",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 513,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n513_outer12p0_refined",
+          "metadata_file_sha256": "8ed5ba47097427ceaeeb1c103d2357ed3d952b55e0b0f90c91eb00d05ee13ea8"
+        },
+        "height": {
+          "arrays_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+          "settings": {
+            "inner_kpc": 0.5,
+            "outer_kpc": 12.0,
+            "sound_kms": 10.0,
+            "mode": 2,
+            "nodes": 513,
+            "stellar_strength": 0.005,
+            "ramp_myr": 50.0,
+            "duration_myr": 300.0,
+            "source_spacing_kpc": 0.0015625,
+            "receiver_order": 64,
+            "background_spacing_kpc": 0.005
+          },
+          "gravity": {
+            "r_min_kpc": 1e-06,
+            "r_max_kpc": 300.0,
+            "radial_count": 1801,
+            "max_degree": 512,
+            "angular_count": 768,
+            "azimuth_count": 16,
+            "a0_kms2_kpc": 5307.022501902667,
+            "ell_kpc": 0.0001,
+            "radial_refinement": {
+              "inner_kpc": 0.25,
+              "outer_kpc": 12.5,
+              "step_kpc": 0.0025
+            }
+          },
+          "name": "kernel_n513_outer12p0_height",
+          "metadata_file_sha256": "2d6fdebaa3e169e76064ec4810911fe327817c62898a253a9ad53960ce132108"
+        }
+      },
+      "matching_inputs": {
+        "exact_same_gravity_options": true,
+        "shared_physical_settings_and_sampled_source": true,
+        "archived_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        },
+        "height_gravity_options": {
+          "r_min_kpc": 1e-06,
+          "r_max_kpc": 300.0,
+          "radial_count": 1801,
+          "max_degree": 512,
+          "angular_count": 768,
+          "azimuth_count": 16,
+          "a0_kms2_kpc": 5307.022501902667,
+          "ell_kpc": 0.0001,
+          "radial_refinement": {
+            "inner_kpc": 0.25,
+            "outer_kpc": 12.5,
+            "step_kpc": 0.0025
+          }
+        }
+      },
+      "attribution": "coherent_projection_change",
+      "height_projection": {
+        "kind": "fixed_gas_height_average_v1",
+        "receiver_height_kpc": 0.19724576426847062,
+        "receiver_order": 64,
+        "background_spacing_kpc": 0.005,
+        "height_quadrature": {
+          "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+          "height_extent": 20.0,
+          "omitted_weight": 8.496708510583178e-18,
+          "quadrature_weight_sum": 1.0000000000000224
+        },
+        "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+        "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+        "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+      },
+      "profiles": {
+        "whole_domain": {
+          "force0": {
+            "maximum_absolute_change": 392.4088260852732,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.07113995933496184,
+            "relative_over_height_peak": 0.07597041066707336,
+            "archived_peak_magnitude": 5516.011391539035,
+            "height_peak_magnitude": 5165.285045054372
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 641.0131957358614,
+            "radius_of_maximum_kpc": 0.6123046875,
+            "relative_over_archived_peak": 0.2601829875861551,
+            "relative_over_height_peak": 0.21674553257391535,
+            "archived_peak_magnitude": 2463.701419077606,
+            "height_peak_magnitude": 2957.445941900836
+          },
+          "star_phi": {
+            "maximum_absolute_change": 47.59004385151624,
+            "radius_of_maximum_kpc": 0.6796875,
+            "relative_over_archived_peak": 0.04756481061711003,
+            "relative_over_height_peak": 0.048848570457468335,
+            "archived_peak_magnitude": 1000.530502152302,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.908167921010687,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015132387615317815,
+            "relative_over_height_peak": 0.015154081120517696,
+            "archived_peak_magnitude": 126.09827143729368,
+            "height_peak_magnitude": 125.91775811646835
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.916375612974015,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.015058878434262155,
+            "relative_over_height_peak": 0.01508007376445446,
+            "archived_peak_magnitude": 127.25885406006415,
+            "height_peak_magnitude": 127.07998932280702
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 3.816335842021374,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.036439194171691815,
+            "relative_over_height_peak": 0.03781722331510516,
+            "archived_peak_magnitude": 104.73162013517127,
+            "height_peak_magnitude": 100.9152842931499
+          },
+          "kappa2": {
+            "maximum_absolute_change": 1860.7084336884072,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.05275506518028792,
+            "relative_over_height_peak": 0.055693161547840556,
+            "archived_peak_magnitude": 35270.70675260328,
+            "height_peak_magnitude": 33409.99831891487
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 24.724816091799322,
+            "radius_of_maximum_kpc": 1.0390625,
+            "relative_over_archived_peak": 0.03070764426621926,
+            "relative_over_height_peak": 0.03134751860427676,
+            "archived_peak_magnitude": 805.1681163637321,
+            "height_peak_magnitude": 788.7327990428596
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 185.44045451542996,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.10265934393726991,
+            "relative_over_height_peak": 0.11439970592205892,
+            "archived_peak_magnitude": 1806.367032977958,
+            "height_peak_magnitude": 1620.9871609440277
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 174.99785469896415,
+            "radius_of_maximum_kpc": 0.5,
+            "relative_over_archived_peak": 0.08848599061799238,
+            "relative_over_height_peak": 0.09707584272674483,
+            "archived_peak_magnitude": 1977.6899538194332,
+            "height_peak_magnitude": 1802.692099120469
+          }
+        },
+        "selected_region": {
+          "force0": {
+            "maximum_absolute_change": 110.56835941931422,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.02389055130596363,
+            "relative_over_height_peak": 0.024467336931873244,
+            "archived_peak_magnitude": 4628.120883577677,
+            "height_peak_magnitude": 4519.018956872189
+          },
+          "force0_prime": {
+            "maximum_absolute_change": 120.38164538081969,
+            "radius_of_maximum_kpc": 2.4990234375,
+            "relative_over_archived_peak": 0.08967818692223017,
+            "relative_over_height_peak": 0.09796739201730505,
+            "archived_peak_magnitude": 1342.373764594682,
+            "height_peak_magnitude": 1228.7929983841498
+          },
+          "star_phi": {
+            "maximum_absolute_change": 34.90605239200592,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.03488754447457362,
+            "relative_over_height_peak": 0.035829148739241104,
+            "archived_peak_magnitude": 1000.530502152302,
+            "height_peak_magnitude": 974.2361630204128
+          },
+          "gas_rotation_kms": {
+            "maximum_absolute_change": 1.1731044631631988,
+            "radius_of_maximum_kpc": 2.162109375,
+            "relative_over_archived_peak": 0.010080632207631684,
+            "relative_over_height_peak": 0.010123618420346701,
+            "archived_peak_magnitude": 116.3721122842954,
+            "height_peak_magnitude": 115.87798101965836
+          },
+          "circular_speed_kms": {
+            "maximum_absolute_change": 1.1735896048299708,
+            "radius_of_maximum_kpc": 2.162109375,
+            "relative_over_archived_peak": 0.010035812719992912,
+            "relative_over_height_peak": 0.010078190424191457,
+            "archived_peak_magnitude": 116.94016594111967,
+            "height_peak_magnitude": 116.44844515072003
+          },
+          "omega_kms_kpc": {
+            "maximum_absolute_change": 0.5773212254121276,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.012014518897763646,
+            "relative_over_height_peak": 0.01216062293178617,
+            "archived_peak_magnitude": 48.05196365537273,
+            "height_peak_magnitude": 47.4746424299606
+          },
+          "kappa2": {
+            "maximum_absolute_change": 145.8207777232028,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.020975797006169847,
+            "relative_over_height_peak": 0.021425207816136122,
+            "archived_peak_magnitude": 6951.858738922336,
+            "height_peak_magnitude": 6806.037961199133
+          },
+          "stellar_radial_force": {
+            "maximum_absolute_change": 12.63428663540698,
+            "radius_of_maximum_kpc": 2.1845703125,
+            "relative_over_archived_peak": 0.06827462688371899,
+            "relative_over_height_peak": 0.07146984165631477,
+            "archived_peak_magnitude": 185.05098031403224,
+            "height_peak_magnitude": 176.77787361224225
+          },
+          "stellar_azimuthal_force": {
+            "maximum_absolute_change": 34.82104008710576,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.037214893456353496,
+            "relative_over_height_peak": 0.03865262040466537,
+            "archived_peak_magnitude": 935.6748563030201,
+            "height_peak_magnitude": 900.8713955885604
+          },
+          "stellar_force_norm": {
+            "maximum_absolute_change": 33.0294294857988,
+            "radius_of_maximum_kpc": 2.0048828125,
+            "relative_over_archived_peak": 0.034905608383522004,
+            "relative_over_height_peak": 0.03616807711943813,
+            "archived_peak_magnitude": 946.2499298935326,
+            "height_peak_magnitude": 913.2205004077338
+          }
+        }
+      },
+      "gas_kernel": {
+        "relative_frobenius_over_archived": 0.045148012403424635,
+        "relative_frobenius_over_height": 0.046696763788836006,
+        "maximum_entry_change_kms2": 0.8127594683447059,
+        "archived_diagonal_weighted_asymmetry": 0.014401428574950635,
+        "height_diagonal_weighted_asymmetry": 0.00797983981875272,
+        "scope": "Same natural-cubic fractional-density basis on identical nodes. These matrix and diagonal R Sigma0 dR metrics describe the model change; they establish neither operator-norm convergence nor an exact discrete gravity-energy identity."
+      },
+      "time_evolution": {
+        "static": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0015355282438692624,
+                  "V": 0.0012902294229902047,
+                  "S": 2.3908138757692082e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09157228900032076,
+                  "V": 0.08638150995076599,
+                  "S": 0.10765240110400526
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.014321968448540327,
+                  "V": 0.012287049499755193,
+                  "S": 0.00023680027847078304
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09002468315246352,
+                  "V": 0.08791486607090662,
+                  "S": 0.13038013649030677
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.04815003980739961,
+                  "V": 0.0398020082342512,
+                  "S": 0.0010364582309995251
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11699957968447168,
+                  "V": 0.11360539630822172,
+                  "S": 0.17972215849364329
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.13537457258150493,
+                  "V": 0.10814346438073377,
+                  "S": 0.0035582828931519004
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.25801163181359443,
+                  "V": 0.24135914778646536,
+                  "S": 0.2580417189316191
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.3539808750966876,
+                  "V": 0.30347079759920537,
+                  "S": 0.008573963616429548
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.568772545747056,
+                  "V": 0.5761369144317587,
+                  "S": 0.43289491913055855
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.00015447692346731037,
+                  "V": 0.0003511318483007362,
+                  "S": 3.050840683014424e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.028073649183073535,
+                  "V": 0.035375899871571734,
+                  "S": 0.04424521662245444
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.001984516287365518,
+                  "V": 0.0020891763287295443,
+                  "S": 4.194394792706976e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.027053432023196062,
+                  "V": 0.030174492179195364,
+                  "S": 0.0508279665773223
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.007743663023805969,
+                  "V": 0.0059341144899380145,
+                  "S": 0.00019974091045574187
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.037323092500465685,
+                  "V": 0.030940259760154843,
+                  "S": 0.07754933757800822
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.03009101285618809,
+                  "V": 0.02137579018021836,
+                  "S": 0.0009479322361248941
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.08491695147209678,
+                  "V": 0.06530602920032437,
+                  "S": 0.12558324254129852
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.054781268332188486,
+                  "V": 0.038254171840181,
+                  "S": 0.0018174231526485755
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.1528388791241137,
+                  "V": 0.11500860502972426,
+                  "S": 0.16793581683169614
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "13e116d1cb71c4ff4f5dedf0715216dbcf5f06a833dc6d0952468487cb9a8c7c",
+              "kernel_npz_sha256": "7ce9b9beb9fc7def2d3d18a584b7d8e71b631e25717e8aa62d9803102fe07786",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "9f1b7950136d3be9c3af7f5986c082d4e25c2d3f126ae6fc5f98ebbb90c1a25d",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 7.534283574334405e-09,
+                  "max_V_difference": 2.422122187595808e-09,
+                  "max_S_difference": 7.338523061224201e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 7.534283574334405e-09,
+                  "max_V_difference": 2.4095249042488617e-09,
+                  "max_S_difference": 7.338523061224201e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_refined_static_sbp42",
+              "metadata_file_sha256": "23465bac2ba670d39bbd94c84e4b162fab08c2799de6702956c9174f667965dc"
+            },
+            "height": {
+              "arrays_sha256": "29595d8d6e4d90a0f6e92a0ea3b7b53ab48f22c899ae39b80c852c6826dfe2b4",
+              "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "27469fca53f8619a85cee8befeef759ef7bc6d05ded8afd0ef481acc51cf4baf",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 0.0,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 6.237637223598259e-09,
+                  "max_V_difference": 2.111964048411728e-09,
+                  "max_S_difference": 5.990006895417549e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 6.237637223598259e-09,
+                  "max_V_difference": 2.105707489421962e-09,
+                  "max_S_difference": 5.990006895417549e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_height_static_sbp42",
+              "metadata_file_sha256": "87610db24e3a8846bdcfe7f2d08abcd513b2762fb45ec4a60f498bcf152feada"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "tw_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0016973767547025214,
+                  "V": 0.0012313221053209208,
+                  "S": 2.7927819364672728e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.09788255398706663,
+                  "V": 0.08506675208032807,
+                  "S": 0.11252239793700045
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.01712328858943246,
+                  "V": 0.013762561674945252,
+                  "S": 0.00025779311730871496
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10273260760452192,
+                  "V": 0.10007912612117376,
+                  "S": 0.12698810954648904
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.07175470471019653,
+                  "V": 0.05737821278178556,
+                  "S": 0.0012988531199469133
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.15524274628093696,
+                  "V": 0.15601539415259588,
+                  "S": 0.18121431706597121
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.27386658844308,
+                  "V": 0.22534895928590584,
+                  "S": 0.005135846744939881
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.3441501625310039,
+                  "V": 0.34979235268930764,
+                  "S": 0.36106926963051017
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.46432985356470236,
+                  "V": 0.39255452196936325,
+                  "S": 0.009358370291720285
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.5795985808490278,
+                  "V": 0.5993689266465962,
+                  "S": 0.6539285402393947
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.00018446096210971642,
+                  "V": 0.000376764978520426,
+                  "S": 3.2534391227293855e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03326549537760874,
+                  "V": 0.03684302417928651,
+                  "S": 0.044829294479881966
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.0029543403595618115,
+                  "V": 0.001957093349582088,
+                  "S": 6.228948694093975e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03537045558147281,
+                  "V": 0.03388426259334832,
+                  "S": 0.055574844806088604
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.011329167581898203,
+                  "V": 0.00667607112557937,
+                  "S": 0.0004536794381300064
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.05584070861776692,
+                  "V": 0.046990641140635406,
+                  "S": 0.12192656023378531
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.03273923954503919,
+                  "V": 0.018905885045078976,
+                  "S": 0.0010870118047688617
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.12083633611566967,
+                  "V": 0.11419257745508232,
+                  "S": 0.2386827119559131
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.034892748766910134,
+                  "V": 0.022913589371004413,
+                  "S": 0.0011266703067806466
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.12878466258196422,
+                  "V": 0.13839933030289098,
+                  "S": 0.228775716086716
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "8dd3a142005d977edc712e855a474cb63139926276a109044abef6d1127b6055",
+              "kernel_npz_sha256": "7ce9b9beb9fc7def2d3d18a584b7d8e71b631e25717e8aa62d9803102fe07786",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "6f1d67c5de4a93ca1ddd01c8f9f6706b0e24176ea31b2054c0ff4a11f774ef1b",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 3.96052001768887e-09,
+                  "max_V_difference": 1.4091353382569618e-09,
+                  "max_S_difference": 3.8946143462192387e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 3.96052001768887e-09,
+                  "max_V_difference": 1.316467400833309e-09,
+                  "max_S_difference": 3.8946143462192387e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_refined_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "600d73d1b077160e67e978bd45b8919376cb8a36a2fb7f8debe683623cda6a52"
+            },
+            "height": {
+              "arrays_sha256": "de6ad81b17e2831820ffb6651b7e269c7ad60b776f4c0264b2405a2d0c36afe6",
+              "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "26ea40f8869bb64cbf11e0ba695e64ba5f020f3c18285159c8fdb45e1e215e35",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 21.3467,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 3.6005355060254444e-09,
+                  "max_V_difference": 1.2260897894293578e-09,
+                  "max_S_difference": 3.528828443494941e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 3.6005355060254444e-09,
+                  "max_V_difference": 1.1776668951735074e-09,
+                  "max_S_difference": 3.528828443494941e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_height_tw_sensitivity_sbp42",
+              "metadata_file_sha256": "709ed34f33ccfc60c11ea2020663891b61de683a21f163ea10fbfa2b323e34c7"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        },
+        "offset_sensitivity": {
+          "regions": {
+            "whole_domain": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.0017640401980273924,
+                  "V": 0.0011924721669859084,
+                  "S": 2.9631192262939847e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10102298314136633,
+                  "V": 0.08420700769328814,
+                  "S": 0.11457995439065477
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.01728607024246797,
+                  "V": 0.013547902131719762,
+                  "S": 0.00024751873973690976
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.10803532971977005,
+                  "V": 0.10540287005492467,
+                  "S": 0.11486462355083628
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.06177297598389056,
+                  "V": 0.0482025580333382,
+                  "S": 0.0011585263272060563
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.18071084888918698,
+                  "V": 0.1818755023558205,
+                  "S": 0.21269338054959566
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.09415981341020367,
+                  "V": 0.07732069846052297,
+                  "S": 0.0018460451217289602
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.2716406788071136,
+                  "V": 0.28928876896102895,
+                  "S": 0.18982700919863368
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.20888909908539857,
+                  "V": 0.1757126718427792,
+                  "S": 0.0043098310653521535
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.4824326977867405,
+                  "V": 0.4949640833699712,
+                  "S": 0.2288180738401994
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ],
+            "selected_region": [
+              {
+                "through_myr": 20.0,
+                "maximum_absolute_change": {
+                  "U": 0.00019701621270265342,
+                  "V": 0.00038630563681656664,
+                  "S": 3.3153954251694547e-06
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03577641404357661,
+                  "V": 0.03755295811569708,
+                  "S": 0.04508870764934576
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 50.0,
+                "maximum_absolute_change": {
+                  "U": 0.0033169902149260497,
+                  "V": 0.0020088400293674325,
+                  "S": 7.062890552712915e-05
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.03902952931763591,
+                  "V": 0.03937991664009733,
+                  "S": 0.056868562564421014
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 100.0,
+                "maximum_absolute_change": {
+                  "U": 0.009781786546808904,
+                  "V": 0.004944371788249825,
+                  "S": 0.0006174022733816386
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.06363982911671993,
+                  "V": 0.05401546849239459,
+                  "S": 0.12126524431191592
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 200.0,
+                "maximum_absolute_change": {
+                  "U": 0.011904789565531398,
+                  "V": 0.007022358192217282,
+                  "S": 0.0006928957830489748
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.07704234212128885,
+                  "V": 0.07671671628243176,
+                  "S": 0.09779508684791378
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              },
+              {
+                "through_myr": 300.0,
+                "maximum_absolute_change": {
+                  "U": 0.02040248183104267,
+                  "V": 0.012827930092897132,
+                  "S": 0.0010948167071284005
+                },
+                "relative_change_over_height_peak": {
+                  "U": 0.11979898327493169,
+                  "V": 0.14014048365096668,
+                  "S": 0.1453909426340564
+                },
+                "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+              }
+            ]
+          },
+          "inputs": {
+            "archived_midplane": {
+              "arrays_sha256": "de810aa5229ecb3ea6f3894e6e3da1952a4e49ca61b5abcf1595857ddb59fe32",
+              "kernel_npz_sha256": "7ce9b9beb9fc7def2d3d18a584b7d8e71b631e25717e8aa62d9803102fe07786",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "bc66f88f187add812e49ad057bf9d7291bfcb3966d515e61998faa8924b18a78",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 3.397188966992929e-09,
+                  "max_V_difference": 1.1018607219885844e-09,
+                  "max_S_difference": 3.37108534901805e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 3.397188966992929e-09,
+                  "max_V_difference": 1.0820696688405043e-09,
+                  "max_S_difference": 3.37108534901805e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_refined_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "165b26b17b79ac500167c73500a194b5751c7f9018fff5c9790c272203bc88b0"
+            },
+            "height": {
+              "arrays_sha256": "f8f21d2080dd5090822c2079d95442d287133c138ab145c0f31fa8c924568576",
+              "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+              "fluid_scheme": "SBP(4,2)",
+              "fluid_operator_sha256": "280109cea5ce875ef5e8b15668f5c5c912681f57325dfd1d95e08da9f3c0fd24",
+              "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+              "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+              "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+              "settings": {
+                "inner_kpc": 0.5,
+                "outer_kpc": 12.0,
+                "sound_kms": 10.0,
+                "mode": 2,
+                "nodes": 513,
+                "stellar_strength": 0.005,
+                "ramp_myr": 50.0,
+                "duration_myr": 300.0,
+                "source_spacing_kpc": 0.0015625,
+                "receiver_order": 64,
+                "background_spacing_kpc": 0.005
+              },
+              "pattern_kms_kpc": 30.9965,
+              "step_myr": 0.25,
+              "time_step_refinement": {
+                "whole_domain": {
+                  "max_U_difference": 3.375270073190139e-09,
+                  "max_V_difference": 1.0676877501046077e-09,
+                  "max_S_difference": 3.191351113327192e-10
+                },
+                "selected_region": {
+                  "max_U_difference": 3.375270073190139e-09,
+                  "max_V_difference": 1.0291841744576678e-09,
+                  "max_S_difference": 3.191351113327192e-10
+                }
+              },
+              "name": "evolution_n513_outer12p0_height_offset_sensitivity_sbp42",
+              "metadata_file_sha256": "41489bad31b1ba7c4ea4b5cbe262254fd0fc4812fa3a90cc481f898503c00bd2"
+            }
+          },
+          "matching_saved_nodes_and_times": true,
+          "spatial_interpolation": false,
+          "amplitude_or_phase_alignment": false
+        }
+      }
+    }
+  },
+  "height_spatial_refinement": [
+    {
+      "file": "height129_257_summary.json",
+      "sha256": "52d4530d6f9fd81c236567fd14f45c13222b5145928b41c6753520d7a1ea9982",
+      "node_pair": [
+        129,
+        257
+      ],
+      "all_whole_domain_targets_pass": false,
+      "comparisons": {
+        "static": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0005635103468312878,
+                "V": 0.0004270715313908622,
+                "S": 3.070535799194544e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03297943903733327,
+                "V": 0.028804724487070225,
+                "S": 0.13852597844602155
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.008707020295537478,
+                "V": 0.0059596747599648245,
+                "S": 0.0002986835143868402
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.05446297184910449,
+                "V": 0.04275896637089693,
+                "S": 0.16326291305769916
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.052925918486246726,
+                "V": 0.042478501346162094,
+                "S": 0.0018394949758836973
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.128773134844279,
+                "V": 0.12099517944568491,
+                "S": 0.32085995386367727
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.08536654589125042,
+                "V": 0.0708764687410055,
+                "S": 0.003082306806959768
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.16257950478116628,
+                "V": 0.1580068002325304,
+                "S": 0.2227570501837914
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.08536654589125042,
+                "V": 0.0708764687410055,
+                "S": 0.003082306806959768
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.13824015594675124,
+                "V": 0.13528460031154424,
+                "S": 0.15561115525874225
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 7.751034140398476e-07,
+                "V": 7.592146030285792e-07,
+                "S": 1.0929302954441156e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00014401126668818517,
+                "V": 7.690340850992099e-05,
+                "S": 0.0015993652828269974
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.7684802351710877e-05,
+                "V": 3.0947759114078163e-05,
+                "S": 1.4110696177014823e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0003819070213848264,
+                "V": 0.00045114178424501665,
+                "S": 0.0017126457031851887
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.00019856561490987627,
+                "V": 0.0002005950336539375,
+                "S": 1.5935844901009073e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0009709142126800814,
+                "V": 0.0010556019394143924,
+                "S": 0.006185595573222442
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.001819232727336497,
+                "V": 0.0013993355133430764,
+                "S": 0.00015929522945408933
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.005249822703235412,
+                "V": 0.0043532685960137076,
+                "S": 0.021115368599378005
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.01070007049112792,
+                "V": 0.0071578828438637445,
+                "S": 0.0006863012417704753
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03060789442582752,
+                "V": 0.02196133671158206,
+                "S": 0.06316734182422883
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "tw_sensitivity": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0005748183026278902,
+                "V": 0.00046908422168709065,
+                "S": 2.7031267331625653e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03267851769631352,
+                "V": 0.03247058578401865,
+                "S": 0.10914107903469243
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.00498473024449601,
+                "V": 0.0033248722072029093,
+                "S": 0.0001419919754155602
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.029820965808581516,
+                "V": 0.024238239360745404,
+                "S": 0.06988904606158862
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.02781411290118516,
+                "V": 0.024858626202558333,
+                "S": 0.000978756063490465
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.060282438311860094,
+                "V": 0.06753930900928433,
+                "S": 0.1369117583360621
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.040192270977608545,
+                "V": 0.03969714950296223,
+                "S": 0.00141840961747292
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.05040160290632899,
+                "V": 0.06154837416974438,
+                "S": 0.10011248034740543
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.046039520486361334,
+                "V": 0.04353103168188598,
+                "S": 0.0017205426622199822
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.05733467548713176,
+                "V": 0.06624336010517051,
+                "S": 0.12028626399992158
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 7.693322621262277e-07,
+                "V": 7.493171535204725e-07,
+                "S": 1.1447144647033135e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00014184760870142028,
+                "V": 7.364590341185904e-05,
+                "S": 0.0015925640408600732
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 3.2426645069491256e-05,
+                "V": 4.0764217081766515e-05,
+                "S": 1.324715510187705e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0003914913448937315,
+                "V": 0.0007125567339051714,
+                "S": 0.0011821750984563793
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.000170378848815083,
+                "V": 0.0002912416783838232,
+                "S": 1.640035718861993e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0008403009577579367,
+                "V": 0.0020517101216047428,
+                "S": 0.004408082083571588
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0014136428755322336,
+                "V": 0.0008065982317338757,
+                "S": 0.00010357452320298294
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.005217309061296675,
+                "V": 0.004872180192079997,
+                "S": 0.02274262015134452
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.0028463265450167797,
+                "V": 0.001758963368491146,
+                "S": 0.000186322980065986
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.01050489167508749,
+                "V": 0.010624851562263777,
+                "S": 0.037991534891840845
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "offset_sensitivity": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0005823261975551649,
+                "V": 0.0004867034235079282,
+                "S": 2.53805358746463e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.032953270252042914,
+                "V": 0.034351467997458356,
+                "S": 0.09829468659417621
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.0034860818333963045,
+                "V": 0.002126364236674171,
+                "S": 0.00011386491398018592
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.02176468090305123,
+                "V": 0.0166076249461376,
+                "S": 0.05280802084112473
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.018011764447625363,
+                "V": 0.01694025056490633,
+                "S": 0.0006593474754839646
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.05274982773161132,
+                "V": 0.0640144244737974,
+                "S": 0.12127837415972267
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.018224718178030692,
+                "V": 0.01705052089137992,
+                "S": 0.0006593474754839646
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0525925646290248,
+                "V": 0.0637408313404869,
+                "S": 0.06780226964492539
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.02067028096912658,
+                "V": 0.01882348483272144,
+                "S": 0.0010402442162659564
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.047819038373555896,
+                "V": 0.05324203235712866,
+                "S": 0.05523077068501881
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 7.641557284191383e-07,
+                "V": 7.368129222381435e-07,
+                "S": 1.1657573312170277e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00014186786601611833,
+                "V": 7.198070716096002e-05,
+                "S": 0.0016011889909053987
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 3.390558693369638e-05,
+                "V": 4.373214158521398e-05,
+                "S": 1.3087774218865568e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00040176196307017064,
+                "V": 0.0008572903223379716,
+                "S": 0.0010545817119260122
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.00011188099501077426,
+                "V": 0.00031636959018151715,
+                "S": 1.5611237396989857e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0007278964449770066,
+                "V": 0.003456691832760468,
+                "S": 0.0030656230719479727
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0011292933338904604,
+                "V": 0.0005799820519471005,
+                "S": 8.39164178101104e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.007308272418118507,
+                "V": 0.006336952995270291,
+                "S": 0.011844016267432972
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.0018570871830408172,
+                "V": 0.0011577241586707178,
+                "S": 0.0001368527830635633
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.010906697357310008,
+                "V": 0.01264943208217473,
+                "S": 0.018191567315510384
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "file": "height257_513_summary.json",
+      "sha256": "3ebda2cb3a56c2a9638d25fc4fd0d24e0c88a05d808a2a5ca2217757cf412e8d",
+      "node_pair": [
+        257,
+        513
+      ],
+      "all_whole_domain_targets_pass": false,
+      "comparisons": {
+        "static": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0004144537940280629,
+                "V": 0.0002853470262063328,
+                "S": 1.6534660197646038e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.024716238698666702,
+                "V": 0.01910412717649747,
+                "S": 0.07445146147743247
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.0027420811195933976,
+                "V": 0.0019348639486076462,
+                "S": 0.00011101464920431172
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.01723610723321396,
+                "V": 0.013844113260116345,
+                "S": 0.06112368283159573
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.0054082449417079395,
+                "V": 0.004642824291169382,
+                "S": 0.00014703198036588127
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.013141471690190734,
+                "V": 0.013251841225786312,
+                "S": 0.025495388129117252
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.006570385179895676,
+                "V": 0.005684338352384684,
+                "S": 0.00016948371685752557
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.012522557003000622,
+                "V": 0.01268654623113692,
+                "S": 0.012290723065612299
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.00862904531318948,
+                "V": 0.007540203636432008,
+                "S": 0.00027051746099250335
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.013865054344557187,
+                "V": 0.014315017100981315,
+                "S": 0.013658284503955011
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 6.7322743604985e-08,
+                "V": 3.8951778266091495e-08,
+                "S": 8.369390189250646e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.2234805326170984e-05,
+                "V": 3.9243213466091835e-06,
+                "S": 0.0001213781774915085
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 1.6535884399528162e-06,
+                "V": 2.29571010835415e-06,
+                "S": 2.3484264127407006e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.2542139230307447e-05,
+                "V": 3.315751081305674e-05,
+                "S": 0.00028458393907896556
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 1.404573522129873e-05,
+                "V": 1.1187197643796852e-05,
+                "S": 1.2567853410475391e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 6.769797101061417e-05,
+                "V": 5.8329646600883564e-05,
+                "S": 0.00048794646251291323
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0005318601686784918,
+                "V": 0.00029400814103594747,
+                "S": 4.589304367042644e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0015009113966838418,
+                "V": 0.000898235998844864,
+                "S": 0.006079967548927428
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.0009459963573049228,
+                "V": 0.0006600348734381265,
+                "S": 5.7538413812608566e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00263931499411859,
+                "V": 0.001984350631931766,
+                "S": 0.005316736781271213
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "tw_sensitivity": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0003407921064820242,
+                "V": 0.0002943329457060783,
+                "S": 1.3163874794983342e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.019652444083894074,
+                "V": 0.020334198186855387,
+                "S": 0.05303782363859197
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.0012425350645577555,
+                "V": 0.0009719170887520026,
+                "S": 4.742776216130792e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.007454693446027007,
+                "V": 0.0070676241241929,
+                "S": 0.023362772132013754
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.003402647487116652,
+                "V": 0.0033084562023534096,
+                "S": 4.9984125947629436e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.007361696249177852,
+                "V": 0.008995924993512929,
+                "S": 0.006973720976325153
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.008215310693661798,
+                "V": 0.008065063998133743,
+                "S": 7.647910391700559e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.010323641618860799,
+                "V": 0.012518796267959856,
+                "S": 0.0053767675642806476
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.011199106810211627,
+                "V": 0.01078256746398862,
+                "S": 0.00012100377589367604
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.013979257125389314,
+                "V": 0.01646328223392559,
+                "S": 0.008455299380877662
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 6.616402920305237e-08,
+                "V": 3.8775765191205085e-08,
+                "S": 8.189955145493656e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.1931951251067299e-05,
+                "V": 3.791797369596691e-06,
+                "S": 0.00011284978668552712
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.2405940050357875e-06,
+                "V": 2.9689642212154894e-06,
+                "S": 2.725722473008858e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.6825220213620574e-05,
+                "V": 5.140335453257945e-05,
+                "S": 0.00024318967912765723
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 1.0570901761917383e-05,
+                "V": 1.5946750472185734e-05,
+                "S": 1.254226582877571e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 5.210326715066253e-05,
+                "V": 0.00011224386539661189,
+                "S": 0.00033707397812509
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0002398149261640131,
+                "V": 0.0001465239238984891,
+                "S": 1.7779023416843582e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0008851261491166839,
+                "V": 0.0008850124968445193,
+                "S": 0.0039038633310539282
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.00028867448016743386,
+                "V": 0.0001531933280005657,
+                "S": 2.701644308879039e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.001065460499335691,
+                "V": 0.0009252960616017199,
+                "S": 0.005485816104814915
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "offset_sensitivity": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.00030831917866225246,
+                "V": 0.00029916224924364456,
+                "S": 1.1783178392171622e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.017656810328351136,
+                "V": 0.021125489148543498,
+                "S": 0.04556401344810491
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 0.0007838995559126191,
+                "V": 0.0006691323664893765,
+                "S": 2.7936344449420008e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0048992538964778565,
+                "V": 0.005205859268018726,
+                "S": 0.012964261582698321
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.002321627048731395,
+                "V": 0.002448952033685774,
+                "S": 3.256103850059589e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.006791694719220888,
+                "V": 0.009240264408039395,
+                "S": 0.005977867908793323
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0027785265630986427,
+                "V": 0.0028404153028454555,
+                "S": 4.6853373361608e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00801574274999489,
+                "V": 0.010627170507490425,
+                "S": 0.004817886427267307
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.004943577793340794,
+                "V": 0.005133541959198297,
+                "S": 8.845363928496362e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.011417271566598133,
+                "V": 0.014460646825457108,
+                "S": 0.004696191349135256
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 6.661155312564746e-08,
+                "V": 3.832410589101645e-08,
+                "S": 8.138009675262017e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.2096073069405658e-05,
+                "V": 3.7255049012662026e-06,
+                "S": 0.00011067528666710454
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.4390055004375775e-06,
+                "V": 3.1623772503802605e-06,
+                "S": 2.7709805324113153e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.869867877717751e-05,
+                "V": 6.199306599029175e-05,
+                "S": 0.00022311216434140707
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 7.328100448703275e-06,
+                "V": 1.7071464610151106e-05,
+                "S": 1.3388794907537582e-06
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.7676266301044424e-05,
+                "V": 0.00018649955914724065,
+                "S": 0.00026297206141012665
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 0.0002019747263700516,
+                "V": 0.00010720637579349389,
+                "S": 1.6444629815767637e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0013070878643591237,
+                "V": 0.0011711907724291648,
+                "S": 0.0023209897366356443
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.0003182534271173884,
+                "V": 0.00011149995763100878,
+                "S": 3.1384071280363505e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0018687156448984447,
+                "V": 0.001218096596747424,
+                "S": 0.004167784139058925
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "controls": {
+    "height_receiver_controls": {
+      "file": "height_receiver_controls.json",
+      "sha256": "0596320f409cac572bba30ad4edf87ab0420e958e6451d2a7dd6853c40254417",
+      "status": "completed_independent_height_receiver_controls"
+    },
+    "height_gravity_controls": {
+      "file": "height_gravity_controls.json",
+      "sha256": "f5d15f89db6e4d0076ff87c12f2c03715a923292f1e5d076da22d1acf9c8d569",
+      "status": "completed_projected_GQ_controls"
+    },
+    "height_background_controls": {
+      "file": "height_background_controls.json",
+      "sha256": "2a274970585f873d50dbd6ea882094e1cf67d1f33e35cdbbe0cff7983c312377",
+      "status": "completed_height_background_controls"
+    },
+    "height_narrow_controls": {
+      "file": "height_narrow_controls.json",
+      "sha256": "6053858ecd18eefceca621920e3c55cd64c31e37864304a516adf4948e8345c1",
+      "status": "completed_height_projected_narrow_controls"
+    },
+    "vertical_balance_diagnostic": {
+      "file": "vertical_balance_diagnostic.json",
+      "sha256": "c87f27acc100c45e5ae89d97dcec0629b303188de81f4e7175f038766b21ea58",
+      "status": "completed_conditional_vertical_diagnostic"
+    }
+  },
+  "shared_heights_kpc": {
+    "star_height_kpc": 0.37129395466759263,
+    "gas_height_kpc": 0.19724576426847062
+  },
+  "physical_hypothesis_validated": false,
+  "archive_runtime_reactivated": false,
+  "archive_scope": "Explicit hash-checked analysis of the completed '_refined' midplane artifacts. Current production kernel loading is not relaxed. Archived SBP equation/input digests are recomputed with D/H and raw kernel inputs; no archived gravity implementation or dynamics is executed.",
+  "scope": "The height model rebuilds monopole, pressure-corrected rotation, stellar forcing and gas feedback together. Source arrays/heights, physical gravity, fluid boundaries, sound speed, ramp, pattern and amplitude stay fixed. Any numerical gravity-option change is separately flagged. Model differences have no spatial-error acceptance gate.",
+  "profile_units": "force0 is positive dPhi0/dR in (km/s)^2/kpc; force0_prime in (km/s)^2/kpc^2. Rotation is km/s, omega km/s/kpc, kappa2 (km/s/kpc)^2. Stellar forces are -D phi_star and -im phi_star/R at unit stellar strength, before the common ramp and strength0.005.",
+  "figure": "height_stage_diagnostics.png",
+  "profiles": {
+    "file": "height_stage_profiles.npz",
+    "sha256": "055447c60a929470217432273e7952700ab69d203fd85ed831b27b46770e226b"
+  },
+  "analysis_code_sha256": {
+    "height_stage_analysis.py": "16d4bf7a04da03bc67fc8ec2720e686b8c027da1bb5b1a74c401b6f418f505f6",
+    "height_archive.py": "5e6c53fb581c41d0c18375c538866dda78842baf2df504492a7556bc850b3c59",
+    "height_stage_plot.py": "b410dde789a9ea9f80422cf4523b24f59356d43f54eea89388466e25b6b5be81"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "stellar_m2_strength": 0.0,
+  "scope": "Artificial controlled source; gas gravity perturbation frozen. This is not the measured-strength self-consistent NGC2403 hypothesis.",
+  "forward": {
+    "sample_count": 783,
+    "vertical_nodes": 24,
+    "beam_quadrature": "hermite",
+    "beam_order": 17,
+    "beam_sampling_per_pixel": 1,
+    "gas_height_kpc": 0.19724576426847062,
+    "kelvin_per_jy_beam": 9049.299375982464,
+    "line_dispersion_kms": 10.0,
+    "radius_range_kpc": [
+      0.01616423784038278,
+      6.85340723841861
+    ],
+    "total_exterior_flux_fraction": 2.2484564456367627e-08,
+    "max_per_ray_exterior_flux_fraction": 1.5788530542770254e-05,
+    "boundary_sensitive": false,
+    "exterior": "Outside the solved annulus S=U=V=0; same atomic density and pressure-supported monopole. The velocity can jump at the boundary and Euler is not solved across it. No BVP extrapolation.",
+    "closure": "Height-independent 2D velocities; sech^2(z/h)/(2h) density integrated with u=tanh(z/h), weights du/2. Same source height; no vertical hydrostatic solution.",
+    "normalization": "HI+He surface / (cos(i)*0.020*K_per_Jy), normalized restoring beam and exact channel average. No per-ray flux adjustment; returned spectra divided by measured noise.",
+    "runtime_seconds": 54.42423909999343
+  },
+  "comparison": {
+    "samples": 783,
+    "channels": 61,
+    "matched_gaussian_velocity_rms_kms": 7.032978180608276,
+    "matched_gaussian_velocity_mean_residual_kms": -0.9508591886607674,
+    "matched_gaussian_width_median_kms": 10.715274057537009,
+    "brightness": {
+      "prediction_over_MOM0_quantiles": [
+        0.5720970373905729,
+        0.8711050327907905,
+        1.3771200309341969
+      ],
+      "relative_spatial_brightness_rms": 0.35744177916449626,
+      "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+    },
+    "cube": {
+      "raw_rms_original_noise_units": 2.275847109332323,
+      "whitened_rms_conditional_noise_model": 1.7546183831427669,
+      "single_global_flux_factor_diagnostic": 1.098733757974651,
+      "whitened_rms_after_diagnostic_global_factor": 1.746872001047092,
+      "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+    }
+  }
+}

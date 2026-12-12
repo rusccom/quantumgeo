@@ -1,0 +1,130 @@
+{
+  "checked_date": "2026-09-15",
+  "purpose": "Source-audited nuisance constraints for the three-galaxy pilot; these are inputs, not fitted results.",
+  "sources": {
+    "sparc_catalogue": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+    "sparc_paper": "https://arxiv.org/html/1606.09251",
+    "prior_method": "https://arxiv.org/html/1803.00022",
+    "things_flux": "https://arxiv.org/html/0810.2125",
+    "leroy_gas": "https://arxiv.org/html/0810.2556",
+    "leroy_tables": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/136/2782"
+  },
+  "galaxies": {
+    "DDO154": {
+      "distance_mpc": 4.04,
+      "distance_sigma_mpc": 0.20,
+      "distance_method_code": 2,
+      "distance_method": "tip_of_red_giant_branch",
+      "inclination_deg": 64.0,
+      "inclination_sigma_deg": 3.0,
+      "sparc_quality_flag": 2,
+      "sparc_kinematic_references": ["Be91", "CB89"],
+      "things_catalogue_flux_jy_kms": 82.1,
+      "local_map_flux_jy_kms": 82.15389919471116,
+      "sparc_hi_mass_msun": 275000000.0,
+      "local_map_hi_mass_msun": 315912053.9063113,
+      "sparc_mass_to_local_map_mass": 0.8704954325090603,
+      "sparc_mass_to_local_annular_mass": 0.871690311460899
+    },
+    "NGC2403": {
+      "distance_mpc": 3.16,
+      "distance_sigma_mpc": 0.16,
+      "distance_method_code": 2,
+      "distance_method": "tip_of_red_giant_branch",
+      "inclination_deg": 63.0,
+      "inclination_sigma_deg": 3.0,
+      "sparc_quality_flag": 1,
+      "sparc_kinematic_references": ["Da06", "Fr02"],
+      "things_catalogue_flux_jy_kms": 1054.0,
+      "local_map_flux_jy_kms": 1063.2885975002705,
+      "sparc_hi_mass_msun": 3199000000.0,
+      "local_map_hi_mass_msun": 2501500580.2832146,
+      "sparc_mass_to_local_map_mass": 1.2788324037237744,
+      "sparc_mass_to_local_annular_mass": 1.3204647150383353
+    },
+    "NGC3198": {
+      "distance_mpc": 13.80,
+      "distance_sigma_mpc": 1.40,
+      "distance_method_code": 3,
+      "distance_method": "cepheids",
+      "inclination_deg": 73.0,
+      "inclination_sigma_deg": 3.0,
+      "sparc_quality_flag": 1,
+      "sparc_kinematic_references": ["Da06", "Be91", "Be87"],
+      "things_catalogue_flux_jy_kms": 227.0,
+      "local_map_flux_jy_kms": 218.76938340855034,
+      "sparc_hi_mass_msun": 10869000000.0,
+      "local_map_hi_mass_msun": 9815671188.262012,
+      "sparc_mass_to_local_map_mass": 1.1073109308100706,
+      "sparc_mass_to_local_annular_mass": 1.1010458138785888
+    }
+  },
+  "distance_inclination_priors": {
+    "distribution": "independent_normal_in_D_and_i_truncated_only_to_physical_domain",
+    "distance_domain_mpc": [0.0, null],
+    "inclination_domain_deg": [0.0, 90.0],
+    "source_sections": "SPARC catalogue e_D/e_Inc; Li2018 section2.2; Lelli2016 section2.2",
+    "error_interpretation": "Use catalogue mean errors as Gaussian standard deviations, following Li2018. Neither the Gaussian shape nor cross-galaxy independence is a measured likelihood supplied by SPARC.",
+    "truncation": "Physical boundaries exclude negative distances and face-on/edge-on singular endpoints. Any extra numerical search bounds are computational choices and must be reported if active.",
+    "correlations": "Distance zero-point systematics may be shared; the catalogue does not supply their covariance. Single global inclination offsets do not describe a radial warp."
+  },
+  "stellar_prior_option": {
+    "distribution": "normal_in_log10_mass_to_light",
+    "median_msun_lsun": 0.5,
+    "sigma_dex": 0.1,
+    "source": "Li2018 section2.2",
+    "scope": "Population-informed prior, not an individual stellar mass measurement. Use the same prior in fixed-geometry and nuisance-fit comparisons to isolate the effect of new nuisance freedom."
+  },
+  "hi_flux_prior": {
+    "mean_multiplier": 1.0,
+    "sigma_multiplier": 0.05,
+    "domain": [0.0, null],
+    "distribution": "positive_truncated_normal",
+    "source": "Walter2008 section3.1 and integrated-flux table note",
+    "source_statement": "The survey estimates approximately5% absolute flux calibration uncertainty.",
+    "inference_choice": "Treating5% as a Gaussian standard deviation is a working error model. It is coherent across rings within a galaxy, not independent per-ring noise. Correlation between galaxies sharing a flux scale is not quantified.",
+    "exclusions": "Does not absorb missing short spacings, incomplete map footprint, masking, profile shape, warps, HI opacity or molecular conversion uncertainty.",
+    "catalogue_disagreement": "The SPARC-to-THINGS ratios above are distinct reconstruction scenarios. Their differences are not Gaussian error estimates and must not enlarge sigma to make a fit acceptable.",
+    "mass_convention": "All three comparison masses above are HI-only at the same SPARC distance. Disk density profiles already include helium."
+  },
+  "molecular_gas": {
+    "source": "Leroy2008 Table4, Table7 and AppendixA3; local VizieR table fields",
+    "baseline_xco_cm2_per_K_kms": 2e20,
+    "baseline_co21_to_co10": 0.8,
+    "includes_helium": true,
+    "spiral_xco_sensitivity_multiplier": [0.75, 2.0],
+    "spiral_xco_range_status": "Published typical-value range, not a confidence interval or measured Gaussian sigma.",
+    "DDO154": {
+      "reference_distance_mpc": 4.3,
+      "log10_mass_upper_msun": 6.8,
+      "nominal_significance_sigma": 5,
+      "mass_upper_at_sparc_distance_msun": 5569623.2523893565,
+      "status": "CO-conversion-dependent integrated upper limit; no resolved H2 profile. Unknown dwarf X_CO prevents a robust absolute H2 mass bound."
+    },
+    "NGC2403": {
+      "reference_distance_mpc": 3.2,
+      "log10_mass_msun": 7.3,
+      "mass_at_sparc_distance_msun": 19456925.16831371,
+      "co_scale_at_reference_distance_kpc": 1.9,
+      "co_scale_at_sparc_distance_kpc": 1.87625,
+      "status": "Table4 integrated estimate and scale exist, but the downloaded Table7 has no H2 radial measurements. Baseline zero is an omission. An exponential reconstruction would be an explicitly conditional sensitivity model."
+    },
+    "NGC3198": {
+      "reference_distance_mpc": 13.8,
+      "log10_mass_msun": 8.8,
+      "local_detected_profile_radius_kpc": [0.3, 6.4],
+      "local_detected_profile_count": 10,
+      "local_blank_profile_radius_kpc": [7.0, 15.1],
+      "status": "Blank H2 entries after6.4kpc provide no usable local confidence limit. Working sensitivity1Msun/pc2 is not a supplied per-ring Gaussian or5sigma upper bound."
+    },
+    "distance_scaling": "Integrated masses scale as(D/Dref)^2; profile length scales asD/Dref. Integrated masses should not receive an additional cos(inclination) factor.",
+    "aperture": "Table4 integrated masses refer to1.5r25; an exponential extrapolated to infinity is not the same aperture."
+  },
+  "likelihood_and_geometry_scope": {
+    "velocity": "A coherent global inclination offset implies Vobs(i)=Vobs0*sin(i0)/sin(i). Equivalently compare Vmodel*sin(i)/sin(i0) to the original Vobs0 with fixed catalogue velocity errors.",
+    "radial_shape": "A global velocity rescaling cannot refit tilted rings, noncircular motions or warped geometry. Rebinning a moment-zero map at changed inclination is distinct from multiplying a fixed radial profile bycos(i)/cos(i0).",
+    "mass_profile": "Distance changes physical radii, luminosity and gas mass together. Inclination changes projected geometry and face-on brightness together; preserve total observed flux when rebuilding a complete disk.",
+    "velocity_error_model": "Catalogue velocity errors include kinematic asymmetry. Independent Gaussian residuals are a conditional objective; no full covariance or theory-exclusion probability is supplied.",
+    "remaining": "Gas radial shape, vertical height, outer tails, missing H2, radial M/L and galaxy external fields remain beyond a fit ofD,i,and one HI calibration amplitude."
+  }
+}

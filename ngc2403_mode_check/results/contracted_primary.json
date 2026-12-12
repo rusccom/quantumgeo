@@ -1,0 +1,140 @@
+{
+  "converged": false,
+  "linear_system_converged": false,
+  "reason": "linear_closure_or_validity_gate_failed",
+  "history": [
+    0.3609479433645745,
+    0.11656687880712015,
+    0.11318569435456409,
+    0.06302066453376522,
+    0.0323201017081551,
+    0.03203330542562975,
+    0.014672519197023854,
+    0.014097539576608462,
+    0.008535641434289474,
+    0.0067240889506422485,
+    0.004901295106152296,
+    0.002355143449531167,
+    0.0009991092019650456,
+    0.0005925083285888421,
+    0.0005560698939483239,
+    0.00017264306017162983,
+    8.618542732856511e-05,
+    3.1252335767568715e-05,
+    6.202019971283508e-06
+  ],
+  "field_calls": 23,
+  "operator_calls": 20,
+  "runtime_seconds": 91.01826499999879,
+  "density_residual": {
+    "relative_max_density_residual": 2.7046349538838576e-05,
+    "absolute_surface_fraction_residual": 1.4576117971103351e-07,
+    "gmres_info": 0
+  },
+  "diagnostics": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 152.54504370291704,
+      "minimum_kappa2": 326.97202176640565,
+      "minimum_abs_shifted_frequency_kms_kpc": 24.701825333599704,
+      "domain_physical_kpc": [
+        0.7,
+        10.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.7,
+      "outer_kpc": 10.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 2,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.7,
+        10.0
+      ],
+      "max_density_fraction": 0.005389581636249273,
+      "minimum_surface_fraction_all_angles": 0.9946104183637507,
+      "positive_density": true,
+      "max_velocity_fraction": 0.003332498492837197,
+      "max_radial_velocity_kms": 0.2970729201855642,
+      "max_tangential_velocity_kms": 0.28075163784595025
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 0.005389579722594885,
+      "minimum_surface_fraction_all_angles": 0.9946104202774051,
+      "positive_density": true,
+      "max_velocity_fraction": 0.0026926539590276365,
+      "max_radial_velocity_kms": 0.2590868685821958,
+      "max_tangential_velocity_kms": 0.24382312503224524
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 0.00015430513608268858,
+      "max_azimuthal_euler_residual_kms2_kpc": 8.005932084973442e-15,
+      "max_continuity_residual_kms_kpc": 7.671975375356583e-06
+    },
+    "nonlinear_equations": {
+      "max_euler_remainder_over_axisymmetric_force": 2.010767629770217e-05,
+      "max_continuity_remainder_over_omega": 5.9226292657147273e-05,
+      "angular_samples": 192,
+      "radial_samples": 4001,
+      "scope": "Exact isothermal equations evaluated on the single m=2 response; other gravitational and fluid modes are assessed separately."
+    },
+    "mesh_nodes": 802,
+    "max_collocation_residual": 8.670314916192021e-07,
+    "valid_linear_response": true
+  },
+  "options": {
+    "seconds": 1200.0,
+    "relative_tolerance": 1e-05,
+    "restart": 80,
+    "cycles": 3,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 512,
+      "angular_count": 768
+    }
+  },
+  "full_field_calls": 1,
+  "linear_field_calls": 22,
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "scope": "Fixed axisymmetric equilibrium; analytic action derivative; finite-annulus linear closure, before full-action verification.",
+  "case": "contracted",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "stellar_m2_strength": 0.005,
+  "spatial_convergence": "Not inherited from another boundary or pattern-speed case; separate comparisons required.",
+  "physical_scope": "Artificial weak linear control; no full-action nonlinear-fluid or observational-fit claim.",
+  "grid_case": "primary",
+  "stage_scope": {
+    "purpose": "Separate finite-annulus boundary sensitivity, stationary feedback modes and observational pattern-speed constraints before nonlinear evolution.",
+    "source_strength": "0.005 of the measured stellar m2, an artificial linear method control; not a galaxy fit.",
+    "boundaries": "S=0 at the two stated edges. These are mathematical controls, not independently measured or outgoing galactic boundaries.",
+    "pattern_controls": "Omega_p=0,3,6 km/s/kpc are numerical controls. Published faster spiral-pattern estimates may place corotation inside the annulus and are checked separately.",
+    "modes": "Eigenvalues of the stationary feedback K=LJ do not measure temporal growth rates.",
+    "scope": "Same calibrated radial mass, prescribed vertical heights, midplane fluid closure and verified analytic GQUMOND derivative as the preceding stage.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  }
+}

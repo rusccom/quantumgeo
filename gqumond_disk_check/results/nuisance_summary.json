@@ -1,0 +1,393 @@
+{
+  "baseline": {
+    "a0_m_s2": 1.4561989537989527e-10,
+    "data_chi2": 2980.1991811714815,
+    "prior_chi2": 6.931035340008953,
+    "optimizer_success": true,
+    "galaxies": [
+      {
+        "name": "DDO154",
+        "parameters": {
+          "ml": 0.5234944615481303,
+          "distance": 4.04,
+          "d": 1.0,
+          "inclination": 64.0,
+          "hi": 1.0,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          0.19942086966695005,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "data_chi2": 511.81035970475926
+      },
+      {
+        "name": "NGC2403",
+        "parameters": {
+          "ml": 0.9018095298437918,
+          "distance": 3.16,
+          "d": 1.0,
+          "inclination": 63.0,
+          "hi": 1.0,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          2.5614481605203574,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "data_chi2": 1128.5496055154185
+      },
+      {
+        "name": "NGC3198",
+        "parameters": {
+          "ml": 0.5707387824734675,
+          "distance": 13.8,
+          "d": 1.0,
+          "inclination": 73.0,
+          "hi": 1.0,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          0.5746738011403578,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "data_chi2": 1339.839215951304
+      }
+    ]
+  },
+  "final": {
+    "a0_m_s2": 1.719888861278138e-10,
+    "data_chi2": 841.8666529011591,
+    "prior_chi2": 115.08402998013553,
+    "optimizer_success": true,
+    "galaxies": [
+      {
+        "name": "DDO154",
+        "parameters": {
+          "ml": 0.5632291549943121,
+          "distance": 4.537924291064156,
+          "d": 1.1232485868970683,
+          "inclination": 47.18124430514044,
+          "hi": 1.0659194109831973,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          0.5171512319972367,
+          2.4896214553207803,
+          -5.60625189828652,
+          1.318388219663945
+        ],
+        "data_chi2": 135.76794784065874
+      },
+      {
+        "name": "NGC2403",
+        "parameters": {
+          "ml": 0.7590997868671749,
+          "distance": 3.1164830754418356,
+          "d": 0.986228821342353,
+          "inclination": 66.41225843492695,
+          "hi": 0.9663360089842522,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          1.81328865152673,
+          -0.27198077848852964,
+          1.1374194783089866,
+          -0.6732798203149564
+        ],
+        "data_chi2": 639.2692452680154
+      },
+      {
+        "name": "NGC3198",
+        "parameters": {
+          "ml": 2.0886253031814985,
+          "distance": 6.211136461514437,
+          "d": 0.45008235228365484,
+          "inclination": 75.24018421064483,
+          "hi": 0.9319935826176297,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          6.2089053073454386,
+          -5.420616813203974,
+          0.746728070214942,
+          -1.3601283476474069
+        ],
+        "data_chi2": 66.829459792485
+      }
+    ]
+  },
+  "bounded_nuisance": {
+    "a0_m_s2": 1.0775639264231578e-10,
+    "data_chi2": 954.3895860248588,
+    "prior_chi2": 69.10264458984346,
+    "optimizer_success": true,
+    "galaxies": [
+      {
+        "name": "DDO154",
+        "parameters": {
+          "ml": 0.8147836662159349,
+          "distance": 4.6399975549428225,
+          "d": 1.1485142462729758,
+          "inclination": 55.0000000000001,
+          "hi": 1.0769218275719439,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          2.120723098760176,
+          2.9999877747141106,
+          -2.9999999999999654,
+          1.5384365514388776
+        ],
+        "data_chi2": 214.63670403439528
+      },
+      {
+        "name": "NGC2403",
+        "parameters": {
+          "ml": 0.8441283189443564,
+          "distance": 3.496071476796751,
+          "d": 1.1063517331635289,
+          "inclination": 71.99999999999994,
+          "hi": 1.10049600103485,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          2.27438465954946,
+          2.1004467299796925,
+          2.9999999999999787,
+          2.009920020697
+        ],
+        "data_chi2": 583.7470704124534
+      },
+      {
+        "name": "NGC3198",
+        "parameters": {
+          "ml": 0.9976311574844398,
+          "distance": 11.204049018593397,
+          "d": 0.8118876100429997,
+          "inclination": 71.74236557716617,
+          "hi": 0.8500000000002177,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          2.9999999999999996,
+          -1.8542507010047173,
+          -0.4192114742779432,
+          -2.9999999999956466
+        ],
+        "data_chi2": 156.0058115780102
+      }
+    ]
+  },
+  "alternative_hi_catalogue": {
+    "a0_m_s2": 1.30600237901877e-10,
+    "data_chi2": 812.1286693402382,
+    "prior_chi2": 126.80810129189675,
+    "optimizer_success": true,
+    "galaxies": [
+      {
+        "name": "DDO154",
+        "parameters": {
+          "ml": 0.6134370646503344,
+          "distance": 4.996094363038627,
+          "d": 1.2366570205541156,
+          "inclination": 49.79133450013849,
+          "hi": 0.9839125860650733,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          0.8880000873008316,
+          4.780471815193134,
+          -4.7362218332871695,
+          2.6058069765881857
+        ],
+        "data_chi2": 155.69969458152022
+      },
+      {
+        "name": "NGC2403",
+        "parameters": {
+          "ml": 0.9247037591422195,
+          "distance": 3.0600937930202683,
+          "d": 0.9683841117152747,
+          "inclination": 71.06001754391063,
+          "hi": 1.3136779172135775,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          2.6703261880742315,
+          -0.6244137936233246,
+          2.6866725146368777,
+          0.5449582507971792
+        ],
+        "data_chi2": 587.1832199849574
+      },
+      {
+        "name": "NGC3198",
+        "parameters": {
+          "ml": 1.9174264237639003,
+          "distance": 7.268146595415579,
+          "d": 0.526677289522868,
+          "inclination": 75.97835169061321,
+          "hi": 1.0274787197234678,
+          "molecule": 1.0
+        },
+        "prior_pulls": [
+          5.837487036871377,
+          -4.665609574703159,
+          0.992783896871072,
+          -1.4419113704260142
+        ],
+        "data_chi2": 69.24575477376054
+      }
+    ]
+  },
+  "scope": {
+    "date": "2026-09-15",
+    "question": "Can published distance/inclination errors and a coherent HI calibration uncertainty explain the poor joint fit of three finite-thickness GQUMOND disks?",
+    "sample": "DDO154, NGC2403, NGC3198; 128 SPARC rotation-curve points. This is a selected pilot, not the full SPARC catalogue.",
+    "theory": "Fixed f=u/(1+u), Q(0)=0, standard nu2 and ell=0.1 pc; isolated galaxies; one common fitted a0. A derivation from the original thermodynamic postulates and a relativistic completion remain unestablished.",
+    "fit_coordinates": "a0/(1e-10 m/s^2), followed by four standardized shifts per galaxy: log10(M/L), distance, inclination, HI amplitude.",
+    "priors": "Gaussian penalties: log10(M/L) centered at log10(0.5) with width 0.1 dex; SPARC distance and inclination errors; adopted 5% Gaussian HI flux calibration model motivated by THINGS. Priors on M/L are population assumptions, not independent individual stellar-mass measurements.",
+    "objective": "128 fixed-error residuals in the nominal projected-velocity convention plus 12 prior residuals. Data chi2 and prior chi2 are reported separately. Unavailable radial and cross-galaxy covariance is not inferred.",
+    "optimization": "Numerical penalized local fits, not proven global minima, marginal posterior distributions, confidence intervals or evidence integrals. QUMOND is used during optimization; the exact screened GQUMOND field and direct inclination profiles are evaluated at every reported final candidate. The screened-minus-QUMOND change is independently recorded in nuisance_numerics.json.",
+    "inclination": "HI is re-extracted from the original moment-zero pixels for each trial angle. Stellar and H2 profiles use an explicit synthetic axisymmetric image approximation; original stellar images and CO velocity cubes are not reanalyzed. The compressed velocity curve uses one global inclination, not a tilted-ring refit.",
+    "distance": "All radial and vertical lengths scale with D/D0. The nominal field uses ell_eff=ell/(D/D0), then velocities scale with sqrt(D/D0). This convention preserves angular thickness; it is not a new observational measurement of scale height.",
+    "interpolation": "Common convex piecewise-linear interpolation of Newtonian potential coefficients precedes evaluation of the nonlinear field. Direct recomputation at fitted inclinations checks this approximation. Spatial resolution is checked separately.",
+    "numerical_mass_warning": "One coarse alternative bank emitted a SciPy quadrature warning for a diagnostic total profile mass. That scalar is not used in the potential, force or likelihood. Final force convergence and direct inclination checks are recorded independently.",
+    "three_sigma_scenario": "Each of the 12 standardized nuisance shifts is constrained to [-3,3], while a0 remains free. This rectangular sensitivity scenario is not a joint 99.7% confidence region. A poor found optimum is not a proof that every parameter point has been excluded.",
+    "alternative_hi": "A separate full refit centers each HI calibration prior on the SPARC-to-local-map mass ratio. Catalogue disagreement is treated as a reconstruction scenario, not as a measured Gaussian error bar.",
+    "gas_sensitivity": "Gas tail slope factors 0.5 and 2, measured integrated H2 reconstructed for NGC2403, and positive H2 profile factors 0.75 and 2 for NGC3198 are evaluated at fixed fitted parameters. These are sensitivity calculations, not refits or posterior intervals.",
+    "gas_basis": "The amplitude fit combines total gas and HI potential components. The difference of separately smoothed profiles must not be interpreted as a nonnegative resolved H2 density. H2 sensitivity modifies positive input H2 samples and rebuilds the total gas profile.",
+    "remaining_uncertainties": "Radial warps, noncircular motions, original 2D stellar reconstruction, beam and map masking effects, correlated velocity errors, HI opacity, radially varying stellar M/L, vertical structure and external fields are not marginalized.",
+    "interpretation": "The fitted geometry can reduce residuals substantially but the reported solutions still have large residuals or large shifts relative to adopted priors. This is tension for the stated three-disk reconstruction; it does not establish a model-independent exclusion of GQUMOND or MOND.",
+    "next_physics_question": "Determine whether residual shapes and the large geometry shifts survive a self-consistent tilted-ring reduction of the original kinematics, beginning with NGC2403, which dominates the remaining chi2."
+  },
+  "solar": {
+    "parameters": {
+      "a0_m_s2": 1.719888861278138e-10,
+      "g_external_m_s2": 2.32e-10,
+      "solar_gm_m3_s2": 1.3271244004127942e+20,
+      "r_mond_m": 878426896936098.1,
+      "au_m": 149597870700.0,
+      "parsec_m": 3.085677581491367e+16,
+      "eN": 1.0836316607536554,
+      "calibration": {
+        "n_galaxies": 144,
+        "n_points": 2681,
+        "dt": {
+          "scale_m_s2": 7.43280470853027e-11,
+          "rar_rms_dex": 0.13439998314069065
+        },
+        "full_t": {
+          "scale_m_s2": 1.628406388757005e-10,
+          "rar_rms_dex": 0.1385461201288837
+        }
+      },
+      "eN_disk_approx": 1.1747330903688054,
+      "cassini": {
+        "mean_s2": 1.6e-27,
+        "sigma_s2": 1.8e-27,
+        "sigma_level": 1,
+        "source_location": "arXiv v2 PDF page 7, Table I and Section III B; potential Eq. 6.",
+        "data": "All data used for DE440, Cassini ranging through August 2017 and SAT441 post-reconstruction orbit, fitting Q2 simultaneously with ephemeris parameters.",
+        "qualification": "Recommended All Data solution. Subset estimates (-1.6 +/- 3.6) and (-2.4 +/- 3.9), all in 1e-27 s^-2. Formal fitted one-sigma uncertainty with stability checks.",
+        "reference": "park2026"
+      },
+      "physical_external_range_m_s2": [
+        2e-10,
+        2.48e-10
+      ]
+    },
+    "screened": {
+      "ell_pc": 0.1,
+      "ell_over_r_mond": 3.5127312156014705,
+      "Q2_s2": 5.497464772694398e-27,
+      "dimensionless_integral": -0.03743746494336216,
+      "outer_quad_error_estimate_s2": 3.611942074483735e-36,
+      "angular_order": 192,
+      "v_max": 100.0
+    },
+    "unscreened": {
+      "ell_pc": 0.0,
+      "ell_over_r_mond": 0.0,
+      "Q2_s2": 3.165144320071142e-26,
+      "dimensionless_integral": -0.21554477276853728,
+      "outer_quad_error_estimate_s2": 8.856621763190537e-36,
+      "angular_order": 192,
+      "v_max": 100.0
+    },
+    "cassini_upper_3sigma_s2": 7e-27
+  },
+  "grid_change": [
+    {
+      "name": "DDO154",
+      "max_velocity_change_km_s": 2.1833339900467763e-05,
+      "max_velocity_change_over_sigma": 7.277779966822588e-05,
+      "data_chi2_change": 0.0009315178470217234
+    },
+    {
+      "name": "NGC2403",
+      "max_velocity_change_km_s": 0.0035252546124979744,
+      "max_velocity_change_over_sigma": 0.0024081288675656,
+      "data_chi2_change": -0.005683546129603201
+    },
+    {
+      "name": "NGC3198",
+      "max_velocity_change_km_s": 0.0011016498012281772,
+      "max_velocity_change_over_sigma": 0.0003672166004093924,
+      "data_chi2_change": -0.002128571099788701
+    }
+  ],
+  "screening_change": [
+    {
+      "name": "DDO154",
+      "max_velocity_change_km_s": 5.158037907904145e-07,
+      "max_velocity_change_over_sigma": 4.1557486933167337e-07,
+      "data_chi2_change": -2.2904729917172517e-06
+    },
+    {
+      "name": "NGC2403",
+      "max_velocity_change_km_s": 7.992104258391919e-07,
+      "max_velocity_change_over_sigma": 6.276128544868697e-07,
+      "data_chi2_change": -5.944189297224511e-06
+    },
+    {
+      "name": "NGC3198",
+      "max_velocity_change_km_s": 1.0075273095822013e-06,
+      "max_velocity_change_over_sigma": 3.607275286557607e-07,
+      "data_chi2_change": -2.7291384725458556e-06
+    }
+  ],
+  "interpolation_check": {
+    "galaxies": [
+      {
+        "name": "DDO154",
+        "max_velocity_difference_km_s": 0.0007093327206106892,
+        "max_difference_over_sigma": 0.003546663603053446
+      },
+      {
+        "name": "NGC2403",
+        "max_velocity_difference_km_s": 0.01306160335471418,
+        "max_difference_over_sigma": 0.013640223593765674
+      },
+      {
+        "name": "NGC3198",
+        "max_velocity_difference_km_s": 0.011800758387522592,
+        "max_difference_over_sigma": 0.005900379193761296
+      }
+    ],
+    "data_chi2_difference": 0.1172651475631028
+  },
+  "additional_results": [
+    "nuisance_gas_sensitivity.json",
+    "nuisance_scaling_validation.json",
+    "nuisance_profile_audit.json",
+    "kuzmin_qumond_validation.json"
+  ]
+}

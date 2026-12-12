@@ -1,0 +1,56 @@
+{
+  "quantity": "supplementary secular perihelion precession",
+  "units": "milliarcseconds per Julian century (mas/cy)",
+  "purpose": "Historical ephemeris sensitivity screening; not a likelihood, independent observational measurement, or statistically calibrated exclusion.",
+  "screening_envelope": "abs(center_mas_cy) + halfwidth_mas_cy; a conservative magnitude envelope, not a confidence limit",
+  "sources": {
+    "INPOP10a": {
+      "citation": "Fienga et al. (2011), The INPOP10a planetary ephemeris and its applications in fundamental physics",
+      "url": "https://arxiv.org/abs/1108.5546",
+      "pdf_url": "https://arxiv.org/pdf/1108.5546",
+      "local_pdf": "fienga_2011_inpop10a.pdf",
+      "table": 5,
+      "pdf_page": 7,
+      "method_pages": [10, 11],
+      "original_units": "mas/cy",
+      "conversion_to_mas_cy": 1,
+      "interpretation": "Intervals of fixed supplementary perihelion advances producing changes in postfit residuals below 5 percent relative to INPOP10a, with simultaneous refits of planetary initial conditions, solar mass and asteroid densities; these are not Gaussian standard deviations.",
+      "halfwidth_is_gaussian_sigma": false,
+      "earth_note": "The source row is EMB (Earth-Moon barycenter), retained under planet=Earth for comparison with an approximate heliocentric Earth orbit."
+    },
+    "EPM2011": {
+      "citation": "Pitjeva and Pitjev (2013), Relativistic effects and dark matter in the Solar system from observations of planets and spacecraft, MNRAS 432, 3431-3437",
+      "url": "https://academic.oup.com/mnras/article/432/4/3431/1008592",
+      "doi": "10.1093/mnras/stt695",
+      "pdf_url": "https://arxiv.org/pdf/1306.3043",
+      "local_pdf": "pitjeva_pitjev_2013_epm2011.pdf",
+      "table": 4,
+      "pdf_page": 16,
+      "method_pages": [12, 15, 16],
+      "original_units": "mas/yr",
+      "conversion_to_mas_cy": 100,
+      "interpretation": "Published sigma uncertainties from weighted least-squares ephemeris adjustment, with solutions using different fitted parameter sets checked for reliability. They are model-dependent fitted-parameter errors, not independent Gaussian measurements or a likelihood for a new force law. The primary article does not label Table 4 errors simply as formal covariance errors; do not conflate them with the explicitly 2-sigma or 3-sigma errors quoted for other parameters.",
+      "published_error_label": "sigma",
+      "use_as_gaussian_likelihood": false
+    }
+  },
+  "methodological_caveat": {
+    "citation": "Fienga and Minazzoli (2024), Testing theories of gravity with planetary ephemerides, Living Reviews in Relativity 27, 1, sections 5.1-5.4",
+    "url": "https://link.springer.com/article/10.1007/s41114-023-00047-0",
+    "explanation": "Supplementary perihelion rates are derived quantities within an assumed ephemeris model. Correlations with masses, initial conditions, solar oblateness, asteroid perturbations and relativistic parameters can bias indirect constraints. A formal model test must incorporate the proposed acceleration in the equations of motion, refit to the underlying observations and compare postfit residuals. INPOP10a and EPM2011 are historical benchmarks, not the latest ephemerides; their observational datasets overlap, so the two tables must not be combined as independent likelihoods."
+  },
+  "observations": [
+    {"source": "INPOP10a", "planet": "Mercury", "center_mas_cy": 0.4, "halfwidth_mas_cy": 0.6, "interpretation": "postfit residual change below 5 percent; not sigma", "page": 7, "table": 5},
+    {"source": "INPOP10a", "planet": "Venus", "center_mas_cy": 0.2, "halfwidth_mas_cy": 1.5, "interpretation": "postfit residual change below 5 percent; not sigma", "page": 7, "table": 5},
+    {"source": "INPOP10a", "planet": "Earth", "source_planet_label": "EMB", "center_mas_cy": -0.2, "halfwidth_mas_cy": 0.9, "interpretation": "postfit residual change below 5 percent; not sigma; Earth-Moon barycenter", "page": 7, "table": 5},
+    {"source": "INPOP10a", "planet": "Mars", "center_mas_cy": -0.04, "halfwidth_mas_cy": 0.15, "interpretation": "postfit residual change below 5 percent; not sigma", "page": 7, "table": 5},
+    {"source": "INPOP10a", "planet": "Jupiter", "center_mas_cy": -41.0, "halfwidth_mas_cy": 42.0, "interpretation": "postfit residual change below 5 percent; not sigma", "page": 7, "table": 5},
+    {"source": "INPOP10a", "planet": "Saturn", "center_mas_cy": 0.15, "halfwidth_mas_cy": 0.65, "interpretation": "postfit residual change below 5 percent; not sigma", "page": 7, "table": 5},
+    {"source": "EPM2011", "planet": "Mercury", "center_mas_cy": -2.0, "halfwidth_mas_cy": 3.0, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4},
+    {"source": "EPM2011", "planet": "Venus", "center_mas_cy": 2.6, "halfwidth_mas_cy": 1.6, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4},
+    {"source": "EPM2011", "planet": "Earth", "center_mas_cy": 0.19, "halfwidth_mas_cy": 0.19, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4},
+    {"source": "EPM2011", "planet": "Mars", "center_mas_cy": -0.02, "halfwidth_mas_cy": 0.037, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4},
+    {"source": "EPM2011", "planet": "Jupiter", "center_mas_cy": 58.7, "halfwidth_mas_cy": 28.3, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4},
+    {"source": "EPM2011", "planet": "Saturn", "center_mas_cy": -0.32, "halfwidth_mas_cy": 0.47, "interpretation": "published fitted-parameter sigma; model-dependent", "page": 16, "table": 4}
+  ]
+}

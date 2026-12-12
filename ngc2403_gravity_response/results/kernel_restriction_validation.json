@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "coarse_nodes": 129,
+  "fine_nodes": 257,
+  "nested_nodes_exact": true,
+  "restriction_shape": [
+    255,
+    127
+  ],
+  "natural_spline_space_maximum_error": 5.551115123125783e-16,
+  "source_direction_complex_maximum_error": 7.944109290391274e-15,
+  "kernel_maximum_absolute_error": 6.394884621840902e-14,
+  "kernel_error_over_coarse_peak": 1.852701556710738e-15,
+  "identity": "T=CubicSpline(Rcoarse,coarse interior cardinal basis, natural)(Rfine)[1:-1,:]; Jcoarse=(Jfine@T)[::2,:].",
+  "conditions": "Same annulus, nested knots, natural spline boundary conditions, source grid and interpolation, axisymmetric background and gravity quadrature. Zero endpoint density perturbations.",
+  "limits": "Only the linear gravity map restricts by this identity. Derivative matrices, fluid evolution, pressure and quadrature weights are not obtained by the same row selection. Agreement is algebraic, not continuum accuracy."
+}

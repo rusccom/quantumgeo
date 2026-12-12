@@ -1,0 +1,6589 @@
+{
+  "status": "completed_height_stage_integrity_audit",
+  "created_utc": "2026-11-11T23:55:42.243643+00:00",
+  "code": {
+    "passes": true,
+    "files": [
+      {
+        "name": "ngc2403_evolution_check/analytic_wave.py",
+        "passes": true,
+        "record": {
+          "file": "analytic_wave.py",
+          "sha256": "54473481689433aaa61a47646eeddf399f1b105eef2b4aa718e53bcd62197d1a",
+          "ast_and_compile_pass": true,
+          "lines": 31,
+          "classes": [],
+          "functions": [
+            {
+              "name": "control_kernel",
+              "line": 10,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "exact_state",
+              "line": 17,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "component_error",
+              "line": 28,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/boundary_diagnostic.py",
+        "passes": true,
+        "record": {
+          "file": "boundary_diagnostic.py",
+          "sha256": "dc41816c1b3e4d7d17e2488334a63e4fa43a7cf966906271a9658f8cd0c30ccd",
+          "ast_and_compile_pass": true,
+          "lines": 168,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_arrays",
+              "line": 18,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "load_context",
+              "line": 23,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "snapshot",
+              "line": 38,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "samples",
+              "line": 49,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "continuum_report",
+              "line": 62,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "complex_pairs",
+              "line": 78,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "endpoint_attribution",
+              "line": 82,
+              "parameters": 2,
+              "lines": 18,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "flux_balance",
+              "line": 102,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "polynomial_reconstruction",
+              "line": 118,
+              "parameters": 0,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "diagnose_run",
+              "line": 132,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "method_scope",
+              "line": 146,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 155,
+              "parameters": 1,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/config.py",
+        "passes": true,
+        "record": {
+          "file": "config.py",
+          "sha256": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5",
+          "ast_and_compile_pass": true,
+          "lines": 20,
+          "classes": [],
+          "functions": [],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/controls.py",
+        "passes": true,
+        "record": {
+          "file": "controls.py",
+          "sha256": "ac1e03ddfed262e76faaad0fe2eb64be24ef09016fc3d2801b5b1507059a3a72",
+          "ast_and_compile_pass": true,
+          "lines": 221,
+          "classes": [],
+          "functions": [
+            {
+              "name": "control_settings",
+              "line": 31,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "make_control",
+              "line": 36,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "metric",
+              "line": 40,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "energy",
+              "line": 45,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "exact_rational_identity",
+              "line": 49,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "polynomial_errors",
+              "line": 60,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "algebraic_controls",
+              "line": 71,
+              "parameters": 1,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "semidiscrete",
+              "line": 87,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "spatial_case",
+              "line": 101,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "temporal_case",
+              "line": 115,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "convergence",
+              "line": 133,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validation",
+              "line": 142,
+              "parameters": 5,
+              "lines": 12,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "corotation_control",
+              "line": 156,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "forcing_control",
+              "line": 173,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_histories",
+              "line": 183,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "primary_report",
+              "line": 193,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 206,
+              "parameters": 0,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 51,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/convergence.py",
+        "passes": true,
+        "record": {
+          "file": "convergence.py",
+          "sha256": "6d2457b80311982449e9cbe8585f69e19f2c05fe2449ed1856fe1d3ffd170559",
+          "ast_and_compile_pass": true,
+          "lines": 76,
+          "classes": [],
+          "functions": [
+            {
+              "name": "load_evolution",
+              "line": 11,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "compare_region",
+              "line": 18,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "horizon_record",
+              "line": 33,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_comparison",
+              "line": 44,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "annotate_runs",
+              "line": 54,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 65,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/cowling_boundary.py",
+        "passes": true,
+        "record": {
+          "file": "cowling_boundary.py",
+          "sha256": "f3dc88c6114baa5fa7cfef32e80875ab1ed288cfe8cd03c00879a08fcd8ac7a4",
+          "ast_and_compile_pass": true,
+          "lines": 243,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_json",
+              "line": 31,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_json",
+              "line": 35,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "code_hashes",
+              "line": 39,
+              "parameters": 0,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "load_arrays",
+              "line": 43,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "load_inputs",
+              "line": 51,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 66,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "create_kernel",
+              "line": 79,
+              "parameters": 3,
+              "lines": 18,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sparse_operator",
+              "line": 99,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "load_old",
+              "line": 114,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "physical_checks",
+              "line": 125,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run_step",
+              "line": 143,
+              "parameters": 5,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "numerical_comparison",
+              "line": 160,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "boundary_comparison",
+              "line": 172,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sensitivity_records",
+              "line": 183,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run_resolution",
+              "line": 199,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run_pattern",
+              "line": 212,
+              "parameters": 4,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 227,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/cowling_plot.py",
+        "passes": true,
+        "record": {
+          "file": "cowling_plot.py",
+          "sha256": "7684c2579ba287275737646454a75d31ac70b3fea1010742e857db8bfd4c2e92",
+          "ast_and_compile_pass": true,
+          "lines": 80,
+          "classes": [],
+          "functions": [
+            {
+              "name": "load_case",
+              "line": 18,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "error_field",
+              "line": 29,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "error_panel",
+              "line": 40,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "make_figure",
+              "line": 51,
+              "parameters": 1,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 68,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/cowling_refinement.py",
+        "passes": true,
+        "record": {
+          "file": "cowling_refinement.py",
+          "sha256": "98f05e46d51ec85abd164f82311feadb41feccc339360f83b09b53e55dcbcc0f",
+          "ast_and_compile_pass": true,
+          "lines": 222,
+          "classes": [],
+          "functions": [
+            {
+              "name": "file_digest",
+              "line": 33,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "code_hashes",
+              "line": 37,
+              "parameters": 0,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_json",
+              "line": 44,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 48,
+              "parameters": 0,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_shared",
+              "line": 60,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "make_kernel",
+              "line": 74,
+              "parameters": 3,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "nested_background_check",
+              "line": 88,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "prepare_kernels",
+              "line": 98,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sparse_operator",
+              "line": 112,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_case",
+              "line": 128,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run_step",
+              "line": 139,
+              "parameters": 5,
+              "lines": 15,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "shared_gate",
+              "line": 156,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "spatial_region",
+              "line": 165,
+              "parameters": 4,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "spatial_pair",
+              "line": 171,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "temporal_pair",
+              "line": 179,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run_pattern",
+              "line": 185,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "boundary_interpretation",
+              "line": 197,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 206,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/diagnostics.py",
+        "passes": true,
+        "record": {
+          "file": "diagnostics.py",
+          "sha256": "1f8bbcd4571207d6afb1c14cba9de04fbe1fa9e8b0e585ab683019854f8d9af3",
+          "ast_and_compile_pass": true,
+          "lines": 63,
+          "classes": [],
+          "functions": [
+            {
+              "name": "amplitude_history",
+              "line": 7,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "first_crossing",
+              "line": 19,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "physical_remainder",
+              "line": 27,
+              "parameters": 2,
+              "lines": 18,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "history_summary",
+              "line": 47,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "step_comparison",
+              "line": 59,
+              "parameters": 3,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/dynamics.py",
+        "passes": true,
+        "record": {
+          "file": "dynamics.py",
+          "sha256": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2",
+          "ast_and_compile_pass": true,
+          "lines": 123,
+          "classes": [],
+          "functions": [
+            {
+              "name": "operator_digest",
+              "line": 14,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "kernel_input_digest",
+              "line": 27,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "assembled_operator_digest",
+              "line": 34,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_operator",
+              "line": 43,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "equilibrium",
+              "line": 50,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "state_slices",
+              "line": 61,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evolution_operator",
+              "line": 65,
+              "parameters": 3,
+              "lines": 17,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "ramp",
+              "line": 84,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "right_hand_side",
+              "line": 89,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "rk4_step",
+              "line": 94,
+              "parameters": 4,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evolve",
+              "line": 102,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "unpack_state",
+              "line": 119,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/full_equations.py",
+        "passes": true,
+        "record": {
+          "file": "full_equations.py",
+          "sha256": "a1636e8d5012e29003a55496f0ed92e48af2293d6838d180ee9c0937ee511a22",
+          "ast_and_compile_pass": true,
+          "lines": 165,
+          "classes": [],
+          "functions": [
+            {
+              "name": "evaluation_radius",
+              "line": 10,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sample_candidate",
+              "line": 16,
+              "parameters": 4,
+              "lines": 18,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sample_gravity",
+              "line": 36,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "nonlinear_equations",
+              "line": 48,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "linear_equations",
+              "line": 65,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "residual_summary",
+              "line": 78,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "region_residuals",
+              "line": 94,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "amplitude_report",
+              "line": 109,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sbp_linear_residual",
+              "line": 119,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "gravity_expansion_report",
+              "line": 136,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "gravity_gradient_error",
+              "line": 150,
+              "parameters": 4,
+              "lines": 16,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 27,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/full_gate_run.py",
+        "passes": true,
+        "record": {
+          "file": "full_gate_run.py",
+          "sha256": "eea23fd409d1e96d2436cfb59e12b4c35755743c2c9ff018d1f6925bd85e1594",
+          "ast_and_compile_pass": true,
+          "lines": 256,
+          "classes": [],
+          "functions": [
+            {
+              "name": "write_report",
+              "line": 26,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "validate_spatial_metadata",
+              "line": 30,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "spatial_kernel_records",
+              "line": 35,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_spatial_run",
+              "line": 46,
+              "parameters": 5,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_spatial_inputs",
+              "line": 59,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "spatial_status",
+              "line": 73,
+              "parameters": 1,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "preparation",
+              "line": 90,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_context",
+              "line": 104,
+              "parameters": 3,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "measured_factor",
+              "line": 111,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "selected_index",
+              "line": 118,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "instantaneous_fields",
+              "line": 132,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "field_arrays",
+              "line": 149,
+              "parameters": 4,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "gate_record",
+              "line": 156,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evaluate_snapshot",
+              "line": 167,
+              "parameters": 3,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "provenance",
+              "line": 185,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_snapshot",
+              "line": 200,
+              "parameters": 5,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "load_evolution",
+              "line": 211,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "evaluate_case",
+              "line": 225,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 240,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/gravity_convergence.py",
+        "passes": true,
+        "record": {
+          "file": "gravity_convergence.py",
+          "sha256": "1f11a14da57aa3df8b5ba3f98cbe588aeb2abfc6c7cbedaba7f75fde59f1f164",
+          "ast_and_compile_pass": true,
+          "lines": 164,
+          "classes": [],
+          "functions": [
+            {
+              "name": "file_hash",
+              "line": 25,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "load_run",
+              "line": 29,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "snapshot_case",
+              "line": 43,
+              "parameters": 3,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_cases",
+              "line": 61,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "receiver_grid",
+              "line": 71,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "prepare_grid",
+              "line": 81,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sample_field",
+              "line": 87,
+              "parameters": 3,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "evaluate_grid",
+              "line": 91,
+              "parameters": 4,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "difference_metrics",
+              "line": 108,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "comparison_profiles",
+              "line": 119,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "compare_all",
+              "line": 125,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "report_scope",
+              "line": 131,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "result_report",
+              "line": 141,
+              "parameters": 5,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 151,
+              "parameters": 1,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_archive.py",
+        "passes": true,
+        "record": {
+          "file": "height_archive.py",
+          "sha256": "5e6c53fb581c41d0c18375c538866dda78842baf2df504492a7556bc850b3c59",
+          "ast_and_compile_pass": true,
+          "lines": 112,
+          "classes": [],
+          "functions": [
+            {
+              "name": "file_digest",
+              "line": 16,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "archived_bundle",
+              "line": 20,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "source_guard",
+              "line": 30,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "archived_kernel",
+              "line": 39,
+              "parameters": 1,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "canonical_work",
+              "line": 55,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "trajectory_metadata",
+              "line": 62,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "archived_case",
+              "line": 68,
+              "parameters": 2,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "match_kernel_inputs",
+              "line": 87,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "match_trajectories",
+              "line": 105,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_background_controls.py",
+        "passes": true,
+        "record": {
+          "file": "height_background_controls.py",
+          "sha256": "25a81e731a4f1fb53952a6dc81044e6d5c4f27ee4b67dd0520a7eb1dce002e09",
+          "ast_and_compile_pass": true,
+          "lines": 177,
+          "classes": [],
+          "functions": [
+            {
+              "name": "code_hashes",
+              "line": 26,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "preparation",
+              "line": 32,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "projected",
+              "line": 43,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "cylinder_grid",
+              "line": 56,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "field_record",
+              "line": 60,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "fluid_record",
+              "line": 68,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "difference",
+              "line": 78,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "comparison",
+              "line": 89,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "midplane_field",
+              "line": 96,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "midplane_record",
+              "line": 104,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "physical_change",
+              "line": 111,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_arrays",
+              "line": 122,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 132,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "finish_report",
+              "line": 144,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 159,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_fields.py",
+        "passes": true,
+        "record": {
+          "file": "height_fields.py",
+          "sha256": "e288e1c860ceb9cad5a101b467b50c3eb585f3389a26b303f1940c8f26b7718f",
+          "ast_and_compile_pass": true,
+          "lines": 74,
+          "classes": [],
+          "functions": [
+            {
+              "name": "validate_projection",
+              "line": 11,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "receiver_for",
+              "line": 19,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "background_radius",
+              "line": 25,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "averaged_background",
+              "line": 32,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "averaged_tangent",
+              "line": 43,
+              "parameters": 3,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "averaged_stellar",
+              "line": 50,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "averaged_full",
+              "line": 57,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "projection_metadata",
+              "line": 66,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_gravity_controls.py",
+        "passes": true,
+        "record": {
+          "file": "height_gravity_controls.py",
+          "sha256": "8058bd21ad3737738f39369bbbae9ce0947469b790eca25022f5637fad820d86",
+          "ast_and_compile_pass": true,
+          "lines": 176,
+          "classes": [],
+          "functions": [
+            {
+              "name": "code_hashes",
+              "line": 26,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_directions",
+              "line": 32,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "preparation",
+              "line": 42,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 51,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save",
+              "line": 63,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "relative_fields",
+              "line": 70,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "refinement_record",
+              "line": 76,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "receiver_controls",
+              "line": 84,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "full_pair",
+              "line": 97,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "tangent_control",
+              "line": 109,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "relative_matrix",
+              "line": 125,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "reciprocity_control",
+              "line": 129,
+              "parameters": 4,
+              "lines": 18,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "completed_status",
+              "line": 149,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 159,
+              "parameters": 0,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_narrow_controls.py",
+        "passes": true,
+        "record": {
+          "file": "height_narrow_controls.py",
+          "sha256": "75f8f01f5e8530c3269d28a5ae3d40e9891015b6c2a5793bebb182353c402e1e",
+          "ast_and_compile_pass": true,
+          "lines": 169,
+          "classes": [],
+          "functions": [
+            {
+              "name": "directions",
+              "line": 31,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "receiver_radius",
+              "line": 36,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "grid_cases",
+              "line": 41,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "code_hashes",
+              "line": 49,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sampled_directions",
+              "line": 57,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "prepare",
+              "line": 62,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "harmonic_fields",
+              "line": 68,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "projected_profiles",
+              "line": 77,
+              "parameters": 4,
+              "lines": 10,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "evaluate_grid",
+              "line": 89,
+              "parameters": 4,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 106,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "update_comparisons",
+              "line": 121,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 129,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "finalize",
+              "line": 142,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 150,
+              "parameters": 0,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_pairing.py",
+        "passes": true,
+        "record": {
+          "file": "height_pairing.py",
+          "sha256": "3c80952658c799ca7a27966546ad7517d835ae5796dae7f5f18ce3053fcd5e1a",
+          "ast_and_compile_pass": true,
+          "lines": 82,
+          "classes": [],
+          "functions": [
+            {
+              "name": "actual_surface",
+              "line": 13,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "planar_grid",
+              "line": 21,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "projected_fields",
+              "line": 28,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "matrix_record",
+              "line": 41,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "planar_pairing",
+              "line": 50,
+              "parameters": 4,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "volume_density_coefficients",
+              "line": 62,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "volume_pairing",
+              "line": 68,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_receiver_controls.py",
+        "passes": true,
+        "record": {
+          "file": "height_receiver_controls.py",
+          "sha256": "b82794204335324d838fa4aa9dd7ccd0f6885fae34e3ecf443586c7cb8ab2f8c",
+          "ast_and_compile_pass": true,
+          "lines": 201,
+          "classes": [],
+          "functions": [
+            {
+              "name": "code_hashes",
+              "line": 24,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "field",
+              "line": 30,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sech_squared",
+              "line": 46,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "plummer_integral",
+              "line": 51,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "quadrupole_integral",
+              "line": 57,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "exact_field",
+              "line": 65,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "evaluate",
+              "line": 81,
+              "parameters": 4,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "relative_difference",
+              "line": 88,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "field_errors",
+              "line": 93,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "receiver_metadata",
+              "line": 97,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_record",
+              "line": 102,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "isolated_moment",
+              "line": 115,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "derivative_record",
+              "line": 126,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "thin_record",
+              "line": 135,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "tail_record",
+              "line": 141,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "validation",
+              "line": 156,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 169,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 181,
+              "parameters": 0,
+              "lines": 17,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "integrand",
+              "line": 58,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 53,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_stage_analysis.py",
+        "passes": true,
+        "record": {
+          "file": "height_stage_analysis.py",
+          "sha256": "16d4bf7a04da03bc67fc8ec2720e686b8c027da1bb5b1a74c401b6f418f505f6",
+          "ast_and_compile_pass": true,
+          "lines": 201,
+          "classes": [],
+          "functions": [
+            {
+              "name": "pending_inputs",
+              "line": 26,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "height_kernel",
+              "line": 34,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "kernel_identity",
+              "line": 40,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "derived_profiles",
+              "line": 46,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "field_change",
+              "line": 61,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "profile_change",
+              "line": 72,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "kernel_change",
+              "line": 80,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "profile_records",
+              "line": 91,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "change_horizon",
+              "line": 100,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_time_profiles",
+              "line": 107,
+              "parameters": 4,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_changes",
+              "line": 115,
+              "parameters": 4,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "node_record",
+              "line": 131,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "check_pair_inputs",
+              "line": 141,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "refinement_reports",
+              "line": 153,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "control_references",
+              "line": 167,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 172,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 181,
+              "parameters": 1,
+              "lines": 17,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_stage_plot.py",
+        "passes": true,
+        "record": {
+          "file": "height_stage_plot.py",
+          "sha256": "b410dde789a9ea9f80422cf4523b24f59356d43f54eea89388466e25b6b5be81",
+          "ast_and_compile_pass": true,
+          "lines": 73,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_inputs",
+              "line": 12,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "profile_panel",
+              "line": 27,
+              "parameters": 5,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "figure_labels",
+              "line": 37,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "make_figure",
+              "line": 49,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 62,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/height_stage_validation.py",
+        "passes": true,
+        "record": {
+          "file": "height_stage_validation.py",
+          "sha256": "79c127cf01bc5478a9f9b807a93242d60c18cfcd8648b0a2c82ee46120636058",
+          "ast_and_compile_pass": true,
+          "lines": 144,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read",
+              "line": 26,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "digest",
+              "line": 30,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "source_hashes_current",
+              "line": 34,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "checked_arrays",
+              "line": 38,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "control_source",
+              "line": 49,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "control_record",
+              "line": 59,
+              "parameters": 1,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "background_agreement",
+              "line": 75,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "evolution_records",
+              "line": 89,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "kernel_records",
+              "line": 97,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "stage_inputs",
+              "line": 110,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "stage_code_audit",
+              "line": 118,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 128,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 123,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/kernel.py",
+        "passes": true,
+        "record": {
+          "file": "kernel.py",
+          "sha256": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b",
+          "ast_and_compile_pass": true,
+          "lines": 145,
+          "classes": [],
+          "functions": [
+            {
+              "name": "kernel_background",
+              "line": 21,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "preparation",
+              "line": 31,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "source_direction",
+              "line": 37,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "direct_potential",
+              "line": 46,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "column_response",
+              "line": 51,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "kernel_columns",
+              "line": 60,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "superposition_check",
+              "line": 73,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "saved_arrays",
+              "line": 83,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sampling_record",
+              "line": 95,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "code_hashes",
+              "line": 106,
+              "parameters": 0,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "kernel_report",
+              "line": 113,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "build",
+              "line": 124,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 65,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/kernel_basis_diagnostic.py",
+        "passes": true,
+        "record": {
+          "file": "kernel_basis_diagnostic.py",
+          "sha256": "3cd75398d8f6697bf0460cb671a7e49882c1532412fe7688bd7ffd7ee3f8d8c3",
+          "ast_and_compile_pass": true,
+          "lines": 169,
+          "classes": [],
+          "functions": [
+            {
+              "name": "kernel_data",
+              "line": 19,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "defect_record",
+              "line": 32,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "direction_case",
+              "line": 48,
+              "parameters": 4,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "chosen_cases",
+              "line": 56,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "compare_directions",
+              "line": 66,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "sampled_direction",
+              "line": 76,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "grid_run",
+              "line": 86,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 101,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "worst_pair",
+              "line": 113,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "relative_range",
+              "line": 125,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "findings",
+              "line": 131,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "update_report",
+              "line": 145,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 156,
+              "parameters": 0,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/kernel_resolution_controls.py",
+        "passes": true,
+        "record": {
+          "file": "kernel_resolution_controls.py",
+          "sha256": "80c034c4ae55ff6e006e2b0589957c664535e267f360b194f7355715fb794ef2",
+          "ast_and_compile_pass": true,
+          "lines": 286,
+          "classes": [],
+          "functions": [
+            {
+              "name": "code_hashes",
+              "line": 28,
+              "parameters": 0,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "options",
+              "line": 32,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "grid_cases",
+              "line": 37,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "direction_values",
+              "line": 43,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_cases",
+              "line": 57,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "receiver_grid",
+              "line": 66,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sampled_response",
+              "line": 72,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evaluate_grid",
+              "line": 80,
+              "parameters": 4,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "difference",
+              "line": 97,
+              "parameters": 4,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "compare_case",
+              "line": 105,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "compare_profiles",
+              "line": 116,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 122,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_artifacts",
+              "line": 136,
+              "parameters": 5,
+              "lines": 10,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "comparison_pair",
+              "line": 148,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 153,
+              "parameters": 0,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "snapshot_control",
+              "line": 171,
+              "parameters": 2,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "source_grid_report",
+              "line": 190,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "group_maximum",
+              "line": 199,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "source_grid_groups",
+              "line": 204,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run_source_grid",
+              "line": 212,
+              "parameters": 0,
+              "lines": 19,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_series_inputs",
+              "line": 233,
+              "parameters": 1,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run_source_series",
+              "line": 245,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run_fine_source_gravity",
+              "line": 263,
+              "parameters": 1,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 284,
+              "parameters": 0,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 285,
+              "parameters": 0,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/kernel_restriction.py",
+        "passes": true,
+        "record": {
+          "file": "kernel_restriction.py",
+          "sha256": "17c391cd8beac38ffa0f76871c97c21b6c3605d7047ef7812cd0eaf2adf4f216",
+          "ast_and_compile_pass": true,
+          "lines": 80,
+          "classes": [],
+          "functions": [
+            {
+              "name": "transfer_matrix",
+              "line": 15,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "mapping_check",
+              "line": 28,
+              "parameters": 4,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "direct_checks",
+              "line": 42,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_restriction",
+              "line": 52,
+              "parameters": 3,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "restrict",
+              "line": 59,
+              "parameters": 3,
+              "lines": 18,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/newtonian_projection_control.py",
+        "passes": true,
+        "record": {
+          "file": "newtonian_projection_control.py",
+          "sha256": "7028ee7040bd52d9918a637d8a298855dbbfc25906d394ceb07df231e6974c98",
+          "ast_and_compile_pass": true,
+          "lines": 168,
+          "classes": [],
+          "functions": [
+            {
+              "name": "density",
+              "line": 27,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "convolution",
+              "line": 32,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "laplace_even",
+              "line": 40,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "gaussian_nodes",
+              "line": 47,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "direct_single",
+              "line": 51,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "triangular_grid",
+              "line": 58,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "direct_double",
+              "line": 66,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "factor_record",
+              "line": 71,
+              "parameters": 1,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "convolution_records",
+              "line": 83,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "first_moments",
+              "line": 94,
+              "parameters": 0,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "asymptotic_records",
+              "line": 107,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validation",
+              "line": 117,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_table",
+              "line": 134,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 142,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 152,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 42,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 86,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 95,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 96,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 97,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/plot.py",
+        "passes": true,
+        "record": {
+          "file": "plot.py",
+          "sha256": "17f43075755a17c583d9f450ccdecd346580d303b55672e7c1f8b2539727a135",
+          "ast_and_compile_pass": true,
+          "lines": 155,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_json",
+              "line": 17,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "read_run",
+              "line": 21,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "case_comparisons",
+              "line": 34,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "load_inputs",
+              "line": 46,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "density_panel",
+              "line": 55,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "cumulative_error",
+              "line": 68,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "spatial_panel",
+              "line": 76,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "corotation_radius",
+              "line": 93,
+              "parameters": 4,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "corotation_panel",
+              "line": 98,
+              "parameters": 2,
+              "lines": 18,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "final_status",
+              "line": 118,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "make_figure",
+              "line": 126,
+              "parameters": 3,
+              "lines": 17,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 145,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/provenance.py",
+        "passes": true,
+        "record": {
+          "file": "provenance.py",
+          "sha256": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3",
+          "ast_and_compile_pass": true,
+          "lines": 45,
+          "classes": [],
+          "functions": [
+            {
+              "name": "digest_array",
+              "line": 23,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_digest",
+              "line": 33,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "implementation_hashes",
+              "line": 44,
+              "parameters": 0,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/quadrature_plot.py",
+        "passes": true,
+        "record": {
+          "file": "quadrature_plot.py",
+          "sha256": "076758497f7ba12fbaf2ea6d0d78289cf3d255e92d2e311ac4937d77a884bb43",
+          "ast_and_compile_pass": true,
+          "lines": 68,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read",
+              "line": 15,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "basis_panel",
+              "line": 19,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "convergence_panel",
+              "line": 36,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 53,
+              "parameters": 0,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/quadrature_run.py",
+        "passes": true,
+        "record": {
+          "file": "quadrature_run.py",
+          "sha256": "a2af49668b1dd87643d110ad8494df0f8e090b9c14e9053097c41d7e72913a04",
+          "ast_and_compile_pass": true,
+          "lines": 77,
+          "classes": [],
+          "functions": [
+            {
+              "name": "grid_options",
+              "line": 18,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evaluate",
+              "line": 23,
+              "parameters": 3,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "comparison_record",
+              "line": 38,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 47,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 59,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/quadrature_summary.py",
+        "passes": true,
+        "record": {
+          "file": "quadrature_summary.py",
+          "sha256": "990b3acdd3a6dcccc4e1b223a0cd7f532f5bdd02fa0ccd43529b07b55f4a2d56",
+          "ast_and_compile_pass": true,
+          "lines": 217,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_json",
+              "line": 22,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "load_arrays",
+              "line": 26,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "arrays_digest",
+              "line": 31,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "validate_radius",
+              "line": 35,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_source_identity",
+              "line": 44,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_kernel_record",
+              "line": 54,
+              "parameters": 4,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_evolution_arrays",
+              "line": 66,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_run_kernel_settings",
+              "line": 77,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_evolution_record",
+              "line": 85,
+              "parameters": 4,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_historical_record",
+              "line": 104,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "evolution",
+              "line": 111,
+              "parameters": 3,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "regions",
+              "line": 125,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "validate_comparison_inputs",
+              "line": 130,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "spatial_comparison",
+              "line": 142,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "historical_change",
+              "line": 148,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "weighted_asymmetry",
+              "line": 154,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "kernel_comparison",
+              "line": 161,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "diagnostic_references",
+              "line": 176,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "annotate_runs",
+              "line": 187,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 198,
+              "parameters": 0,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/radial_derivative.py",
+        "passes": true,
+        "record": {
+          "file": "radial_derivative.py",
+          "sha256": "a58407816e18531bf1e0afdc424cbecb3dc66de1cc0db05e8cfe5a9c896db7ca",
+          "ast_and_compile_pass": true,
+          "lines": 35,
+          "classes": [],
+          "functions": [
+            {
+              "name": "grid_spacing",
+              "line": 11,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "norm_weights",
+              "line": 21,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "derivative_matrix",
+              "line": 28,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/ramp_summary.py",
+        "passes": true,
+        "record": {
+          "file": "ramp_summary.py",
+          "sha256": "31a9a63cfc94fc23b41e46f9a50aaa24907c6af90608f403f730c0002234a41d",
+          "ast_and_compile_pass": true,
+          "lines": 30,
+          "classes": [],
+          "functions": [
+            {
+              "name": "ramp_record",
+              "line": 9,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 22,
+              "parameters": 0,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/refinement_audit_artifacts.py",
+        "passes": true,
+        "record": {
+          "file": "refinement_audit_artifacts.py",
+          "sha256": "48ca8911c885739dfedaa49c5951cb0f2ae85ab62699096a354c12dcf6efdc16",
+          "ast_and_compile_pass": true,
+          "lines": 162,
+          "classes": [],
+          "functions": [
+            {
+              "name": "require",
+              "line": 23,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "file_digest",
+              "line": 28,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "read_arrays",
+              "line": 32,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "finite_json",
+              "line": 39,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "bundle",
+              "line": 47,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "artifact_record",
+              "line": 53,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "cowling_entries",
+              "line": 58,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "cowling_header",
+              "line": 63,
+              "parameters": 0,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "cowling_shared",
+              "line": 76,
+              "parameters": 1,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "zero_gravity_kernels",
+              "line": 93,
+              "parameters": 4,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "cowling_kernels",
+              "line": 111,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "canonical_work",
+              "line": 118,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "zero_gravity_case",
+              "line": 125,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "cowling_horizons",
+              "line": 142,
+              "parameters": 1,
+              "lines": 10,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "cowling_audit",
+              "line": 154,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/refinement_outcome.py",
+        "passes": true,
+        "record": {
+          "file": "refinement_outcome.py",
+          "sha256": "2ac0a35808c5f056d4f68943c8623bbc1d49e076ec82d354028332b6ed8c0511",
+          "ast_and_compile_pass": true,
+          "lines": 151,
+          "classes": [],
+          "functions": [
+            {
+              "name": "artifact",
+              "line": 15,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "kernel_record",
+              "line": 20,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "previous_stage_change",
+              "line": 26,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "passing_horizons",
+              "line": 34,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_record",
+              "line": 38,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "pair_record",
+              "line": 51,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "controls_record",
+              "line": 57,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "cowling_case",
+              "line": 65,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "cowling_record",
+              "line": 75,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "boundary_record",
+              "line": 86,
+              "parameters": 0,
+              "lines": 8,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "pending_work",
+              "line": 96,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "update_plan",
+              "line": 109,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "make_report",
+              "line": 124,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 141,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/refinement_plot.py",
+        "passes": true,
+        "record": {
+          "file": "refinement_plot.py",
+          "sha256": "4cce0c17bcbc01d2fb6160738c5656c5f1f3417124dfe11bafd80850563211e3",
+          "ast_and_compile_pass": true,
+          "lines": 113,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read_reports",
+              "line": 19,
+              "parameters": 1,
+              "lines": 16,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "plot_series",
+              "line": 37,
+              "parameters": 4,
+              "lines": 8,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "format_error_axis",
+              "line": 47,
+              "parameters": 4,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "location_panel",
+              "line": 56,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "legend_handles",
+              "line": 73,
+              "parameters": 0,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "figure_labels",
+              "line": 80,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "make_figure",
+              "line": 89,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 103,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/refinement_summary.py",
+        "passes": true,
+        "record": {
+          "file": "refinement_summary.py",
+          "sha256": "8719a63829b01c5d44f86cef0dbc1ccd7b6a559f877e5fb179eebf6e9862c040",
+          "ast_and_compile_pass": true,
+          "lines": 206,
+          "classes": [],
+          "functions": [
+            {
+              "name": "same_settings",
+              "line": 17,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_kernel_pair",
+              "line": 24,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "restriction_identity",
+              "line": 38,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "load_pair",
+              "line": 53,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_name",
+              "line": 63,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "load_case",
+              "line": 67,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "load_cases",
+              "line": 84,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "standard_regions",
+              "line": 95,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "localized_regions",
+              "line": 99,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "shared_comparison",
+              "line": 107,
+              "parameters": 4,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "peak_location",
+              "line": 121,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "shared_horizons",
+              "line": 129,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "original_horizons",
+              "line": 135,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "comparison_record",
+              "line": 140,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "kernel_metadata",
+              "line": 151,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "temporal_record",
+              "line": 157,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "temporal_records",
+              "line": 168,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "make_report",
+              "line": 173,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 190,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/refinement_validation.py",
+        "passes": true,
+        "record": {
+          "file": "refinement_validation.py",
+          "sha256": "c7c9d03979e3917fd2f9fc588022845f03c7b48506573dd34dfee45dfbae7863",
+          "ast_and_compile_pass": true,
+          "lines": 232,
+          "classes": [],
+          "functions": [
+            {
+              "name": "nesting",
+              "line": 30,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "function_record",
+              "line": 36,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "code_record",
+              "line": 44,
+              "parameters": 1,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "guarded",
+              "line": 57,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "code_audit",
+              "line": 65,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "full_case_records",
+              "line": 71,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "full_audit",
+              "line": 80,
+              "parameters": 0,
+              "lines": 16,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "boundary_entries",
+              "line": 98,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "boundary_header",
+              "line": 103,
+              "parameters": 1,
+              "lines": 14,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "boundary_common",
+              "line": 119,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "boundary_horizons",
+              "line": 135,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "boundary_audit",
+              "line": 149,
+              "parameters": 0,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "projection_audit",
+              "line": 162,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "newtonian_artifact",
+              "line": 177,
+              "parameters": 0,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "required_paths",
+              "line": 195,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "snapshot",
+              "line": 206,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 210,
+              "parameters": 0,
+              "lines": 19,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 66,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/resolution513_controls.py",
+        "passes": true,
+        "record": {
+          "file": "resolution513_controls.py",
+          "sha256": "1983599134f94d8069862d56d072a3bd62b8f68950b9496e241931c0767559e1",
+          "ast_and_compile_pass": true,
+          "lines": 173,
+          "classes": [],
+          "functions": [
+            {
+              "name": "directions",
+              "line": 26,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "receiver_grid",
+              "line": 35,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "gravity_options",
+              "line": 41,
+              "parameters": 3,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "grid_cases",
+              "line": 45,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "source_variants",
+              "line": 53,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "source_cases",
+              "line": 62,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "code_hashes",
+              "line": 69,
+              "parameters": 0,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 76,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "region_masks",
+              "line": 91,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "compare_direction",
+              "line": 99,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "maximum_difference",
+              "line": 107,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "compare_profiles",
+              "line": 112,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "update_comparisons",
+              "line": 118,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "source_arrays",
+              "line": 126,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 133,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "completed_status",
+              "line": 144,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 152,
+              "parameters": 0,
+              "lines": 18,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/resolution_outcome.py",
+        "passes": true,
+        "record": {
+          "file": "resolution_outcome.py",
+          "sha256": "3ce8f5903b5249a17636ac0c537c8466aba0f998a6f41e05cfb48c44e6389752",
+          "ast_and_compile_pass": true,
+          "lines": 112,
+          "classes": [],
+          "functions": [
+            {
+              "name": "read",
+              "line": 13,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "comparison_maximum",
+              "line": 17,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "numerical_controls",
+              "line": 23,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "time_comparison",
+              "line": 34,
+              "parameters": 0,
+              "lines": 18,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "pending_work",
+              "line": 54,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "artifact_references",
+              "line": 65,
+              "parameters": 0,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "update_plan",
+              "line": 76,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 91,
+              "parameters": 0,
+              "lines": 18,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/run.py",
+        "passes": true,
+        "record": {
+          "file": "run.py",
+          "sha256": "cc7323946f82a702e6f1e134b184ba4dfce652f64034fdf1734774fe0262a471",
+          "ast_and_compile_pass": true,
+          "lines": 113,
+          "classes": [],
+          "functions": [
+            {
+              "name": "validate_kernel_runtime",
+              "line": 19,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_kernel_chain",
+              "line": 26,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "load_kernel",
+              "line": 43,
+              "parameters": 1,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "corotation_brackets",
+              "line": 62,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "save_run",
+              "line": 69,
+              "parameters": 4,
+              "lines": 11,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "run_provenance",
+              "line": 82,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run_case",
+              "line": 89,
+              "parameters": 5,
+              "lines": 18,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/sbp42_summary.py",
+        "passes": true,
+        "record": {
+          "file": "sbp42_summary.py",
+          "sha256": "5393afed614026d2becab95b02d5ef354644f7016df36982756f2de57d3509cb",
+          "ast_and_compile_pass": true,
+          "lines": 72,
+          "classes": [],
+          "functions": [
+            {
+              "name": "case_name",
+              "line": 11,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "trajectory",
+              "line": 15,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "trajectory_metadata",
+              "line": 26,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "annotate",
+              "line": 32,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "spatial_comparison",
+              "line": 43,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "method_change",
+              "line": 48,
+              "parameters": 2,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 54,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/source_edges.py",
+        "passes": true,
+        "record": {
+          "file": "source_edges.py",
+          "sha256": "67eac80adfc76da0f507f262cbe142639666a0c9b197cd7b6813774519276cc4",
+          "ast_and_compile_pass": true,
+          "lines": 137,
+          "classes": [],
+          "functions": [
+            {
+              "name": "evaluation_grid",
+              "line": 16,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "evaluation_context",
+              "line": 24,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "interpolated_source",
+              "line": 36,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "exterior_details",
+              "line": 45,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "source_measures",
+              "line": 54,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "snapshot_records",
+              "line": 72,
+              "parameters": 2,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "subset_summary",
+              "line": 83,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "refinement_check",
+              "line": 89,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "evaluate_case",
+              "line": 105,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 121,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 59,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 90,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 91,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 86,
+              "parameters": 1,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/source_sampling.py",
+        "passes": true,
+        "record": {
+          "file": "source_sampling.py",
+          "sha256": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+          "ast_and_compile_pass": true,
+          "lines": 88,
+          "classes": [],
+          "functions": [
+            {
+              "name": "nested_radius",
+              "line": 8,
+              "parameters": 2,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "profile_mass",
+              "line": 26,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "profile_check",
+              "line": 35,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sample_monopoles",
+              "line": 45,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "sample_stellar_ratio",
+              "line": 58,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "invariance_guard",
+              "line": 68,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "resampled_source",
+              "line": 76,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/spatial_error_localization.py",
+        "passes": true,
+        "record": {
+          "file": "spatial_error_localization.py",
+          "sha256": "61a20f91c27673381aa640caf9958584b0dc5a4182d3d2bcd7a0604e76bb1215",
+          "ast_and_compile_pass": true,
+          "lines": 114,
+          "classes": [],
+          "functions": [
+            {
+              "name": "load_case",
+              "line": 21,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "load_pair",
+              "line": 34,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "reconstructions",
+              "line": 44,
+              "parameters": 1,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "localize",
+              "line": 54,
+              "parameters": 4,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "fine_peak",
+              "line": 70,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "analyze_region",
+              "line": 80,
+              "parameters": 4,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "analyze_case",
+              "line": 92,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 101,
+              "parameters": 0,
+              "lines": 10,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/three_grid.py",
+        "passes": true,
+        "record": {
+          "file": "three_grid.py",
+          "sha256": "cf97f2c14bf72a62ede25b40160a6ae984537b5fe4e30cb329bab3168fbef587",
+          "ast_and_compile_pass": true,
+          "lines": 82,
+          "classes": [],
+          "functions": [
+            {
+              "name": "kernels",
+              "line": 14,
+              "parameters": 0,
+              "lines": 2,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "common_trajectories",
+              "line": 18,
+              "parameters": 2,
+              "lines": 14,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "norms",
+              "line": 34,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "empirical_order",
+              "line": 39,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "component_record",
+              "line": 43,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "region_record",
+              "line": 52,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "case_records",
+              "line": 60,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 68,
+              "parameters": 0,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/vertical_balance_diagnostic.py",
+        "passes": true,
+        "record": {
+          "file": "vertical_balance_diagnostic.py",
+          "sha256": "84509c84ef45c565541d609e406f17e46a5a4876bf19d1741d3b4b65dddfd946",
+          "ast_and_compile_pass": true,
+          "lines": 205,
+          "classes": [],
+          "functions": [
+            {
+              "name": "code_hashes",
+              "line": 25,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "cases",
+              "line": 30,
+              "parameters": 0,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "axis_source",
+              "line": 36,
+              "parameters": 0,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "point_geometry",
+              "line": 45,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "local_fields",
+              "line": 56,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "relative_pointwise",
+              "line": 69,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "gradient_control",
+              "line": 73,
+              "parameters": 3,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "evaluate_case",
+              "line": 87,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "height_mask",
+              "line": 102,
+              "parameters": 0,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "radial_masks",
+              "line": 106,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "joint_refinement",
+              "line": 111,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "support_arrays",
+              "line": 119,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "support_row",
+              "line": 128,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "support_summary",
+              "line": 136,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "initial_report",
+              "line": 146,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "saved_arrays",
+              "line": 158,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_report",
+              "line": 167,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "finalize",
+              "line": 178,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 189,
+              "parameters": 0,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_evolution_check/vertical_balance_plot.py",
+        "passes": true,
+        "record": {
+          "file": "vertical_balance_plot.py",
+          "sha256": "0b79facf23618df6ef76146ae3a79c139e5a60ffca853dc224af881ef1f00136",
+          "ast_and_compile_pass": true,
+          "lines": 148,
+          "classes": [],
+          "functions": [
+            {
+              "name": "digest",
+              "line": 19,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "verified_calculation",
+              "line": 23,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "input_bundle",
+              "line": 34,
+              "parameters": 0,
+              "lines": 15,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "height_mask",
+              "line": 51,
+              "parameters": 1,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "reference_line",
+              "line": 55,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "radial_panel",
+              "line": 59,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "profile_index",
+              "line": 72,
+              "parameters": 2,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "height_panel",
+              "line": 79,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "style_axes",
+              "line": 90,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "figure_labels",
+              "line": 98,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "render_figure",
+              "line": 108,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_record",
+              "line": 122,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "run",
+              "line": 139,
+              "parameters": 0,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/__init__.py",
+        "passes": true,
+        "record": {
+          "file": "__init__.py",
+          "sha256": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+          "ast_and_compile_pass": true,
+          "lines": 5,
+          "classes": [],
+          "functions": [],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/action.py",
+        "passes": true,
+        "record": {
+          "file": "action.py",
+          "sha256": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+          "ast_and_compile_pass": true,
+          "lines": 38,
+          "classes": [],
+          "functions": [
+            {
+              "name": "real_jet",
+              "line": 12,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "action_flux",
+              "line": 17,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "projected_moments",
+              "line": 30,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 2,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/comparison.py",
+        "passes": true,
+        "record": {
+          "file": "comparison.py",
+          "sha256": "19905b02641a05bd11ea1720c8c5232f1bd338a1aa0de131367e446b8bd3d798",
+          "ast_and_compile_pass": true,
+          "lines": 46,
+          "classes": [],
+          "functions": [
+            {
+              "name": "sampled",
+              "line": 6,
+              "parameters": 3,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "sample_profiles",
+              "line": 10,
+              "parameters": 2,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "compare_results",
+              "line": 18,
+              "parameters": 3,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "physical_summary",
+              "line": 32,
+              "parameters": 2,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/config.py",
+        "passes": true,
+        "record": {
+          "file": "config.py",
+          "sha256": "f9863d4a11508862b8dc0ba2bfdc4bb97f0279fcf02e1ab1606f46797d6039e1",
+          "ast_and_compile_pass": true,
+          "lines": 17,
+          "classes": [],
+          "functions": [],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/consistency.py",
+        "passes": true,
+        "record": {
+          "file": "consistency.py",
+          "sha256": "62157807d5b0cdefdfb0d10100f944733d9b448a8e6c8466cfc165677f3dbbab",
+          "ast_and_compile_pass": true,
+          "lines": 60,
+          "classes": [],
+          "functions": [
+            {
+              "name": "analytic_chi",
+              "line": 12,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "analytic_cases",
+              "line": 21,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "analytic_checks",
+              "line": 35,
+              "parameters": 0,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "axisymmetric_check",
+              "line": 48,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/experiments.py",
+        "passes": true,
+        "record": {
+          "file": "experiments.py",
+          "sha256": "ba00a8b8bf38ef8ec19050871ffbf5ea3c5c36b3ee55a0f78d13da7428bd9dea",
+          "ast_and_compile_pass": true,
+          "lines": 49,
+          "classes": [],
+          "functions": [
+            {
+              "name": "run_case",
+              "line": 11,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "refinement_record",
+              "line": 21,
+              "parameters": 3,
+              "lines": 6,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "grid_cases",
+              "line": 29,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "action_cases",
+              "line": 44,
+              "parameters": 1,
+              "lines": 6,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/harmonics.py",
+        "passes": true,
+        "record": {
+          "file": "harmonics.py",
+          "sha256": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+          "ast_and_compile_pass": true,
+          "lines": 31,
+          "classes": [],
+          "functions": [
+            {
+              "name": "angular_basis",
+              "line": 6,
+              "parameters": 3,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "moment",
+              "line": 22,
+              "parameters": 3,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "project",
+              "line": 26,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "azimuth_project",
+              "line": 30,
+              "parameters": 3,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/inputs.py",
+        "passes": true,
+        "record": {
+          "file": "inputs.py",
+          "sha256": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+          "ast_and_compile_pass": true,
+          "lines": 23,
+          "classes": [],
+          "functions": [
+            {
+              "name": "load_source",
+              "line": 12,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/linear.py",
+        "passes": true,
+        "record": {
+          "file": "linear.py",
+          "sha256": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de",
+          "ast_and_compile_pass": true,
+          "lines": 121,
+          "classes": [],
+          "functions": [
+            {
+              "name": "tensor_product",
+              "line": 11,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "action_coefficients",
+              "line": 16,
+              "parameters": 2,
+              "lines": 13,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "prepare_linear",
+              "line": 31,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "variation_flux",
+              "line": 40,
+              "parameters": 4,
+              "lines": 10,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "normalized_direction",
+              "line": 52,
+              "parameters": 3,
+              "lines": 15,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "variation_moments",
+              "line": 69,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "linear_harmonic",
+              "line": 82,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "linear_response",
+              "line": 95,
+              "parameters": 3,
+              "lines": 4,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "finite_difference_probe",
+              "line": 101,
+              "parameters": 4,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "derivative_diagnostic",
+              "line": 115,
+              "parameters": 4,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/newtonian.py",
+        "passes": true,
+        "record": {
+          "file": "newtonian.py",
+          "sha256": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+          "ast_and_compile_pass": true,
+          "lines": 55,
+          "classes": [],
+          "functions": [
+            {
+              "name": "component_density",
+              "line": 11,
+              "parameters": 4,
+              "lines": 17,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "poisson_coefficients",
+              "line": 30,
+              "parameters": 3,
+              "lines": 8,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "source_coefficients",
+              "line": 40,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "harmonic_jet",
+              "line": 45,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/radial_grid.py",
+        "passes": true,
+        "record": {
+          "file": "radial_grid.py",
+          "sha256": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+          "ast_and_compile_pass": true,
+          "lines": 29,
+          "classes": [],
+          "functions": [
+            {
+              "name": "validate_grid_parameters",
+              "line": 5,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "logarithmic_tail",
+              "line": 16,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "build_radial_grid",
+              "line": 21,
+              "parameters": 4,
+              "lines": 9,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/receiver.py",
+        "passes": true,
+        "record": {
+          "file": "receiver.py",
+          "sha256": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+          "ast_and_compile_pass": true,
+          "lines": 161,
+          "classes": [],
+          "functions": [
+            {
+              "name": "real_scalar",
+              "line": 9,
+              "parameters": 2,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "radial_vector",
+              "line": 18,
+              "parameters": 3,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "harmonic_degrees",
+              "line": 29,
+              "parameters": 1,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "height_quadrature",
+              "line": 43,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "spherical_geometry",
+              "line": 56,
+              "parameters": 4,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "hermite_weights",
+              "line": 65,
+              "parameters": 2,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "weighted_basis",
+              "line": 77,
+              "parameters": 3,
+              "lines": 17,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "immutable",
+              "line": 96,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "prepare_receiver",
+              "line": 103,
+              "parameters": 5,
+              "lines": 14,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "coefficient_arrays",
+              "line": 119,
+              "parameters": 2,
+              "lines": 8,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "interpolate_chunk",
+              "line": 129,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "project_chunk",
+              "line": 142,
+              "parameters": 3,
+              "lines": 7,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "project_receiver",
+              "line": 151,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/report.py",
+        "passes": true,
+        "record": {
+          "file": "report.py",
+          "sha256": "3a1da69e4b6916240241609b9dc59736e7095c08ce957f3f37af14c19d47a561",
+          "ast_and_compile_pass": true,
+          "lines": 53,
+          "classes": [],
+          "functions": [
+            {
+              "name": "save_json",
+              "line": 15,
+              "parameters": 2,
+              "lines": 3,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "save_profiles",
+              "line": 20,
+              "parameters": 2,
+              "lines": 11,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "save_arrays",
+              "line": 33,
+              "parameters": 1,
+              "lines": 3,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "figure",
+              "line": 38,
+              "parameters": 1,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/run.py",
+        "passes": true,
+        "record": {
+          "file": "run.py",
+          "sha256": "5cb60dd627a4bc2bc4aa6d7b3c93134fa5913a17cdd608b8a71bd196d6ef309b",
+          "ast_and_compile_pass": true,
+          "lines": 52,
+          "classes": [],
+          "functions": [
+            {
+              "name": "fingerprints",
+              "line": 14,
+              "parameters": 0,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "frozen_provenance",
+              "line": 19,
+              "parameters": 1,
+              "lines": 5,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "action_comparison",
+              "line": 26,
+              "parameters": 1,
+              "lines": 4,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "main",
+              "line": 32,
+              "parameters": 0,
+              "lines": 17,
+              "nesting": 1,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/solver.py",
+        "passes": true,
+        "record": {
+          "file": "solver.py",
+          "sha256": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+          "ast_and_compile_pass": true,
+          "lines": 96,
+          "classes": [],
+          "functions": [
+            {
+              "name": "validate_options",
+              "line": 15,
+              "parameters": 1,
+              "lines": 9,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "validate_source",
+              "line": 26,
+              "parameters": 1,
+              "lines": 13,
+              "nesting": 2,
+              "passes": true
+            },
+            {
+              "name": "radial_nodes",
+              "line": 41,
+              "parameters": 1,
+              "lines": 7,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "prepare_background",
+              "line": 50,
+              "parameters": 2,
+              "lines": 12,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "complete_moments",
+              "line": 64,
+              "parameters": 3,
+              "lines": 11,
+              "nesting": 3,
+              "passes": true
+            },
+            {
+              "name": "solve_response",
+              "line": 77,
+              "parameters": 3,
+              "lines": 16,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "solve_gravity",
+              "line": 95,
+              "parameters": 2,
+              "lines": 2,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      },
+      {
+        "name": "ngc2403_gravity_response/weak.py",
+        "passes": true,
+        "record": {
+          "file": "weak.py",
+          "sha256": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+          "ast_and_compile_pass": true,
+          "lines": 37,
+          "classes": [],
+          "functions": [
+            {
+              "name": "flux_moments",
+              "line": 9,
+              "parameters": 3,
+              "lines": 12,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "radial_source",
+              "line": 23,
+              "parameters": 3,
+              "lines": 3,
+              "nesting": 1,
+              "passes": true
+            },
+            {
+              "name": "weak_solution",
+              "line": 28,
+              "parameters": 3,
+              "lines": 10,
+              "nesting": 0,
+              "passes": true
+            },
+            {
+              "name": "<lambda>",
+              "line": 14,
+              "parameters": 2,
+              "lines": 1,
+              "nesting": 0,
+              "passes": true
+            }
+          ],
+          "passes": true
+        }
+      }
+    ],
+    "counting": "Physical file/function lines, all declared parameters including varargs, and AST control blocks plus every comprehension generator. Definitions add no nesting level. At most one top-level class per file. compile runs only in memory; no pyc or test files."
+  },
+  "controls": {
+    "height_receiver_controls": {
+      "json_sha256": "0596320f409cac572bba30ad4edf87ab0420e958e6451d2a7dd6853c40254417",
+      "arrays_sha256": "8e74617e79c4155440526ea35dce7369a1db75903e450c7e1a4474035d9bdfb2",
+      "finite_array_count": 82,
+      "declared_controls_pass": true,
+      "source": {
+        "scope": "Manufactured fields independent of the galaxy source"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_gravity_controls": {
+      "json_sha256": "f5d15f89db6e4d0076ff87c12f2c03715a923292f1e5d076da22d1acf9c8d569",
+      "arrays_sha256": "eb9d530a2cc164dc790959a160b8cc2acb01dbc4cb6437fe1ef423309d83b8ad",
+      "finite_array_count": 32,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_background_controls": {
+      "json_sha256": "2a274970585f873d50dbd6ea882094e1cf67d1f33e35cdbbe0cff7983c312377",
+      "arrays_sha256": "5dc4f48b35ef604b6cd1329fc6bead36c4ad9faf168ea216e1d1b91e5fdfa063",
+      "finite_array_count": 60,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_narrow_controls": {
+      "json_sha256": "6053858ecd18eefceca621920e3c55cd64c31e37864304a516adf4948e8345c1",
+      "arrays_sha256": "ab7affd815ddb9f9b3886963e1ddde11a20cae8af0776b650317560739d00763",
+      "finite_array_count": 63,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "vertical_balance_diagnostic": {
+      "json_sha256": "c87f27acc100c45e5ae89d97dcec0629b303188de81f4e7175f038766b21ea58",
+      "arrays_sha256": "d871f44fd4230ba3ab1cc54e6db4f0b32e21d24006dcf15993f24e383577a734",
+      "finite_array_count": 28,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    }
+  },
+  "stage": {
+    "kernels": {
+      "kernel_n129_outer12p0_height": {
+        "arrays_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+        "projection": {
+          "kind": "fixed_gas_height_average_v1",
+          "receiver_height_kpc": 0.19724576426847062,
+          "receiver_order": 64,
+          "background_spacing_kpc": 0.005,
+          "height_quadrature": {
+            "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+            "height_extent": 20.0,
+            "omitted_weight": 8.496708510583178e-18,
+            "quadrature_weight_sum": 1.0000000000000224
+          },
+          "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+          "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+          "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+        },
+        "independent_background_relative_difference": {
+          "force0": 0.0,
+          "force0_prime": 0.0,
+          "star_phi": 0.0
+        }
+      },
+      "kernel_n257_outer12p0_height": {
+        "arrays_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+        "projection": {
+          "kind": "fixed_gas_height_average_v1",
+          "receiver_height_kpc": 0.19724576426847062,
+          "receiver_order": 64,
+          "background_spacing_kpc": 0.005,
+          "height_quadrature": {
+            "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+            "height_extent": 20.0,
+            "omitted_weight": 8.496708510583178e-18,
+            "quadrature_weight_sum": 1.0000000000000224
+          },
+          "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+          "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+          "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+        },
+        "independent_background_relative_difference": {
+          "force0": 0.0,
+          "force0_prime": 0.0,
+          "star_phi": 0.0
+        }
+      },
+      "kernel_n513_outer12p0_height": {
+        "arrays_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+        "projection": {
+          "kind": "fixed_gas_height_average_v1",
+          "receiver_height_kpc": 0.19724576426847062,
+          "receiver_order": 64,
+          "background_spacing_kpc": 0.005,
+          "height_quadrature": {
+            "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+            "height_extent": 20.0,
+            "omitted_weight": 8.496708510583178e-18,
+            "quadrature_weight_sum": 1.0000000000000224
+          },
+          "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+          "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+          "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+        },
+        "independent_background_relative_difference": {
+          "force0": 0.0,
+          "force0_prime": 0.0,
+          "star_phi": 0.0
+        }
+      }
+    },
+    "pairs": {
+      "129_257": {
+        "static": {
+          "coarse": {
+            "arrays_sha256": "95cf2f78a8f67c23b8209f6221ad81864989581896df02658e8b1b857eae18d6",
+            "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "cd294af0600452b198392813c0d0ad612c55545ae0261b540271e4f2028a944e",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 1.2686547621653963e-08,
+                "max_V_difference": 9.33981027772312e-09,
+                "max_S_difference": 7.647162647799973e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.423778254177762e-09,
+                "max_V_difference": 1.911003650496241e-09,
+                "max_S_difference": 4.168724919141015e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "dbdd033c68d14b3a3d37a5e910f0bc37c96f2bf8a00c29ff28a162c069339c88",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "9be1d0c6f983c830ee3ae46b52a0219af82f6942f1516651c1c4ef4ea0545ae1",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 5.697054171168941e-09,
+                "max_V_difference": 2.29240537069775e-09,
+                "max_S_difference": 5.504123488478325e-10
+              },
+              "selected_region": {
+                "max_U_difference": 5.697054171168941e-09,
+                "max_V_difference": 2.138705763186899e-09,
+                "max_S_difference": 5.504123488478325e-10
+              }
+            }
+          }
+        },
+        "tw_sensitivity": {
+          "coarse": {
+            "arrays_sha256": "6ad63f4690d70ede648eeea65971c05b4b5b3f458b99b86498c79f5d4b1bf464",
+            "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "53e9125e31fab233c9421dc7fb065d5a1960cec23273d91932974e91b015e5ab",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 6.534483800334808e-09,
+                "max_V_difference": 5.51183924571116e-09,
+                "max_S_difference": 4.5857840102049907e-10
+              },
+              "selected_region": {
+                "max_U_difference": 2.5216659055306764e-09,
+                "max_V_difference": 1.0633047794675896e-09,
+                "max_S_difference": 2.2707532238107526e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "fc2d36570464e92cb8249e7b08f652c9b028649a1b956411235b14e2181f7447",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "a1280ec06d5b99670aacd664738219bc802fd3050bcb00a19375e30d0e5c05a4",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.3434916948174e-09,
+                "max_V_difference": 1.592605607626594e-09,
+                "max_S_difference": 4.1824009147787266e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.3434916948174e-09,
+                "max_V_difference": 1.3461441876811844e-09,
+                "max_S_difference": 4.1824009147787266e-10
+              }
+            }
+          }
+        },
+        "offset_sensitivity": {
+          "coarse": {
+            "arrays_sha256": "12f58adc02fcfc43b00dd9869ec7c7638df51fcca575bf35e346d5926374009e",
+            "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "37572bb461ff680d57177c74a6832fef4a6bc240f043a73d06f28581a958cfd6",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 8.674186587779568e-09,
+                "max_V_difference": 5.225102521015925e-09,
+                "max_S_difference": 5.163907412365635e-10
+              },
+              "selected_region": {
+                "max_U_difference": 1.5881517628137303e-09,
+                "max_V_difference": 6.874258206690171e-10,
+                "max_S_difference": 1.4114163322468376e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "175bc1371d39447af11d5c0a31262d1b98c0b343920663da01774aa7717de0d7",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "3d11b0ceb4538b314c1619bafd2eaba4aefc10e10f229550dc368f9f68f58107",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 3.989844759899827e-09,
+                "max_V_difference": 1.5683752485199752e-09,
+                "max_S_difference": 3.8200770441339377e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.989844759899827e-09,
+                "max_V_difference": 1.1731793225551441e-09,
+                "max_S_difference": 3.8200770441339377e-10
+              }
+            }
+          }
+        }
+      },
+      "257_513": {
+        "static": {
+          "coarse": {
+            "arrays_sha256": "dbdd033c68d14b3a3d37a5e910f0bc37c96f2bf8a00c29ff28a162c069339c88",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "9be1d0c6f983c830ee3ae46b52a0219af82f6942f1516651c1c4ef4ea0545ae1",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 5.697054171168941e-09,
+                "max_V_difference": 2.29240537069775e-09,
+                "max_S_difference": 5.504123488478325e-10
+              },
+              "selected_region": {
+                "max_U_difference": 5.697054171168941e-09,
+                "max_V_difference": 2.138705763186899e-09,
+                "max_S_difference": 5.504123488478325e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "29595d8d6e4d90a0f6e92a0ea3b7b53ab48f22c899ae39b80c852c6826dfe2b4",
+            "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "27469fca53f8619a85cee8befeef759ef7bc6d05ded8afd0ef481acc51cf4baf",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 513,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 6.237637223598259e-09,
+                "max_V_difference": 2.111964048411728e-09,
+                "max_S_difference": 5.990006895417549e-10
+              },
+              "selected_region": {
+                "max_U_difference": 6.237637223598259e-09,
+                "max_V_difference": 2.105707489421962e-09,
+                "max_S_difference": 5.990006895417549e-10
+              }
+            }
+          }
+        },
+        "tw_sensitivity": {
+          "coarse": {
+            "arrays_sha256": "fc2d36570464e92cb8249e7b08f652c9b028649a1b956411235b14e2181f7447",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "a1280ec06d5b99670aacd664738219bc802fd3050bcb00a19375e30d0e5c05a4",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.3434916948174e-09,
+                "max_V_difference": 1.592605607626594e-09,
+                "max_S_difference": 4.1824009147787266e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.3434916948174e-09,
+                "max_V_difference": 1.3461441876811844e-09,
+                "max_S_difference": 4.1824009147787266e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "de6ad81b17e2831820ffb6651b7e269c7ad60b776f4c0264b2405a2d0c36afe6",
+            "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "26ea40f8869bb64cbf11e0ba695e64ba5f020f3c18285159c8fdb45e1e215e35",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 513,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 3.6005355060254444e-09,
+                "max_V_difference": 1.2260897894293578e-09,
+                "max_S_difference": 3.528828443494941e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.6005355060254444e-09,
+                "max_V_difference": 1.1776668951735074e-09,
+                "max_S_difference": 3.528828443494941e-10
+              }
+            }
+          }
+        },
+        "offset_sensitivity": {
+          "coarse": {
+            "arrays_sha256": "175bc1371d39447af11d5c0a31262d1b98c0b343920663da01774aa7717de0d7",
+            "kernel_npz_sha256": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "3d11b0ceb4538b314c1619bafd2eaba4aefc10e10f229550dc368f9f68f58107",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 3.989844759899827e-09,
+                "max_V_difference": 1.5683752485199752e-09,
+                "max_S_difference": 3.8200770441339377e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.989844759899827e-09,
+                "max_V_difference": 1.1731793225551441e-09,
+                "max_S_difference": 3.8200770441339377e-10
+              }
+            }
+          },
+          "fine": {
+            "arrays_sha256": "f8f21d2080dd5090822c2079d95442d287133c138ab145c0f31fa8c924568576",
+            "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "280109cea5ce875ef5e8b15668f5c5c912681f57325dfd1d95e08da9f3c0fd24",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 513,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625,
+              "receiver_order": 64,
+              "background_spacing_kpc": 0.005
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 3.375270073190139e-09,
+                "max_V_difference": 1.0676877501046077e-09,
+                "max_S_difference": 3.191351113327192e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.375270073190139e-09,
+                "max_V_difference": 1.0291841744576678e-09,
+                "max_S_difference": 3.191351113327192e-10
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "physical_hypothesis_validated": false,
+  "passes": true,
+  "scope": "Current height-projected kernels and saved trajectories only. Archived midplane data are separate scientific comparisons; they are never accepted as current evolution inputs. Integrity checks do not replace spatial, temporal, variational-discretization or observational validation."
+}

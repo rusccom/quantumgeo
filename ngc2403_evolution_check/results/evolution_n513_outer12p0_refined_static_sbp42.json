@@ -1,0 +1,76 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+  "kernel": "kernel_n513_outer12p0_refined",
+  "kernel_npz_sha256": "7ce9b9beb9fc7def2d3d18a584b7d8e71b631e25717e8aa62d9803102fe07786",
+  "operator_resolution_established": false,
+  "step_myr": 0.25,
+  "arrays_sha256": "13e116d1cb71c4ff4f5dedf0715216dbcf5f06a833dc6d0952468487cb9a8c7c",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 513,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625
+  },
+  "pattern_kms_kpc": 0.0,
+  "fluid_scheme": "SBP(4,2)",
+  "fluid_operator_sha256": "9f1b7950136d3be9c3af7f5986c082d4e25c2d3f126ae6fc5f98ebbb90c1a25d",
+  "assembled_fluid_operator_sha256": "22e28c326978f1ae222f8c8d678c1dc8ee444093959fdc147a303a7830d68ad9",
+  "fluid_operator_identity": "Exact equation sources, units, settings, D, H, radius and kernel inputs; assembled BLAS result is diagnostic only.",
+  "corotation_brackets_kpc": [],
+  "diagnostics": {
+    "time_samples": 151,
+    "duration_myr": 300.0,
+    "density_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "velocity_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "density_positivity": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "peak_density_fraction": 0.02445389615387623,
+    "peak_selected_density_fraction": 0.011575820016708533,
+    "last_sample_remainder": {
+      "available": true,
+      "max_quadratic_euler_over_centripetal": 0.0003610845986727209,
+      "max_quadratic_continuity_over_omega": 0.0007288082910151234,
+      "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+    },
+    "interpretation": "Formal linear evolution after a failed gate is saved for diagnostics only. Passing amplitude gates alone does not establish nonlinear validity."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "One diagonal-norm SBP(4,2) derivative: fourth-order interior and second-order four-row boundary closures. Pressure gradient and Gamma-weighted divergence use the same D; HD+D^T H=B. Endpoint continuity equations are replaced by S=0. The weighted interior harmonic balance includes H0*(D F)0+HN*(D F)N in addition to F0-FN; it is not an exact pointwise-edge flux balance. Potential uses the same analytic GQUMOND variation. Temporal, fluid spatial and source/gravity refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed axisymmetric equilibrium with its verified m2 action derivative; same finite vertical density and midplane-force closure. No update of nonlinear gas monopole or higher harmonics.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "time_step_refinement": {
+    "whole_domain": {
+      "max_U_difference": 7.534283574334405e-09,
+      "max_V_difference": 2.422122187595808e-09,
+      "max_S_difference": 7.338523061224201e-10
+    },
+    "selected_region": {
+      "max_U_difference": 7.534283574334405e-09,
+      "max_V_difference": 2.4095249042488617e-09,
+      "max_S_difference": 7.338523061224201e-10
+    }
+  },
+  "runtime_seconds": 23.614155200000823
+}

@@ -1,0 +1,1830 @@
+{
+  "scope": {
+    "selection": "All 783 previously accepted positions and all 61 released channels; no noise-dependent reselection.",
+    "normalization": "Original per-ray noise_estimates MAD and median outside50km/s from moment1 are retained. Noise simulations are in the same normalized units as saved Gaussian amplitudes; multiply each row by noise_jy_beam for raw Jy/beam.",
+    "mask": "Correlation calibration uses abs(channel-reference)>80km/s;60/100km/s are sensitivity masks. These are kinematic candidate off-line regions, not an independently certified absence of all broad HI emission.",
+    "spectral": "Short-lag empirical correlation through lag4, Toeplitz continuation with longer lags zero, at least10% shrinkage toward identity and eigenvalue-bounded additional shrinkage if necessary. Channel index stationarity is approximate on the FELO-HEL axis.",
+    "spatial": "Gaussian restoring-beam autocorrelation B=exp[-2ln2*((delta_major/FWHM_major)^2+(delta_minor/FWHM_minor)^2)]. S=(1-a-c)I+aB+c11T; nonnegative a,c fitted descriptively to equal-weight distance bins, capped at a+c<=0.95. This is not a dirty-beam noise derivation.",
+    "common_mode": "Long-range raw correlations and channel means motivate a coherent spatial floor. One cube cannot distinguish random common modes, deterministic calibration/baseline residuals, or faint emission; this separable interpretation is conditional. Centered and beam-only alternatives expose this ambiguity.",
+    "scale": "A pooled normalized off-line second moment sets common normalized_std. Original per-row MAD estimates are noisy and are conditioned on, not re-estimated inside each generated realization.",
+    "tails": "Observed beyond-3sigma fractions are reported against the Gaussian reference. Their excess can reflect noisy MAD normalization, non-Gaussian noise, baseline residuals or faint emission; the simulator does not claim those tails are Gaussian or model their cause.",
+    "simulation": "Gaussian matrix-normal realization D Lspatial Z Lchannel.T; PSD and factor reconstruction are checked, no47763-square covariance is formed. Whiten returns solve(Lspatial,D^-1 residual) solve(Lchannel.T).",
+    "support": "Counts of pixel-channel products are not independent sample counts. Channel effective ranks and spatial effective rank are model-conditional summaries, not degrees of freedom or significance calibrations.",
+    "interpretation": "Reproducible synthetic-noise sensitivity, not a uniquely measured likelihood. Stationarity, Gaussian tails, separability and treatment of common structure remain assumptions; no precise p-values or theory exclusion follow.",
+    "documentation": [
+      "https://numpy.org/doc/stable/reference/generated/numpy.linalg.eigh.html",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.toeplitz.html",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.nnls.html"
+    ]
+  },
+  "samples": 783,
+  "channels": 61,
+  "noise_jy_beam_quantiles": [
+    0.00017802672959805932,
+    0.000288411398922326,
+    0.0003617036332150746,
+    0.0004526909378821438,
+    0.0006254444050951861
+  ],
+  "channel_spacing_abs_kms_range": [
+    5.152229529082774,
+    5.162694524765016
+  ],
+  "models": {
+    "empirical_separable": {
+      "name": "empirical_mask80",
+      "exclusion_kms": 80.0,
+      "channel_means_removed": false,
+      "spectral": {
+        "lags": [
+          {
+            "lag": 1,
+            "correlation": 0.18688677534788473,
+            "pixel_channel_pairs": 22785,
+            "distinct_channel_pairs": 60,
+            "sightlines": 783
+          },
+          {
+            "lag": 2,
+            "correlation": 0.023479688407420145,
+            "pixel_channel_pairs": 21572,
+            "distinct_channel_pairs": 59,
+            "sightlines": 783
+          },
+          {
+            "lag": 3,
+            "correlation": 0.03635004853351707,
+            "pixel_channel_pairs": 20408,
+            "distinct_channel_pairs": 58,
+            "sightlines": 783
+          },
+          {
+            "lag": 4,
+            "correlation": 0.03702379409891936,
+            "pixel_channel_pairs": 19281,
+            "distinct_channel_pairs": 57,
+            "sightlines": 783
+          },
+          {
+            "lag": 5,
+            "correlation": 0.019678180884205684,
+            "pixel_channel_pairs": 18192,
+            "distinct_channel_pairs": 56,
+            "sightlines": 783
+          },
+          {
+            "lag": 8,
+            "correlation": -0.012663116162268423,
+            "pixel_channel_pairs": 15154,
+            "distinct_channel_pairs": 53,
+            "sightlines": 783
+          },
+          {
+            "lag": 12,
+            "correlation": -0.04275411737418506,
+            "pixel_channel_pairs": 11495,
+            "distinct_channel_pairs": 46,
+            "sightlines": 783
+          }
+        ],
+        "raw_minimum_eigenvalue": 0.6603699307794734,
+        "shrinkage": 0.1,
+        "retained_max_lag": 4,
+        "modeled_lag1": 0.16819809781309625
+      },
+      "spatial": {
+        "pairs": [
+          {
+            "spatial_pairs": 1187,
+            "pixel_channel_products": 35923,
+            "distinct_channels": 61,
+            "correlation": 0.21963134658888017,
+            "beam_prediction": 0.26398129321201425,
+            "distance_arcsec": [
+              0.0,
+              9.0
+            ],
+            "model_prediction": 0.22384652821029424
+          },
+          {
+            "spatial_pairs": 1113,
+            "pixel_channel_products": 33514,
+            "distinct_channels": 61,
+            "correlation": 0.1292346536438302,
+            "beam_prediction": 0.070755870143007,
+            "distance_arcsec": [
+              9.0,
+              13.0
+            ],
+            "model_prediction": 0.11443649191649558
+          },
+          {
+            "spatial_pairs": 3022,
+            "pixel_channel_products": 90186,
+            "distinct_channels": 61,
+            "correlation": 0.09940625741404804,
+            "beam_prediction": 0.0027887570322717467,
+            "distance_arcsec": [
+              13.0,
+              18.0
+            ],
+            "model_prediction": 0.07595147170476847
+          },
+          {
+            "spatial_pairs": 1833,
+            "pixel_channel_products": 54210,
+            "distinct_channels": 61,
+            "correlation": 0.08617500715148632,
+            "beam_prediction": 2.2231993346499682e-05,
+            "distance_arcsec": [
+              18.0,
+              25.0
+            ],
+            "model_prediction": 0.07438498216054108
+          },
+          {
+            "spatial_pairs": 6693,
+            "pixel_channel_products": 195835,
+            "distinct_channels": 61,
+            "correlation": 0.07495444486503917,
+            "beam_prediction": 8.11006383359182e-07,
+            "distance_arcsec": [
+              25.0,
+              35.0
+            ],
+            "model_prediction": 0.07437285295453981
+          },
+          {
+            "spatial_pairs": 18147,
+            "pixel_channel_products": 515626,
+            "distinct_channels": 61,
+            "correlation": 0.06933944364073724,
+            "beam_prediction": 1.8259768291739946e-12,
+            "distance_arcsec": [
+              35.0,
+              60.0
+            ],
+            "model_prediction": 0.07437239373940835
+          },
+          {
+            "spatial_pairs": 48379,
+            "pixel_channel_products": 1273007,
+            "distinct_channels": 61,
+            "correlation": 0.06304594559018138,
+            "beam_prediction": 2.5954394781719246e-32,
+            "distance_arcsec": [
+              60.0,
+              120.0
+            ],
+            "model_prediction": 0.07437239373837443
+          },
+          {
+            "spatial_pairs": 118691,
+            "pixel_channel_products": 2363198,
+            "distinct_channels": 61,
+            "correlation": 0.04432240926859415,
+            "beam_prediction": 2.1910382964399715e-118,
+            "distance_arcsec": [
+              120.0,
+              240.0
+            ],
+            "model_prediction": 0.07437239373837443
+          }
+        ],
+        "beam_weight": 0.5662300258218335,
+        "coherent_fraction": 0.07437239373837443,
+        "max_absolute_binned_correlation_residual": 0.03004998446978028,
+        "nugget_fraction": 0.3593975804397921,
+        "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+      },
+      "beam": {
+        "major_arcsec": 8.75088,
+        "minor_arcsec": 7.64856,
+        "pa_deg": 25.16
+      },
+      "normalized_std": 1.0660269071237618,
+      "channel_mean_rms": 0.2477789578505308,
+      "channel_means": [
+        0.3009015227033962,
+        0.4395212099460688,
+        0.2831594930919837,
+        0.2669374637010713,
+        0.23768308385725445,
+        0.1410585529265971,
+        -0.02030970628527251,
+        -0.04914686671162178,
+        -0.09949279233863992,
+        -0.198648364843488,
+        -0.23909180034790545,
+        -0.1939997313570881,
+        -0.08353502785543453,
+        -0.14902887308326657,
+        0.007188636757520318,
+        -0.048448709519914694,
+        0.07295431205171515,
+        0.03743817098193286,
+        0.01570777580177937,
+        0.10181128786274682,
+        0.08437523441461493,
+        0.06482561033918048,
+        0.14720910521720604,
+        -0.03575251744649911,
+        0.03135806361452977,
+        -0.036685134012128445,
+        -0.0576011651575284,
+        0.055175609340522146,
+        -0.03969136756427999,
+        -0.07935122029544316,
+        -0.24590088164514087,
+        -0.2821460897630545,
+        -0.2945505346267291,
+        -0.3495514439387447,
+        -0.4831562872019087,
+        -0.37439859834754646,
+        -0.4761408664492285,
+        -0.4099264669071146,
+        -0.46175640161528436,
+        -0.4054947200280993,
+        -0.2875971235914124,
+        -0.3188695299987141,
+        -0.310073262141051,
+        -0.3949595583106129,
+        -0.24947922117225693,
+        -0.29020399609029063,
+        -0.33093939341430145,
+        -0.27103000292557655,
+        -0.16120606189289405,
+        -0.08212478151802098,
+        0.07781824480638345,
+        0.16555325671748553,
+        0.1833068714759544,
+        -0.03804358496450074,
+        0.06936130408190204,
+        0.17420343549402553,
+        0.5428951324798847,
+        0.13016446942192908,
+        0.18113142566644735,
+        0.42725721425633384,
+        0.2496730860297114
+      ],
+      "tail_fraction_abs_gt3": 0.007319609066333957,
+      "standard_gaussian_tail_fraction_abs_gt3": 0.0026997960632601918,
+      "normalized_off_line_mean": -0.01300499733831206,
+      "spatial_psd": {
+        "minimum_eigenvalue": 0.5107614136345218,
+        "maximum_eigenvalue": 59.73884537616682,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 142.74957355733255,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 0.6943329377015262,
+        "maximum_eigenvalue": 1.508080377993347,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 57.51310956477461,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          29.0,
+          30.0,
+          30.0,
+          33.0,
+          35.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          604,
+          577,
+          557,
+          538,
+          514,
+          494,
+          471,
+          452,
+          439,
+          425,
+          408,
+          391,
+          378,
+          365,
+          348,
+          337,
+          324,
+          314,
+          297,
+          284,
+          279,
+          275,
+          260,
+          241,
+          227,
+          208,
+          196,
+          191,
+          217,
+          235,
+          253,
+          243,
+          238,
+          244,
+          248,
+          267,
+          289,
+          311,
+          331,
+          343,
+          358,
+          374,
+          391,
+          405,
+          418,
+          434,
+          446,
+          458,
+          468,
+          486,
+          499,
+          503,
+          508,
+          523,
+          542,
+          556,
+          575,
+          589,
+          607,
+          636,
+          656
+        ],
+        "off_line_pixel_channel_count": 24045,
+        "conditional_effective_channels_per_ray_quantiles": [
+          27.376696542065886,
+          28.373662013240974,
+          28.384253546180982,
+          31.14373942302683,
+          33.02726249823562
+        ],
+        "effective_rank_all_channels": 57.51310956477461
+      }
+    },
+    "iid": {
+      "name": "iid",
+      "parent": "empirical_mask80",
+      "normalized_std": 1.0660269071237618,
+      "scope": "Controlled covariance sensitivity with the same normalization and off-line mask",
+      "spatial_psd": {
+        "minimum_eigenvalue": 1.0,
+        "maximum_eigenvalue": 1.0,
+        "factor_max_absolute_error": 0.0,
+        "effective_rank": 783.0,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 1.0,
+        "maximum_eigenvalue": 1.0,
+        "factor_max_absolute_error": 0.0,
+        "effective_rank": 61.0,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          29.0,
+          30.0,
+          30.0,
+          33.0,
+          35.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          604,
+          577,
+          557,
+          538,
+          514,
+          494,
+          471,
+          452,
+          439,
+          425,
+          408,
+          391,
+          378,
+          365,
+          348,
+          337,
+          324,
+          314,
+          297,
+          284,
+          279,
+          275,
+          260,
+          241,
+          227,
+          208,
+          196,
+          191,
+          217,
+          235,
+          253,
+          243,
+          238,
+          244,
+          248,
+          267,
+          289,
+          311,
+          331,
+          343,
+          358,
+          374,
+          391,
+          405,
+          418,
+          434,
+          446,
+          458,
+          468,
+          486,
+          499,
+          503,
+          508,
+          523,
+          542,
+          556,
+          575,
+          589,
+          607,
+          636,
+          656
+        ],
+        "off_line_pixel_channel_count": 24045,
+        "conditional_effective_channels_per_ray_quantiles": [
+          29.0,
+          30.0,
+          30.0,
+          33.0,
+          35.0
+        ],
+        "effective_rank_all_channels": 61.0
+      }
+    },
+    "beam_spectral": {
+      "name": "beam_spectral",
+      "parent": "empirical_mask80",
+      "normalized_std": 1.0660269071237618,
+      "scope": "Controlled covariance sensitivity with the same normalization and off-line mask",
+      "spatial_psd": {
+        "minimum_eigenvalue": 0.2673175709564689,
+        "maximum_eigenvalue": 2.2687205495198786,
+        "factor_max_absolute_error": 3.3306690738754696e-16,
+        "effective_rank": 636.8887769593929,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 0.6943329377015262,
+        "maximum_eigenvalue": 1.508080377993347,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 57.51310956477461,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          29.0,
+          30.0,
+          30.0,
+          33.0,
+          35.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          604,
+          577,
+          557,
+          538,
+          514,
+          494,
+          471,
+          452,
+          439,
+          425,
+          408,
+          391,
+          378,
+          365,
+          348,
+          337,
+          324,
+          314,
+          297,
+          284,
+          279,
+          275,
+          260,
+          241,
+          227,
+          208,
+          196,
+          191,
+          217,
+          235,
+          253,
+          243,
+          238,
+          244,
+          248,
+          267,
+          289,
+          311,
+          331,
+          343,
+          358,
+          374,
+          391,
+          405,
+          418,
+          434,
+          446,
+          458,
+          468,
+          486,
+          499,
+          503,
+          508,
+          523,
+          542,
+          556,
+          575,
+          589,
+          607,
+          636,
+          656
+        ],
+        "off_line_pixel_channel_count": 24045,
+        "conditional_effective_channels_per_ray_quantiles": [
+          27.376696542065886,
+          28.373662013240974,
+          28.384253546180982,
+          31.14373942302683,
+          33.02726249823562
+        ],
+        "effective_rank_all_channels": 57.51310956477461
+      }
+    },
+    "centered_separable": {
+      "name": "centered_separable",
+      "exclusion_kms": 80.0,
+      "channel_means_removed": true,
+      "spectral": {
+        "lags": [
+          {
+            "lag": 1,
+            "correlation": 0.14743027603086498,
+            "pixel_channel_pairs": 22785,
+            "distinct_channel_pairs": 60,
+            "sightlines": 783
+          },
+          {
+            "lag": 2,
+            "correlation": -0.01908399060491257,
+            "pixel_channel_pairs": 21572,
+            "distinct_channel_pairs": 59,
+            "sightlines": 783
+          },
+          {
+            "lag": 3,
+            "correlation": -0.0024519876041875655,
+            "pixel_channel_pairs": 20408,
+            "distinct_channel_pairs": 58,
+            "sightlines": 783
+          },
+          {
+            "lag": 4,
+            "correlation": 0.002693632395346364,
+            "pixel_channel_pairs": 19281,
+            "distinct_channel_pairs": 57,
+            "sightlines": 783
+          },
+          {
+            "lag": 5,
+            "correlation": -0.004571996614094481,
+            "pixel_channel_pairs": 18192,
+            "distinct_channel_pairs": 56,
+            "sightlines": 783
+          },
+          {
+            "lag": 8,
+            "correlation": -0.01829381844349951,
+            "pixel_channel_pairs": 15154,
+            "distinct_channel_pairs": 53,
+            "sightlines": 783
+          },
+          {
+            "lag": 12,
+            "correlation": -0.024184318806329607,
+            "pixel_channel_pairs": 11495,
+            "distinct_channel_pairs": 46,
+            "sightlines": 783
+          }
+        ],
+        "raw_minimum_eigenvalue": 0.6776729477337164,
+        "shrinkage": 0.1,
+        "retained_max_lag": 4,
+        "modeled_lag1": 0.1326872484277785
+      },
+      "spatial": {
+        "pairs": [
+          {
+            "spatial_pairs": 1187,
+            "pixel_channel_products": 35923,
+            "distinct_channels": 61,
+            "correlation": 0.17094832275474342,
+            "beam_prediction": 0.26398129321201425,
+            "distance_arcsec": [
+              0.0,
+              9.0
+            ],
+            "model_prediction": 0.17571167615577046
+          },
+          {
+            "spatial_pairs": 1113,
+            "pixel_channel_products": 33514,
+            "distinct_channels": 61,
+            "correlation": 0.0746621638068225,
+            "beam_prediction": 0.070755870143007,
+            "distance_arcsec": [
+              9.0,
+              13.0
+            ],
+            "model_prediction": 0.05786944309876163
+          },
+          {
+            "spatial_pairs": 3022,
+            "pixel_channel_products": 90186,
+            "distinct_channels": 61,
+            "correlation": 0.041166195964438754,
+            "beam_prediction": 0.0027887570322717467,
+            "distance_arcsec": [
+              13.0,
+              18.0
+            ],
+            "model_prediction": 0.016418394596997347
+          },
+          {
+            "spatial_pairs": 1833,
+            "pixel_channel_products": 54210,
+            "distinct_channels": 61,
+            "correlation": 0.025424508406149498,
+            "beam_prediction": 2.2231993346499682e-05,
+            "distance_arcsec": [
+              18.0,
+              25.0
+            ],
+            "model_prediction": 0.014731176200903324
+          },
+          {
+            "spatial_pairs": 6693,
+            "pixel_channel_products": 195835,
+            "distinct_channels": 61,
+            "correlation": 0.013837585742957124,
+            "beam_prediction": 8.11006383359182e-07,
+            "distance_arcsec": [
+              25.0,
+              35.0
+            ],
+            "model_prediction": 0.014718112200846147
+          },
+          {
+            "spatial_pairs": 18147,
+            "pixel_channel_products": 515626,
+            "distinct_channels": 61,
+            "correlation": 0.0076221955852468545,
+            "beam_prediction": 1.8259768291739946e-12,
+            "distance_arcsec": [
+              35.0,
+              60.0
+            ],
+            "model_prediction": 0.014717617594150282
+          },
+          {
+            "spatial_pairs": 48379,
+            "pixel_channel_products": 1273007,
+            "distinct_channels": 61,
+            "correlation": -0.0011019737142679618,
+            "beam_prediction": 2.5954394781719246e-32,
+            "distance_arcsec": [
+              60.0,
+              120.0
+            ],
+            "model_prediction": 0.014717617593036674
+          },
+          {
+            "spatial_pairs": 118691,
+            "pixel_channel_products": 2363198,
+            "distinct_channels": 61,
+            "correlation": -0.00895734351258755,
+            "beam_prediction": 2.1910382964399715e-118,
+            "distance_arcsec": [
+              120.0,
+              240.0
+            ],
+            "model_prediction": 0.014717617593036674
+          }
+        ],
+        "beam_weight": 0.6098691941532116,
+        "coherent_fraction": 0.014717617593036674,
+        "max_absolute_binned_correlation_residual": 0.024747801367441407,
+        "nugget_fraction": 0.3754131882537517,
+        "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+      },
+      "beam": {
+        "major_arcsec": 8.75088,
+        "minor_arcsec": 7.64856,
+        "pa_deg": 25.16
+      },
+      "normalized_std": 1.0355034629344702,
+      "channel_mean_rms": 0.2477789578505308,
+      "channel_means": [
+        0.3009015227033962,
+        0.4395212099460688,
+        0.2831594930919837,
+        0.2669374637010713,
+        0.23768308385725445,
+        0.1410585529265971,
+        -0.02030970628527251,
+        -0.04914686671162178,
+        -0.09949279233863992,
+        -0.198648364843488,
+        -0.23909180034790545,
+        -0.1939997313570881,
+        -0.08353502785543453,
+        -0.14902887308326657,
+        0.007188636757520318,
+        -0.048448709519914694,
+        0.07295431205171515,
+        0.03743817098193286,
+        0.01570777580177937,
+        0.10181128786274682,
+        0.08437523441461493,
+        0.06482561033918048,
+        0.14720910521720604,
+        -0.03575251744649911,
+        0.03135806361452977,
+        -0.036685134012128445,
+        -0.0576011651575284,
+        0.055175609340522146,
+        -0.03969136756427999,
+        -0.07935122029544316,
+        -0.24590088164514087,
+        -0.2821460897630545,
+        -0.2945505346267291,
+        -0.3495514439387447,
+        -0.4831562872019087,
+        -0.37439859834754646,
+        -0.4761408664492285,
+        -0.4099264669071146,
+        -0.46175640161528436,
+        -0.4054947200280993,
+        -0.2875971235914124,
+        -0.3188695299987141,
+        -0.310073262141051,
+        -0.3949595583106129,
+        -0.24947922117225693,
+        -0.29020399609029063,
+        -0.33093939341430145,
+        -0.27103000292557655,
+        -0.16120606189289405,
+        -0.08212478151802098,
+        0.07781824480638345,
+        0.16555325671748553,
+        0.1833068714759544,
+        -0.03804358496450074,
+        0.06936130408190204,
+        0.17420343549402553,
+        0.5428951324798847,
+        0.13016446942192908,
+        0.18113142566644735,
+        0.42725721425633384,
+        0.2496730860297114
+      ],
+      "tail_fraction_abs_gt3": 0.007818673320856727,
+      "standard_gaussian_tail_fraction_abs_gt3": 0.0026997960632601918,
+      "normalized_off_line_mean": -6.205613412751967e-18,
+      "spatial_psd": {
+        "minimum_eigenvalue": 0.5384425422183404,
+        "maximum_eigenvalue": 13.13600457333435,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 615.0460777613515,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 0.7099056529603447,
+        "maximum_eigenvalue": 1.2312454388809833,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 58.9243616224452,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          29.0,
+          30.0,
+          30.0,
+          33.0,
+          35.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          604,
+          577,
+          557,
+          538,
+          514,
+          494,
+          471,
+          452,
+          439,
+          425,
+          408,
+          391,
+          378,
+          365,
+          348,
+          337,
+          324,
+          314,
+          297,
+          284,
+          279,
+          275,
+          260,
+          241,
+          227,
+          208,
+          196,
+          191,
+          217,
+          235,
+          253,
+          243,
+          238,
+          244,
+          248,
+          267,
+          289,
+          311,
+          331,
+          343,
+          358,
+          374,
+          391,
+          405,
+          418,
+          434,
+          446,
+          458,
+          468,
+          486,
+          499,
+          503,
+          508,
+          523,
+          542,
+          556,
+          575,
+          589,
+          607,
+          636,
+          656
+        ],
+        "off_line_pixel_channel_count": 24045,
+        "conditional_effective_channels_per_ray_quantiles": [
+          28.031083492330637,
+          29.030003209684057,
+          29.030606947012608,
+          31.892740956166104,
+          33.82357011821171
+        ],
+        "effective_rank_all_channels": 58.9243616224452
+      }
+    },
+    "mask60": {
+      "name": "empirical_mask60",
+      "exclusion_kms": 60.0,
+      "channel_means_removed": false,
+      "spectral": {
+        "lags": [
+          {
+            "lag": 1,
+            "correlation": 0.20038875753513594,
+            "pixel_channel_pairs": 28019,
+            "distinct_channel_pairs": 60,
+            "sightlines": 783
+          },
+          {
+            "lag": 2,
+            "correlation": 0.03323602595398742,
+            "pixel_channel_pairs": 26568,
+            "distinct_channel_pairs": 59,
+            "sightlines": 783
+          },
+          {
+            "lag": 3,
+            "correlation": 0.043492963203893814,
+            "pixel_channel_pairs": 25191,
+            "distinct_channel_pairs": 58,
+            "sightlines": 783
+          },
+          {
+            "lag": 4,
+            "correlation": 0.03993795079838227,
+            "pixel_channel_pairs": 23888,
+            "distinct_channel_pairs": 57,
+            "sightlines": 783
+          },
+          {
+            "lag": 5,
+            "correlation": 0.02279757081781266,
+            "pixel_channel_pairs": 22635,
+            "distinct_channel_pairs": 56,
+            "sightlines": 783
+          },
+          {
+            "lag": 8,
+            "correlation": -0.01619853291877312,
+            "pixel_channel_pairs": 19144,
+            "distinct_channel_pairs": 53,
+            "sightlines": 783
+          },
+          {
+            "lag": 12,
+            "correlation": -0.03853183280584135,
+            "pixel_channel_pairs": 15032,
+            "distinct_channel_pairs": 49,
+            "sightlines": 783
+          }
+        ],
+        "raw_minimum_eigenvalue": 0.6437579700544872,
+        "shrinkage": 0.1,
+        "retained_max_lag": 4,
+        "modeled_lag1": 0.18034988178162234
+      },
+      "spatial": {
+        "pairs": [
+          {
+            "spatial_pairs": 1187,
+            "pixel_channel_products": 44151,
+            "distinct_channels": 61,
+            "correlation": 0.22850620015704043,
+            "beam_prediction": 0.2639501958638116,
+            "distance_arcsec": [
+              0.0,
+              9.0
+            ],
+            "model_prediction": 0.23356968981977044
+          },
+          {
+            "spatial_pairs": 1113,
+            "pixel_channel_products": 41208,
+            "distinct_channels": 61,
+            "correlation": 0.13671252903942221,
+            "beam_prediction": 0.07072296673105499,
+            "distance_arcsec": [
+              9.0,
+              13.0
+            ],
+            "model_prediction": 0.11888195554769451
+          },
+          {
+            "spatial_pairs": 3022,
+            "pixel_channel_products": 110979,
+            "distinct_channels": 61,
+            "correlation": 0.1055611075427968,
+            "beam_prediction": 0.0027850272564562666,
+            "distance_arcsec": [
+              13.0,
+              18.0
+            ],
+            "model_prediction": 0.07855819587662916
+          },
+          {
+            "spatial_pairs": 1833,
+            "pixel_channel_products": 66761,
+            "distinct_channels": 61,
+            "correlation": 0.08923798778250724,
+            "beam_prediction": 2.2165188957715034e-05,
+            "distance_arcsec": [
+              18.0,
+              25.0
+            ],
+            "model_prediction": 0.07691833180545331
+          },
+          {
+            "spatial_pairs": 6693,
+            "pixel_channel_products": 241485,
+            "distinct_channels": 61,
+            "correlation": 0.07829253085800278,
+            "beam_prediction": 8.074933363226975e-07,
+            "distance_arcsec": [
+              25.0,
+              35.0
+            ],
+            "model_prediction": 0.07690565519806684
+          },
+          {
+            "spatial_pairs": 18147,
+            "pixel_channel_products": 637215,
+            "distinct_channels": 61,
+            "correlation": 0.07217619810205739,
+            "beam_prediction": 1.810549928949721e-12,
+            "distance_arcsec": [
+              35.0,
+              60.0
+            ],
+            "model_prediction": 0.07690517592103145
+          },
+          {
+            "spatial_pairs": 48379,
+            "pixel_channel_products": 1586165,
+            "distinct_channels": 61,
+            "correlation": 0.061896407599951055,
+            "beam_prediction": 2.519282929191399e-32,
+            "distance_arcsec": [
+              60.0,
+              120.0
+            ],
+            "model_prediction": 0.07690517591995683
+          },
+          {
+            "spatial_pairs": 118691,
+            "pixel_channel_products": 3177245,
+            "distinct_channels": 61,
+            "correlation": 0.04316639492678155,
+            "beam_prediction": 2.0419880373400374e-118,
+            "distance_arcsec": [
+              120.0,
+              240.0
+            ],
+            "model_prediction": 0.07690517591995683
+          }
+        ],
+        "beam_weight": 0.5935381611940407,
+        "coherent_fraction": 0.07690517591995683,
+        "max_absolute_binned_correlation_residual": 0.033738780993175274,
+        "nugget_fraction": 0.3295566628860025,
+        "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+      },
+      "beam": {
+        "major_arcsec": 8.75088,
+        "minor_arcsec": 7.64856,
+        "pa_deg": 25.16
+      },
+      "normalized_std": 1.0709049230335737,
+      "channel_mean_rms": 0.23931119777129267,
+      "channel_means": [
+        0.2777814890761727,
+        0.41659504638263206,
+        0.26355063929184497,
+        0.2715589685846061,
+        0.2725579695606668,
+        0.15486608140025548,
+        0.034272710274743774,
+        0.028218420427609248,
+        -0.05382403372489551,
+        -0.1747812104008031,
+        -0.248929946595093,
+        -0.16450699175123717,
+        -0.07098089417311769,
+        -0.13973478028461495,
+        0.018513711422312503,
+        -0.05604104626329728,
+        0.08538557671758133,
+        0.016034754377274404,
+        0.02160013193920895,
+        0.13833941491723026,
+        0.0802698432907478,
+        0.07907660151506773,
+        0.15456093412628946,
+        -0.10035338838033141,
+        0.021837756110143953,
+        0.05256219080934902,
+        0.011681270368344926,
+        0.0002563703782413409,
+        0.10966084986399927,
+        0.01490132760583972,
+        -0.17044944344780316,
+        -0.2118553482921199,
+        -0.2720294237517926,
+        -0.29190724820062475,
+        -0.47748275064419576,
+        -0.36772229605200696,
+        -0.4689130578577571,
+        -0.43129985194920273,
+        -0.457206807596163,
+        -0.3849251949193414,
+        -0.3041729992132034,
+        -0.31401829525206476,
+        -0.32081142231718024,
+        -0.39952237687722436,
+        -0.2504018718408113,
+        -0.2823657554944812,
+        -0.31990336860019775,
+        -0.28683067106480814,
+        -0.17510097098471622,
+        -0.09021865750461626,
+        0.07547894378315556,
+        0.13223578778133319,
+        0.16963560008597503,
+        -0.02908876455209033,
+        0.04658554547946891,
+        0.11895872755016074,
+        0.47800512265146006,
+        0.17306865298082136,
+        0.19012384091971632,
+        0.3985849775854813,
+        0.24040411777389398
+      ],
+      "tail_fraction_abs_gt3": 0.007345225603357817,
+      "standard_gaussian_tail_fraction_abs_gt3": 0.0026997960632601918,
+      "normalized_off_line_mean": -0.013749168759458051,
+      "spatial_psd": {
+        "minimum_eigenvalue": 0.4882204692062417,
+        "maximum_eigenvalue": 61.747443370447336,
+        "factor_max_absolute_error": 3.3306690738754696e-16,
+        "effective_rank": 135.01743949883829,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 0.6793821730490377,
+        "maximum_eigenvalue": 1.5676860807665343,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 56.953731724632235,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          37.0,
+          37.0,
+          38.0,
+          38.0,
+          39.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          763,
+          705,
+          668,
+          629,
+          598,
+          577,
+          551,
+          534,
+          512,
+          492,
+          466,
+          451,
+          436,
+          421,
+          407,
+          388,
+          376,
+          362,
+          348,
+          336,
+          322,
+          314,
+          295,
+          294,
+          345,
+          378,
+          403,
+          418,
+          426,
+          429,
+          433,
+          436,
+          425,
+          431,
+          432,
+          402,
+          387,
+          387,
+          390,
+          405,
+          416,
+          431,
+          445,
+          457,
+          465,
+          483,
+          498,
+          503,
+          508,
+          523,
+          540,
+          555,
+          573,
+          589,
+          605,
+          635,
+          655,
+          674,
+          709,
+          746,
+          761
+        ],
+        "off_line_pixel_channel_count": 29543,
+        "conditional_effective_channels_per_ray_quantiles": [
+          34.575969680599854,
+          34.65312873170919,
+          35.58325431492048,
+          35.585520202506004,
+          36.44078001695191
+        ],
+        "effective_rank_all_channels": 56.953731724632235
+      }
+    },
+    "mask100": {
+      "name": "empirical_mask100",
+      "exclusion_kms": 100.0,
+      "channel_means_removed": false,
+      "spectral": {
+        "lags": [
+          {
+            "lag": 1,
+            "correlation": 0.185689319548987,
+            "pixel_channel_pairs": 18334,
+            "distinct_channel_pairs": 60,
+            "sightlines": 783
+          },
+          {
+            "lag": 2,
+            "correlation": 0.02282877648988202,
+            "pixel_channel_pairs": 17279,
+            "distinct_channel_pairs": 58,
+            "sightlines": 783
+          },
+          {
+            "lag": 3,
+            "correlation": 0.026144620434352464,
+            "pixel_channel_pairs": 16262,
+            "distinct_channel_pairs": 56,
+            "sightlines": 783
+          },
+          {
+            "lag": 4,
+            "correlation": 0.031399395078762785,
+            "pixel_channel_pairs": 15284,
+            "distinct_channel_pairs": 54,
+            "sightlines": 783
+          },
+          {
+            "lag": 5,
+            "correlation": 0.012201962321048098,
+            "pixel_channel_pairs": 14335,
+            "distinct_channel_pairs": 52,
+            "sightlines": 783
+          },
+          {
+            "lag": 8,
+            "correlation": -0.022935026287226302,
+            "pixel_channel_pairs": 11611,
+            "distinct_channel_pairs": 46,
+            "sightlines": 783
+          },
+          {
+            "lag": 12,
+            "correlation": -0.04528417004621638,
+            "pixel_channel_pairs": 8366,
+            "distinct_channel_pairs": 38,
+            "sightlines": 747
+          }
+        ],
+        "raw_minimum_eigenvalue": 0.6688903332498479,
+        "shrinkage": 0.1,
+        "retained_max_lag": 4,
+        "modeled_lag1": 0.1671203875940883
+      },
+      "spatial": {
+        "pairs": [
+          {
+            "spatial_pairs": 1187,
+            "pixel_channel_products": 29024,
+            "distinct_channels": 61,
+            "correlation": 0.2193890183201636,
+            "beam_prediction": 0.2640029134721192,
+            "distance_arcsec": [
+              0.0,
+              9.0
+            ],
+            "model_prediction": 0.22301418760291047
+          },
+          {
+            "spatial_pairs": 1113,
+            "pixel_channel_products": 27075,
+            "distinct_channels": 61,
+            "correlation": 0.12721102850284918,
+            "beam_prediction": 0.07083640320883876,
+            "distance_arcsec": [
+              9.0,
+              13.0
+            ],
+            "model_prediction": 0.11451373859267609
+          },
+          {
+            "spatial_pairs": 3022,
+            "pixel_channel_products": 72894,
+            "distinct_channels": 61,
+            "correlation": 0.0968235145600322,
+            "beam_prediction": 0.0027947760318263516,
+            "distance_arcsec": [
+              13.0,
+              18.0
+            ],
+            "model_prediction": 0.07629517218574244
+          },
+          {
+            "spatial_pairs": 1833,
+            "pixel_channel_products": 43839,
+            "distinct_channels": 60,
+            "correlation": 0.0859422407097667,
+            "beam_prediction": 2.2364021025513858e-05,
+            "distance_arcsec": [
+              18.0,
+              25.0
+            ],
+            "model_prediction": 0.07473792529235877
+          },
+          {
+            "spatial_pairs": 6693,
+            "pixel_channel_products": 158264,
+            "distinct_channels": 60,
+            "correlation": 0.0774354788615273,
+            "beam_prediction": 8.163239351345993e-07,
+            "distance_arcsec": [
+              25.0,
+              35.0
+            ],
+            "model_prediction": 0.07472582208251015
+          },
+          {
+            "spatial_pairs": 18147,
+            "pixel_channel_products": 417649,
+            "distinct_channels": 60,
+            "correlation": 0.07160537541509406,
+            "beam_prediction": 1.853610499224212e-12,
+            "distance_arcsec": [
+              35.0,
+              60.0
+            ],
+            "model_prediction": 0.07472536355938282
+          },
+          {
+            "spatial_pairs": 48379,
+            "pixel_channel_products": 1035805,
+            "distinct_channels": 60,
+            "correlation": 0.06378190133435759,
+            "beam_prediction": 2.7295856655767395e-32,
+            "distance_arcsec": [
+              60.0,
+              120.0
+            ],
+            "model_prediction": 0.07472536355834165
+          },
+          {
+            "spatial_pairs": 118691,
+            "pixel_channel_products": 1722775,
+            "distinct_channels": 58,
+            "correlation": 0.045274378728473445,
+            "beam_prediction": 2.4846756205315266e-118,
+            "distance_arcsec": [
+              120.0,
+              240.0
+            ],
+            "model_prediction": 0.07472536355834165
+          }
+        ],
+        "beam_weight": 0.5616938922919474,
+        "coherent_fraction": 0.07472536355834165,
+        "max_absolute_binned_correlation_residual": 0.02945098482986821,
+        "nugget_fraction": 0.36358074414971087,
+        "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+      },
+      "beam": {
+        "major_arcsec": 8.75088,
+        "minor_arcsec": 7.64856,
+        "pa_deg": 25.16
+      },
+      "normalized_std": 1.0703666953103295,
+      "channel_mean_rms": 0.28532786641710833,
+      "channel_means": [
+        0.3027759768344641,
+        0.4359313645589555,
+        0.2643975618240749,
+        0.2822316437894818,
+        0.18855326841776324,
+        0.10782217081697296,
+        -0.03939779133523371,
+        -0.07150486880096095,
+        -0.15320373511227625,
+        -0.189097461423387,
+        -0.2701012701714323,
+        -0.24449924111869162,
+        -0.046695631054836,
+        -0.14903478389361943,
+        -0.02220996463920981,
+        -0.04225556037559535,
+        0.09014690639911965,
+        0.039069936586499765,
+        0.03218848361663594,
+        0.17434856844302954,
+        0.14094651530726005,
+        0.10086405278309046,
+        0.19944437634853804,
+        0.0539815652097001,
+        0.08692451904628935,
+        0.060178669116200595,
+        0.018683089078259732,
+        0.18976750944624327,
+        0.29945410342859174,
+        0.41068755570155296,
+        0.4655617278837411,
+        -0.6586704072738081,
+        -0.3151899171589157,
+        -0.4694164805186766,
+        -0.4666786411912127,
+        -0.36497156824553145,
+        -0.49160114455718806,
+        -0.49239996154984816,
+        -0.5308102313812355,
+        -0.4322411264334137,
+        -0.2821038326989026,
+        -0.2953301588220528,
+        -0.3099353606080895,
+        -0.3969206710041121,
+        -0.24336087587253702,
+        -0.2728052535238732,
+        -0.31102892680958827,
+        -0.2552256638065729,
+        -0.15998152378444133,
+        -0.06243053677168719,
+        0.0718292526910018,
+        0.187449917475904,
+        0.19753356919381812,
+        -0.006862530336677496,
+        0.0797051599718789,
+        0.23403243560011455,
+        0.5969852932263734,
+        0.0650289637369746,
+        0.20407288586820502,
+        0.46937812629604325,
+        0.24533506737051652
+      ],
+      "tail_fraction_abs_gt3": 0.007411219763252702,
+      "standard_gaussian_tail_fraction_abs_gt3": 0.0026997960632601918,
+      "normalized_off_line_mean": 0.008646759258408035,
+      "spatial_psd": {
+        "minimum_eigenvalue": 0.5137319844740176,
+        "maximum_eigenvalue": 60.01021745099719,
+        "factor_max_absolute_error": 3.3306690738754696e-16,
+        "effective_rank": 141.7239141308007,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "channel_psd": {
+        "minimum_eigenvalue": 0.7020012999248634,
+        "maximum_eigenvalue": 1.4766641937477094,
+        "factor_max_absolute_error": 2.220446049250313e-16,
+        "effective_rank": 57.63935690377278,
+        "positive_definite": true,
+        "factor_pass": true
+      },
+      "support": {
+        "off_line_channels_per_ray_quantiles": [
+          22.0,
+          22.0,
+          24.0,
+          29.0,
+          31.0
+        ],
+        "globally_off_line_channels": [],
+        "channel_coverage_counts": [
+          519,
+          498,
+          475,
+          453,
+          440,
+          426,
+          410,
+          395,
+          378,
+          366,
+          352,
+          338,
+          326,
+          317,
+          300,
+          284,
+          280,
+          275,
+          260,
+          243,
+          228,
+          209,
+          194,
+          177,
+          148,
+          127,
+          109,
+          70,
+          37,
+          22,
+          6,
+          20,
+          78,
+          115,
+          154,
+          184,
+          206,
+          231,
+          248,
+          271,
+          291,
+          316,
+          332,
+          347,
+          362,
+          376,
+          395,
+          407,
+          421,
+          435,
+          446,
+          461,
+          469,
+          488,
+          500,
+          505,
+          509,
+          525,
+          542,
+          557,
+          577
+        ],
+        "off_line_pixel_channel_count": 19430,
+        "conditional_effective_channels_per_ray_quantiles": [
+          20.8264291573234,
+          20.88300093071196,
+          22.714262807094663,
+          27.43385569526154,
+          29.321695336210766
+        ],
+        "effective_rank_all_channels": 57.63935690377278
+      }
+    }
+  },
+  "simulation_validation": [
+    {
+      "scenario": "empirical_separable",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 2.6645352591003757e-15,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921734,
+      "white_std": 0.9962793738285842
+    },
+    {
+      "scenario": "iid",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 4.440892098500626e-16,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921743,
+      "white_std": 0.9962793738285842
+    },
+    {
+      "scenario": "beam_spectral",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 1.7763568394002505e-15,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921743,
+      "white_std": 0.9962793738285842
+    },
+    {
+      "scenario": "centered_separable",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 2.220446049250313e-15,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921745,
+      "white_std": 0.9962793738285842
+    },
+    {
+      "scenario": "mask60",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 3.1086244689504383e-15,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921734,
+      "white_std": 0.9962793738285842
+    },
+    {
+      "scenario": "mask100",
+      "shape": [
+        783,
+        61
+      ],
+      "repeated_seed_max_difference": 0.0,
+      "whitening_roundtrip_max_error": 2.220446049250313e-15,
+      "roundtrip_pass": true,
+      "white_mean": 0.006579083942921753,
+      "white_std": 0.9962793738285842
+    }
+  ],
+  "analytic_sensitivity": {
+    "scope": "Conditional variances of illustrative fixed linear combinations in normalized units; not fitted velocity errors or independent evidence",
+    "scenarios": [
+      {
+        "scenario": "empirical_separable",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.29573930556176087,
+            "sd_ratio_to_iid": 6.1470033884655235
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.06281618504820942,
+            "sd_ratio_to_iid": 3.122478791442122
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.06159850258512169,
+            "sd_ratio_to_iid": 3.0619500015644117
+          }
+        }
+      },
+      {
+        "scenario": "iid",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.048111134299469824,
+            "sd_ratio_to_iid": 1.0
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.020117409674766006,
+            "sd_ratio_to_iid": 1.0
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.020117409674766006,
+            "sd_ratio_to_iid": 1.0
+          }
+        }
+      },
+      {
+        "scenario": "beam_spectral",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.061074096952897325,
+            "sd_ratio_to_iid": 1.2694378929571475
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.029127611817777652,
+            "sd_ratio_to_iid": 1.447880830021246
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.029048045863307958,
+            "sd_ratio_to_iid": 1.4439257505276124
+          }
+        }
+      },
+      {
+        "scenario": "centered_separable",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.13692176074450862,
+            "sd_ratio_to_iid": 2.8459474659697945
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.03322608884419898,
+            "sd_ratio_to_iid": 1.651608700193428
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.03288390836046379,
+            "sd_ratio_to_iid": 1.6345995280749914
+          }
+        }
+      },
+      {
+        "scenario": "mask60",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.3019963180772452,
+            "sd_ratio_to_iid": 6.277056703703058
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.0652072151628601,
+            "sd_ratio_to_iid": 3.241332568012067
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.06392080528235328,
+            "sd_ratio_to_iid": 3.1773874626876766
+          }
+        }
+      },
+      {
+        "scenario": "mask100",
+        "linear_probes": {
+          "sky_mean_at_systemic_channel": {
+            "standard_deviation": 0.2976111463838472,
+            "sd_ratio_to_iid": 6.1859099918815845
+          },
+          "mean_local_line_window": {
+            "standard_deviation": 0.06261992059025216,
+            "sd_ratio_to_iid": 3.1127228406944756
+          },
+          "signed_approaching_receding_window": {
+            "standard_deviation": 0.06142692088275888,
+            "sd_ratio_to_iid": 3.0534209858940677
+          }
+        }
+      }
+    ]
+  },
+  "monte_carlo": {
+    "scope": "Small fixed-seed Monte Carlo illustration; differences are Monte Carlo noise, not an acceptance threshold",
+    "scenarios": [
+      {
+        "scenario": "empirical_separable",
+        "draws": 32,
+        "first_seed": 71000,
+        "empirical_probe_sd": {
+          "sky_mean_at_systemic_channel": 0.29227261039629426,
+          "mean_local_line_window": 0.04429687026154406,
+          "signed_approaching_receding_window": 0.05417129276441442
+        },
+        "analytic_probe_sd": {
+          "sky_mean_at_systemic_channel": 0.29573930556176087,
+          "mean_local_line_window": 0.06281618504820942,
+          "signed_approaching_receding_window": 0.06159850258512169
+        }
+      },
+      {
+        "scenario": "iid",
+        "draws": 32,
+        "first_seed": 71000,
+        "empirical_probe_sd": {
+          "sky_mean_at_systemic_channel": 0.04469607635978587,
+          "mean_local_line_window": 0.011879111312423118,
+          "signed_approaching_receding_window": 0.018971471628361023
+        },
+        "analytic_probe_sd": {
+          "sky_mean_at_systemic_channel": 0.048111134299469824,
+          "mean_local_line_window": 0.020117409674766006,
+          "signed_approaching_receding_window": 0.020117409674766006
+        }
+      }
+    ]
+  },
+  "original_mask50_global_channel_indices": [
+    0,
+    60
+  ],
+  "input_sha256": {
+    "ngc2403_noise_check\\config.py": "7dfab780b448cfac4b28bfbfab3491d174f9a60c522c39b6933ed669272c239f",
+    "ngc2403_noise_check\\diagnostics.py": "0e380c45f54f6a1e6b5b09ad6451efcc95ad8aa550f7b2c8c641c2563e5585af",
+    "ngc2403_noise_check\\inputs.py": "93363703c364d24b79aee8f8871af85946993a5712bad490ee9bb4f6d12aaf4a",
+    "ngc2403_noise_check\\model.py": "e29e098e4b7a8520076a4395001b51100293b33e16bc261d3d0fd5782eb8242c",
+    "ngc2403_noise_check\\report.py": "c3aa07751152eddd38a2cd20c06381a825ba35fc55e9c9ad8607f85e68532ede",
+    "ngc2403_noise_check\\run.py": "96e9be803101c21bb550f4f4cc5971dd3675c7038590b9d9edbd07ebb2dd330c",
+    "ngc2403_noise_check\\spatial.py": "fefd6db449c5e96d9169994387a2488bc6905066e61fb7cf0443b511fa0f3b3f",
+    "ngc2403_noise_check\\spectral.py": "d43bad39a2b820430d52bba610cdb3169a67d857d38da84b4e0e8c7846f8bed7",
+    "ngc2403_noise_check\\__init__.py": "19a206858ca80203e80268bd20223feba1eb37d262526346abe1036a25b3cf1a",
+    "gqumond_kinematics_check\\data\\NGC_2403_NA_CUBE_THINGS.FITS": "8ce8e42df09508ea8ccba0a11cb72819321d27703845a6285bcb4136f879da1b",
+    "gqumond_kinematics_check\\results\\spectral_profile_check.npz": "37920a5aa11da1be967e8fdb13c8f2c603e455f2dda3a3fc2685e6b1b0093991"
+  },
+  "numpy_version": "2.2.6",
+  "runtime_seconds": 2.224962799999048
+}

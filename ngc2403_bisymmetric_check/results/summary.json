@@ -1,0 +1,70 @@
+{
+  "sample_count": 783,
+  "models": [
+    {
+      "model": "fixed_circular",
+      "point_rms_kms": 7.402037977559463,
+      "point_to_beam_gaussian_rms_kms": 7.370743479754825,
+      "centroid_refit_to_beam_gaussian_rms_kms": 7.370743479754825,
+      "point_heldout_rms_kms": 7.402037977559463,
+      "centroid_heldout_rms_kms": 7.3704874167381345
+    },
+    {
+      "model": "free_circular",
+      "point_rms_kms": 6.848561226320062,
+      "point_to_beam_gaussian_rms_kms": 6.840650773826956,
+      "centroid_refit_to_beam_gaussian_rms_kms": 6.839690707355874,
+      "point_heldout_rms_kms": 7.7289675267156595,
+      "centroid_heldout_rms_kms": 7.760757197032451
+    },
+    {
+      "model": "bisymmetric_cap5",
+      "point_rms_kms": 6.277655614035298,
+      "point_to_beam_gaussian_rms_kms": 6.257893970670136,
+      "centroid_refit_to_beam_gaussian_rms_kms": 6.255092994703943,
+      "point_heldout_rms_kms": 6.791243428157872,
+      "centroid_heldout_rms_kms": 6.770483454182595
+    },
+    {
+      "model": "bisymmetric_cap10",
+      "point_rms_kms": 5.926825803747186,
+      "point_to_beam_gaussian_rms_kms": 5.913216755733017,
+      "centroid_refit_to_beam_gaussian_rms_kms": 5.907563891005895,
+      "point_heldout_rms_kms": 7.0191167553228535,
+      "centroid_heldout_rms_kms": 7.0034216168398915
+    },
+    {
+      "model": "bisymmetric_cap20",
+      "point_rms_kms": 5.897443322956294,
+      "point_to_beam_gaussian_rms_kms": 5.883311590809763,
+      "centroid_refit_to_beam_gaussian_rms_kms": 5.876484592328352,
+      "point_heldout_rms_kms": 7.6489067836807045,
+      "centroid_heldout_rms_kms": 7.616076939819807
+    }
+  ],
+  "quadrature": {
+    "case": "Beam-centroid-refitted cap10; coefficients and phase fixed during quadrature change.",
+    "max_abs_gaussian_delta_kms": 0.006352525554333965,
+    "max_abs_ring_c1_delta_kms": 0.0005061972465938425,
+    "fine_metrics": {
+      "weighted_rss": 5584.170931063381,
+      "weighted_rms_kms": 5.907712613113991,
+      "sample_count": 783
+    },
+    "coarse_stencil_size": 1521,
+    "fine_stencil_size": 5929
+  },
+  "heldout_definition": "Four nominal disk-azimuth quadrants; one15deg sector gap on each side. Coefficients and phase selected using training velocities only after excluding the gap.",
+  "min_train_test_beam_fwhm": 2.6341042146882208,
+  "aligned_example": {
+    "V2t_kms": 5.0,
+    "V2r_kms": 5.0,
+    "phase_deg": 0.0,
+    "c1_change_kms": -5.0,
+    "c3_max_abs_kms": 0.0,
+    "max_error_against_minus5cos_theta_kms": 2.220446049250313e-15,
+    "meaning": "Exactly the same LOS velocity as reducing the circular speed by5km/s. Any common linear beam operator preserves the degeneracy; this is not a fit or a derived physical gas response."
+  },
+  "conclusion": "Small bounded bisymmetric velocities partially absorb the fixed circular discrepancy, including after the shared beam/Gaussian operator. All caps retained; larger caps improve training more than heldout prediction. Residuals and degeneracy remain, so this does not identify gravity or establish a physical noncircular gas response.",
+  "limits": "Fixed mass, distance, geometry and brightness reconstruction; one intrinsic line width; no potential-response/continuity solution, likelihood, uncertainty interval, global theory exclusion or full-cube validation."
+}

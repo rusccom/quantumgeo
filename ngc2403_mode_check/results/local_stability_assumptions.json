@@ -1,0 +1,21 @@
+{
+  "status": "frozen_coefficient_local_WKB_diagnostic_not_global_stability",
+  "perturbation": "Axisymmetric radial plane wave exp[i(k_R x-omega t)]; fixed sech^2(z/h)/(2h) profile, h=source gas height; only atomic HI+He responds. Stars and H2 are rigid background.",
+  "dynamics": "Same existing planar isothermal gas closure, c_s=10 km/s, height-independent velocity and midplane force. kappa includes the same background pressure gradient. No vertical hydrostatic or vertical-mode solution.",
+  "action": "Same nu2, Q(0)=0, f=U/(U+ell^2 W), a0 and ell=0.1pc. Newtonian g and H include both finite-height source components; no imposed external field, matching this galaxy solver.",
+  "symbol": "D=g.g+ell^2 H:H; f=g.g/D; C=nu-Q(s^2)/s^2; N=dnu/dln(s); alpha=nu-(1-f)C; beta=f C. M(K)=alpha+ell^2 beta K^2+[f N+4(1-f)C](g.K)^2/(D K^2)+ell^4 f(N-4C)(H:KK)^2/(D K^2). Mixed imaginary terms cancel.",
+  "kernel": "Fhat(q)=pi*h*q/[2*sinh(pi*h*q/2)]. B(k)=2*k*integral_{-infinity}^{infinity} Fhat(q) M(k,q)/(k^2+q^2) dq/(2*pi). A single Fhat uses the midplane force, not the vertically averaged force (which would use Fhat^2 for constant coefficients).",
+  "dispersion": "omega^2=kappa^2+c_s^2*k^2-2*pi*G*Sigma_HIHe*abs(k)*B(k). Positive values apply only to this gas-only frozen-coefficient local model, not global m=2 stability or transient amplification.",
+  "freezing": "All action coefficients, g and H are held constant at each midplane point. Gradients of these coefficients in the linearized action operator are omitted. The finite-height source kernel is exact only for that frozen operator.",
+  "guards": "Report epsilon_R=max(1/R,|dlnSigma/dR|,|dlnkappa/dR|,|dlng_R/dR|)/k. Chosen screening guard epsilon_R<=0.1; vertical kernel change with coefficients frozen at z=h <=10%. These are heuristic ordering diagnostics, not error bounds or proof of WKB validity.",
+  "vertical_sensitivity": "Recompute the even-q kernel after freezing the actual background at z=h and 2h. These are sensitivity comparisons, not a vertically variable-coefficient solution; z=h contains only tanh(1)=76.2% of the gas column.",
+  "resolution": "R=0.5..12kpc; lambda=0.1..8kpc sampled analytically in the local kernel. Compare vertical quadrature128/256 and background1801/l192/theta384 versus3001/l320/theta512. Eight samples per wavelength of the existing source/gravity grid is reported only as global-grid comparability, not as a restriction on the analytic Fourier kernel.",
+  "Q_N": "Q_N=c_s*kappa/(pi*G*Sigma_HIHe) is a Newtonian razor-thin gas reference with the same actual rotation; Q_N>1 does not establish GQUMOND stability.",
+  "limitations": "No collisionless stellar response, multi-component modes, nonaxisymmetric modes, finite-annulus boundary eigenmodes, pattern speed or corotation calculation; no eigenvalue stability or nonlinear evolution claim.",
+  "sources": [
+    "https://arxiv.org/html/1808.10545",
+    "https://arxiv.org/abs/2305.01589",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.roots_legendre.html"
+  ],
+  "context7": "Unavailable in current tool catalog; official primary documentation consulted."
+}

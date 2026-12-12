@@ -1,0 +1,563 @@
+{
+  "plan": {
+    "status": "completed_with_adaptive_decision",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Specify an exact isothermal Euler/continuity solution and its inverse problem",
+        "criterion": "Positive density and restoring potential; independently verified equation residuals",
+        "status": "completed",
+        "outcome": "Euler and continuity verified analytically and numerically"
+      },
+      {
+        "step": 2,
+        "action": "Measure released-cube noise and construct an explicit positive covariance approximation",
+        "criterion": "Retain masks, pair support, empirical discrepancies and alternative noise models",
+        "status": "completed",
+        "outcome": "Actual-cube noise measured; PSD covariance scenarios and empirical limitations retained"
+      },
+      {
+        "step": 3,
+        "action": "Inject analytic brightness and velocities through the actual sky positions, beam and channels",
+        "criterion": "Independent spatial quadrature agrees; conditional known-geometry recovery is calibrated",
+        "status": "completed",
+        "outcome": "Noiseless recovery and spatial quadrature passed; finite noise ensemble reported without a precise coverage claim"
+      },
+      {
+        "step": 4,
+        "action": "Vary inclination and intrinsic density shape together while enforcing fluid equations",
+        "criterion": "Quantify potential separation, spectral distance, inverse rank and external geometry precision",
+        "status": "completed",
+        "outcome": "Exact unknown-geometry null direction demonstrated; independent-geometry sensitivity quantified"
+      },
+      {
+        "step": 5,
+        "action": "Check necessary dynamical conditions for the previously fitted real-galaxy flows",
+        "criterion": "Separate failure of a stationary flow interpretation from exclusion of a gravity theory",
+        "status": "completed",
+        "outcome": "Real fitted profiles checked for necessary conservative-force and conditional continuity consistency"
+      },
+      {
+        "step": 6,
+        "action": "Choose the next inference stage using identifiability results",
+        "criterion": "Do not start an unconstrained joint gravity fit if allowed configurations are observationally identical",
+        "status": "completed",
+        "outcome": "General joint inference deferred in favor of independent geometry and source-constrained dynamics"
+      }
+    ],
+    "decision": {
+      "exact_geometry_degeneracy_demonstrated": true,
+      "next_step": "constrain_geometry_and_intrinsic_shape_before_general_joint_fit",
+      "galaxy_gravity_law_excluded": false,
+      "interpretation": "The chosen fluid equations alone are insufficient for unconditional potential recovery. The real-galaxy follow-up requires independent geometry/source constraints and a dynamics model appropriate to its rotation curve."
+    },
+    "limit": "This completes a bounded identifiability experiment and dynamical audit, not a proof or exclusion of GQUMOND."
+  },
+  "source_artifacts": [
+    {
+      "path": "ngc2403_noise_check\\results\\results.json",
+      "sha256": "ffa892f63faad3c98bbbb9db06d963413da335ffae0d3895359a36ad9912c851"
+    },
+    {
+      "path": "ngc2403_dynamics_check\\results\\summary.json",
+      "sha256": "0dfa9408642ac5a8d10f67828ba1c86c1da3b842326dd2a5672f8b2f3a00d642"
+    }
+  ],
+  "recovery": {
+    "family": {
+      "reference": {
+        "physical_model": {
+          "sigma0": 0.09106239016007416,
+          "sx_kpc": 3.0000000000000004,
+          "sy_kpc": 3.0,
+          "a_kms_kpc": 36.51483716701109,
+          "b_kms_kpc": 36.51483716701107,
+          "sound_kms": 10.000000000000002,
+          "inclination_deg": 66.41225843492695,
+          "systemic_kms": 132.8,
+          "potential_x_kms2_kpc2": 1344.4444444444448,
+          "potential_y_kms2_kpc2": 1344.4444444444448
+        },
+        "equation_checks": {
+          "max_scaled_continuity_residual": 1.1033124255345368e-16,
+          "max_relative_euler_residual": 2.728484105318784e-16,
+          "positive_density": true,
+          "positive_potential_eigenvalues": true,
+          "domain_physical_kpc": [
+            -5.0,
+            5.0
+          ],
+          "stationary_pattern_speed_kms_kpc": 0.0
+        },
+        "monopole_speed_at_3kpc_kms": 110.00000000000001,
+        "max_spectral_difference_noise_units": 0.0,
+        "rms_spectral_difference_noise_units": 0.0,
+        "intrinsic_density_axis_ratio": 0.9999999999999999
+      },
+      "lower_potential": {
+        "physical_model": {
+          "sigma0": 0.0875308049685103,
+          "sx_kpc": 3.0000000000000004,
+          "sy_kpc": 3.121040307792246,
+          "a_kms_kpc": 33.49553518475874,
+          "b_kms_kpc": 36.25293454557604,
+          "sound_kms": 10.000000000000002,
+          "inclination_deg": 67.37896596135104,
+          "systemic_kms": 132.8,
+          "potential_x_kms2_kpc2": 1225.4225557332088,
+          "potential_y_kms2_kpc2": 1224.5774442667914
+        },
+        "equation_checks": {
+          "max_scaled_continuity_residual": 1.392369230918473e-16,
+          "max_relative_euler_residual": 1.4979595322120502e-16,
+          "positive_density": true,
+          "positive_potential_eigenvalues": true,
+          "domain_physical_kpc": [
+            -5.0,
+            5.0
+          ],
+          "stationary_pattern_speed_kms_kpc": 0.0
+        },
+        "monopole_speed_at_3kpc_kms": 105.0,
+        "max_spectral_difference_noise_units": 0.0,
+        "rms_spectral_difference_noise_units": 0.0,
+        "intrinsic_density_axis_ratio": 1.040346769264082
+      },
+      "higher_potential": {
+        "physical_model": {
+          "sigma0": 0.09451694458345387,
+          "sx_kpc": 3.0000000000000004,
+          "sy_kpc": 2.890351266475944,
+          "a_kms_kpc": 39.631003237763885,
+          "b_kms_kpc": 36.78695229553,
+          "sound_kms": 10.000000000000002,
+          "inclination_deg": 65.45969722416562,
+          "systemic_kms": 132.8,
+          "potential_x_kms2_kpc2": 1469.014936642726,
+          "potential_y_kms2_kpc2": 1469.873952246165
+        },
+        "equation_checks": {
+          "max_scaled_continuity_residual": 1.3065645393498414e-16,
+          "max_relative_euler_residual": 1.2476744842085683e-16,
+          "positive_density": true,
+          "positive_potential_eigenvalues": true,
+          "domain_physical_kpc": [
+            -5.0,
+            5.0
+          ],
+          "stationary_pattern_speed_kms_kpc": 0.0
+        },
+        "monopole_speed_at_3kpc_kms": 115.00000000000006,
+        "max_spectral_difference_noise_units": 0.0,
+        "rms_spectral_difference_noise_units": 0.0,
+        "intrinsic_density_axis_ratio": 0.9634504221586478
+      }
+    },
+    "ensemble": {
+      "correlated": {
+        "realizations": 24,
+        "mean_speed_bias_kms": -0.040430821916214534,
+        "recovery_scatter_kms": 0.6434758849730419,
+        "median_conditional_sigma_kms": 0.5858890255196182,
+        "rms_standardized_error": 1.0780142463457132,
+        "within_1_96_sigma_fraction": 0.875,
+        "speed_range_kms": [
+          108.48832284898529,
+          111.41088540754069
+        ],
+        "mean_rss_per_nominal_dof": 0.9989331801188189
+      },
+      "iid_misspecified": {
+        "realizations": 8,
+        "mean_speed_bias_kms": -0.7033023749185148,
+        "recovery_scatter_kms": 1.3908371737030085,
+        "median_conditional_sigma_kms": 0.38882533960625215,
+        "rms_standardized_error": 3.9210799411105377,
+        "within_1_96_sigma_fraction": 0.625,
+        "speed_range_kms": [
+          106.62689817884956,
+          111.67198381012886
+        ],
+        "mean_rss_per_nominal_dof": 0.9980604518796894
+      }
+    },
+    "rank": {
+      "observable_parameters": 6,
+      "observable_rank": 6,
+      "physical_parameters_including_inclination": 7,
+      "physical_rank": 6,
+      "physical_singular_values": [
+        7558.031172317207,
+        663.4536080594211,
+        305.6710517287968,
+        115.81477505628759,
+        83.19041128167368,
+        35.47759083609056,
+        5.745043388908012e-14
+      ],
+      "rank_with_independent_one_degree_inclination_constraint": 7,
+      "meaning": "The extra rank comes from independent geometry information, not from more channels or lower noise."
+    },
+    "paired_noise_sensitivity": {
+      "same_realizations": [
+        240300,
+        240301,
+        240302,
+        240303,
+        240304,
+        240305,
+        240306,
+        240307
+      ],
+      "ensemble": {
+        "correlated": {
+          "realizations": 8,
+          "mean_speed_bias_kms": 0.08119182869143948,
+          "recovery_scatter_kms": 0.28419794859355324,
+          "median_conditional_sigma_kms": 0.5835247046986645,
+          "rms_standardized_error": 0.4742091015278787,
+          "within_1_96_sigma_fraction": 1.0,
+          "speed_range_kms": [
+            109.70067117941815,
+            110.41903230250979
+          ],
+          "mean_rss_per_nominal_dof": 1.0015154236019663
+        },
+        "iid_misspecified": {
+          "realizations": 8,
+          "mean_speed_bias_kms": -0.7033023749185148,
+          "recovery_scatter_kms": 1.3908371737030085,
+          "median_conditional_sigma_kms": 0.38882533960625215,
+          "rms_standardized_error": 3.9210799411105377,
+          "within_1_96_sigma_fraction": 0.625,
+          "speed_range_kms": [
+            106.62689817884956,
+            111.67198381012886
+          ],
+          "mean_rss_per_nominal_dof": 0.9980604518796894
+        }
+      },
+      "interpretation": "Compare the same eight noisy cubes. This small subset cannot establish a universal covariance-error factor or precise coverage."
+    }
+  },
+  "real_noise": {
+    "median_mad_jy_beam": 0.0003617036332150746,
+    "normalized_std": 1.0660269071237618,
+    "spatial": {
+      "pairs": [
+        {
+          "spatial_pairs": 1187,
+          "pixel_channel_products": 35923,
+          "distinct_channels": 61,
+          "correlation": 0.21963134658888017,
+          "beam_prediction": 0.26398129321201425,
+          "distance_arcsec": [
+            0.0,
+            9.0
+          ],
+          "model_prediction": 0.22384652821029424
+        },
+        {
+          "spatial_pairs": 1113,
+          "pixel_channel_products": 33514,
+          "distinct_channels": 61,
+          "correlation": 0.1292346536438302,
+          "beam_prediction": 0.070755870143007,
+          "distance_arcsec": [
+            9.0,
+            13.0
+          ],
+          "model_prediction": 0.11443649191649558
+        },
+        {
+          "spatial_pairs": 3022,
+          "pixel_channel_products": 90186,
+          "distinct_channels": 61,
+          "correlation": 0.09940625741404804,
+          "beam_prediction": 0.0027887570322717467,
+          "distance_arcsec": [
+            13.0,
+            18.0
+          ],
+          "model_prediction": 0.07595147170476847
+        },
+        {
+          "spatial_pairs": 1833,
+          "pixel_channel_products": 54210,
+          "distinct_channels": 61,
+          "correlation": 0.08617500715148632,
+          "beam_prediction": 2.2231993346499682e-05,
+          "distance_arcsec": [
+            18.0,
+            25.0
+          ],
+          "model_prediction": 0.07438498216054108
+        },
+        {
+          "spatial_pairs": 6693,
+          "pixel_channel_products": 195835,
+          "distinct_channels": 61,
+          "correlation": 0.07495444486503917,
+          "beam_prediction": 8.11006383359182e-07,
+          "distance_arcsec": [
+            25.0,
+            35.0
+          ],
+          "model_prediction": 0.07437285295453981
+        },
+        {
+          "spatial_pairs": 18147,
+          "pixel_channel_products": 515626,
+          "distinct_channels": 61,
+          "correlation": 0.06933944364073724,
+          "beam_prediction": 1.8259768291739946e-12,
+          "distance_arcsec": [
+            35.0,
+            60.0
+          ],
+          "model_prediction": 0.07437239373940835
+        },
+        {
+          "spatial_pairs": 48379,
+          "pixel_channel_products": 1273007,
+          "distinct_channels": 61,
+          "correlation": 0.06304594559018138,
+          "beam_prediction": 2.5954394781719246e-32,
+          "distance_arcsec": [
+            60.0,
+            120.0
+          ],
+          "model_prediction": 0.07437239373837443
+        },
+        {
+          "spatial_pairs": 118691,
+          "pixel_channel_products": 2363198,
+          "distinct_channels": 61,
+          "correlation": 0.04432240926859415,
+          "beam_prediction": 2.1910382964399715e-118,
+          "distance_arcsec": [
+            120.0,
+            240.0
+          ],
+          "model_prediction": 0.07437239373837443
+        }
+      ],
+      "beam_weight": 0.5662300258218335,
+      "coherent_fraction": 0.07437239373837443,
+      "max_absolute_binned_correlation_residual": 0.03004998446978028,
+      "nugget_fraction": 0.3593975804397921,
+      "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+    },
+    "observed_tail_fraction_abs_gt3": 0.007319609066333957,
+    "gaussian_tail_fraction_abs_gt3": 0.0026997960632601918
+  },
+  "real_fitted_flow_diagnostics": {
+    "status": "completed",
+    "cases": [
+      {
+        "case": "point_cap5",
+        "omega_p_kms_kpc": 90.00501891667497,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.2875618099338739,
+        "normalized_curl_rms_at_minimum": 0.11196640597037322,
+        "curl_rms_kms2_kpc2": 138.85146764595302,
+        "normalized_curl_rms": 0.11196640597037322,
+        "vorticity_residual_timescale_gyr": 0.29867286514387337,
+        "continuity_rms_kms_kpc": 5.441829806678856,
+        "continuity_rms_gyr_inverse": 5.565425543398729,
+        "continuity_timescale_gyr": 0.1796807795202869,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506951734534674,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+      },
+      {
+        "case": "point_cap10",
+        "omega_p_kms_kpc": 86.93754209952125,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.4535173381972693,
+        "normalized_curl_rms_at_minimum": 0.18728567306743693,
+        "curl_rms_kms2_kpc2": 271.48213882380855,
+        "normalized_curl_rms": 0.18728567306743693,
+        "vorticity_residual_timescale_gyr": 0.15315184909174553,
+        "continuity_rms_kms_kpc": 8.070561687711113,
+        "continuity_rms_gyr_inverse": 8.25386161677387,
+        "continuity_timescale_gyr": 0.12115541142194036,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797566114922297,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+      },
+      {
+        "case": "beam_cap5",
+        "omega_p_kms_kpc": 88.74849640708796,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.2917402382413099,
+        "normalized_curl_rms_at_minimum": 0.1243881059669952,
+        "curl_rms_kms2_kpc2": 164.5649293161114,
+        "normalized_curl_rms": 0.1243881059669952,
+        "vorticity_residual_timescale_gyr": 0.2520055316502588,
+        "continuity_rms_kms_kpc": 5.661231934935133,
+        "continuity_rms_gyr_inverse": 5.7898107690033385,
+        "continuity_timescale_gyr": 0.172717216485495,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12418172162237394,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+      },
+      {
+        "case": "beam_cap10",
+        "omega_p_kms_kpc": 86.9989155519431,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.46384526682313804,
+        "normalized_curl_rms_at_minimum": 0.2072649771851642,
+        "curl_rms_kms2_kpc2": 311.8610517417135,
+        "normalized_curl_rms": 0.2072649771851642,
+        "vorticity_residual_timescale_gyr": 0.1333186360691519,
+        "continuity_rms_kms_kpc": 8.434062659522379,
+        "continuity_rms_gyr_inverse": 8.625618482651184,
+        "continuity_timescale_gyr": 0.1159337155951556,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23939845582807576,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+      }
+    ],
+    "verification": {
+      "max_normalized_finite_force_derivative_error": 8.811831022212274e-08,
+      "max_relative_curl_change_grid96x128_to384x512": 0.00013469378416641753,
+      "pressure_cs8to12_max_change_normalized_curl": 0.0,
+      "velocity_smoothing_range_normalized_curl": {
+        "point_cap5": [
+          0.11060757424022907,
+          0.11313379768344393
+        ],
+        "point_cap10": [
+          0.18439290648767448,
+          0.18793502106988438
+        ],
+        "beam_cap5": [
+          0.1238513719488517,
+          0.12516645235850957
+        ],
+        "beam_cap10": [
+          0.2052784926184391,
+          0.2072649771851642
+        ]
+      },
+      "analytic_controls": {
+        "definition": "Circular arbitrary V(R), and Cartesian v=(-38*y,32*x) rotated by phi: acceleration=-1216*(x,y); uniform density.",
+        "records": {
+          "circular": {
+            "curl_max_abs": 0.0,
+            "continuity_max_abs": 0.0,
+            "radial_force_error_max_abs": 0.0,
+            "azimuthal_force_max_abs": 0.0
+          },
+          "linear_elliptical": {
+            "curl_max_abs": 1.220584347368011e-13,
+            "continuity_max_abs": 1.7760647124001723e-15,
+            "radial_force_error_max_abs": 3.637978807091713e-12,
+            "azimuthal_force_max_abs": 2.2737367544323206e-13
+          }
+        }
+      }
+    },
+    "meaning": "Nonzero minimized curl is incompatible with an exact smooth, steady, inviscid barotropic interpretation of that fixed velocity field in any conservative force. Axisymmetric-guide continuity is a separate conditional diagnostic, independent of pattern speed.",
+    "limits": "A failed condition rejects only the exact smooth stationary interpretation of these fitted profiles under the stated assumptions. It cannot exclude gravity, real transient/shocked/multiphase gas, nonbarotropic stress, alternative velocity fields, or data-compatible derivatives. Passing curl is not a source-density/action solution. No likelihood or significance is assigned.",
+    "source_hashes": {
+      "ngc2403_bisymmetric_check/results/results.json": "5657c0e4c5139b36d2ba9158f4e380943b798046bd79b1ed6cc2534ea885c670",
+      "ngc2403_bisymmetric_check/results/beam_results.json": "92aa1156552247d3893c3e4ad25a76ca2ef26bb363e4fc274b7e5b69beab3dd9",
+      "gqumond_disk_check/data/NGC_2403_NA_MOM0_THINGS.FITS": "93082ffbe2cade7d47a58567b16c761d1f8f3af38a142044964b60af1622e313",
+      "gqumond_disk_check/inclination_profiles.py": "5f37082367b9bde3f5225628a61b863ecb0a139b1e73eef890196d015a7f718b",
+      "gqumond_disk_check/map_profiles.py": "1f4cef517879f23af0299cf5fcc741f76e2a41cadc9114f532dd377cafd610b0"
+    }
+  },
+  "existing_geometry_information": {
+    "existing_measurements": [
+      {
+        "source": "SPARC",
+        "inclination_deg": 63.0,
+        "quoted_error_deg": 3.0,
+        "origin": "Catalogue adopted kinematic geometry"
+      },
+      {
+        "source": "Fr02",
+        "inclination_deg": 62.9,
+        "quoted_error_deg": 2.1,
+        "origin": "HI tilted rings, outer geometry average"
+      },
+      {
+        "source": "Da06",
+        "inclination_deg": 60.0,
+        "quoted_error_deg": 2.0,
+        "origin": "Halpha kinematics"
+      },
+      {
+        "source": "Se21",
+        "inclination_deg": 61.8,
+        "quoted_error_deg": 1.7,
+        "origin": "HI h3 map with global geometry/bootstrap"
+      }
+    ],
+    "source_urls": {
+      "SPARC16": "https://arxiv.org/html/1606.09251",
+      "SPARC_catalogue": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+      "SPARC_models": "https://astroweb.cwru.edu/SPARC/MassModels_Lelli2016c.mrt",
+      "Da06": "https://arxiv.org/html/astro-ph/0601376",
+      "Fr02": "https://arxiv.org/html/astro-ph/0203405",
+      "dB08": "https://arxiv.org/html/0810.2100",
+      "Tr08": "https://arxiv.org/html/0810.2116v1",
+      "Wa08": "https://arxiv.org/html/0810.2125",
+      "Sc16": "https://arxiv.org/html/1601.01689",
+      "Se21": "https://arxiv.org/html/2101.02525",
+      "THINGS_data": "https://things.www3.mpia.de/Data.html",
+      "DiskFit_author_site": "https://kspekkens.github.io/DiskFit/"
+    },
+    "toy_geometry_sensitivity": {
+      "conditional_geometry_ranges": [
+        {
+          "speed_tolerance_kms": 1.0,
+          "allowed_inclination_deg": [
+            66.22060810379347,
+            66.60447472165684
+          ],
+          "offset_from_reference_deg": [
+            -0.19165033113348784,
+            0.192216286729888
+          ]
+        },
+        {
+          "speed_tolerance_kms": 2.0,
+          "allowed_inclination_deg": [
+            66.02952531130329,
+            66.79725532942896
+          ],
+          "offset_from_reference_deg": [
+            -0.38273312362366596,
+            0.38499689450200947
+          ]
+        },
+        {
+          "speed_tolerance_kms": 5.0,
+          "allowed_inclination_deg": [
+            65.45969722416562,
+            67.37896596135104
+          ],
+          "offset_from_reference_deg": [
+            -0.9525612107613313,
+            0.9667075264240879
+          ]
+        }
+      ],
+      "interpretation": "Deterministic bounds inside this toy family with exact projected observables. These are not measured NGC2403 uncertainties or a universal observing requirement."
+    },
+    "interpretation": "Different tracers, reductions, radial domains and quoted error definitions. Do not combine these entries as independent Gaussian priors, and do not replace their errors by the toy sensitivity threshold. Kinematic geometry reuses velocity information; independent morphology also requires explicit intrinsic-shape/thickness assumptions. Source-constrained gravity and gas dynamics may break the toy degeneracy without achieving the toy inclination precision."
+  },
+  "next_required_constraints": [
+    "Independent inclination/PA and allowed intrinsic gas/stellar asymmetry with uncertainties",
+    "Nonaxisymmetric forcing constrained by the mass map, plus an explicit pressure and pattern model",
+    "Conservation-law solutions used to predict both density and spectra before any general gravity refit"
+  ],
+  "decision_scope": "The analytic counterexample is not NGC2403's mass model. The real-flow residuals concern particular fitted fields, without derivative uncertainties. Neither result excludes a gravity law."
+}

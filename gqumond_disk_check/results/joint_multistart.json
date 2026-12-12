@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "r_min": 1e-07,
+    "r_max": 1000.0,
+    "radial_count": 1001,
+    "max_degree": 256,
+    "angular_count": 512,
+    "height_factor": 1.0
+  },
+  "parameter_order": [
+    "a0_in_1e-10_m_s2",
+    "ML_DDO154",
+    "ML_NGC2403",
+    "ML_NGC3198"
+  ],
+  "bounds": [
+    [
+      0.3,
+      0.1,
+      0.1,
+      0.1
+    ],
+    [
+      3.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  ],
+  "fixed_scope": "Same observed baryon reconstructions, distance, inclination, geometry and ell=0.1pc; exact screened objective",
+  "fits": [
+    {
+      "initial_values": [
+        0.6,
+        0.3,
+        0.7,
+        0.4
+      ],
+      "screened": true,
+      "runtime_seconds": 48.70855080000183,
+      "values": [
+        1.454886154456097,
+        0.526890605627284,
+        0.9025299472586815,
+        0.5712764132042548
+      ],
+      "success": true,
+      "chi2": 2980.182385373172,
+      "optimality": 0.042622614093164896,
+      "active_bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "function_evaluations": 8,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "initial_values": [
+        2.5,
+        0.8,
+        0.4,
+        0.8
+      ],
+      "screened": true,
+      "runtime_seconds": 54.704899199990905,
+      "values": [
+        1.4548765169836784,
+        0.5269056715900471,
+        0.9025352373392647,
+        0.571279230904122
+      ],
+      "success": true,
+      "chi2": 2980.1823844386554,
+      "optimality": 0.0001566359164198955,
+      "active_bounds": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "function_evaluations": 9,
+      "message": "`ftol` termination condition is satisfied."
+    }
+  ],
+  "summary": {
+    "parameter_spread": [
+      9.637472418555504e-06,
+      1.5065962763127771e-05,
+      5.290080583142398e-06,
+      2.8176998672080344e-06
+    ],
+    "chi2_spread": 9.34516720008105e-07,
+    "all_success": true,
+    "all_interior": true
+  }
+}

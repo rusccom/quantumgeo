@@ -1,0 +1,41 @@
+{
+  "status": "completed_receiver_mathematics_and_runtime_control",
+  "source_code_sha256_at_start": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+  "source_code_sha256_at_save": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+  "implementation_unchanged_during_run": true,
+  "seed": 7841,
+  "Hermite_vs_SciPy_relative": {
+    "0": 5.49559210999508e-16,
+    "1": 7.989239190692071e-16
+  },
+  "basis_vs_SciPy_lpmv_relative": {
+    "0": {
+      "P": 2.880074650990494e-15,
+      "angular_dR": 1.7949714283026354e-15
+    },
+    "2": {
+      "P": 1.1936192545731887e-14,
+      "angular_dR": 4.565157056143678e-16
+    },
+    "4": {
+      "P": 5.099484433516761e-14,
+      "angular_dR": 3.461565672349242e-16
+    }
+  },
+  "N513_L512_order64_complex": {
+    "preparation_seconds": 0.2793399000001955,
+    "projection_seconds": 0.6853405000001658,
+    "four_concurrent_seconds": 1.4029819999996107,
+    "cache_megabytes": 137.689656,
+    "parallel_max_difference": 0.0,
+    "readonly_cache": true
+  },
+  "checks": {
+    "Hermite_equivalence": true,
+    "Legendre_basis_equivalence": true,
+    "parallel_exact": true,
+    "unchanged_code": true
+  },
+  "scope": "Equivalence of cached Hermite interpolation to SciPy, recurrence to associated Legendre lpmv, and synthetic complex runtime/thread check. This does not test physical quadrature convergence, reciprocity, GQUMOND dynamics or galaxy validity.",
+  "all_pass": true
+}

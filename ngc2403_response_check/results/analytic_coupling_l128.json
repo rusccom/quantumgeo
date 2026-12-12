@@ -1,0 +1,136 @@
+{
+  "converged": false,
+  "linear_system_converged": true,
+  "reason": "linear_closure_or_validity_gate_failed",
+  "history": [
+    0.8720144621879802,
+    0.5998122042067318,
+    0.28033471087548945,
+    0.2793055252356132,
+    0.11867961925121068,
+    0.08753600832569594,
+    0.08455385317117135,
+    0.05693122639044086,
+    0.03881022114134446,
+    0.032229563157360634,
+    0.025881399092992852,
+    0.023000213365734018,
+    0.02212173121983256,
+    0.02065253003792509,
+    0.019856761627151265,
+    0.01543975780195934,
+    0.01192117439595508,
+    0.010015903018734559,
+    0.005079720018482189,
+    0.0018994874420771623,
+    0.0010612769673987766,
+    0.00037289547635242017,
+    0.00010671352279404829,
+    3.7629532322510367e-05,
+    3.637957847798672e-05,
+    1.7485313631149283e-05,
+    8.321452757394554e-06
+  ],
+  "field_calls": 31,
+  "operator_calls": 28,
+  "runtime_seconds": 39.736430899996776,
+  "density_residual": {
+    "relative_max_density_residual": 1.921571027778008e-06,
+    "absolute_surface_fraction_residual": 1.15368028147966e-06,
+    "gmres_info": 0
+  },
+  "diagnostics": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 110.43563051399582,
+      "minimum_kappa2": 223.56397286220053,
+      "minimum_abs_shifted_frequency_kms_kpc": 21.017671661151795,
+      "domain_physical_kpc": [
+        0.5,
+        12.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 2,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_density_fraction": 0.6003681574643426,
+      "minimum_surface_fraction_all_angles": 0.3996318425356574,
+      "positive_density": true,
+      "max_velocity_fraction": 0.22055048726050655,
+      "max_radial_velocity_kms": 11.566547625786608,
+      "max_tangential_velocity_kms": 8.805984969960633
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 0.2863837347398361,
+      "minimum_surface_fraction_all_angles": 0.7136162652601639,
+      "positive_density": true,
+      "max_velocity_fraction": 0.04598721346346305,
+      "max_radial_velocity_kms": 4.424885735835066,
+      "max_tangential_velocity_kms": 4.010439893105351
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 0.0006471092123650236,
+      "max_azimuthal_euler_residual_kms2_kpc": 4.717791079374944e-13,
+      "max_continuity_residual_kms_kpc": 4.3094613507203804e-05
+    },
+    "nonlinear_equations": {
+      "max_euler_remainder_over_axisymmetric_force": 0.12338220799514044,
+      "max_continuity_remainder_over_omega": 0.690676249168093,
+      "angular_samples": 192,
+      "radial_samples": 4001,
+      "scope": "Exact isothermal equations evaluated on the single m=2 response; other gravitational and fluid modes are assessed separately."
+    },
+    "mesh_nodes": 1349,
+    "max_collocation_residual": 9.998130761670746e-07,
+    "valid_linear_response": false
+  },
+  "options": {
+    "seconds": 600.0,
+    "relative_tolerance": 1e-05,
+    "restart": 60,
+    "cycles": 2,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 128,
+      "angular_count": 192
+    }
+  },
+  "full_field_calls": 1,
+  "linear_field_calls": 30,
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 128,
+    "angular_count": 192,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "scope": "Fixed axisymmetric equilibrium; analytic action derivative; finite-annulus linear closure, before full-action verification.",
+  "stellar_m2_strength": 0.05,
+  "series_case": "l128",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f"
+}

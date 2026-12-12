@@ -1,0 +1,81 @@
+{
+  "existing_measurements": [
+    {
+      "source": "SPARC",
+      "inclination_deg": 63.0,
+      "quoted_error_deg": 3.0,
+      "origin": "Catalogue adopted kinematic geometry"
+    },
+    {
+      "source": "Fr02",
+      "inclination_deg": 62.9,
+      "quoted_error_deg": 2.1,
+      "origin": "HI tilted rings, outer geometry average"
+    },
+    {
+      "source": "Da06",
+      "inclination_deg": 60.0,
+      "quoted_error_deg": 2.0,
+      "origin": "Halpha kinematics"
+    },
+    {
+      "source": "Se21",
+      "inclination_deg": 61.8,
+      "quoted_error_deg": 1.7,
+      "origin": "HI h3 map with global geometry/bootstrap"
+    }
+  ],
+  "source_urls": {
+    "SPARC16": "https://arxiv.org/html/1606.09251",
+    "SPARC_catalogue": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+    "SPARC_models": "https://astroweb.cwru.edu/SPARC/MassModels_Lelli2016c.mrt",
+    "Da06": "https://arxiv.org/html/astro-ph/0601376",
+    "Fr02": "https://arxiv.org/html/astro-ph/0203405",
+    "dB08": "https://arxiv.org/html/0810.2100",
+    "Tr08": "https://arxiv.org/html/0810.2116v1",
+    "Wa08": "https://arxiv.org/html/0810.2125",
+    "Sc16": "https://arxiv.org/html/1601.01689",
+    "Se21": "https://arxiv.org/html/2101.02525",
+    "THINGS_data": "https://things.www3.mpia.de/Data.html",
+    "DiskFit_author_site": "https://kspekkens.github.io/DiskFit/"
+  },
+  "toy_geometry_sensitivity": {
+    "conditional_geometry_ranges": [
+      {
+        "speed_tolerance_kms": 1.0,
+        "allowed_inclination_deg": [
+          66.22060810379347,
+          66.60447472165684
+        ],
+        "offset_from_reference_deg": [
+          -0.19165033113348784,
+          0.192216286729888
+        ]
+      },
+      {
+        "speed_tolerance_kms": 2.0,
+        "allowed_inclination_deg": [
+          66.02952531130329,
+          66.79725532942896
+        ],
+        "offset_from_reference_deg": [
+          -0.38273312362366596,
+          0.38499689450200947
+        ]
+      },
+      {
+        "speed_tolerance_kms": 5.0,
+        "allowed_inclination_deg": [
+          65.45969722416562,
+          67.37896596135104
+        ],
+        "offset_from_reference_deg": [
+          -0.9525612107613313,
+          0.9667075264240879
+        ]
+      }
+    ],
+    "interpretation": "Deterministic bounds inside this toy family with exact projected observables. These are not measured NGC2403 uncertainties or a universal observing requirement."
+  },
+  "interpretation": "Different tracers, reductions, radial domains and quoted error definitions. Do not combine these entries as independent Gaussian priors, and do not replace their errors by the toy sensitivity threshold. Kinematic geometry reuses velocity information; independent morphology also requires explicit intrinsic-shape/thickness assumptions. Source-constrained gravity and gas dynamics may break the toy degeneracy without achieving the toy inclination precision."
+}

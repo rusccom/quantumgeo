@@ -1,0 +1,5 @@
+{
+  "endpoint": "https://gea.esac.esa.int/tap-server/tap/sync",
+  "query": "SELECT source_id,ra,dec,ref_epoch,parallax,parallax_error,pmra,pmra_error,pmdec,pmdec_error,phot_g_mean_mag\nFROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',114.212916667,65.600805556,0.40))\nAND phot_g_mean_mag<20 AND (parallax_over_error>5 OR ABS(pmra)/pmra_error>5 OR ABS(pmdec)/pmdec_error>5)",
+  "sha256": "2522d4a7aa3c39a5e9a23ef35049f441624ccc8d0459458af24bde28d60511de"
+}

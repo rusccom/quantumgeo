@@ -1,0 +1,72 @@
+{
+  "description": "Independent weak multipole derivation for the fixed screened GQUMOND action, with no algebraic-MOND approximation",
+  "primary_source": "https://arxiv.org/html/2305.01589",
+  "source_equations": [7, 14, 15, 16],
+  "conventions": {
+    "potentials": "p=grad(psi), H=Hessian(psi), Laplacian(psi)=4*pi*G*rho, physical acceleration=-grad(Phi)",
+    "dimensions": "Use one consistent length unit for coordinates, ell, p derivatives and the Poisson source; acceleration and a0 must have the same units.",
+    "screening": "U=p.p, W=H:H, D=U+ell^2*W, Y=D/a0^2, y=sqrt(U)/a0, s=sqrt(Y), f=U/D, R=Q(Y)/Y, C=nu(s)-R",
+    "primitive": "Q'(Y)=nu(sqrt(Y)), Q(0)=0; use the same standard nu_2 and primitive as the solar calculation.",
+    "coordinates": "r,theta,phi are spherical coordinates; mu=cos(theta); tensor and vector components below are in the orthonormal spherical basis. Axisymmetry implies p_phi=H_rphi=H_thetaphi=0, but H_phiphi generally does not vanish."
+  },
+  "exact_field_equation": {
+    "alpha": "alpha=nu(s)-(1-f)*C=R+f*C",
+    "beta": "beta=f*C",
+    "full_flux": "F_i=alpha*p_i-ell^2*partial_j(beta*H_ij)",
+    "poisson": "Laplacian(Phi)=div(F)",
+    "difference": "delta_alpha=alpha-nu(y); A=delta_alpha*p; T=ell^2*beta*H; Laplacian(delta_Phi)=div(A)-div(div(T))",
+    "alternative_flux": "grad(beta)=2*C*(H.p)/D + U*(0.5*nu_log_derivative(s)-2*C)*grad(D)/D^2; div(beta*H)=H.grad(beta)+beta*grad(Laplacian(psi))",
+    "no_algebraic_replacement": "The physical radial acceleration is obtained after solving this Poisson equation; neither nu(y)*p_R nor alpha*p_R alone is the disk prediction."
+  },
+  "stable_difference": {
+    "standard_nu": "nu(y)=sqrt((1+sqrt(1+4/y^2))/2)",
+    "definitions": "epsilon=ell^2*W/U; w_s=hypot(1,2/s); w_y=hypot(1,2/y)",
+    "nu_difference": "nu(s)-nu(y)=-2*epsilon/[y^2*(1+epsilon)*(w_s+w_y)*(nu(s)+nu(y))]",
+    "delta_alpha": "delta_alpha=[nu(s)-nu(y)]-[epsilon/(1+epsilon)]*C(s)",
+    "domain": "These stable difference expressions assume U>0. Use radial/angular quadrature nodes away from an exact force-zero point or its analytic limit. No subtracting two nearly identical computed galaxy accelerations is needed."
+  },
+  "weak_green_multipoles": {
+    "expansion": "delta_Phi(r,mu)=sum_l phi_l(r)*P_l(mu). For a reflection-symmetric disk only even l survive.",
+    "angular_derivatives": "P_theta=-sqrt(1-mu^2)*dP_l/dmu; P_thetatheta=mu*dP_l/dmu-l*(l+1)*P_l; cot(theta)*P_theta=-mu*dP_l/dmu",
+    "moments_normalization": "Every angular integral below is over mu in [-1,1] with NO prefactor (2*l+1)/2.",
+    "A0": "A0_l(r)=integral P_l*A_r dmu",
+    "A1": "A1_l(r)=integral P_theta*A_theta dmu",
+    "T0": "T0_l(r)=integral P_l*T_rr dmu",
+    "T1": "T1_l(r)=integral P_theta*T_rtheta dmu",
+    "T2": "T2_l(r)=integral P_l*(T_thetatheta+T_phiphi) dmu",
+    "T3": "T3_l(r)=integral [P_thetatheta*T_thetatheta+cot(theta)*P_theta*T_phiphi] dmu",
+    "radial_combinations": "B_m(r)=r*(m*A0+A1)+m*(m-1)*T0+2*(m-1)*T1+m*T2+T3; evaluate m=l and m=-l-1",
+    "inner_integral": "J_inner(r)=r^(-l-1)*integral_0^r s^l*B_l(s) ds",
+    "outer_integral": "J_outer(r)=r^l*integral_r^infinity s^(-l-1)*B_(-l-1)(s) ds",
+    "potential": "phi_l(r)=0.5*(J_inner+J_outer)-0.5*(2*l+1)*T0_l(r)",
+    "potential_derivative": "phi_l_prime(r)=[-(l+1)*J_inner+l*J_outer]/(2*r)+(2*l+1)/2*[A0+(-2*T0+2*T1+T2)/r-T0_prime]",
+    "rotation_curve": "delta_g_R(R,0)=sum_l phi_l_prime(R)*P_l(0); v_screen^2=v_qumond^2+R*delta_g_R",
+    "local_term_origin": "K(s;r)=min(s,r)^l/max(s,r)^(l+1). At s=r, K_prime jumps by -(2*l+1)/r^2. Hence K_second contains -(2*l+1)*delta(s-r)/r^2. This gives the required local potential term -(2*l+1)*T0/2.",
+    "computational_advantage": "All radial integrations use only the Newtonian potential gradient and Hessian. The force needs one radial derivative of the projected T0 moment. No fourth derivative of a discretized potential or density is required.",
+    "radial_numerics": "On log radius use rescaled inner/outer integrals or exponential recurrences to avoid overflow of r^l. Verify radial, angular, harmonic-order, inner-radius and outer-radius convergence independently."
+  },
+  "analytic_consistency_checks": {
+    "isotropic_tensor": "For A=0 and T=t(r,mu)*I, B_l=B_(-l-1)=0 identically by the angular Legendre equation. The local term gives delta_Phi=-t, exactly as Laplacian(delta_Phi)=-Laplacian(t) requires.",
+    "spherical_case": "For spherical A=A_r(r)*e_r and T=diag(T_rr,T_tt,T_tt), only l=0 survives and delta_g=A_r-T_rr_prime-2*(T_rr-T_tt)/r, reproducing the independently derived spherical action flux.",
+    "newtonian_point_mass": "For T=0, A_r=GM/r^2, the l=0 formula gives Phi=-GM/r and g=GM/r^2.",
+    "qumond_limit": "As ell goes to zero, delta_alpha and T vanish. The total source then reduces to div(nu(y)*p).",
+    "large_radius": "Outside a bounded mass in the deep-MOND regime, delta_g/g_qumond=-ell^2/(6*r^2)+O(ell^4/r^4), so delta_Phi=+sqrt(G*M*a0)*ell^2/(12*r^2)+constant at leading order."
+  },
+  "leading_length_expansion": {
+    "epsilon": "epsilon=ell^2*(H:H)/(p.p)",
+    "coefficient": "K(y)=0.5*nu_log_derivative(y)-C(y)",
+    "delta_alpha": "delta_alpha=epsilon*K(y)+O(epsilon^2)",
+    "beta": "beta=C(y)+O(epsilon)",
+    "flux": "delta_F=ell^2*[(H:H)/(p.p)*K(y)*p-div(C(y)*H)]+higher-order terms",
+    "deep_limit": "For y much less than one, C=-nu/3 and K=nu/12. Both contributions must be kept; the response is not universally suppression at every point.",
+    "validity": "epsilon must be small where the contribution is being expanded, and potential derivatives must vary on resolved smooth scales. For ell=0.1 pc and a 100 pc variation scale, the nominal epsilon scale is 10^-6, but it must be evaluated from the actual geometry.",
+    "central_caveat": "For any smooth isolated center p approaches zero, so epsilon generally grows as ell^2/r^2. The expansion is nonuniform there. Use the exact weak integrand through that region and resolve r of order ell; do not assert a global O(ell^4) error from the outer expansion.",
+    "comparison": "Compare exact and leading-order projected accelerations at the observed radii. Small epsilon at an observed point alone does not bound nonlocal contributions to that point."
+  },
+  "modeling_scope": [
+    "A smooth three-dimensional mass density is required: an infinitesimally thin delta-function disk does not define H:H in this action.",
+    "Measured radial surface density still requires a stated vertical density profile and scale height. Vary these assumptions to assess geometry sensitivity.",
+    "A real-data comparison with fixed mass-to-light ratios and geometry is a conditional prediction, not a joint fit to all nuisance parameters.",
+    "The a0 and ell entering the disk calculation must be the same parameters used for the Solar System comparison."
+  ]
+}

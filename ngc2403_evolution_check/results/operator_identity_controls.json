@@ -1,0 +1,31 @@
+{
+  "cases": [
+    {
+      "threads": "1",
+      "canonical": "6eb395b3206427c6ff8fb40812a8c083e82f48b4440c032c1f49f6c8c976bab0",
+      "assembled_diagnostic": "aba315edfdffcb4f2b038f1bfbb4c9671e25888617589a4b2b109e731582c6c7",
+      "guard_pass": true,
+      "changed_inputs_rejected": {
+        "sound_speed": true,
+        "derivative_one_ulp": true,
+        "kernel_one_ulp": true,
+        "scheme": true
+      }
+    },
+    {
+      "threads": "2",
+      "canonical": "6eb395b3206427c6ff8fb40812a8c083e82f48b4440c032c1f49f6c8c976bab0",
+      "assembled_diagnostic": "50255e23857552e36856fae486e29ded4e1b621ef6fc3923b7ac2f0890e4516e",
+      "guard_pass": true,
+      "changed_inputs_rejected": {
+        "sound_speed": true,
+        "derivative_one_ulp": true,
+        "kernel_one_ulp": true,
+        "scheme": true
+      }
+    }
+  ],
+  "canonical_identical": true,
+  "assembled_hashes_identical": false,
+  "scope": "Exact equation/input identity, without rounding or matrix tolerance; same n257 kernel and TW pattern at OpenBLAS 1 and 2 threads. One-ULP changes of inputs are rejected."
+}

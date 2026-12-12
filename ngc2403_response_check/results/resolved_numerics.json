@@ -1,0 +1,118 @@
+{
+  "weak_control_pass": true,
+  "formal_strength": 0.05,
+  "weak_strength": 0.005,
+  "linear_scale": 0.1,
+  "targets": {
+    "weak_velocity_change_kms": 0.05,
+    "relative_density_change": 0.01
+  },
+  "checks": {
+    "angular": {
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "weak_absolute_changes": {
+          "U": 1.5529502452248065e-05,
+          "V": 9.962234261196564e-06,
+          "S": 1.0829884389554797e-06
+        },
+        "density_change_over_refined_peak": 1.818178882649613e-05,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": true
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "weak_absolute_changes": {
+          "U": 6.069608623276169e-05,
+          "V": 4.839535272714634e-05,
+          "S": 2.7195701957955034e-06
+        },
+        "density_change_over_refined_peak": 1.973803780962627e-05,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": true
+      }
+    },
+    "radial": {
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "weak_absolute_changes": {
+          "U": 0.0027695068949270254,
+          "V": 0.0017739343036315275,
+          "S": 0.00019382733090508053
+        },
+        "density_change_over_refined_peak": 0.003243591361790408,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": true
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "weak_absolute_changes": {
+          "U": 0.010858203333394139,
+          "V": 0.008657673965177732,
+          "S": 0.000486572216033697
+        },
+        "density_change_over_refined_peak": 0.0035190854686350413,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": false
+      }
+    },
+    "source_grid": {
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "weak_absolute_changes": {
+          "U": 0.002560087561279091,
+          "V": 0.0016440538575659463,
+          "S": 0.00017835646740521833
+        },
+        "density_change_over_refined_peak": 0.0030033823254513904,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": true
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "weak_absolute_changes": {
+          "U": 0.009903849293054707,
+          "V": 0.007963005079421902,
+          "S": 0.0004472300391568652
+        },
+        "density_change_over_refined_peak": 0.0032565233211195705,
+        "passes": true,
+        "formal_strength005_velocity_target_pass": false
+      }
+    }
+  },
+  "source_invariance": {
+    "star": {
+      "max_relative_surface_change_through_300_kpc": 9.436118553196593e-12,
+      "relative_mass_change": 0.0,
+      "old_tail_slope": -0.5414663020632292,
+      "new_tail_slope": -0.5414663020632642
+    },
+    "gas": {
+      "max_relative_surface_change_through_300_kpc": 1.044575537179071e-11,
+      "relative_mass_change": -1.5543122344752192e-15,
+      "old_tail_slope": -0.2492588638498846,
+      "new_tail_slope": -0.24925886384992327
+    },
+    "star_ratio_max_absolute_change": 1.6653571243298153e-16
+  },
+  "scope": "Exact linear scaling to the stated artificial0.005 control. Formal0.05 whole-domain velocity targets fail for radial/source refinement and are retained explicitly; selected-region targets pass. No assertion of physical validity of the formal response or a continuum theorem."
+}

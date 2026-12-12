@@ -1,0 +1,13 @@
+planet,model,method,shift_rad,relative_error,extrapolation_change,tolerance_change
+Mercury,dt,Richardson limit of amplified anomaly; first-order response,-1.154873381413418e-08,2.388649278373123e-10,1.560005766377991e-09,3.466679321672822e-10
+Mercury,full_t,Richardson limit of amplified anomaly; first-order response,-1.052102857155022e-16,1.549717576487808e-09,4.773993992244403e-09,1.1434717131229351e-10
+Venus,dt,Richardson limit of amplified anomaly; first-order response,-4.1204206528151985e-08,4.545235521291602e-09,8.396857380875647e-09,1.3005232750837708e-09
+Venus,full_t,Richardson limit of amplified anomaly; first-order response,-1.2969951786280096e-15,8.069358514717351e-10,2.3324334674770916e-09,1.4135974692951853e-10
+Earth,dt,Richardson limit of amplified anomaly; first-order response,-7.874326039188355e-08,2.363701234742166e-09,2.092390455082106e-09,1.3572261275691515e-09
+Earth,full_t,Richardson limit of amplified anomaly; first-order response,-4.737596265662034e-15,1.489143253152747e-09,4.56618198983885e-09,5.371979497207791e-10
+Mars,dt,Richardson limit of amplified anomaly; first-order response,-1.8204310351491253e-07,1.3936407583514665e-10,1.5901595859512758e-09,3.407485450198076e-10
+Mars,full_t,Richardson limit of amplified anomaly; first-order response,-2.548221248372999e-14,1.903988411378066e-09,2.989228772310973e-09,2.833391872596241e-10
+Jupiter,dt,Richardson limit of amplified anomaly; first-order response,-2.1293714786792785e-06,8.537391904539504e-10,7.925331689954074e-10,1.6982852200667913e-10
+Jupiter,full_t,Richardson limit of amplified anomaly; first-order response,-3.4698168507835647e-12,6.705557220598735e-10,3.6633211440967876e-09,4.2432295064537097e-10
+Saturn,dt,Richardson limit of amplified anomaly; first-order response,-7.1521144548013506e-06,4.996587588124157e-10,1.2174466003585023e-09,3.9637795464478287e-10
+Saturn,full_t,Richardson limit of amplified anomaly; first-order response,-3.916119472231899e-11,9.301509562575916e-10,3.6072524381427757e-09,4.526748591249191e-10

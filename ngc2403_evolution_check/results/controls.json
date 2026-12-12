@@ -1,0 +1,195 @@
+{
+  "scope": {
+    "control": "Solid-body Omega=30 km/s/kpc, Sigma0=1/R, Gamma=R Sigma0=1, cs=10 km/s, m=0, no gravitational perturbation. S=0 at both edges; U,V unconstrained.",
+    "background": "Phi0'=Omega^2 R+cs^2/R, Phi0''=Omega^2-cs^2/R^2. The same pressure correction gives kappa^2=4 Omega^2.",
+    "initial": "S=epsilon sin[k(R-Rin)], U=V=0, epsilon=.001, k=2pi/(Rout-Rin), R=1..5 kpc.",
+    "exact": "tau=time_Myr*KMS_KPC_TO_MYR; w^2=4Omega^2+cs^2 k^2. U=-cs^2 k epsilon sin(w tau)cos(kx)/w; V=2Omega cs^2 k epsilon[1-cos(w tau)]cos(kx)/w^2; S=epsilon{1-cs^2 k^2[1-cos(w tau)]/w^2}sin(kx).",
+    "discrete": "For this SBP sine/cosine mode, replace k by sin(k*dR)/dR in amplitudes and frequency, retaining the original spatial sin(kx),cos(kx). This separates temporal RK4 error from spatial error.",
+    "energy": "E=sum H Gamma (|U|^2+|V|^2+cs^2|S|^2), with H=dR diag(1/2,1,...,1/2). For this no-gravity solid-body control the discrete operator is skew-adjoint in this metric; S=0 eliminates the pressure boundary flux. This is not a gravity-inclusive or shearing-disk energy theorem.",
+    "scope": "Analytic manufactured physical controls, not an observed-galaxy fit, proof of self-gravity kernel convergence, or nonlinear conservation validation.",
+    "context7": "Unavailable in current tool catalog; official NumPy documentation consulted."
+  },
+  "algebraic": [
+    {
+      "nodes": 65,
+      "SBP_max_absolute_residual": 0.0,
+      "energy_skew_adjoint_relative_residual": 1.356959297261746e-16,
+      "relative_omega_error": 2.220446049250313e-16,
+      "relative_kappa2_error": 2.220446049250313e-16,
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "zero_fluid_remainder": {
+        "available": true,
+        "max_quadratic_euler_over_centripetal": 0.0,
+        "max_quadratic_continuity_over_omega": 0.0,
+        "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+      }
+    },
+    {
+      "nodes": 129,
+      "SBP_max_absolute_residual": 0.0,
+      "energy_skew_adjoint_relative_residual": 1.356959297261746e-16,
+      "relative_omega_error": 2.220446049250313e-16,
+      "relative_kappa2_error": 2.220446049250313e-16,
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "zero_fluid_remainder": {
+        "available": true,
+        "max_quadratic_euler_over_centripetal": 0.0,
+        "max_quadratic_continuity_over_omega": 0.0,
+        "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+      }
+    },
+    {
+      "nodes": 257,
+      "SBP_max_absolute_residual": 0.0,
+      "energy_skew_adjoint_relative_residual": 1.356959297261746e-16,
+      "relative_omega_error": 2.220446049250313e-16,
+      "relative_kappa2_error": 2.220446049250313e-16,
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "zero_fluid_remainder": {
+        "available": true,
+        "max_quadratic_euler_over_centripetal": 0.0,
+        "max_quadratic_continuity_over_omega": 0.0,
+        "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+      }
+    }
+  ],
+  "corotation": {
+    "mode": 2,
+    "pattern_kms_kpc": 30.0,
+    "all_radii_at_corotation": true,
+    "finite_operator": true,
+    "zero_state_after_step": 0.0,
+    "pattern_derivative_relative_error": 1.0279564586948087e-09,
+    "scope": "Regular finite initial-value operator and the correct advection sign at Omega=Omega_p; no stationary corotation solution or global stability claim."
+  },
+  "forcing": {
+    "relative_linear_potential_acceleration_error": 2.0424534175447742e-15,
+    "scope": "Phi_star=a R: radial acceleration -a and azimuthal -im a, including complex phase and Myr conversion."
+  },
+  "convergence": {
+    "scaled_errors": {
+      "spatial": [
+        0.0007523603523337807,
+        0.00018815030844703678,
+        4.704176497279805e-05
+      ],
+      "temporal": [
+        4.3239284017973674e-07,
+        2.6968117403927336e-08,
+        1.6839292980852516e-09
+      ]
+    },
+    "observed_orders": {
+      "spatial": [
+        1.999538169630602,
+        1.9998715593408116
+      ],
+      "temporal": [
+        4.003015916020495,
+        4.001351341725409
+      ]
+    },
+    "spatial_second_order_pass": true,
+    "RK4_fourth_order_pass": true,
+    "scope": "Spatial error against continuum exact solution; temporal error against the exact semidiscrete sine/cosine mode."
+  },
+  "cases": {
+    "n65_dt0p25": {
+      "nodes": 65,
+      "step_myr": 0.25,
+      "max_continuum_error_scaled_U_V_S": [
+        0.0004670478626721177,
+        0.0007523603523337807,
+        0.0003944716145780347
+      ],
+      "max_semidiscrete_error_scaled_U_V_S": [
+        1.680896949949641e-09,
+        1.4245657604938788e-09,
+        3.72351563644735e-10
+      ],
+      "max_relative_energy_drift": 1.129130122734523e-11,
+      "error_normalization": "U,V by cs*epsilon; S by epsilon; maximum over every integrated time step and radius."
+    },
+    "n129_dt0p25": {
+      "nodes": 129,
+      "step_myr": 0.25,
+      "max_continuum_error_scaled_U_V_S": [
+        0.00011683717758160378,
+        0.00018815030844703678,
+        9.8702997182302e-05
+      ],
+      "max_semidiscrete_error_scaled_U_V_S": [
+        1.683319746071353e-09,
+        1.4265019721015904e-09,
+        3.7330772154064995e-10
+      ],
+      "max_relative_energy_drift": 1.1322276449732271e-11,
+      "error_normalization": "U,V by cs*epsilon; S by epsilon; maximum over every integrated time step and radius."
+    },
+    "n257_dt0p25": {
+      "nodes": 257,
+      "step_myr": 0.25,
+      "max_continuum_error_scaled_U_V_S": [
+        2.9214550545430054e-05,
+        4.704176497279805e-05,
+        2.4681134069988973e-05
+      ],
+      "max_semidiscrete_error_scaled_U_V_S": [
+        1.6839292980852516e-09,
+        1.426986740576952e-09,
+        3.7354689653990025e-10
+      ],
+      "max_relative_energy_drift": 1.1330048010904648e-11,
+      "error_normalization": "U,V by cs*epsilon; S by epsilon; maximum over every integrated time step and radius."
+    },
+    "n257_dt0p5": {
+      "nodes": 257,
+      "step_myr": 0.5,
+      "max_continuum_error_scaled_U_V_S": [
+        2.9226654296851326e-05,
+        4.705107099316208e-05,
+        2.4682582245119135e-05
+      ],
+      "max_semidiscrete_error_scaled_U_V_S": [
+        2.6968117403927336e-08,
+        2.285731057552476e-08,
+        5.983429463701784e-09
+      ],
+      "max_relative_energy_drift": 3.6252711943518534e-10,
+      "error_normalization": "U,V by cs*epsilon; S by epsilon; maximum over every integrated time step and radius."
+    },
+    "n257_dt1": {
+      "nodes": 257,
+      "step_myr": 1.0,
+      "max_continuum_error_scaled_U_V_S": [
+        2.9427642344800886e-05,
+        4.720622766843027e-05,
+        2.4707665520311284e-05
+      ],
+      "max_semidiscrete_error_scaled_U_V_S": [
+        4.3239284017973674e-07,
+        3.6647645113886684e-07,
+        9.593367799373004e-08
+      ],
+      "max_relative_energy_drift": 1.1596490545606741e-08,
+      "error_normalization": "U,V by cs*epsilon; S by epsilon; maximum over every integrated time step and radius."
+    }
+  },
+  "validation": {
+    "checks": {
+      "algebraic_controls": true,
+      "energy_drift": true,
+      "forcing_sign_and_units": true,
+      "corotation_regular_and_correct_phase": true,
+      "spatial_order": true,
+      "temporal_order": true
+    },
+    "all_pass": true,
+    "scope": "These explicit no-self-gravity controls only."
+  },
+  "dynamics_sha256": "850f99ea91b11b5fce5904b7aaaea7a0b97224f6b919b58f84bc0e894d123ffe",
+  "runtime_seconds": 2.3348393999986
+}

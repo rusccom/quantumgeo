@@ -1,0 +1,3 @@
+observation_id,observed_Q2_s2,quoted_sigma_s2,observed_plus_3sigma_s2,predicted_nominal_s2,predicted_primary_min_s2,conditional_nominal_offset_in_quoted_sigma,conditional_min_offset_in_quoted_sigma,primary_min_divided_by_upper_3sigma,primary_range_above_plus_3sigma
+hees2014,3e-27,3e-27,1.2e-26,2.994279509444618e-26,2.7662690260300897e-26,8.980931698148726,8.220896753433632,2.305224188358408,True
+park2026,1.6e-27,1.8e-27,7e-27,2.994279509444618e-26,2.7662690260300897e-26,15.745997274692321,14.47927236683383,3.9518128943286994,True

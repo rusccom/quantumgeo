@@ -1,0 +1,2277 @@
+{
+  "scope": {
+    "question": "Can the saved bisymmetric cap5/cap10 velocity profiles describe a smooth steady pattern of inviscid barotropic gas in a conservative force field?",
+    "plan": [
+      "Physical-radius analytic spline derivatives",
+      "Density-independent Euler curl condition",
+      "Axisymmetric HI-guide continuity",
+      "Pressure, smoothing and resolution diagnostics"
+    ],
+    "status": "implemented_and_run",
+    "sources": [
+      "https://arxiv.org/html/2306.17780",
+      "https://arxiv.org/html/astro-ph/0703688",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.BSpline.html",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.make_smoothing_spline.html"
+    ],
+    "source_equations": "Borodina et al. 2023 equations1-3: continuity and isothermal Euler. Spekkens-Sellwood2007 equation5: velocity convention.",
+    "velocity": "Inertial polar components: u=v_R=-A(R)sin(2psi), v=v_phi=V(R)-T(R)cos(2psi); psi=theta-phi-Omega_p*t. Thus partial_t of each polar scalar component is -Omega_p partial_theta; polar advection already includes the basis terms.",
+    "euler": "g_R=u*u_R+(v/R-Omega_p)*u_theta-v*v/R+cs^2*(lnSigma)_R; g_phi=u*v_R+(v/R-Omega_p)*v_theta+u*v/R for an axisymmetric density guide.",
+    "curl": "curl(g)=u*omega_R+(v/R-Omega_p)*omega_theta+omega*div(v), omega=(R*v)_R/R-u_theta/R. Constant-cs pressure is a gradient and cannot change curl(g), for any smooth positive density.",
+    "pressure": "cs=8,10,12km/s is a constant effective isothermal dispersion, not an inferred thermal temperature. Spatially varying nonbarotropic or anisotropic stress is outside this calculation.",
+    "continuity": "For the explicitly axisymmetric guide C/Sigma=div(v)+u*(lnSigma)_R; independent of Omega_p. Nonzero C requires time evolution, sources/sinks or a different density/velocity field under these assumptions.",
+    "units": "Physical R in kpc, velocity km/s, Omega_p and C/Sigma km/s/kpc, g (km/s)^2/kpc, curl(g) (km/s)^2/kpc^2. Original nominal B-spline knots are multiplied by saved D/D0 before differentiation.",
+    "timescales": "Continuity time is1/RMS(C/Sigma); vorticity residual time is RMS(omega)/RMS(curl(g)). They quantify missing source/time-dependent terms under the assumed model, not a predicted future evolution of the galaxy.",
+    "circular_interpolation": "Analytic C2 smoothing spline through saved physical circular speeds; lambda=0.01 kpc^3 baseline, 0 and0.1 sensitivities. These are derivative regularization choices, not observational uncertainties.",
+    "density": "Azimuthally averaged HI direct_profile at a declared inclination, smoothed in log surface density. This is a conditional radial guide, not an inferred intrinsic 2D cold-layer density or a guarantee that the HI phase obeys source-free continuity.",
+    "geometry": "Saved mass, distance, velocities and geometry remain fixed. Density-guide inclinations63deg, saved inclination and saved+3deg are density-only sensitivities, not self-consistent geometry refits.",
+    "domain": "Nominal radii2.3-4.0kpc, converted to physical radii; wide2.18-4.38kpc sensitivity stays inside the fitted B-spline support. Full azimuth, area weighting R dR dtheta.",
+    "pattern_speed": "One unrestricted Omega_p minimizes the area-weighted squared curl normalized locally by V^2/R^2. This is a necessary-condition diagnostic, not a measured pattern speed or a dynamically fitted model.",
+    "limits": "A failed condition rejects only the exact smooth stationary interpretation of these fitted profiles under the stated assumptions. It cannot exclude gravity, real transient/shocked/multiphase gas, nonbarotropic stress, alternative velocity fields, or data-compatible derivatives. Passing curl is not a source-density/action solution. No likelihood or significance is assigned.",
+    "context7": "Unavailable; official SciPy documentation used. Independent algebra review by the parallel quantum-audit agent agreed with all signs and geometric terms."
+  },
+  "fixed_parameters": {
+    "ml": 0.7590997868671749,
+    "distance": 3.1164830754418356,
+    "d": 0.986228821342353,
+    "inclination": 66.41225843492695,
+    "hi": 0.9663360089842522,
+    "molecule": 1.0,
+    "a0_m_s2": 1.719888861278138e-10,
+    "ell_pc": 0.1,
+    "nominal_distance_mpc": 3.16,
+    "radius_convention": "Nominal angular kpc; physical radius is nominal radius times d."
+  },
+  "source_hashes": {
+    "ngc2403_bisymmetric_check/results/results.json": "5657c0e4c5139b36d2ba9158f4e380943b798046bd79b1ed6cc2534ea885c670",
+    "ngc2403_bisymmetric_check/results/beam_results.json": "92aa1156552247d3893c3e4ad25a76ca2ef26bb363e4fc274b7e5b69beab3dd9",
+    "gqumond_disk_check/data/NGC_2403_NA_MOM0_THINGS.FITS": "93082ffbe2cade7d47a58567b16c761d1f8f3af38a142044964b60af1622e313",
+    "gqumond_disk_check/inclination_profiles.py": "5f37082367b9bde3f5225628a61b863ecb0a139b1e73eef890196d015a7f718b",
+    "gqumond_disk_check/map_profiles.py": "1f4cef517879f23af0299cf5fcc741f76e2a41cadc9114f532dd377cafd610b0"
+  },
+  "analytic_controls": {
+    "definition": "Circular arbitrary V(R), and Cartesian v=(-38*y,32*x) rotated by phi: acceleration=-1216*(x,y); uniform density.",
+    "records": {
+      "circular": {
+        "curl_max_abs": 0.0,
+        "continuity_max_abs": 0.0,
+        "radial_force_error_max_abs": 0.0,
+        "azimuthal_force_max_abs": 0.0
+      },
+      "linear_elliptical": {
+        "curl_max_abs": 1.220584347368011e-13,
+        "continuity_max_abs": 1.7760647124001723e-15,
+        "radial_force_error_max_abs": 3.637978807091713e-12,
+        "azimuthal_force_max_abs": 2.2737367544323206e-13
+      }
+    }
+  },
+  "density_guide": {
+    "inclination_deg": 66.41225843492695,
+    "smoothing_lambda_kpc3": 0.01,
+    "source": "direct_profile HI annular guide; conditional axisymmetric tracer profile",
+    "radius_physical_kpc": [
+      0.15109122126593633,
+      0.453273663797809,
+      0.7554561063296816,
+      1.0576385488615543,
+      1.3598209913934267,
+      1.6620034339252996,
+      1.9641858764571722,
+      2.266368318989045,
+      2.5685507615209175,
+      2.87073320405279,
+      3.172915646584663,
+      3.4750980891165355,
+      3.7772805316484077,
+      4.079462974180281,
+      4.3816454167121535,
+      4.683827859244026,
+      4.986010301775898,
+      5.288192744307771,
+      5.590375186839644,
+      5.892557629371516,
+      6.194740071903389,
+      6.496922514435262,
+      6.799104956967135,
+      7.101287399499007,
+      7.403469842030879,
+      7.705652284562753,
+      8.007834727094624,
+      8.3100171696265,
+      8.61219961215837,
+      8.914382054690241,
+      9.216564497222116,
+      9.518746939753989,
+      9.820929382285861,
+      10.123111824817734,
+      10.425294267349607,
+      10.72747670988148,
+      11.02965915241335,
+      11.331841594945224,
+      11.634024037477097,
+      11.936206480008968,
+      12.238388922540842,
+      12.540571365072715,
+      12.842753807604586,
+      13.144936250136462,
+      13.447118692668333,
+      13.749301135200204,
+      14.051483577732078,
+      14.353666020263951,
+      14.655848462795822,
+      14.958030905327696,
+      15.260213347859569,
+      15.562395790391442,
+      15.864578232923316,
+      16.166760675455187,
+      16.46894311798706,
+      16.771125560518932,
+      17.073308003050805,
+      17.375490445582678
+    ],
+    "surface_msun_pc2": [
+      4.309873267906291,
+      5.876733479312139,
+      6.209640947949692,
+      6.176997312705032,
+      6.766187896213017,
+      6.008649681157526,
+      6.4542383795884435,
+      6.162915010977267,
+      6.615013602538823,
+      6.826557194754799,
+      7.889111590053452,
+      8.510539365896229,
+      8.150625737891277,
+      8.133786945530684,
+      7.601620295351533,
+      6.794103591715963,
+      6.31250406809778,
+      6.144607236245471,
+      5.711709859728092,
+      5.593015275102741,
+      5.5097163612279685,
+      5.495666343197331,
+      5.607168936932983,
+      5.484553662479908,
+      5.27988435092812,
+      5.144178632258753,
+      4.866403150012715,
+      4.841453415990063,
+      4.467693582021306,
+      4.135969832306024,
+      4.1535287949230515,
+      4.312241646602772,
+      4.254315108467381,
+      4.030827340270273,
+      3.8591322223781988,
+      3.6767039892969544,
+      3.4589393296153355,
+      3.267963689576302,
+      2.9993953308985306,
+      2.8855964435530206,
+      2.640276818545837,
+      2.3726983956025274,
+      2.0856174699973167,
+      1.883378312003272,
+      1.8048519435573547,
+      1.8008173044468494,
+      1.7880678571153161,
+      1.6748419862561221,
+      1.5650523642139493,
+      1.3994462584778775,
+      1.3281624604732059,
+      1.2108105857498457,
+      1.1254734515635718,
+      1.0509903850003037,
+      0.9530646737683353,
+      0.8582191444599775,
+      0.8245117783310577,
+      0.7753585981202673
+    ]
+  },
+  "cases": {
+    "point_cap5": {
+      "pattern_minimum": {
+        "omega_p_kms_kpc": 90.00501891667497,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.2875618099338739,
+        "normalized_curl_rms_at_minimum": 0.11196640597037322
+      },
+      "sound_speed_cases": {
+        "8.0": {
+          "curl_rms_kms2_kpc2": 138.85146764595302,
+          "normalized_curl_rms": 0.11196640597037322,
+          "vorticity_residual_timescale_gyr": 0.29867286514387337,
+          "continuity_rms_kms_kpc": 5.441829806678856,
+          "continuity_rms_gyr_inverse": 5.565425543398729,
+          "continuity_timescale_gyr": 0.1796807795202869,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12501183127899113,
+          "pressure_acceleration_rms_fraction": 0.0033877919882559586,
+          "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+        },
+        "10.0": {
+          "curl_rms_kms2_kpc2": 138.85146764595302,
+          "normalized_curl_rms": 0.11196640597037322,
+          "vorticity_residual_timescale_gyr": 0.29867286514387337,
+          "continuity_rms_kms_kpc": 5.441829806678856,
+          "continuity_rms_gyr_inverse": 5.565425543398729,
+          "continuity_timescale_gyr": 0.1796807795202869,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506951734534674,
+          "pressure_acceleration_rms_fraction": 0.005293424981649935,
+          "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+        },
+        "12.0": {
+          "curl_rms_kms2_kpc2": 138.85146764595302,
+          "normalized_curl_rms": 0.11196640597037322,
+          "vorticity_residual_timescale_gyr": 0.29867286514387337,
+          "continuity_rms_kms_kpc": 5.441829806678856,
+          "continuity_rms_gyr_inverse": 5.565425543398729,
+          "continuity_timescale_gyr": 0.1796807795202869,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12517938873896248,
+          "pressure_acceleration_rms_fraction": 0.007622531973575907,
+          "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+        }
+      },
+      "inertially_stationary_cs10": {
+        "curl_rms_kms2_kpc2": 286.20626809879445,
+        "normalized_curl_rms": 0.2875618099338739,
+        "vorticity_residual_timescale_gyr": 0.14489957172053738,
+        "continuity_rms_kms_kpc": 5.441829806678856,
+        "continuity_rms_gyr_inverse": 5.565425543398729,
+        "continuity_timescale_gyr": 0.1796807795202869,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.10280135740244488,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 1.7497114868092467e-13
+      },
+      "grid": {
+        "resolution": [
+          96,
+          128
+        ],
+        "nominal_bounds_kpc": [
+          2.3,
+          4.0
+        ]
+      },
+      "physical_radius_bounds_kpc": [
+        2.2770585234430474,
+        3.936183051013777
+      ],
+      "interpolation": {
+        "lambda_kpc3": 0.01,
+        "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+        "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+      }
+    },
+    "point_cap10": {
+      "pattern_minimum": {
+        "omega_p_kms_kpc": 86.93754209952125,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.4535173381972693,
+        "normalized_curl_rms_at_minimum": 0.18728567306743693
+      },
+      "sound_speed_cases": {
+        "8.0": {
+          "curl_rms_kms2_kpc2": 271.48213882380855,
+          "normalized_curl_rms": 0.18728567306743693,
+          "vorticity_residual_timescale_gyr": 0.15315184909174553,
+          "continuity_rms_kms_kpc": 8.070561687711113,
+          "continuity_rms_gyr_inverse": 8.25386161677387,
+          "continuity_timescale_gyr": 0.12115541142194036,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23796029174841335,
+          "pressure_acceleration_rms_fraction": 0.0033877919882559586,
+          "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+        },
+        "10.0": {
+          "curl_rms_kms2_kpc2": 271.48213882380855,
+          "normalized_curl_rms": 0.18728567306743693,
+          "vorticity_residual_timescale_gyr": 0.15315184909174553,
+          "continuity_rms_kms_kpc": 8.070561687711113,
+          "continuity_rms_gyr_inverse": 8.25386161677387,
+          "continuity_timescale_gyr": 0.12115541142194036,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797566114922297,
+          "pressure_acceleration_rms_fraction": 0.005293424981649935,
+          "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+        },
+        "12.0": {
+          "curl_rms_kms2_kpc2": 271.48213882380855,
+          "normalized_curl_rms": 0.18728567306743693,
+          "vorticity_residual_timescale_gyr": 0.15315184909174553,
+          "continuity_rms_kms_kpc": 8.070561687711113,
+          "continuity_rms_gyr_inverse": 8.25386161677387,
+          "continuity_timescale_gyr": 0.12115541142194036,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23801516513586665,
+          "pressure_acceleration_rms_fraction": 0.007622531973575907,
+          "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+        }
+      },
+      "inertially_stationary_cs10": {
+        "curl_rms_kms2_kpc2": 499.88499843929486,
+        "normalized_curl_rms": 0.4535173381972693,
+        "vorticity_residual_timescale_gyr": 0.08317511364825922,
+        "continuity_rms_kms_kpc": 8.070561687711113,
+        "continuity_rms_gyr_inverse": 8.25386161677387,
+        "continuity_timescale_gyr": 0.12115541142194036,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.18435901939399005,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 1.0835776720341528e-13
+      },
+      "grid": {
+        "resolution": [
+          96,
+          128
+        ],
+        "nominal_bounds_kpc": [
+          2.3,
+          4.0
+        ]
+      },
+      "physical_radius_bounds_kpc": [
+        2.2770585234430474,
+        3.936183051013777
+      ],
+      "interpolation": {
+        "lambda_kpc3": 0.01,
+        "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+        "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+      }
+    },
+    "beam_cap5": {
+      "pattern_minimum": {
+        "omega_p_kms_kpc": 88.74849640708796,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.2917402382413099,
+        "normalized_curl_rms_at_minimum": 0.1243881059669952
+      },
+      "sound_speed_cases": {
+        "8.0": {
+          "curl_rms_kms2_kpc2": 164.5649293161114,
+          "normalized_curl_rms": 0.1243881059669952,
+          "vorticity_residual_timescale_gyr": 0.2520055316502588,
+          "continuity_rms_kms_kpc": 5.661231934935133,
+          "continuity_rms_gyr_inverse": 5.7898107690033385,
+          "continuity_timescale_gyr": 0.172717216485495,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12412356274244377,
+          "pressure_acceleration_rms_fraction": 0.0033877919882559586,
+          "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+        },
+        "10.0": {
+          "curl_rms_kms2_kpc2": 164.5649293161114,
+          "normalized_curl_rms": 0.1243881059669952,
+          "vorticity_residual_timescale_gyr": 0.2520055316502588,
+          "continuity_rms_kms_kpc": 5.661231934935133,
+          "continuity_rms_gyr_inverse": 5.7898107690033385,
+          "continuity_timescale_gyr": 0.172717216485495,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12418172162237394,
+          "pressure_acceleration_rms_fraction": 0.005293424981649935,
+          "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+        },
+        "12.0": {
+          "curl_rms_kms2_kpc2": 164.5649293161114,
+          "normalized_curl_rms": 0.1243881059669952,
+          "vorticity_residual_timescale_gyr": 0.2520055316502588,
+          "continuity_rms_kms_kpc": 5.661231934935133,
+          "continuity_rms_gyr_inverse": 5.7898107690033385,
+          "continuity_timescale_gyr": 0.172717216485495,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12429245130285961,
+          "pressure_acceleration_rms_fraction": 0.007622531973575907,
+          "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+        }
+      },
+      "inertially_stationary_cs10": {
+        "curl_rms_kms2_kpc2": 293.2498848690975,
+        "normalized_curl_rms": 0.2917402382413099,
+        "vorticity_residual_timescale_gyr": 0.141419569599511,
+        "continuity_rms_kms_kpc": 5.661231934935133,
+        "continuity_rms_gyr_inverse": 5.7898107690033385,
+        "continuity_timescale_gyr": 0.172717216485495,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.10259333255258365,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 1.971756091734278e-13
+      },
+      "grid": {
+        "resolution": [
+          96,
+          128
+        ],
+        "nominal_bounds_kpc": [
+          2.3,
+          4.0
+        ]
+      },
+      "physical_radius_bounds_kpc": [
+        2.2770585234430474,
+        3.936183051013777
+      ],
+      "interpolation": {
+        "lambda_kpc3": 0.01,
+        "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+        "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+      }
+    },
+    "beam_cap10": {
+      "pattern_minimum": {
+        "omega_p_kms_kpc": 86.9989155519431,
+        "omega_enters_curl": true,
+        "normalized_curl_rms_at_zero": 0.46384526682313804,
+        "normalized_curl_rms_at_minimum": 0.2072649771851642
+      },
+      "sound_speed_cases": {
+        "8.0": {
+          "curl_rms_kms2_kpc2": 311.8610517417135,
+          "normalized_curl_rms": 0.2072649771851642,
+          "vorticity_residual_timescale_gyr": 0.1333186360691519,
+          "continuity_rms_kms_kpc": 8.434062659522379,
+          "continuity_rms_gyr_inverse": 8.625618482651184,
+          "continuity_timescale_gyr": 0.1159337155951556,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2393835454805332,
+          "pressure_acceleration_rms_fraction": 0.0033877919882559586,
+          "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+        },
+        "10.0": {
+          "curl_rms_kms2_kpc2": 311.8610517417135,
+          "normalized_curl_rms": 0.2072649771851642,
+          "vorticity_residual_timescale_gyr": 0.1333186360691519,
+          "continuity_rms_kms_kpc": 8.434062659522379,
+          "continuity_rms_gyr_inverse": 8.625618482651184,
+          "continuity_timescale_gyr": 0.1159337155951556,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23939845582807576,
+          "pressure_acceleration_rms_fraction": 0.005293424981649935,
+          "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+        },
+        "12.0": {
+          "curl_rms_kms2_kpc2": 311.8610517417135,
+          "normalized_curl_rms": 0.2072649771851642,
+          "vorticity_residual_timescale_gyr": 0.1333186360691519,
+          "continuity_rms_kms_kpc": 8.434062659522379,
+          "continuity_rms_gyr_inverse": 8.625618482651184,
+          "continuity_timescale_gyr": 0.1159337155951556,
+          "orbital_period_area_mean_gyr": 0.1798839534457806,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23943727575871315,
+          "pressure_acceleration_rms_fraction": 0.007622531973575907,
+          "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+        }
+      },
+      "inertially_stationary_cs10": {
+        "curl_rms_kms2_kpc2": 490.5654562735777,
+        "normalized_curl_rms": 0.46384526682313804,
+        "vorticity_residual_timescale_gyr": 0.08475299173554104,
+        "continuity_rms_kms_kpc": 8.434062659522379,
+        "continuity_rms_gyr_inverse": 8.625618482651184,
+        "continuity_timescale_gyr": 0.1159337155951556,
+        "orbital_period_area_mean_gyr": 0.1798839534457806,
+        "required_force_minus_fixed_axisymmetric_rms_fraction": 0.18292299776826937,
+        "pressure_acceleration_rms_fraction": 0.005293424981649935,
+        "max_abs_mean_Rgphi_kms2": 9.414691248821327e-14
+      },
+      "grid": {
+        "resolution": [
+          96,
+          128
+        ],
+        "nominal_bounds_kpc": [
+          2.3,
+          4.0
+        ]
+      },
+      "physical_radius_bounds_kpc": [
+        2.2770585234430474,
+        3.936183051013777
+      ],
+      "interpolation": {
+        "lambda_kpc3": 0.01,
+        "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+        "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+      }
+    }
+  },
+  "force_derivative_checks": {
+    "point_cap5": {
+      "method": "Independent centered differences of the reconstructed polar force, including pressure; analytic velocity/vorticity derivatives used only in the comparison target.",
+      "records": [
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0005507899436167918,
+          "max_normalized_curl_error": 5.333166835844301e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00013769780443340096,
+          "max_normalized_curl_error": 1.333294793202902e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 3.442405963482997e-05,
+          "max_normalized_curl_error": 3.333199077565814e-08
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0005507899436167918,
+          "max_normalized_curl_error": 5.333166835844301e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00013769780443340096,
+          "max_normalized_curl_error": 1.333294793202902e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 3.442405963482997e-05,
+          "max_normalized_curl_error": 3.333199077565814e-08
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0005507899436167918,
+          "max_normalized_curl_error": 5.333166835844301e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00013769780443340096,
+          "max_normalized_curl_error": 1.333294793202902e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 3.442405963482997e-05,
+          "max_normalized_curl_error": 3.333199077565814e-08
+        }
+      ]
+    },
+    "point_cap10": {
+      "method": "Independent centered differences of the reconstructed polar force, including pressure; analytic velocity/vorticity derivatives used only in the comparison target.",
+      "records": [
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0008797137055580606,
+          "max_normalized_curl_error": 9.954603025738316e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00021992941859139137,
+          "max_normalized_curl_error": 2.488661983923405e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 5.498165515405162e-05,
+          "max_normalized_curl_error": 6.221575806977127e-08
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0008797137055580606,
+          "max_normalized_curl_error": 9.954603025738316e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00021992941859139137,
+          "max_normalized_curl_error": 2.488661983923405e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 5.498165515405162e-05,
+          "max_normalized_curl_error": 6.221575806977127e-08
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0008797137055580606,
+          "max_normalized_curl_error": 9.954603025738316e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00021992941859139137,
+          "max_normalized_curl_error": 2.488661983923405e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 5.498165515405162e-05,
+          "max_normalized_curl_error": 6.221575806977127e-08
+        }
+      ]
+    },
+    "beam_cap5": {
+      "method": "Independent centered differences of the reconstructed polar force, including pressure; analytic velocity/vorticity derivatives used only in the comparison target.",
+      "records": [
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0006460715252387672,
+          "max_normalized_curl_error": 5.289544680591301e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.0001615186694152726,
+          "max_normalized_curl_error": 1.3223884886440067e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 4.038002595052603e-05,
+          "max_normalized_curl_error": 3.305930513250554e-08
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0006460715252387672,
+          "max_normalized_curl_error": 5.289544680591301e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.0001615186694152726,
+          "max_normalized_curl_error": 1.3223884886440067e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 4.038002595052603e-05,
+          "max_normalized_curl_error": 3.305930513250554e-08
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0006460715252387672,
+          "max_normalized_curl_error": 5.289544680591301e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.0001615186694152726,
+          "max_normalized_curl_error": 1.3223884886440067e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 4.038002595052603e-05,
+          "max_normalized_curl_error": 3.305930513250554e-08
+        }
+      ]
+    },
+    "beam_cap10": {
+      "method": "Independent centered differences of the reconstructed polar force, including pressure; analytic velocity/vorticity derivatives used only in the comparison target.",
+      "records": [
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0014774169796396563,
+          "max_normalized_curl_error": 1.409914592148558e-06
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00036935472650156953,
+          "max_normalized_curl_error": 3.5248004672141955e-07
+        },
+        {
+          "cs_kms": 8.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 9.233779297801448e-05,
+          "max_normalized_curl_error": 8.811831022212274e-08
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0014774169796396563,
+          "max_normalized_curl_error": 1.409914592148558e-06
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00036935472650156953,
+          "max_normalized_curl_error": 3.5248004672141955e-07
+        },
+        {
+          "cs_kms": 10.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 9.233779297801448e-05,
+          "max_normalized_curl_error": 8.811831022212274e-08
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.001,
+          "angular_step_rad": 0.001,
+          "max_abs_curl_error_kms2_kpc2": 0.0014774169796396563,
+          "max_normalized_curl_error": 1.409914592148558e-06
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.0005,
+          "angular_step_rad": 0.0005,
+          "max_abs_curl_error_kms2_kpc2": 0.00036935472650156953,
+          "max_normalized_curl_error": 3.5248004672141955e-07
+        },
+        {
+          "cs_kms": 12.0,
+          "radial_step_kpc": 0.00025,
+          "angular_step_rad": 0.00025,
+          "max_abs_curl_error_kms2_kpc2": 9.233779297801448e-05,
+          "max_normalized_curl_error": 8.811831022212274e-08
+        }
+      ]
+    }
+  },
+  "sensitivity": {
+    "point_cap5": {
+      "grid_convergence": [
+        {
+          "resolution": [
+            96,
+            128
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 90.00501891667497,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2875618099338739,
+            "normalized_curl_rms_at_minimum": 0.11196640597037322
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 138.85146764595302,
+            "normalized_curl_rms": 0.11196640597037322,
+            "vorticity_residual_timescale_gyr": 0.29867286514387337,
+            "continuity_rms_kms_kpc": 5.441829806678856,
+            "continuity_rms_gyr_inverse": 5.565425543398729,
+            "continuity_timescale_gyr": 0.1796807795202869,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506951734534674,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+          }
+        },
+        {
+          "resolution": [
+            192,
+            256
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 90.00148847868729,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2875612119996825,
+            "normalized_curl_rms_at_minimum": 0.11197350230211126
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 138.86065075973983,
+            "normalized_curl_rms": 0.11197350230211127,
+            "vorticity_residual_timescale_gyr": 0.2986542859600773,
+            "continuity_rms_kms_kpc": 5.441782798981821,
+            "continuity_rms_gyr_inverse": 5.56537746805512,
+            "continuity_timescale_gyr": 0.17968233165493813,
+            "orbital_period_area_mean_gyr": 0.17988422056479053,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506313368205846,
+            "pressure_acceleration_rms_fraction": 0.005293469090260278,
+            "max_abs_mean_Rgphi_kms2": 2.2870594307278225e-13
+          }
+        },
+        {
+          "resolution": [
+            384,
+            512
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 90.00042192904738,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.28756071182520765,
+            "normalized_curl_rms_at_minimum": 0.11197565665820845
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 138.86318993872928,
+            "normalized_curl_rms": 0.11197565665820845,
+            "vorticity_residual_timescale_gyr": 0.2986491194229902,
+            "continuity_rms_kms_kpc": 5.441771102681635,
+            "continuity_rms_gyr_inverse": 5.565365506106634,
+            "continuity_timescale_gyr": 0.17968271785613066,
+            "orbital_period_area_mean_gyr": 0.17988428734283415,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506120610595844,
+            "pressure_acceleration_rms_fraction": 0.005293480166343951,
+            "max_abs_mean_Rgphi_kms2": 2.8421709430404007e-13
+          }
+        }
+      ],
+      "velocity_smoothing": [
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.0,
+            "rms_change_from_saved_linear_interpolation_kms": 0.01766611207027136,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.06282147309863717
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 89.85484848558735,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2872584079847549,
+            "normalized_curl_rms_at_minimum": 0.11313379768344393
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 139.56069436350975,
+            "normalized_curl_rms": 0.11313379768344393,
+            "vorticity_residual_timescale_gyr": 0.2960927467482294,
+            "continuity_rms_kms_kpc": 5.441829806678856,
+            "continuity_rms_gyr_inverse": 5.565425543398729,
+            "continuity_timescale_gyr": 0.1796807795202869,
+            "orbital_period_area_mean_gyr": 0.179892507776622,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1248306109655638,
+            "pressure_acceleration_rms_fraction": 0.005307808459309796,
+            "max_abs_mean_Rgphi_kms2": 2.3359092438113294e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.01,
+            "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 90.00501891667497,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2875618099338739,
+            "normalized_curl_rms_at_minimum": 0.11196640597037322
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 138.85146764595302,
+            "normalized_curl_rms": 0.11196640597037322,
+            "vorticity_residual_timescale_gyr": 0.29867286514387337,
+            "continuity_rms_kms_kpc": 5.441829806678856,
+            "continuity_rms_gyr_inverse": 5.565425543398729,
+            "continuity_timescale_gyr": 0.1796807795202869,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506951734534674,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.1,
+            "rms_change_from_saved_linear_interpolation_kms": 0.7222710475114026,
+            "max_abs_change_from_saved_linear_interpolation_kms": 1.4497249328631057
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 88.80539239097632,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2841701341505711,
+            "normalized_curl_rms_at_minimum": 0.11060757424022907
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 140.04365366534998,
+            "normalized_curl_rms": 0.11060757424022907,
+            "vorticity_residual_timescale_gyr": 0.2979348131636482,
+            "continuity_rms_kms_kpc": 5.441829806678856,
+            "continuity_rms_gyr_inverse": 5.565425543398729,
+            "continuity_timescale_gyr": 0.1796807795202869,
+            "orbital_period_area_mean_gyr": 0.17974084149891684,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12300438350036232,
+            "pressure_acceleration_rms_fraction": 0.0052527137886023215,
+            "max_abs_mean_Rgphi_kms2": 2.3447910280083306e-13
+          }
+        }
+      ],
+      "density_guide": {
+        "scope": "Density-guide inclination only, not a self-consistent alternative geometry/velocity reconstruction. Curl unchanged identically for barotropic pressure.",
+        "records": [
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.284085747099239,
+              "continuity_rms_gyr_inverse": 5.404098774702961,
+              "continuity_timescale_gyr": 0.18504473024828558,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12516072967984737,
+              "pressure_acceleration_rms_fraction": 0.007356465461572819,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.360725295079154,
+              "continuity_rms_gyr_inverse": 5.482478972745624,
+              "continuity_timescale_gyr": 0.1823992403748701,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12507914536552253,
+              "pressure_acceleration_rms_fraction": 0.005496882569696392,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.432534773012035,
+              "continuity_rms_gyr_inverse": 5.5559193993931615,
+              "continuity_timescale_gyr": 0.1799882122316648,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12501835912631612,
+              "pressure_acceleration_rms_fraction": 0.0035802774849923924,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.36404725546239,
+              "continuity_rms_gyr_inverse": 5.485876382041359,
+              "continuity_timescale_gyr": 0.18228628032407254,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12514932844645638,
+              "pressure_acceleration_rms_fraction": 0.007208230345965254,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.441829806678856,
+              "continuity_rms_gyr_inverse": 5.565425543398729,
+              "continuity_timescale_gyr": 0.1796807795202869,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12506951734534674,
+              "pressure_acceleration_rms_fraction": 0.005293424981649935,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.480054374450231,
+              "continuity_rms_gyr_inverse": 5.604518273862127,
+              "continuity_timescale_gyr": 0.17842746711411656,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12502050053474362,
+              "pressure_acceleration_rms_fraction": 0.0036969098268686495,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.327105831130977,
+              "continuity_rms_gyr_inverse": 5.448095937983508,
+              "continuity_timescale_gyr": 0.1835503653722603,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1251707602947596,
+              "pressure_acceleration_rms_fraction": 0.0075933867083287235,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.443734245013363,
+              "continuity_rms_gyr_inverse": 5.567373235651008,
+              "continuity_timescale_gyr": 0.17961791991893775,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12507756890522584,
+              "pressure_acceleration_rms_fraction": 0.005515327771515207,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 138.85146764595302,
+              "normalized_curl_rms": 0.11196640597037322,
+              "vorticity_residual_timescale_gyr": 0.29867286514387337,
+              "continuity_rms_kms_kpc": 5.509078867883568,
+              "continuity_rms_gyr_inverse": 5.63420197638069,
+              "continuity_timescale_gyr": 0.17748742487261382,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12502206856818907,
+              "pressure_acceleration_rms_fraction": 0.003751345741678449,
+              "max_abs_mean_Rgphi_kms2": 2.2648549702353193e-13
+            }
+          }
+        ]
+      },
+      "wide_domain": {
+        "pattern_minimum": {
+          "omega_p_kms_kpc": 64.82361016991005,
+          "omega_enters_curl": true,
+          "normalized_curl_rms_at_zero": 0.285284143725656,
+          "normalized_curl_rms_at_minimum": 0.13000442368715356
+        },
+        "sound_speed_cases": {
+          "8.0": {
+            "curl_rms_kms2_kpc2": 147.23633525756205,
+            "normalized_curl_rms": 0.13000442368715356,
+            "vorticity_residual_timescale_gyr": 0.2769222642431415,
+            "continuity_rms_kms_kpc": 4.976398070553476,
+            "continuity_rms_gyr_inverse": 5.089422844864964,
+            "continuity_timescale_gyr": 0.1964859337653507,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.0770821006693919,
+            "pressure_acceleration_rms_fraction": 0.003443544500435672,
+            "max_abs_mean_Rgphi_kms2": 1.2434497875801753e-13
+          },
+          "10.0": {
+            "curl_rms_kms2_kpc2": 147.23633525756205,
+            "normalized_curl_rms": 0.13000442368715356,
+            "vorticity_residual_timescale_gyr": 0.2769222642431415,
+            "continuity_rms_kms_kpc": 4.976398070553476,
+            "continuity_rms_gyr_inverse": 5.089422844864964,
+            "continuity_timescale_gyr": 0.1964859337653507,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.07719031056076421,
+            "pressure_acceleration_rms_fraction": 0.005380538281930737,
+            "max_abs_mean_Rgphi_kms2": 1.2434497875801753e-13
+          },
+          "12.0": {
+            "curl_rms_kms2_kpc2": 147.23633525756205,
+            "normalized_curl_rms": 0.13000442368715356,
+            "vorticity_residual_timescale_gyr": 0.2769222642431415,
+            "continuity_rms_kms_kpc": 4.976398070553476,
+            "continuity_rms_gyr_inverse": 5.089422844864964,
+            "continuity_timescale_gyr": 0.1964859337653507,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.0773882293795924,
+            "pressure_acceleration_rms_fraction": 0.007747975125980262,
+            "max_abs_mean_Rgphi_kms2": 1.2434497875801753e-13
+          }
+        },
+        "inertially_stationary_cs10": {
+          "curl_rms_kms2_kpc2": 270.41029356326777,
+          "normalized_curl_rms": 0.285284143725656,
+          "vorticity_residual_timescale_gyr": 0.15078205345332657,
+          "continuity_rms_kms_kpc": 4.976398070553476,
+          "continuity_rms_gyr_inverse": 5.089422844864964,
+          "continuity_timescale_gyr": 0.1964859337653507,
+          "orbital_period_area_mean_gyr": 0.18715839983754273,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.11614993591947718,
+          "pressure_acceleration_rms_fraction": 0.005380538281930737,
+          "max_abs_mean_Rgphi_kms2": 2.2382096176443156e-13
+        },
+        "grid": {
+          "resolution": [
+            96,
+            128
+          ],
+          "nominal_bounds_kpc": [
+            2.18,
+            4.38
+          ]
+        },
+        "physical_radius_bounds_kpc": [
+          2.1612793691042107,
+          4.308381698901625
+        ]
+      }
+    },
+    "point_cap10": {
+      "grid_convergence": [
+        {
+          "resolution": [
+            96,
+            128
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.93754209952125,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4535173381972693,
+            "normalized_curl_rms_at_minimum": 0.18728567306743693
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 271.48213882380855,
+            "normalized_curl_rms": 0.18728567306743693,
+            "vorticity_residual_timescale_gyr": 0.15315184909174553,
+            "continuity_rms_kms_kpc": 8.070561687711113,
+            "continuity_rms_gyr_inverse": 8.25386161677387,
+            "continuity_timescale_gyr": 0.12115541142194036,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797566114922297,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+          }
+        },
+        {
+          "resolution": [
+            192,
+            256
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.93184939433772,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4535240930228984,
+            "normalized_curl_rms_at_minimum": 0.18729205322794645
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 271.4817371553683,
+            "normalized_curl_rms": 0.18729205322794645,
+            "vorticity_residual_timescale_gyr": 0.1531527861235293,
+            "continuity_rms_kms_kpc": 8.070471585984405,
+            "continuity_rms_gyr_inverse": 8.253769468641874,
+            "continuity_timescale_gyr": 0.12115676404571862,
+            "orbital_period_area_mean_gyr": 0.17988422056479053,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23795632361550184,
+            "pressure_acceleration_rms_fraction": 0.005293469090260278,
+            "max_abs_mean_Rgphi_kms2": 1.2434497875801753e-13
+          }
+        },
+        {
+          "resolution": [
+            384,
+            512
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.93032722807214,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4535253449596994,
+            "normalized_curl_rms_at_minimum": 0.1872936304343328
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 271.48132464572006,
+            "normalized_curl_rms": 0.1872936304343328,
+            "vorticity_residual_timescale_gyr": 0.15315319713372547,
+            "continuity_rms_kms_kpc": 8.070449133710587,
+            "continuity_rms_gyr_inverse": 8.253746506428309,
+            "continuity_timescale_gyr": 0.12115710110810464,
+            "orbital_period_area_mean_gyr": 0.17988428734283415,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2379511654163681,
+            "pressure_acceleration_rms_fraction": 0.005293480166343951,
+            "max_abs_mean_Rgphi_kms2": 3.410605131648481e-13
+          }
+        }
+      ],
+      "velocity_smoothing": [
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.0,
+            "rms_change_from_saved_linear_interpolation_kms": 0.01766611207027136,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.06282147309863717
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 86.98561679486286,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4527519082273426,
+            "normalized_curl_rms_at_minimum": 0.18793502106988438
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 273.1120574468354,
+            "normalized_curl_rms": 0.18793502106988438,
+            "vorticity_residual_timescale_gyr": 0.15169640578755303,
+            "continuity_rms_kms_kpc": 8.070561687711113,
+            "continuity_rms_gyr_inverse": 8.25386161677387,
+            "continuity_timescale_gyr": 0.12115541142194036,
+            "orbital_period_area_mean_gyr": 0.179892507776622,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23833276959599206,
+            "pressure_acceleration_rms_fraction": 0.005307808459309796,
+            "max_abs_mean_Rgphi_kms2": 1.652011860642233e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.01,
+            "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 86.93754209952125,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4535173381972693,
+            "normalized_curl_rms_at_minimum": 0.18728567306743693
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 271.48213882380855,
+            "normalized_curl_rms": 0.18728567306743693,
+            "vorticity_residual_timescale_gyr": 0.15315184909174553,
+            "continuity_rms_kms_kpc": 8.070561687711113,
+            "continuity_rms_gyr_inverse": 8.25386161677387,
+            "continuity_timescale_gyr": 0.12115541142194036,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797566114922297,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.1,
+            "rms_change_from_saved_linear_interpolation_kms": 0.7222710475114026,
+            "max_abs_change_from_saved_linear_interpolation_kms": 1.4497249328631057
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 85.54897888592427,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.44907815377595534,
+            "normalized_curl_rms_at_minimum": 0.18439290648767448
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 265.80687411888937,
+            "normalized_curl_rms": 0.1843929064876745,
+            "vorticity_residual_timescale_gyr": 0.15737012233107428,
+            "continuity_rms_kms_kpc": 8.070561687711113,
+            "continuity_rms_gyr_inverse": 8.25386161677387,
+            "continuity_timescale_gyr": 0.12115541142194036,
+            "orbital_period_area_mean_gyr": 0.17974084149891684,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2329544102306645,
+            "pressure_acceleration_rms_fraction": 0.0052527137886023215,
+            "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+          }
+        }
+      ],
+      "density_guide": {
+        "scope": "Density-guide inclination only, not a self-consistent alternative geometry/velocity reconstruction. Curl unchanged identically for barotropic pressure.",
+        "records": [
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 7.89856179167923,
+              "continuity_rms_gyr_inverse": 8.07795523071547,
+              "continuity_timescale_gyr": 0.1237937041539446,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23803300725434814,
+              "pressure_acceleration_rms_fraction": 0.007356465461572819,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 7.979970950614545,
+              "continuity_rms_gyr_inverse": 8.161213367904754,
+              "continuity_timescale_gyr": 0.12253079963975162,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.237990345130887,
+              "pressure_acceleration_rms_fraction": 0.005496882569696392,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.082459910817745,
+              "continuity_rms_gyr_inverse": 8.26603007428745,
+              "continuity_timescale_gyr": 0.12097705803304885,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23796613129530703,
+              "pressure_acceleration_rms_fraction": 0.0035802774849923924,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.011225339152695,
+              "continuity_rms_gyr_inverse": 8.193177611273784,
+              "continuity_timescale_gyr": 0.12205276724673995,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2380205653631687,
+              "pressure_acceleration_rms_fraction": 0.007208230345965254,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.070561687711113,
+              "continuity_rms_gyr_inverse": 8.25386161677387,
+              "continuity_timescale_gyr": 0.12115541142194036,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797566114922297,
+              "pressure_acceleration_rms_fraction": 0.005293424981649935,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.130502286981287,
+              "continuity_rms_gyr_inverse": 8.315163596827606,
+              "continuity_timescale_gyr": 0.12026221593301173,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23795955903027222,
+              "pressure_acceleration_rms_fraction": 0.0036969098268686495,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 7.924704211354775,
+              "continuity_rms_gyr_inverse": 8.104691401341379,
+              "continuity_timescale_gyr": 0.1233853271494697,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2380290868939353,
+              "pressure_acceleration_rms_fraction": 0.0075933867083287235,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.065392017324392,
+              "continuity_rms_gyr_inverse": 8.248574531980093,
+              "continuity_timescale_gyr": 0.12123306834689498,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23797840644458568,
+              "pressure_acceleration_rms_fraction": 0.005515327771515207,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 271.48213882380855,
+              "normalized_curl_rms": 0.18728567306743693,
+              "vorticity_residual_timescale_gyr": 0.15315184909174553,
+              "continuity_rms_kms_kpc": 8.163279041007147,
+              "continuity_rms_gyr_inverse": 8.348684781900564,
+              "continuity_timescale_gyr": 0.11977934562434775,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23795778575768567,
+              "pressure_acceleration_rms_fraction": 0.003751345741678449,
+              "max_abs_mean_Rgphi_kms2": 1.7053025658242404e-13
+            }
+          }
+        ]
+      },
+      "wide_domain": {
+        "pattern_minimum": {
+          "omega_p_kms_kpc": 63.480857906011934,
+          "omega_enters_curl": true,
+          "normalized_curl_rms_at_zero": 0.4861533325237371,
+          "normalized_curl_rms_at_minimum": 0.21320680078354076
+        },
+        "sound_speed_cases": {
+          "8.0": {
+            "curl_rms_kms2_kpc2": 221.82395400684874,
+            "normalized_curl_rms": 0.21320680078354076,
+            "vorticity_residual_timescale_gyr": 0.18461875768729055,
+            "continuity_rms_kms_kpc": 7.727235290913442,
+            "continuity_rms_gyr_inverse": 7.902737534187587,
+            "continuity_timescale_gyr": 0.126538429964801,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1541891232314724,
+            "pressure_acceleration_rms_fraction": 0.003443544500435672,
+            "max_abs_mean_Rgphi_kms2": 1.0125233984581428e-13
+          },
+          "10.0": {
+            "curl_rms_kms2_kpc2": 221.82395400684874,
+            "normalized_curl_rms": 0.21320680078354076,
+            "vorticity_residual_timescale_gyr": 0.18461875768729055,
+            "continuity_rms_kms_kpc": 7.727235290913442,
+            "continuity_rms_gyr_inverse": 7.902737534187587,
+            "continuity_timescale_gyr": 0.126538429964801,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.15423550965066768,
+            "pressure_acceleration_rms_fraction": 0.005380538281930737,
+            "max_abs_mean_Rgphi_kms2": 1.0125233984581428e-13
+          },
+          "12.0": {
+            "curl_rms_kms2_kpc2": 221.82395400684874,
+            "normalized_curl_rms": 0.21320680078354076,
+            "vorticity_residual_timescale_gyr": 0.18461875768729055,
+            "continuity_rms_kms_kpc": 7.727235290913442,
+            "continuity_rms_gyr_inverse": 7.902737534187587,
+            "continuity_timescale_gyr": 0.126538429964801,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.15432520496994223,
+            "pressure_acceleration_rms_fraction": 0.007747975125980262,
+            "max_abs_mean_Rgphi_kms2": 1.0125233984581428e-13
+          }
+        },
+        "inertially_stationary_cs10": {
+          "curl_rms_kms2_kpc2": 542.1160437054291,
+          "normalized_curl_rms": 0.4861533325237371,
+          "vorticity_residual_timescale_gyr": 0.07554261359636083,
+          "continuity_rms_kms_kpc": 7.727235290913442,
+          "continuity_rms_gyr_inverse": 7.902737534187587,
+          "continuity_timescale_gyr": 0.126538429964801,
+          "orbital_period_area_mean_gyr": 0.18715839983754273,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.20164464738886675,
+          "pressure_acceleration_rms_fraction": 0.005380538281930737,
+          "max_abs_mean_Rgphi_kms2": 1.3500311979441904e-13
+        },
+        "grid": {
+          "resolution": [
+            96,
+            128
+          ],
+          "nominal_bounds_kpc": [
+            2.18,
+            4.38
+          ]
+        },
+        "physical_radius_bounds_kpc": [
+          2.1612793691042107,
+          4.308381698901625
+        ]
+      }
+    },
+    "beam_cap5": {
+      "grid_convergence": [
+        {
+          "resolution": [
+            96,
+            128
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 88.74849640708796,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2917402382413099,
+            "normalized_curl_rms_at_minimum": 0.1243881059669952
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 164.5649293161114,
+            "normalized_curl_rms": 0.1243881059669952,
+            "vorticity_residual_timescale_gyr": 0.2520055316502588,
+            "continuity_rms_kms_kpc": 5.661231934935133,
+            "continuity_rms_gyr_inverse": 5.7898107690033385,
+            "continuity_timescale_gyr": 0.172717216485495,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12418172162237394,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+          }
+        },
+        {
+          "resolution": [
+            192,
+            256
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 88.74393234324354,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2917398744171184,
+            "normalized_curl_rms_at_minimum": 0.12440065402474551
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 164.5937977257708,
+            "normalized_curl_rms": 0.12440065402474552,
+            "vorticity_residual_timescale_gyr": 0.2519623248901551,
+            "continuity_rms_kms_kpc": 5.661231808081443,
+            "continuity_rms_gyr_inverse": 5.789810639268527,
+            "continuity_timescale_gyr": 0.172717220355645,
+            "orbital_period_area_mean_gyr": 0.17988422056479053,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12417323992732723,
+            "pressure_acceleration_rms_fraction": 0.005293469090260278,
+            "max_abs_mean_Rgphi_kms2": 2.149391775674303e-13
+          }
+        },
+        {
+          "resolution": [
+            384,
+            512
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 88.74260636194322,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2917394351653437,
+            "normalized_curl_rms_at_minimum": 0.12440414110894789
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 164.6011958045519,
+            "normalized_curl_rms": 0.12440414110894789,
+            "vorticity_residual_timescale_gyr": 0.2519512496913828,
+            "continuity_rms_kms_kpc": 5.661231826039262,
+            "continuity_rms_gyr_inverse": 5.789810657634207,
+            "continuity_timescale_gyr": 0.17271721980777405,
+            "orbital_period_area_mean_gyr": 0.17988428734283415,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12417078440730037,
+            "pressure_acceleration_rms_fraction": 0.005293480166343951,
+            "max_abs_mean_Rgphi_kms2": 2.8421709430404007e-13
+          }
+        }
+      ],
+      "velocity_smoothing": [
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.0,
+            "rms_change_from_saved_linear_interpolation_kms": 0.01766611207027136,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.06282147309863717
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 88.62165307470637,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.29138932769582515,
+            "normalized_curl_rms_at_minimum": 0.12516645235850957
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 164.73489874272852,
+            "normalized_curl_rms": 0.12516645235850957,
+            "vorticity_residual_timescale_gyr": 0.2508455516280634,
+            "continuity_rms_kms_kpc": 5.661231934935133,
+            "continuity_rms_gyr_inverse": 5.7898107690033385,
+            "continuity_timescale_gyr": 0.172717216485495,
+            "orbital_period_area_mean_gyr": 0.179892507776622,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12396710272699453,
+            "pressure_acceleration_rms_fraction": 0.005307808459309796,
+            "max_abs_mean_Rgphi_kms2": 2.362554596402333e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.01,
+            "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 88.74849640708796,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2917402382413099,
+            "normalized_curl_rms_at_minimum": 0.1243881059669952
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 164.5649293161114,
+            "normalized_curl_rms": 0.1243881059669952,
+            "vorticity_residual_timescale_gyr": 0.2520055316502588,
+            "continuity_rms_kms_kpc": 5.661231934935133,
+            "continuity_rms_gyr_inverse": 5.7898107690033385,
+            "continuity_timescale_gyr": 0.172717216485495,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12418172162237394,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.1,
+            "rms_change_from_saved_linear_interpolation_kms": 0.7222710475114026,
+            "max_abs_change_from_saved_linear_interpolation_kms": 1.4497249328631057
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 87.52139277054809,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.2885685174696047,
+            "normalized_curl_rms_at_minimum": 0.1238513719488517
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 166.45643846033585,
+            "normalized_curl_rms": 0.1238513719488517,
+            "vorticity_residual_timescale_gyr": 0.2506600907748437,
+            "continuity_rms_kms_kpc": 5.661231934935133,
+            "continuity_rms_gyr_inverse": 5.7898107690033385,
+            "continuity_timescale_gyr": 0.172717216485495,
+            "orbital_period_area_mean_gyr": 0.17974084149891684,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12211862846300449,
+            "pressure_acceleration_rms_fraction": 0.0052527137886023215,
+            "max_abs_mean_Rgphi_kms2": 2.1405099914773018e-13
+          }
+        }
+      ],
+      "density_guide": {
+        "scope": "Density-guide inclination only, not a self-consistent alternative geometry/velocity reconstruction. Curl unchanged identically for barotropic pressure.",
+        "records": [
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.50865667946073,
+              "continuity_rms_gyr_inverse": 5.6337701991447116,
+              "continuity_timescale_gyr": 0.17750102766914677,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1242739427185742,
+              "pressure_acceleration_rms_fraction": 0.007356465461572819,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.58180433023387,
+              "continuity_rms_gyr_inverse": 5.708579191434916,
+              "continuity_timescale_gyr": 0.17517493696161526,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.124191896831593,
+              "pressure_acceleration_rms_fraction": 0.005496882569696392,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.654250038315804,
+              "continuity_rms_gyr_inverse": 5.78267029839566,
+              "continuity_timescale_gyr": 0.17293048858023938,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12413083772968514,
+              "pressure_acceleration_rms_fraction": 0.0035802774849923924,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.586841652067428,
+              "continuity_rms_gyr_inverse": 5.7137309217533465,
+              "continuity_timescale_gyr": 0.17501699217105143,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12426213573319178,
+              "pressure_acceleration_rms_fraction": 0.007208230345965254,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.661231934935133,
+              "continuity_rms_gyr_inverse": 5.7898107690033385,
+              "continuity_timescale_gyr": 0.172717216485495,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12418172162237394,
+              "pressure_acceleration_rms_fraction": 0.005293424981649935,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.7008496217916615,
+              "continuity_rms_gyr_inverse": 5.830328259302481,
+              "continuity_timescale_gyr": 0.17151692932631485,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.12413275819973216,
+              "pressure_acceleration_rms_fraction": 0.0036969098268686495,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.549150987262407,
+              "continuity_rms_gyr_inverse": 5.675184220348592,
+              "continuity_timescale_gyr": 0.1762057338005807,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1242824025191058,
+              "pressure_acceleration_rms_fraction": 0.0075933867083287235,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.662994872004224,
+              "continuity_rms_gyr_inverse": 5.791613746190108,
+              "continuity_timescale_gyr": 0.17266344818969137,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1241893910583208,
+              "pressure_acceleration_rms_fraction": 0.005515327771515207,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 164.5649293161114,
+              "normalized_curl_rms": 0.1243881059669952,
+              "vorticity_residual_timescale_gyr": 0.2520055316502588,
+              "continuity_rms_kms_kpc": 5.729393337113641,
+              "continuity_rms_gyr_inverse": 5.859520264197871,
+              "continuity_timescale_gyr": 0.17066243564512926,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.1241341223325849,
+              "pressure_acceleration_rms_fraction": 0.003751345741678449,
+              "max_abs_mean_Rgphi_kms2": 2.1582735598713043e-13
+            }
+          }
+        ]
+      },
+      "wide_domain": {
+        "pattern_minimum": {
+          "omega_p_kms_kpc": 63.10310346783544,
+          "omega_enters_curl": true,
+          "normalized_curl_rms_at_zero": 0.28819682436003663,
+          "normalized_curl_rms_at_minimum": 0.14460253855378274
+        },
+        "sound_speed_cases": {
+          "8.0": {
+            "curl_rms_kms2_kpc2": 187.48660448267688,
+            "normalized_curl_rms": 0.14460253855378274,
+            "vorticity_residual_timescale_gyr": 0.21747664495185434,
+            "continuity_rms_kms_kpc": 5.256676143719791,
+            "continuity_rms_gyr_inverse": 5.376066639887722,
+            "continuity_timescale_gyr": 0.1860095990218017,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.07506919535630556,
+            "pressure_acceleration_rms_fraction": 0.003443544500435672,
+            "max_abs_mean_Rgphi_kms2": 1.2256862191861728e-13
+          },
+          "10.0": {
+            "curl_rms_kms2_kpc2": 187.48660448267688,
+            "normalized_curl_rms": 0.14460253855378274,
+            "vorticity_residual_timescale_gyr": 0.21747664495185434,
+            "continuity_rms_kms_kpc": 5.256676143719791,
+            "continuity_rms_gyr_inverse": 5.376066639887722,
+            "continuity_timescale_gyr": 0.1860095990218017,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.07518068846544068,
+            "pressure_acceleration_rms_fraction": 0.005380538281930737,
+            "max_abs_mean_Rgphi_kms2": 1.2256862191861728e-13
+          },
+          "12.0": {
+            "curl_rms_kms2_kpc2": 187.48660448267688,
+            "normalized_curl_rms": 0.14460253855378274,
+            "vorticity_residual_timescale_gyr": 0.21747664495185434,
+            "continuity_rms_kms_kpc": 5.256676143719791,
+            "continuity_rms_gyr_inverse": 5.376066639887722,
+            "continuity_timescale_gyr": 0.1860095990218017,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.07538435408386822,
+            "pressure_acceleration_rms_fraction": 0.007747975125980262,
+            "max_abs_mean_Rgphi_kms2": 1.2256862191861728e-13
+          }
+        },
+        "inertially_stationary_cs10": {
+          "curl_rms_kms2_kpc2": 278.00469011063956,
+          "normalized_curl_rms": 0.28819682436003663,
+          "vorticity_residual_timescale_gyr": 0.1466664382535444,
+          "continuity_rms_kms_kpc": 5.256676143719791,
+          "continuity_rms_gyr_inverse": 5.376066639887722,
+          "continuity_timescale_gyr": 0.1860095990218017,
+          "orbital_period_area_mean_gyr": 0.18715839983754273,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.11647846066779233,
+          "pressure_acceleration_rms_fraction": 0.005380538281930737,
+          "max_abs_mean_Rgphi_kms2": 2.042810365310288e-13
+        },
+        "grid": {
+          "resolution": [
+            96,
+            128
+          ],
+          "nominal_bounds_kpc": [
+            2.18,
+            4.38
+          ]
+        },
+        "physical_radius_bounds_kpc": [
+          2.1612793691042107,
+          4.308381698901625
+        ]
+      }
+    },
+    "beam_cap10": {
+      "grid_convergence": [
+        {
+          "resolution": [
+            96,
+            128
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.9989155519431,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.46384526682313804,
+            "normalized_curl_rms_at_minimum": 0.2072649771851642
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 311.8610517417135,
+            "normalized_curl_rms": 0.2072649771851642,
+            "vorticity_residual_timescale_gyr": 0.1333186360691519,
+            "continuity_rms_kms_kpc": 8.434062659522379,
+            "continuity_rms_gyr_inverse": 8.625618482651184,
+            "continuity_timescale_gyr": 0.1159337155951556,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23939845582807576,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+          }
+        },
+        {
+          "resolution": [
+            192,
+            256
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.98838542990387,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.46384512351454255,
+            "normalized_curl_rms_at_minimum": 0.2072873664615475
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 311.8907666723267,
+            "normalized_curl_rms": 0.2072873664615475,
+            "vorticity_residual_timescale_gyr": 0.13330657731709689,
+            "continuity_rms_kms_kpc": 8.433929582598152,
+            "continuity_rms_gyr_inverse": 8.62548238326189,
+            "continuity_timescale_gyr": 0.11593554488506543,
+            "orbital_period_area_mean_gyr": 0.17988422056479053,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23936292710466892,
+            "pressure_acceleration_rms_fraction": 0.005293469090260278,
+            "max_abs_mean_Rgphi_kms2": 1.4033219031261979e-13
+          }
+        },
+        {
+          "resolution": [
+            384,
+            512
+          ],
+          "pattern": {
+            "omega_p_kms_kpc": 86.98564604543355,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.46384460086899193,
+            "normalized_curl_rms_at_minimum": 0.20729289825006034
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 311.8977815272535,
+            "normalized_curl_rms": 0.20729289825006034,
+            "vorticity_residual_timescale_gyr": 0.13330374047915988,
+            "continuity_rms_kms_kpc": 8.433896398658495,
+            "continuity_rms_gyr_inverse": 8.62544844564312,
+            "continuity_timescale_gyr": 0.11593600104411027,
+            "orbital_period_area_mean_gyr": 0.17988428734283415,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2393536940332336,
+            "pressure_acceleration_rms_fraction": 0.005293480166343951,
+            "max_abs_mean_Rgphi_kms2": 3.410605131648481e-13
+          }
+        }
+      ],
+      "velocity_smoothing": [
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.0,
+            "rms_change_from_saved_linear_interpolation_kms": 0.01766611207027136,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.06282147309863717
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 87.09785106548068,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4629408154593661,
+            "normalized_curl_rms_at_minimum": 0.20708727761463025
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 312.85012505083324,
+            "normalized_curl_rms": 0.20708727761463025,
+            "vorticity_residual_timescale_gyr": 0.13242447021122303,
+            "continuity_rms_kms_kpc": 8.434062659522379,
+            "continuity_rms_gyr_inverse": 8.625618482651184,
+            "continuity_timescale_gyr": 0.1159337155951556,
+            "orbital_period_area_mean_gyr": 0.179892507776622,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2399083956834692,
+            "pressure_acceleration_rms_fraction": 0.005307808459309796,
+            "max_abs_mean_Rgphi_kms2": 1.794120407794253e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.01,
+            "rms_change_from_saved_linear_interpolation_kms": 0.18636541574065243,
+            "max_abs_change_from_saved_linear_interpolation_kms": 0.4582292782155264
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 86.9989155519431,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.46384526682313804,
+            "normalized_curl_rms_at_minimum": 0.2072649771851642
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 311.8610517417135,
+            "normalized_curl_rms": 0.2072649771851642,
+            "vorticity_residual_timescale_gyr": 0.1333186360691519,
+            "continuity_rms_kms_kpc": 8.434062659522379,
+            "continuity_rms_gyr_inverse": 8.625618482651184,
+            "continuity_timescale_gyr": 0.1159337155951556,
+            "orbital_period_area_mean_gyr": 0.1798839534457806,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23939845582807576,
+            "pressure_acceleration_rms_fraction": 0.005293424981649935,
+            "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+          }
+        },
+        {
+          "interpolation": {
+            "lambda_kpc3": 0.1,
+            "rms_change_from_saved_linear_interpolation_kms": 0.7222710475114026,
+            "max_abs_change_from_saved_linear_interpolation_kms": 1.4497249328631057
+          },
+          "pattern": {
+            "omega_p_kms_kpc": 85.45511741413472,
+            "omega_enters_curl": true,
+            "normalized_curl_rms_at_zero": 0.4591311742561865,
+            "normalized_curl_rms_at_minimum": 0.2052784926184391
+          },
+          "diagnostics": {
+            "curl_rms_kms2_kpc2": 306.3660830173746,
+            "normalized_curl_rms": 0.2052784926184391,
+            "vorticity_residual_timescale_gyr": 0.13653262471945998,
+            "continuity_rms_kms_kpc": 8.434062659522379,
+            "continuity_rms_gyr_inverse": 8.625618482651184,
+            "continuity_timescale_gyr": 0.1159337155951556,
+            "orbital_period_area_mean_gyr": 0.17974084149891684,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23389732720130418,
+            "pressure_acceleration_rms_fraction": 0.0052527137886023215,
+            "max_abs_mean_Rgphi_kms2": 1.4033219031261979e-13
+          }
+        }
+      ],
+      "density_guide": {
+        "scope": "Density-guide inclination only, not a self-consistent alternative geometry/velocity reconstruction. Curl unchanged identically for barotropic pressure.",
+        "records": [
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.260573176019763,
+              "continuity_rms_gyr_inverse": 8.448188677365565,
+              "continuity_timescale_gyr": 0.1183685684813368,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23945232296539593,
+              "pressure_acceleration_rms_fraction": 0.007356465461572819,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.335009702926182,
+              "continuity_rms_gyr_inverse": 8.524315818956511,
+              "continuity_timescale_gyr": 0.11731146771641003,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2394100869028411,
+              "pressure_acceleration_rms_fraction": 0.005496882569696392,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 63.0,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.444458358476949,
+              "continuity_rms_gyr_inverse": 8.636250290436175,
+              "continuity_timescale_gyr": 0.11579099335592494,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2393881748987684,
+              "pressure_acceleration_rms_fraction": 0.0035802774849923924,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.39124282095751,
+              "continuity_rms_gyr_inverse": 8.5818261128456,
+              "continuity_timescale_gyr": 0.11652531604003982,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23944537099656685,
+              "pressure_acceleration_rms_fraction": 0.007208230345965254,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.434062659522379,
+              "continuity_rms_gyr_inverse": 8.625618482651184,
+              "continuity_timescale_gyr": 0.1159337155951556,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23939845582807576,
+              "pressure_acceleration_rms_fraction": 0.005293424981649935,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 66.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.496538180484631,
+              "continuity_rms_gyr_inverse": 8.689512957956847,
+              "continuity_timescale_gyr": 0.11508124849325602,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23938326255011952,
+              "pressure_acceleration_rms_fraction": 0.0036969098268686495,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.0,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.291953395179448,
+              "continuity_rms_gyr_inverse": 8.480281609241974,
+              "continuity_timescale_gyr": 0.1179206123190745,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23944871499551426,
+              "pressure_acceleration_rms_fraction": 0.0075933867083287235,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.01,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.429620267810071,
+              "continuity_rms_gyr_inverse": 8.621075194605108,
+              "continuity_timescale_gyr": 0.11599481241339589,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23940080868964736,
+              "pressure_acceleration_rms_fraction": 0.005515327771515207,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          },
+          {
+            "guide_inclination_deg": 69.41225843492695,
+            "guide_smoothing_lambda_kpc3": 0.1,
+            "diagnostics": {
+              "curl_rms_kms2_kpc2": 311.8610517417135,
+              "normalized_curl_rms": 0.2072649771851642,
+              "vorticity_residual_timescale_gyr": 0.1333186360691519,
+              "continuity_rms_kms_kpc": 8.532486664912875,
+              "continuity_rms_gyr_inverse": 8.726277910296568,
+              "continuity_timescale_gyr": 0.11459639611294643,
+              "orbital_period_area_mean_gyr": 0.1798839534457806,
+              "required_force_minus_fixed_axisymmetric_rms_fraction": 0.23938247721889938,
+              "pressure_acceleration_rms_fraction": 0.003751345741678449,
+              "max_abs_mean_Rgphi_kms2": 1.5276668818842154e-13
+            }
+          }
+        ]
+      },
+      "wide_domain": {
+        "pattern_minimum": {
+          "omega_p_kms_kpc": 57.43095386162787,
+          "omega_enters_curl": true,
+          "normalized_curl_rms_at_zero": 0.47705065013299836,
+          "normalized_curl_rms_at_minimum": 0.25233421710486503
+        },
+        "sound_speed_cases": {
+          "8.0": {
+            "curl_rms_kms2_kpc2": 276.6665625110197,
+            "normalized_curl_rms": 0.25233421710486503,
+            "vorticity_residual_timescale_gyr": 0.1480642774607241,
+            "continuity_rms_kms_kpc": 7.969427556914795,
+            "continuity_rms_gyr_inverse": 8.150430510907153,
+            "continuity_timescale_gyr": 0.12269290544367806,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.13953865963981385,
+            "pressure_acceleration_rms_fraction": 0.003443544500435672,
+            "max_abs_mean_Rgphi_kms2": 8.43769498715119e-14
+          },
+          "10.0": {
+            "curl_rms_kms2_kpc2": 276.6665625110197,
+            "normalized_curl_rms": 0.25233421710486503,
+            "vorticity_residual_timescale_gyr": 0.1480642774607241,
+            "continuity_rms_kms_kpc": 7.969427556914795,
+            "continuity_rms_gyr_inverse": 8.150430510907153,
+            "continuity_timescale_gyr": 0.12269290544367806,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.13959727980510853,
+            "pressure_acceleration_rms_fraction": 0.005380538281930737,
+            "max_abs_mean_Rgphi_kms2": 8.43769498715119e-14
+          },
+          "12.0": {
+            "curl_rms_kms2_kpc2": 276.6665625110197,
+            "normalized_curl_rms": 0.25233421710486503,
+            "vorticity_residual_timescale_gyr": 0.1480642774607241,
+            "continuity_rms_kms_kpc": 7.969427556914795,
+            "continuity_rms_gyr_inverse": 8.150430510907153,
+            "continuity_timescale_gyr": 0.12269290544367806,
+            "orbital_period_area_mean_gyr": 0.18715839983754273,
+            "required_force_minus_fixed_axisymmetric_rms_fraction": 0.13970536930498545,
+            "pressure_acceleration_rms_fraction": 0.007747975125980262,
+            "max_abs_mean_Rgphi_kms2": 8.43769498715119e-14
+          }
+        },
+        "inertially_stationary_cs10": {
+          "curl_rms_kms2_kpc2": 497.8655031766439,
+          "normalized_curl_rms": 0.47705065013299836,
+          "vorticity_residual_timescale_gyr": 0.08228012267241201,
+          "continuity_rms_kms_kpc": 7.969427556914795,
+          "continuity_rms_gyr_inverse": 8.150430510907153,
+          "continuity_timescale_gyr": 0.12269290544367806,
+          "orbital_period_area_mean_gyr": 0.18715839983754273,
+          "required_force_minus_fixed_axisymmetric_rms_fraction": 0.2023550449589198,
+          "pressure_acceleration_rms_fraction": 0.005380538281930737,
+          "max_abs_mean_Rgphi_kms2": 1.1368683772161603e-13
+        },
+        "grid": {
+          "resolution": [
+            96,
+            128
+          ],
+          "nominal_bounds_kpc": [
+            2.18,
+            4.38
+          ]
+        },
+        "physical_radius_bounds_kpc": [
+          2.1612793691042107,
+          4.308381698901625
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 7.700563200000033
+}

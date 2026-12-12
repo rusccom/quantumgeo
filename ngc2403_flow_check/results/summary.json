@@ -1,0 +1,173 @@
+{
+  "sample_count": 783,
+  "velocity_comparison": [
+    {
+      "model": "fixed_circular",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 7.370743479754805,
+      "max_abs_ring_c1_residual_kms": 5.558991399189992,
+      "max_gaussian_minus_centroid_kms": 0.01475214766472277
+    },
+    {
+      "model": "fixed_circular",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 7.370743479754805,
+      "max_abs_ring_c1_residual_kms": 5.558991399189992,
+      "max_gaussian_minus_centroid_kms": 0.01475214766472277
+    },
+    {
+      "model": "fixed_circular",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 7.370743479754805,
+      "max_abs_ring_c1_residual_kms": 5.558991399189992,
+      "max_gaussian_minus_centroid_kms": 0.01475214766472277
+    },
+    {
+      "model": "circular_control",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 6.840399943675445,
+      "max_abs_ring_c1_residual_kms": 0.9235066289272282,
+      "max_gaussian_minus_centroid_kms": 0.021935585945556113
+    },
+    {
+      "model": "circular_control",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 7.765486781353346,
+      "max_abs_ring_c1_residual_kms": 1.227474539331368,
+      "max_gaussian_minus_centroid_kms": 0.24659086646977357
+    },
+    {
+      "model": "circular_control",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 7.85158757512993,
+      "max_abs_ring_c1_residual_kms": 2.0392200682484685,
+      "max_gaussian_minus_centroid_kms": 0.19911085818612406
+    },
+    {
+      "model": "fixed_radial",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 6.874741016486237,
+      "max_abs_ring_c1_residual_kms": 5.668706822600868,
+      "max_gaussian_minus_centroid_kms": 0.06451602189426353
+    },
+    {
+      "model": "fixed_radial",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 7.352856514306074,
+      "max_abs_ring_c1_residual_kms": 5.849954628788794,
+      "max_gaussian_minus_centroid_kms": 0.06698177402856231
+    },
+    {
+      "model": "fixed_radial",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 7.407752117647426,
+      "max_abs_ring_c1_residual_kms": 5.869946729510076,
+      "max_gaussian_minus_centroid_kms": 0.16663607711200257
+    },
+    {
+      "model": "radial_control",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 6.281978870368171,
+      "max_abs_ring_c1_residual_kms": 1.0866027868258499,
+      "max_gaussian_minus_centroid_kms": 0.05646402266702921
+    },
+    {
+      "model": "radial_control",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 7.687058547483063,
+      "max_abs_ring_c1_residual_kms": 1.2391662933434304,
+      "max_gaussian_minus_centroid_kms": 0.3509293984937898
+    },
+    {
+      "model": "radial_control",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 7.809747591318898,
+      "max_abs_ring_c1_residual_kms": 1.8110476920818002,
+      "max_gaussian_minus_centroid_kms": 0.26213098268155477
+    },
+    {
+      "model": "fixed_harmonic",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 5.080354993946742,
+      "max_abs_ring_c1_residual_kms": 5.946783028472865,
+      "max_gaussian_minus_centroid_kms": 0.3932683489300359
+    },
+    {
+      "model": "fixed_harmonic",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 8.562620760566787,
+      "max_abs_ring_c1_residual_kms": 11.928350030028042,
+      "max_gaussian_minus_centroid_kms": 0.8904548368370797
+    },
+    {
+      "model": "fixed_harmonic",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 8.020052416113813,
+      "max_abs_ring_c1_residual_kms": 10.863199027766456,
+      "max_gaussian_minus_centroid_kms": 0.7824658346816307
+    },
+    {
+      "model": "harmonic_control",
+      "partition": "in_sample",
+      "weighted_los_rms_kms": 4.419945740267116,
+      "max_abs_ring_c1_residual_kms": 0.5225388951361651,
+      "max_gaussian_minus_centroid_kms": 0.7269663084719582
+    },
+    {
+      "model": "harmonic_control",
+      "partition": "heldout_offset0",
+      "weighted_los_rms_kms": 8.045261015473335,
+      "max_abs_ring_c1_residual_kms": 1.1698340852339584,
+      "max_gaussian_minus_centroid_kms": 1.6488246571461502
+    },
+    {
+      "model": "harmonic_control",
+      "partition": "heldout_offset2",
+      "weighted_los_rms_kms": 8.035546902705683,
+      "max_abs_ring_c1_residual_kms": 1.1553020333797548,
+      "max_gaussian_minus_centroid_kms": 1.1643777985008512
+    }
+  ],
+  "high_order_gain_relative_to_fixed_circular": {
+    "fixed_harmonic": {
+      "in_sample_rms_reduction_kms": 2.290388485808063,
+      "heldout_rms_reduction_kms": [
+        -1.1918772808119824,
+        -0.6493089363590085
+      ]
+    },
+    "harmonic_control": {
+      "in_sample_rms_reduction_kms": 2.9507977394876885,
+      "heldout_rms_reduction_kms": [
+        -0.6745175357185298,
+        -0.6648034229508779
+      ]
+    }
+  },
+  "gravity_identified": false,
+  "spatial_quadrature": {
+    "fixed_harmonic": {
+      "comparison": "1pixel to0.5pixel quadrature, same fitted coefficients",
+      "max_sample_difference_kms": 0.020223890282352386,
+      "max_ring_c1_difference_kms": 0.0017887332975874415,
+      "within_0_05_kms_ring_target": true
+    },
+    "harmonic_control": {
+      "comparison": "1pixel to0.5pixel quadrature, same fitted coefficients",
+      "max_sample_difference_kms": 0.02442665124047494,
+      "max_ring_c1_difference_kms": 0.0026697519131460012,
+      "within_0_05_kms_ring_target": true
+    }
+  },
+  "structural_degeneracy": {
+    "identity": "DiskFit phase0: Vt->Vt+f, V2t->V2t+f, V2r->V2r+f leaves the full LOS field unchanged",
+    "deprojected_f_range_kms": [
+      -5.0,
+      5.0
+    ],
+    "max_abs_field_difference_kms": 1.3322676295501878e-15,
+    "max_abs_beam_centroid_difference_kms": 7.257020204752605e-17,
+    "consequence": "The same brightness and line width then give identical beam/channel spectra and extracted peaks; this is a structural degeneracy, not an optimizer defect."
+  },
+  "interpretation": "Kinematic freedom does not identify gravity; the zero-additional-intrinsic-c1 ansatz is restricted. Heldout predictions are conditional on the shared brightness model."
+}

@@ -1,0 +1,69 @@
+{
+  "radial_nodes": 257,
+  "cases": [
+    {
+      "ramp_myr": 25.0,
+      "pattern_kms_kpc": 21.3467,
+      "formal_measured_density_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          24.0,
+          26.0
+        ],
+        "limit": 0.3
+      },
+      "formal_measured_component_velocity_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          18.0,
+          20.0
+        ],
+        "limit": 0.2
+      },
+      "scope": "Exact linear scaling of the artificial control, used only to locate necessary amplitude failures. It is not an evolved nonlinear measured galaxy."
+    },
+    {
+      "ramp_myr": 50.0,
+      "pattern_kms_kpc": 21.3467,
+      "formal_measured_density_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          40.0,
+          42.0
+        ],
+        "limit": 0.3
+      },
+      "formal_measured_component_velocity_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          28.0,
+          30.0
+        ],
+        "limit": 0.2
+      },
+      "scope": "Exact linear scaling of the artificial control, used only to locate necessary amplitude failures. It is not an evolved nonlinear measured galaxy."
+    },
+    {
+      "ramp_myr": 100.0,
+      "pattern_kms_kpc": 21.3467,
+      "formal_measured_density_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          62.0,
+          64.0
+        ],
+        "limit": 0.3
+      },
+      "formal_measured_component_velocity_gate": {
+        "crossed": true,
+        "bracket_myr": [
+          44.0,
+          46.0
+        ],
+        "limit": 0.2
+      },
+      "scope": "Exact linear scaling of the artificial control, used only to locate necessary amplitude failures. It is not an evolved nonlinear measured galaxy."
+    }
+  ],
+  "conclusion": "These gate times depend on a prescribed source-growth history and zero initial perturbation, not measured ages or pattern lifetimes. Full-equation residual and spatial convergence are separate requirements."
+}

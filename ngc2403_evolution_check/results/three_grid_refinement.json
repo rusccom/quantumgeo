@@ -1,0 +1,3104 @@
+{
+  "status": "completed_common_node_three_grid_diagnostic",
+  "nodes": [
+    129,
+    257,
+    513
+  ],
+  "common_nodes": 129,
+  "cases": {
+    "static": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006244241523267827,
+                "weighted_rms": 4.466123801954389e-05
+              },
+              "257_to513": {
+                "maximum": 0.0004759360569773872,
+                "weighted_rms": 2.5266457979879384e-05
+              },
+              "observed_order": {
+                "maximum": 0.3917585835141583,
+                "weighted_rms": 0.8217998116734342
+              },
+              "513_peak_on_common_nodes": 0.018288852990618654
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00047803677735655753,
+                "weighted_rms": 3.17803883822953e-05
+              },
+              "257_to513": {
+                "maximum": 0.00032459916028946054,
+                "weighted_rms": 1.7222935587179854e-05
+              },
+              "observed_order": {
+                "maximum": 0.5584623472419976,
+                "weighted_rms": 0.8838056898516107
+              },
+              "513_peak_on_common_nodes": 0.015931433651719396
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 7.89422641999149e-06,
+                "weighted_rms": 1.0069134014154737e-06
+              },
+              "257_to513": {
+                "maximum": 1.1493192746637566e-05,
+                "weighted_rms": 1.1314218179999426e-06
+              },
+              "observed_order": {
+                "maximum": -0.541909822609525,
+                "weighted_rms": -0.1681972857327999
+              },
+              "513_peak_on_common_nodes": 0.00024359870381722494
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.009989875287753736,
+                "weighted_rms": 0.0007116244412108595
+              },
+              "257_to513": {
+                "maximum": 0.0032679494755417536,
+                "weighted_rms": 0.00020480360552458638
+              },
+              "observed_order": {
+                "maximum": 1.6120809889954755,
+                "weighted_rms": 1.7968749478633155
+              },
+              "513_peak_on_common_nodes": 0.17141920816165854
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.006835892393042203,
+                "weighted_rms": 0.00045773986921127135
+              },
+              "257_to513": {
+                "maximum": 0.002270978974765482,
+                "weighted_rms": 0.0001416200817127776
+              },
+              "observed_order": {
+                "maximum": 1.5898153377487387,
+                "weighted_rms": 1.692502102433319
+              },
+              "513_peak_on_common_nodes": 0.1491416489579826
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00021126557358369901,
+                "weighted_rms": 2.6532923671845976e-05
+              },
+              "257_to513": {
+                "maximum": 7.474289740110508e-05,
+                "weighted_rms": 8.744341790483604e-06
+              },
+              "observed_order": {
+                "maximum": 1.4990492987016402,
+                "weighted_rms": 1.601361957470018
+              },
+              "513_peak_on_common_nodes": 0.0019025173370519725
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.06095979204027625,
+                "weighted_rms": 0.004427622260292709
+              },
+              "257_to513": {
+                "maximum": 0.006139866423071217,
+                "weighted_rms": 0.00043973916538127554
+              },
+              "observed_order": {
+                "maximum": 3.3115788069471797,
+                "weighted_rms": 3.3318122077218852
+              },
+              "513_peak_on_common_nodes": 0.4254700195744983
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.048329689560346015,
+                "weighted_rms": 0.003319581370214907
+              },
+              "257_to513": {
+                "maximum": 0.005194449146594798,
+                "weighted_rms": 0.0003508698722938207
+              },
+              "observed_order": {
+                "maximum": 3.2178670583025086,
+                "weighted_rms": 3.2419933358376953
+              },
+              "513_peak_on_common_nodes": 0.36492525358138433
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0016481990013157636,
+                "weighted_rms": 0.0002178885030967965
+              },
+              "257_to513": {
+                "maximum": 0.0001332839822853629,
+                "weighted_rms": 1.9871964779861483e-05
+              },
+              "observed_order": {
+                "maximum": 3.628315125381077,
+                "weighted_rms": 3.4547836477291853
+              },
+              "513_peak_on_common_nodes": 0.006260648605181332
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.10056219215893153,
+                "weighted_rms": 0.008254795065877365
+              },
+              "257_to513": {
+                "maximum": 0.00704978895031907,
+                "weighted_rms": 0.0005990372767771676
+              },
+              "observed_order": {
+                "maximum": 3.8343641261849637,
+                "weighted_rms": 3.7845147124632508
+              },
+              "513_peak_on_common_nodes": 0.5087703466418233
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0821366457313818,
+                "weighted_rms": 0.006330524184380197
+              },
+              "257_to513": {
+                "maximum": 0.006040189361067344,
+                "weighted_rms": 0.0004755121232594798
+              },
+              "observed_order": {
+                "maximum": 3.7653603480951388,
+                "weighted_rms": 3.73477093520441
+              },
+              "513_peak_on_common_nodes": 0.43434453137201157
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.002673934599303116,
+                "weighted_rms": 0.00040827239496173763
+              },
+              "257_to513": {
+                "maximum": 0.0001605282958691852,
+                "weighted_rms": 2.778190533710381e-05
+              },
+              "observed_order": {
+                "maximum": 4.058064654907679,
+                "weighted_rms": 3.877314573437731
+              },
+              "513_peak_on_common_nodes": 0.014298421168079334
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.10056219215893153,
+                "weighted_rms": 0.009922633230977978
+              },
+              "257_to513": {
+                "maximum": 0.011782526357199447,
+                "weighted_rms": 0.0011597041998268152
+              },
+              "observed_order": {
+                "maximum": 3.0933671908360756,
+                "weighted_rms": 3.096966157401337
+              },
+              "513_peak_on_common_nodes": 0.816918552938556
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0821366457313818,
+                "weighted_rms": 0.007373732657902555
+              },
+              "257_to513": {
+                "maximum": 0.010230431274838558,
+                "weighted_rms": 0.000913074643231638
+              },
+              "observed_order": {
+                "maximum": 3.0051590674997213,
+                "weighted_rms": 3.0135904015370856
+              },
+              "513_peak_on_common_nodes": 0.7056679588357575
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.002673934599303116,
+                "weighted_rms": 0.00047282916114886484
+              },
+              "257_to513": {
+                "maximum": 0.00036688405138167994,
+                "weighted_rms": 5.445875936059924e-05
+              },
+              "observed_order": {
+                "maximum": 2.865568083116075,
+                "weighted_rms": 3.118082993225418
+              },
+              "513_peak_on_common_nodes": 0.023629668548106983
+            }
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 8.767624087807958e-07,
+                "weighted_rms": 3.105554136630569e-07
+              },
+              "257_to513": {
+                "maximum": 7.132663236686604e-08,
+                "weighted_rms": 2.1572806220743736e-08
+              },
+              "observed_order": {
+                "maximum": 3.619673179499625,
+                "weighted_rms": 3.847564955744868
+              },
+              "513_peak_on_common_nodes": 0.005501875880991069
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 2.990454722815569e-07,
+                "weighted_rms": 1.0358571219668424e-07
+              },
+              "257_to513": {
+                "maximum": 2.4953012921914854e-08,
+                "weighted_rms": 6.978736355364693e-09
+              },
+              "observed_order": {
+                "maximum": 3.583078946855418,
+                "weighted_rms": 3.8917153821564274
+              },
+              "513_peak_on_common_nodes": 0.010206582795055938
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.229294295445132e-07,
+                "weighted_rms": 3.85926535205862e-08
+              },
+              "257_to513": {
+                "maximum": 8.457615924885744e-09,
+                "weighted_rms": 2.7216878821605e-09
+              },
+              "observed_order": {
+                "maximum": 3.8614354842812086,
+                "weighted_rms": 3.8257527068817385
+              },
+              "513_peak_on_common_nodes": 7.128301616029632e-05
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 3.22770989537698e-05,
+                "weighted_rms": 1.0480207820064708e-05
+              },
+              "257_to513": {
+                "maximum": 1.8146292874924457e-06,
+                "weighted_rms": 5.525050255540195e-07
+              },
+              "observed_order": {
+                "maximum": 4.152764162118491,
+                "weighted_rms": 4.245535928003173
+              },
+              "513_peak_on_common_nodes": 0.07412785108415365
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 2.084755129250671e-05,
+                "weighted_rms": 5.570964094208342e-06
+              },
+              "257_to513": {
+                "maximum": 8.36139635724258e-07,
+                "weighted_rms": 2.8589507360437136e-07
+              },
+              "observed_order": {
+                "maximum": 4.639990234414474,
+                "weighted_rms": 4.284369352091435
+              },
+              "513_peak_on_common_nodes": 0.07054570466657417
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.6641290829935202e-06,
+                "weighted_rms": 6.259778338850811e-07
+              },
+              "257_to513": {
+                "maximum": 2.6812294201469557e-07,
+                "weighted_rms": 7.421502465111175e-08
+              },
+              "observed_order": {
+                "maximum": 2.63380077031964,
+                "weighted_rms": 3.076328380051392
+              },
+              "513_peak_on_common_nodes": 0.0008490413357725065
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.00023263280377165002,
+                "weighted_rms": 7.886250630179482e-05
+              },
+              "257_to513": {
+                "maximum": 1.376204450889633e-05,
+                "weighted_rms": 4.4904285217374166e-06
+              },
+              "observed_order": {
+                "maximum": 4.079287827046894,
+                "weighted_rms": 4.134414527879404
+              },
+              "513_peak_on_common_nodes": 0.208834332995542
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0001595186120039684,
+                "weighted_rms": 5.735372610580629e-05
+              },
+              "257_to513": {
+                "maximum": 8.888814462190674e-06,
+                "weighted_rms": 3.1516206338530734e-06
+              },
+              "observed_order": {
+                "maximum": 4.165589937862373,
+                "weighted_rms": 4.185721426407013
+              },
+              "513_peak_on_common_nodes": 0.19421927807222716
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.8533891791855796e-05,
+                "weighted_rms": 7.170622049230652e-06
+              },
+              "257_to513": {
+                "maximum": 1.4462967052305957e-06,
+                "weighted_rms": 4.811362841322628e-07
+              },
+              "observed_order": {
+                "maximum": 3.679730399683509,
+                "weighted_rms": 3.89758077050047
+              },
+              "513_peak_on_common_nodes": 0.0027486041730598013
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0021418204430805805,
+                "weighted_rms": 0.0006064361451891315
+              },
+              "257_to513": {
+                "maximum": 0.0005557553168730151,
+                "weighted_rms": 0.0001884264163796557
+              },
+              "observed_order": {
+                "maximum": 1.9463157879729478,
+                "weighted_rms": 1.6863545072023338
+              },
+              "513_peak_on_common_nodes": 0.3489923101444148
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0016272268384893483,
+                "weighted_rms": 0.0004037021458574101
+              },
+              "257_to513": {
+                "maximum": 0.0002543278278189893,
+                "weighted_rms": 9.126440500409516e-05
+              },
+              "observed_order": {
+                "maximum": 2.677654148121669,
+                "weighted_rms": 2.1451670611382325
+              },
+              "513_peak_on_common_nodes": 0.32407264009070186
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00017413501690076525,
+                "weighted_rms": 5.005516437056444e-05
+              },
+              "257_to513": {
+                "maximum": 5.213672777777765e-05,
+                "weighted_rms": 1.4889261225312636e-05
+              },
+              "observed_order": {
+                "maximum": 1.7398344005222743,
+                "weighted_rms": 1.7492467526354585
+              },
+              "513_peak_on_common_nodes": 0.008136313750738219
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.011919510400679149,
+                "weighted_rms": 0.004336104053773411
+              },
+              "257_to513": {
+                "maximum": 0.0009289262953322262,
+                "weighted_rms": 0.000415970512544399
+              },
+              "observed_order": {
+                "maximum": 3.6816170353885695,
+                "weighted_rms": 3.3818462106953593
+              },
+              "513_peak_on_common_nodes": 0.3514981731913966
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.008098966216998706,
+                "weighted_rms": 0.0027060718889541577
+              },
+              "257_to513": {
+                "maximum": 0.000685602128851804,
+                "weighted_rms": 0.00025096408990739517
+              },
+              "observed_order": {
+                "maximum": 3.5622942743818387,
+                "weighted_rms": 3.430647315279045
+              },
+              "513_peak_on_common_nodes": 0.327658955497094
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0007705983995834581,
+                "weighted_rms": 0.0002989316639159979
+              },
+              "257_to513": {
+                "maximum": 6.827341560582208e-05,
+                "weighted_rms": 3.134222315956171e-05
+              },
+              "observed_order": {
+                "maximum": 3.4965833553028367,
+                "weighted_rms": 3.2536362990782184
+              },
+              "513_peak_on_common_nodes": 0.011555779784997116
+            }
+          }
+        }
+      ],
+      "inner_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006244241523267827,
+                "weighted_rms": 0.00021543892220039307
+              },
+              "257_to513": {
+                "maximum": 0.0004759360569773872,
+                "weighted_rms": 0.00012188972014154745
+              },
+              "observed_order": {
+                "maximum": 0.3917585835141583,
+                "weighted_rms": 0.8217024594608275
+              },
+              "513_peak_on_common_nodes": 0.018288852990618654
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00047803677735655753,
+                "weighted_rms": 0.0001533124450300578
+              },
+              "257_to513": {
+                "maximum": 0.00032459916028946054,
+                "weighted_rms": 8.308654355360288e-05
+              },
+              "observed_order": {
+                "maximum": 0.5584623472419976,
+                "weighted_rms": 0.8837880650241302
+              },
+              "513_peak_on_common_nodes": 0.015931433651719396
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 7.89422641999149e-06,
+                "weighted_rms": 4.854756910605199e-06
+              },
+              "257_to513": {
+                "maximum": 1.1493192746637566e-05,
+                "weighted_rms": 5.458142493077357e-06
+              },
+              "observed_order": {
+                "maximum": -0.541909822609525,
+                "weighted_rms": -0.16901100061246235
+              },
+              "513_peak_on_common_nodes": 0.00024359870381722494
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.009989875287753736,
+                "weighted_rms": 0.003426952121997068
+              },
+              "257_to513": {
+                "maximum": 0.0032679494755417536,
+                "weighted_rms": 0.0009879440253055401
+              },
+              "observed_order": {
+                "maximum": 1.6120809889954755,
+                "weighted_rms": 1.7944248267121734
+              },
+              "513_peak_on_common_nodes": 0.17141920816165854
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.006835892393042203,
+                "weighted_rms": 0.0022044803951605883
+              },
+              "257_to513": {
+                "maximum": 0.002270978974765482,
+                "weighted_rms": 0.0006831615698089153
+              },
+              "observed_order": {
+                "maximum": 1.5898153377487387,
+                "weighted_rms": 1.6901399210760548
+              },
+              "513_peak_on_common_nodes": 0.1491416489579826
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00021126557358369901,
+                "weighted_rms": 0.00012763817283489376
+              },
+              "257_to513": {
+                "maximum": 7.474289740110508e-05,
+                "weighted_rms": 4.2181496284721504e-05
+              },
+              "observed_order": {
+                "maximum": 1.4990492987016402,
+                "weighted_rms": 1.5973776842131064
+              },
+              "513_peak_on_common_nodes": 0.0019025173370519725
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.06095979204027625,
+                "weighted_rms": 0.021230101688739313
+              },
+              "257_to513": {
+                "maximum": 0.006139866423071217,
+                "weighted_rms": 0.002061431215912408
+              },
+              "observed_order": {
+                "maximum": 3.3115788069471797,
+                "weighted_rms": 3.3643930530170003
+              },
+              "513_peak_on_common_nodes": 0.4254700195744983
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.048329689560346015,
+                "weighted_rms": 0.01595304843558027
+              },
+              "257_to513": {
+                "maximum": 0.005194449146594798,
+                "weighted_rms": 0.0016744016587023262
+              },
+              "observed_order": {
+                "maximum": 3.2178670583025086,
+                "weighted_rms": 3.2521145810066225
+              },
+              "513_peak_on_common_nodes": 0.36492525358138433
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0016481990013157636,
+                "weighted_rms": 0.00103397937519934
+              },
+              "257_to513": {
+                "maximum": 0.0001332839822853629,
+                "weighted_rms": 9.299500581201471e-05
+              },
+              "observed_order": {
+                "maximum": 3.628315125381077,
+                "weighted_rms": 3.4749103582051983
+              },
+              "513_peak_on_common_nodes": 0.006260648605181332
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.10056219215893153,
+                "weighted_rms": 0.037913996478784524
+              },
+              "257_to513": {
+                "maximum": 0.00704978895031907,
+                "weighted_rms": 0.002664612788836096
+              },
+              "observed_order": {
+                "maximum": 3.8343641261849637,
+                "weighted_rms": 3.8307327311567274
+              },
+              "513_peak_on_common_nodes": 0.5087703466418233
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0821366457313818,
+                "weighted_rms": 0.02941055957141557
+              },
+              "257_to513": {
+                "maximum": 0.006040189361067344,
+                "weighted_rms": 0.002167796788926622
+              },
+              "observed_order": {
+                "maximum": 3.7653603480951388,
+                "weighted_rms": 3.7620328047915175
+              },
+              "513_peak_on_common_nodes": 0.43434453137201157
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.002673934599303116,
+                "weighted_rms": 0.001794488177478191
+              },
+              "257_to513": {
+                "maximum": 0.0001605282958691852,
+                "weighted_rms": 0.00011398129808279877
+              },
+              "observed_order": {
+                "maximum": 4.058064654907679,
+                "weighted_rms": 3.976703385144999
+              },
+              "513_peak_on_common_nodes": 0.013353257167583161
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.10056219215893153,
+                "weighted_rms": 0.04131310778651758
+              },
+              "257_to513": {
+                "maximum": 0.011782526357199447,
+                "weighted_rms": 0.005038490839943212
+              },
+              "observed_order": {
+                "maximum": 3.0933671908360756,
+                "weighted_rms": 3.035536012723521
+              },
+              "513_peak_on_common_nodes": 0.816918552938556
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0821366457313818,
+                "weighted_rms": 0.03106798314145816
+              },
+              "257_to513": {
+                "maximum": 0.010230431274838558,
+                "weighted_rms": 0.004044802161882256
+              },
+              "observed_order": {
+                "maximum": 3.0051590674997213,
+                "weighted_rms": 2.941287543378757
+              },
+              "513_peak_on_common_nodes": 0.7056679588357575
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.002673934599303116,
+                "weighted_rms": 0.001794488177478191
+              },
+              "257_to513": {
+                "maximum": 0.00036688405138167994,
+                "weighted_rms": 0.00023668004476068744
+              },
+              "observed_order": {
+                "maximum": 2.865568083116075,
+                "weighted_rms": 2.922562440207462
+              },
+              "513_peak_on_common_nodes": 0.023629668548106983
+            }
+          }
+        }
+      ],
+      "outer_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.3903397785475788e-06,
+                "weighted_rms": 4.6300568915619583e-07
+              },
+              "257_to513": {
+                "maximum": 3.9788920837113295e-07,
+                "weighted_rms": 1.0451560179080575e-07
+              },
+              "observed_order": {
+                "maximum": 1.8049988238215533,
+                "weighted_rms": 2.1473116008469924
+              },
+              "513_peak_on_common_nodes": 0.00030687311495384477
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 6.475845600599684e-08,
+                "weighted_rms": 2.2200214088151416e-08
+              },
+              "257_to513": {
+                "maximum": 3.121878343998791e-08,
+                "weighted_rms": 7.995231252466002e-09
+              },
+              "observed_order": {
+                "maximum": 1.052654270557181,
+                "weighted_rms": 1.4733619216533498
+              },
+              "513_peak_on_common_nodes": 0.00028282194735852246
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.7996853797352683e-08,
+                "weighted_rms": 1.079177035652114e-08
+              },
+              "257_to513": {
+                "maximum": 1.703958124388385e-08,
+                "weighted_rms": 8.071877811126327e-09
+              },
+              "observed_order": {
+                "maximum": 0.07885483618198944,
+                "weighted_rms": 0.4189553131172523
+              },
+              "513_peak_on_common_nodes": 4.6076840742845797e-07
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 4.286767406553803e-06,
+                "weighted_rms": 1.6143749490947652e-06
+              },
+              "257_to513": {
+                "maximum": 4.1102346824770644e-07,
+                "weighted_rms": 1.782588992253463e-07
+              },
+              "observed_order": {
+                "maximum": 3.382597465777924,
+                "weighted_rms": 3.1789296855561737
+              },
+              "513_peak_on_common_nodes": 0.00282847179756236
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 1.1422310365859185e-06,
+                "weighted_rms": 4.350635989506963e-07
+              },
+              "257_to513": {
+                "maximum": 1.4117321865816436e-07,
+                "weighted_rms": 5.567322544043814e-08
+              },
+              "observed_order": {
+                "maximum": 3.016316158567813,
+                "weighted_rms": 2.9661707404390665
+              },
+              "513_peak_on_common_nodes": 0.002586702617785137
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 2.752274628470297e-07,
+                "weighted_rms": 1.849819509545086e-07
+              },
+              "257_to513": {
+                "maximum": 2.8849817560095873e-08,
+                "weighted_rms": 1.920601179159624e-08
+              },
+              "observed_order": {
+                "maximum": 3.253990332019138,
+                "weighted_rms": 3.267754637495039
+              },
+              "513_peak_on_common_nodes": 1.2525707379432942e-05
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 4.286767406553803e-06,
+                "weighted_rms": 1.7065260983439772e-06
+              },
+              "257_to513": {
+                "maximum": 4.1102346824770644e-07,
+                "weighted_rms": 1.782588992253463e-07
+              },
+              "observed_order": {
+                "maximum": 3.382597465777924,
+                "weighted_rms": 3.259016470817668
+              },
+              "513_peak_on_common_nodes": 0.0067461814603659185
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 1.2142616458589592e-06,
+                "weighted_rms": 9.726590561297836e-07
+              },
+              "257_to513": {
+                "maximum": 1.6295266888649095e-07,
+                "weighted_rms": 1.223153599438711e-07
+              },
+              "observed_order": {
+                "maximum": 2.8975544369040915,
+                "weighted_rms": 2.9913286052067667
+              },
+              "513_peak_on_common_nodes": 0.005567362704932987
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 2.752274628470297e-07,
+                "weighted_rms": 1.8687408911104164e-07
+              },
+              "257_to513": {
+                "maximum": 3.0374821092293357e-08,
+                "weighted_rms": 1.920601179159624e-08
+              },
+              "observed_order": {
+                "maximum": 3.179676616363296,
+                "weighted_rms": 3.282436673555437
+              },
+              "513_peak_on_common_nodes": 7.514162408700681e-05
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 4.286767406553803e-06,
+                "weighted_rms": 1.8127150594784556e-06
+              },
+              "257_to513": {
+                "maximum": 4.4510427909213833e-07,
+                "weighted_rms": 3.188090578196546e-07
+              },
+              "observed_order": {
+                "maximum": 3.267674865266468,
+                "weighted_rms": 2.5073876417511824
+              },
+              "513_peak_on_common_nodes": 0.007422948730142044
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.3956621022321594e-06,
+                "weighted_rms": 2.57909452314628e-06
+              },
+              "257_to513": {
+                "maximum": 5.845511692122359e-07,
+                "weighted_rms": 4.134917850321105e-07
+              },
+              "observed_order": {
+                "maximum": 2.538291682385538,
+                "weighted_rms": 2.6409340761658253
+              },
+              "513_peak_on_common_nodes": 0.005622560539435298
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 4.874600527075078e-07,
+                "weighted_rms": 3.682150630016748e-07
+              },
+              "257_to513": {
+                "maximum": 9.497388296569433e-08,
+                "weighted_rms": 6.041427243398516e-08
+              },
+              "observed_order": {
+                "maximum": 2.3596812511614282,
+                "weighted_rms": 2.6075873247232675
+              },
+              "513_peak_on_common_nodes": 0.0001515886730843083
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 4.286767406553803e-06,
+                "weighted_rms": 1.8493721057925136e-06
+              },
+              "257_to513": {
+                "maximum": 4.4510427909213833e-07,
+                "weighted_rms": 3.188090578196546e-07
+              },
+              "observed_order": {
+                "maximum": 3.267674865266468,
+                "weighted_rms": 2.5362710096045706
+              },
+              "513_peak_on_common_nodes": 0.007422948730142044
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 5.105387084434377e-06,
+                "weighted_rms": 3.972434962380959e-06
+              },
+              "257_to513": {
+                "maximum": 8.564354931747733e-07,
+                "weighted_rms": 6.433033647845361e-07
+              },
+              "observed_order": {
+                "maximum": 2.575603857139864,
+                "weighted_rms": 2.626452459829475
+              },
+              "513_peak_on_common_nodes": 0.006938940025086533
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 5.864943441138233e-07,
+                "weighted_rms": 4.33350438323297e-07
+              },
+              "257_to513": {
+                "maximum": 1.1031046686930971e-07,
+                "weighted_rms": 7.279009885939757e-08
+              },
+              "observed_order": {
+                "maximum": 2.4105475072859415,
+                "weighted_rms": 2.5737200349578533
+              },
+              "513_peak_on_common_nodes": 0.0001516364823282479
+            }
+          }
+        }
+      ]
+    },
+    "tw_sensitivity": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006364010056889021,
+                "weighted_rms": 4.551046442552113e-05
+              },
+              "257_to513": {
+                "maximum": 0.0003935256479416792,
+                "weighted_rms": 2.1035286812771583e-05
+              },
+              "observed_order": {
+                "maximum": 0.6934784494189044,
+                "weighted_rms": 1.1133868196491912
+              },
+              "513_peak_on_common_nodes": 0.01903057869338347
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0005277887721663399,
+                "weighted_rms": 3.501494599378363e-05
+              },
+              "257_to513": {
+                "maximum": 0.0003355169776381116,
+                "weighted_rms": 1.7807010539438338e-05
+              },
+              "observed_order": {
+                "maximum": 0.6535748893370472,
+                "weighted_rms": 0.9755255267673352
+              },
+              "513_peak_on_common_nodes": 0.01556412202950698
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 8.349900266601946e-06,
+                "weighted_rms": 1.054763389207614e-06
+              },
+              "257_to513": {
+                "maximum": 1.1362586596280992e-05,
+                "weighted_rms": 1.117527228828214e-06
+              },
+              "observed_order": {
+                "maximum": -0.4444604186208012,
+                "weighted_rms": -0.08339058215883781
+              },
+              "513_peak_on_common_nodes": 0.00027428492758513703
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.005861812912240341,
+                "weighted_rms": 0.0004540464323746893
+              },
+              "257_to513": {
+                "maximum": 0.0015055515841758654,
+                "weighted_rms": 0.0001017164913354655
+              },
+              "observed_order": {
+                "maximum": 1.9610547837269259,
+                "weighted_rms": 2.158286237212727
+              },
+              "513_peak_on_common_nodes": 0.18207134327902172
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.003996852005378495,
+                "weighted_rms": 0.0003052366675996954
+              },
+              "257_to513": {
+                "maximum": 0.0011676334568363797,
+                "weighted_rms": 7.811809831682258e-05
+              },
+              "observed_order": {
+                "maximum": 1.7752766990587927,
+                "weighted_rms": 1.9661995470274538
+              },
+              "513_peak_on_common_nodes": 0.14944533539785232
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00016512618296378285,
+                "weighted_rms": 2.0680584978157276e-05
+              },
+              "257_to513": {
+                "maximum": 3.4301020185643415e-05,
+                "weighted_rms": 4.238711765583975e-06
+              },
+              "observed_order": {
+                "maximum": 2.2672455059922516,
+                "weighted_rms": 2.2865792239072684
+              },
+              "513_peak_on_common_nodes": 0.0021978388792011022
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.03313703956436404,
+                "weighted_rms": 0.0025937545986298486
+              },
+              "257_to513": {
+                "maximum": 0.003993581770112331,
+                "weighted_rms": 0.00025353789380095455
+              },
+              "observed_order": {
+                "maximum": 3.052689560306497,
+                "weighted_rms": 3.3547686953805393
+              },
+              "513_peak_on_common_nodes": 0.5110350971252039
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.02921155291765904,
+                "weighted_rms": 0.002177849980643731
+              },
+              "257_to513": {
+                "maximum": 0.0037922179097122075,
+                "weighted_rms": 0.00022956127210747504
+              },
+              "observed_order": {
+                "maximum": 2.9454252830674763,
+                "weighted_rms": 3.245953399340747
+              },
+              "513_peak_on_common_nodes": 0.4082121342721664
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0010909621080800389,
+                "weighted_rms": 0.00012151082303916564
+              },
+              "257_to513": {
+                "maximum": 5.609513732479721e-05,
+                "weighted_rms": 7.799695865392634e-06
+              },
+              "observed_order": {
+                "maximum": 4.281581469316978,
+                "weighted_rms": 3.9615231411426053
+              },
+              "513_peak_on_common_nodes": 0.008130011425540243
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.05133092615481809,
+                "weighted_rms": 0.004923300858202057
+              },
+              "257_to513": {
+                "maximum": 0.010272377088485867,
+                "weighted_rms": 0.0006651184659356453
+              },
+              "observed_order": {
+                "maximum": 2.321058222666227,
+                "weighted_rms": 2.887942673296029
+              },
+              "513_peak_on_common_nodes": 0.9841027406385322
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.049624944920912975,
+                "weighted_rms": 0.004418416726910808
+              },
+              "257_to513": {
+                "maximum": 0.009839600019649716,
+                "weighted_rms": 0.0006127897971413674
+              },
+              "observed_order": {
+                "maximum": 2.3343939247724537,
+                "weighted_rms": 2.8500653122602424
+              },
+              "513_peak_on_common_nodes": 0.8036883434137945
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0019810535705213463,
+                "weighted_rms": 0.0001840375823225008
+              },
+              "257_to513": {
+                "maximum": 9.760346732883648e-05,
+                "weighted_rms": 1.194430273648882e-05
+              },
+              "observed_order": {
+                "maximum": 4.343191683134232,
+                "weighted_rms": 3.9456058669337435
+              },
+              "513_peak_on_common_nodes": 0.01806941065229834
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.07200453298310716,
+                "weighted_rms": 0.009534443807315286
+              },
+              "257_to513": {
+                "maximum": 0.016273623602338753,
+                "weighted_rms": 0.0013207890487704438
+              },
+              "observed_order": {
+                "maximum": 2.1455522053746003,
+                "weighted_rms": 2.851748717831609
+              },
+              "513_peak_on_common_nodes": 1.0541620205132505
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.06583317288361183,
+                "weighted_rms": 0.00814411113961757
+              },
+              "257_to513": {
+                "maximum": 0.015349302500671371,
+                "weighted_rms": 0.0011638335520961613
+              },
+              "observed_order": {
+                "maximum": 2.100641632817113,
+                "weighted_rms": 2.8068725062831024
+              },
+              "513_peak_on_common_nodes": 0.8734642100364349
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0027905276143562665,
+                "weighted_rms": 0.0002789305617426276
+              },
+              "257_to513": {
+                "maximum": 0.00017385940940070174,
+                "weighted_rms": 2.3914037965999934e-05
+              },
+              "observed_order": {
+                "maximum": 4.004544868983495,
+                "weighted_rms": 3.543976355953557
+              },
+              "513_peak_on_common_nodes": 0.018840403241246313
+            }
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 8.708139866104949e-07,
+                "weighted_rms": 2.846789702016732e-07
+              },
+              "257_to513": {
+                "maximum": 6.972168277193653e-08,
+                "weighted_rms": 1.985048672839058e-08
+              },
+              "observed_order": {
+                "maximum": 3.6426852843602475,
+                "weighted_rms": 3.8420896348875724
+              },
+              "513_peak_on_common_nodes": 0.005564715778492206
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.123959010604918e-07,
+                "weighted_rms": 1.0556060075247025e-07
+              },
+              "257_to513": {
+                "maximum": 2.6210826393788975e-08,
+                "weighted_rms": 7.090424302737947e-09
+              },
+              "observed_order": {
+                "maximum": 3.5751407782122,
+                "weighted_rms": 3.8960556927396888
+              },
+              "513_peak_on_common_nodes": 0.010532075470226467
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.2334494702352922e-07,
+                "weighted_rms": 3.949397184319023e-08
+              },
+              "257_to513": {
+                "maximum": 8.137523060290561e-09,
+                "weighted_rms": 2.6760056470430845e-09
+              },
+              "observed_order": {
+                "maximum": 3.921965078233348,
+                "weighted_rms": 3.88347939899631
+              },
+              "513_peak_on_common_nodes": 7.501929491685216e-05
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 3.798817705568696e-05,
+                "weighted_rms": 1.188427994909901e-05
+              },
+              "257_to513": {
+                "maximum": 2.1476238636861816e-06,
+                "weighted_rms": 6.133057145835143e-07
+              },
+              "observed_order": {
+                "maximum": 4.144737236879068,
+                "weighted_rms": 4.276304291344409
+              },
+              "513_peak_on_common_nodes": 0.08511309065089202
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 2.561921329744676e-05,
+                "weighted_rms": 6.580154937733377e-06
+              },
+              "257_to513": {
+                "maximum": 1.0410200602485258e-06,
+                "weighted_rms": 3.3710862251411465e-07
+              },
+              "observed_order": {
+                "maximum": 4.621156400307228,
+                "weighted_rms": 4.286836120420505
+              },
+              "513_peak_on_common_nodes": 0.058789577329951506
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.4609058801260766e-06,
+                "weighted_rms": 6.202978282277074e-07
+              },
+              "257_to513": {
+                "maximum": 3.126055954762587e-07,
+                "weighted_rms": 8.357510882473582e-08
+              },
+              "observed_order": {
+                "maximum": 2.224447727341223,
+                "weighted_rms": 2.891815840271131
+              },
+              "513_peak_on_common_nodes": 0.001155747502355009
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.00020558353690622257,
+                "weighted_rms": 6.007188404367253e-05
+              },
+              "257_to513": {
+                "maximum": 1.2560463384720867e-05,
+                "weighted_rms": 3.3447961356842495e-06
+              },
+              "observed_order": {
+                "maximum": 4.032763143689134,
+                "weighted_rms": 4.166699725207505
+              },
+              "513_peak_on_common_nodes": 0.2117030309379152
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00021850118524075474,
+                "weighted_rms": 7.111767993044648e-05
+              },
+              "257_to513": {
+                "maximum": 1.2496520855106099e-05,
+                "weighted_rms": 3.768073910199582e-06
+              },
+              "observed_order": {
+                "maximum": 4.128042709020256,
+                "weighted_rms": 4.238309091360349
+              },
+              "513_peak_on_common_nodes": 0.14656601032847552
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.986814896329449e-05,
+                "weighted_rms": 6.765454974913537e-06
+              },
+              "257_to513": {
+                "maximum": 1.4285485895570533e-06,
+                "weighted_rms": 5.398918021938154e-07
+              },
+              "observed_order": {
+                "maximum": 3.7978354557234937,
+                "weighted_rms": 3.6474447423468246
+              },
+              "513_peak_on_common_nodes": 0.003838059784638991
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0016548273935401766,
+                "weighted_rms": 0.00041307486139521556
+              },
+              "257_to513": {
+                "maximum": 0.0002398072093519607,
+                "weighted_rms": 7.24832701892442e-05
+              },
+              "observed_order": {
+                "maximum": 2.7867338084199855,
+                "weighted_rms": 2.510683313124555
+              },
+              "513_peak_on_common_nodes": 0.2915135644919622
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0010251159973522878,
+                "weighted_rms": 0.00028274912708920266
+              },
+              "257_to513": {
+                "maximum": 0.00011764080834828502,
+                "weighted_rms": 3.451555123255097e-05
+              },
+              "observed_order": {
+                "maximum": 3.123326659908314,
+                "weighted_rms": 3.034204140072568
+              },
+              "513_peak_on_common_nodes": 0.17362141718404178
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00012488039384482918,
+                "weighted_rms": 3.4513150774846363e-05
+              },
+              "257_to513": {
+                "maximum": 2.135919791036591e-05,
+                "weighted_rms": 6.482423876016434e-06
+              },
+              "observed_order": {
+                "maximum": 2.5476176159121646,
+                "weighted_rms": 2.4125409217863214
+              },
+              "513_peak_on_common_nodes": 0.005309794497817238
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0031838635492438443,
+                "weighted_rms": 0.0012208375014559477
+              },
+              "257_to513": {
+                "maximum": 0.00033103123394052225,
+                "weighted_rms": 0.0001407953904899113
+              },
+              "observed_order": {
+                "maximum": 3.2657392558346094,
+                "weighted_rms": 3.1161991770320685
+              },
+              "513_peak_on_common_nodes": 0.2915135644919622
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0020258913727621546,
+                "weighted_rms": 0.0006346602230093902
+              },
+              "257_to513": {
+                "maximum": 0.00015236178515876697,
+                "weighted_rms": 5.5226538112396354e-05
+              },
+              "observed_order": {
+                "maximum": 3.7329838179831274,
+                "weighted_rms": 3.5225508256104634
+              },
+              "513_peak_on_common_nodes": 0.17362141718404178
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00020452830255200834,
+                "weighted_rms": 9.148281597764082e-05
+              },
+              "257_to513": {
+                "maximum": 2.8332104835718346e-05,
+                "weighted_rms": 1.2685953414877247e-05
+              },
+              "observed_order": {
+                "maximum": 2.8517908057481685,
+                "weighted_rms": 2.8502688252848953
+              },
+              "513_peak_on_common_nodes": 0.0057805605643566045
+            }
+          }
+        }
+      ],
+      "inner_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006364010056889021,
+                "weighted_rms": 0.00021953516707191393
+              },
+              "257_to513": {
+                "maximum": 0.0003935256479416792,
+                "weighted_rms": 0.00010147773284287622
+              },
+              "observed_order": {
+                "maximum": 0.6934784494189044,
+                "weighted_rms": 1.1132888688280238
+              },
+              "513_peak_on_common_nodes": 0.01903057869338347
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0005277887721663399,
+                "weighted_rms": 0.00016891662208744608
+              },
+              "257_to513": {
+                "maximum": 0.0003355169776381116,
+                "weighted_rms": 8.59042290579902e-05
+              },
+              "observed_order": {
+                "maximum": 0.6535748893370472,
+                "weighted_rms": 0.9755102402451873
+              },
+              "513_peak_on_common_nodes": 0.01556412202950698
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 8.349900266601946e-06,
+                "weighted_rms": 5.085645360572299e-06
+              },
+              "257_to513": {
+                "maximum": 1.1362586596280992e-05,
+                "weighted_rms": 5.391116299165277e-06
+              },
+              "observed_order": {
+                "maximum": -0.4444604186208012,
+                "weighted_rms": -0.08415317077757262
+              },
+              "513_peak_on_common_nodes": 0.00027428492758513703
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.005861812912240341,
+                "weighted_rms": 0.002181685678208858
+              },
+              "257_to513": {
+                "maximum": 0.0015055515841758654,
+                "weighted_rms": 0.0004905729951612363
+              },
+              "observed_order": {
+                "maximum": 1.9610547837269259,
+                "weighted_rms": 2.152903538994542
+              },
+              "513_peak_on_common_nodes": 0.18207134327902172
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.003996852005378495,
+                "weighted_rms": 0.0014652317802032503
+              },
+              "257_to513": {
+                "maximum": 0.0011676334568363797,
+                "weighted_rms": 0.0003767539744456586
+              },
+              "observed_order": {
+                "maximum": 1.7752766990587927,
+                "weighted_rms": 1.9594342616238836
+              },
+              "513_peak_on_common_nodes": 0.14944533539785232
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00016512618296378285,
+                "weighted_rms": 9.929153885852389e-05
+              },
+              "257_to513": {
+                "maximum": 3.4301020185643415e-05,
+                "weighted_rms": 2.0442518327919348e-05
+              },
+              "observed_order": {
+                "maximum": 2.2672455059922516,
+                "weighted_rms": 2.2800978497250326
+              },
+              "513_peak_on_common_nodes": 0.0021978388792011022
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.03313703956436404,
+                "weighted_rms": 0.012443383467644542
+              },
+              "257_to513": {
+                "maximum": 0.003993581770112331,
+                "weighted_rms": 0.001205498054687766
+              },
+              "observed_order": {
+                "maximum": 3.052689560306497,
+                "weighted_rms": 3.3676775925625497
+              },
+              "513_peak_on_common_nodes": 0.5110350971252039
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.02921155291765904,
+                "weighted_rms": 0.01045502306821067
+              },
+              "257_to513": {
+                "maximum": 0.0037922179097122075,
+                "weighted_rms": 0.001101474222451727
+              },
+              "observed_order": {
+                "maximum": 2.9454252830674763,
+                "weighted_rms": 3.2466886076417554
+              },
+              "513_peak_on_common_nodes": 0.4082121342721664
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0010909621080800389,
+                "weighted_rms": 0.000573051316379426
+              },
+              "257_to513": {
+                "maximum": 5.609513732479721e-05,
+                "weighted_rms": 3.567830884168026e-05
+              },
+              "observed_order": {
+                "maximum": 4.281581469316978,
+                "weighted_rms": 4.005545199202148
+              },
+              "513_peak_on_common_nodes": 0.008130011425540243
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.05133092615481809,
+                "weighted_rms": 0.02333835857868333
+              },
+              "257_to513": {
+                "maximum": 0.010272377088485867,
+                "weighted_rms": 0.00317190851952452
+              },
+              "observed_order": {
+                "maximum": 2.321058222666227,
+                "weighted_rms": 2.879280029503166
+              },
+              "513_peak_on_common_nodes": 0.9841027406385322
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.049624944920912975,
+                "weighted_rms": 0.021029173204844005
+              },
+              "257_to513": {
+                "maximum": 0.009839600019649716,
+                "weighted_rms": 0.002930720119115518
+              },
+              "observed_order": {
+                "maximum": 2.3343939247724537,
+                "weighted_rms": 2.843065025587608
+              },
+              "513_peak_on_common_nodes": 0.8036883434137945
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0019810535705213463,
+                "weighted_rms": 0.0008692795268013534
+              },
+              "257_to513": {
+                "maximum": 9.760346732883648e-05,
+                "weighted_rms": 5.440819804808994e-05
+              },
+              "observed_order": {
+                "maximum": 4.343191683134232,
+                "weighted_rms": 3.9979242132762542
+              },
+              "513_peak_on_common_nodes": 0.01806941065229834
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.07200453298310716,
+                "weighted_rms": 0.0453387474064987
+              },
+              "257_to513": {
+                "maximum": 0.016273623602338753,
+                "weighted_rms": 0.006330357881529376
+              },
+              "observed_order": {
+                "maximum": 2.1455522053746003,
+                "weighted_rms": 2.8403855650205885
+              },
+              "513_peak_on_common_nodes": 1.0541620205132505
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.06583317288361183,
+                "weighted_rms": 0.03885427070889809
+              },
+              "257_to513": {
+                "maximum": 0.015349302500671371,
+                "weighted_rms": 0.005587037843360784
+              },
+              "observed_order": {
+                "maximum": 2.100641632817113,
+                "weighted_rms": 2.79791768530472
+              },
+              "513_peak_on_common_nodes": 0.8734642100364349
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0027905276143562665,
+                "weighted_rms": 0.0012867425280604667
+              },
+              "257_to513": {
+                "maximum": 0.00017385940940070174,
+                "weighted_rms": 0.00010727313976133566
+              },
+              "observed_order": {
+                "maximum": 4.004544868983495,
+                "weighted_rms": 3.5843626165966933
+              },
+              "513_peak_on_common_nodes": 0.018840403241246313
+            }
+          }
+        }
+      ],
+      "outer_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.411589765709577e-06,
+                "weighted_rms": 4.702872082774223e-07
+              },
+              "257_to513": {
+                "maximum": 4.276115425328e-07,
+                "weighted_rms": 1.1184033601920024e-07
+              },
+              "observed_order": {
+                "maximum": 1.72294817404612,
+                "weighted_rms": 2.072101491354868
+              },
+              "513_peak_on_common_nodes": 0.0003113099754690754
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 6.517806808834463e-08,
+                "weighted_rms": 2.2356331950855815e-08
+              },
+              "257_to513": {
+                "maximum": 3.1819949261338136e-08,
+                "weighted_rms": 8.149069499277452e-09
+              },
+              "observed_order": {
+                "maximum": 1.0344550552687977,
+                "weighted_rms": 1.4559762618037553
+              },
+              "513_peak_on_common_nodes": 0.0002856398988635611
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.8126453667135476e-08,
+                "weighted_rms": 1.0871117176126262e-08
+              },
+              "257_to513": {
+                "maximum": 1.7444005588187837e-08,
+                "weighted_rms": 8.263351985956979e-09
+              },
+              "observed_order": {
+                "maximum": 0.055365340284310186,
+                "weighted_rms": 0.3957011800446501
+              },
+              "513_peak_on_common_nodes": 4.663207574508002e-07
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 6.976317018274596e-06,
+                "weighted_rms": 2.7306392512178424e-06
+              },
+              "257_to513": {
+                "maximum": 8.015045608178889e-07,
+                "weighted_rms": 3.2198267950641067e-07
+              },
+              "observed_order": {
+                "maximum": 3.1216829657379885,
+                "weighted_rms": 3.0841837418305538
+              },
+              "513_peak_on_common_nodes": 0.003114167585986124
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 1.396267387151375e-06,
+                "weighted_rms": 5.068344401356008e-07
+              },
+              "257_to513": {
+                "maximum": 1.919993092005453e-07,
+                "weighted_rms": 6.907334124244501e-08
+              },
+              "observed_order": {
+                "maximum": 2.862402220759266,
+                "weighted_rms": 2.8753136439769142
+              },
+              "513_peak_on_common_nodes": 0.002773245980469785
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 3.6179035769180006e-07,
+                "weighted_rms": 2.395430474780394e-07
+              },
+              "257_to513": {
+                "maximum": 4.996378691002639e-08,
+                "weighted_rms": 3.152355199087315e-08
+              },
+              "observed_order": {
+                "maximum": 2.856199225751127,
+                "weighted_rms": 2.9257829330029907
+              },
+              "513_peak_on_common_nodes": 1.3460580323039926e-05
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 8.249140130884725e-06,
+                "weighted_rms": 3.927619660900267e-06
+              },
+              "257_to513": {
+                "maximum": 8.691195517477563e-07,
+                "weighted_rms": 4.0755919404867027e-07
+              },
+              "observed_order": {
+                "maximum": 3.2466171986495906,
+                "weighted_rms": 3.268573712847483
+              },
+              "513_peak_on_common_nodes": 0.010172925526456503
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.041349685844235e-06,
+                "weighted_rms": 1.75996689955884e-06
+              },
+              "257_to513": {
+                "maximum": 3.9801045055811175e-07,
+                "weighted_rms": 2.0845714395387203e-07
+              },
+              "observed_order": {
+                "maximum": 2.933833485714709,
+                "weighted_rms": 3.077725575594517
+              },
+              "513_peak_on_common_nodes": 0.008139905308898179
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 4.647681054149347e-07,
+                "weighted_rms": 3.5784837981846913e-07
+              },
+              "257_to513": {
+                "maximum": 5.2082757561935206e-08,
+                "weighted_rms": 3.7697813629298735e-08
+              },
+              "observed_order": {
+                "maximum": 3.1576333273391985,
+                "weighted_rms": 3.246795689132187
+              },
+              "513_peak_on_common_nodes": 0.00010334138458047765
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 9.709564850806548e-06,
+                "weighted_rms": 4.04221980975684e-06
+              },
+              "257_to513": {
+                "maximum": 9.67004833936318e-07,
+                "weighted_rms": 4.4199091664347747e-07
+              },
+              "observed_order": {
+                "maximum": 3.327811633794605,
+                "weighted_rms": 3.1930591492055096
+              },
+              "513_peak_on_common_nodes": 0.02374477164616005
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 4.811762824740258e-06,
+                "weighted_rms": 3.806092909215106e-06
+              },
+              "257_to513": {
+                "maximum": 6.920425332862202e-07,
+                "weighted_rms": 4.790453736716314e-07
+              },
+              "observed_order": {
+                "maximum": 2.7976329183166557,
+                "weighted_rms": 2.9900765640862725
+              },
+              "513_peak_on_common_nodes": 0.01882382542105536
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 4.7607766915570295e-07,
+                "weighted_rms": 3.628478298470238e-07
+              },
+              "257_to513": {
+                "maximum": 9.359156747362842e-08,
+                "weighted_rms": 5.7286834256902256e-08
+              },
+              "observed_order": {
+                "maximum": 2.3467465045018296,
+                "weighted_rms": 2.6630891215360757
+              },
+              "513_peak_on_common_nodes": 0.00043627671512512956
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.3781486033588365e-05,
+                "weighted_rms": 5.958145250865045e-06
+              },
+              "257_to513": {
+                "maximum": 1.9070949190392577e-06,
+                "weighted_rms": 1.0267584139666953e-06
+              },
+              "observed_order": {
+                "maximum": 2.85328290402311,
+                "weighted_rms": 2.5367665250069984
+              },
+              "513_peak_on_common_nodes": 0.029743121371540233
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 7.2413924019751065e-06,
+                "weighted_rms": 5.304236890951195e-06
+              },
+              "257_to513": {
+                "maximum": 1.3263371901539242e-06,
+                "weighted_rms": 9.568287874510216e-07
+              },
+              "observed_order": {
+                "maximum": 2.448819537281648,
+                "weighted_rms": 2.4708125079876773
+              },
+              "513_peak_on_common_nodes": 0.025320903782947688
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.0676875610922508e-06,
+                "weighted_rms": 7.748406645717534e-07
+              },
+              "257_to513": {
+                "maximum": 2.3457887379013908e-07,
+                "weighted_rms": 1.5671194465987296e-07
+              },
+              "observed_order": {
+                "maximum": 2.18634453592275,
+                "weighted_rms": 2.3057845233901686
+              },
+              "513_peak_on_common_nodes": 0.0006426382078839242
+            }
+          }
+        }
+      ]
+    },
+    "offset_sensitivity": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006445765722816333,
+                "weighted_rms": 4.607691222049314e-05
+              },
+              "257_to513": {
+                "maximum": 0.0003568795027192418,
+                "weighted_rms": 1.9175194540826955e-05
+              },
+              "observed_order": {
+                "maximum": 0.8529147103399473,
+                "weighted_rms": 1.2648028252576702
+              },
+              "513_peak_on_common_nodes": 0.01921736284784546
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0005488784891472306,
+                "weighted_rms": 3.6379454970054095e-05
+              },
+              "257_to513": {
+                "maximum": 0.00034136178840541234,
+                "weighted_rms": 1.8117126410373322e-05
+              },
+              "observed_order": {
+                "maximum": 0.6851852264033291,
+                "weighted_rms": 1.005769783869161
+              },
+              "513_peak_on_common_nodes": 0.015255551900265488
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 8.528096522853646e-06,
+                "weighted_rms": 1.0739185997556767e-06
+              },
+              "257_to513": {
+                "maximum": 1.1330148993510638e-05,
+                "weighted_rms": 1.113837057522652e-06
+              },
+              "observed_order": {
+                "maximum": -0.40987116094537623,
+                "weighted_rms": -0.05265355229673694
+              },
+              "513_peak_on_common_nodes": 0.00028653388464140885
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.004141703586853621,
+                "weighted_rms": 0.00034718944709637406
+              },
+              "257_to513": {
+                "maximum": 0.0009437017576521681,
+                "weighted_rms": 6.681478007650216e-05
+              },
+              "observed_order": {
+                "maximum": 2.1338214112851124,
+                "weighted_rms": 2.377483916167052
+              },
+              "513_peak_on_common_nodes": 0.17567463897380597
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00263148656555083,
+                "weighted_rms": 0.00023876669629873588
+              },
+              "257_to513": {
+                "maximum": 0.000782036568322464,
+                "weighted_rms": 5.4304685294917744e-05
+              },
+              "observed_order": {
+                "maximum": 1.7505700543195806,
+                "weighted_rms": 2.1364530391447065
+              },
+              "513_peak_on_common_nodes": 0.1403756345532687
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00013578397790442576,
+                "weighted_rms": 1.776837214716346e-05
+              },
+              "257_to513": {
+                "maximum": 2.0585988450243378e-05,
+                "weighted_rms": 2.7154177497048337e-06
+              },
+              "observed_order": {
+                "maximum": 2.7215786285883175,
+                "weighted_rms": 2.7100654449878063
+              },
+              "513_peak_on_common_nodes": 0.0023273461980669536
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.021733274210692644,
+                "weighted_rms": 0.001708977374604222
+              },
+              "257_to513": {
+                "maximum": 0.0027318631303226955,
+                "weighted_rms": 0.0001653787502108857
+              },
+              "observed_order": {
+                "maximum": 2.991948429301243,
+                "weighted_rms": 3.3692875198359635
+              },
+              "513_peak_on_common_nodes": 0.39067228020605543
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.020030639819762934,
+                "weighted_rms": 0.0015045436301209904
+              },
+              "257_to513": {
+                "maximum": 0.0027653538939863605,
+                "weighted_rms": 0.0001606621045420414
+              },
+              "observed_order": {
+                "maximum": 2.856672479379488,
+                "weighted_rms": 3.227224358869685
+              },
+              "513_peak_on_common_nodes": 0.3044478177675249
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0007679150857910125,
+                "weighted_rms": 7.850451705451855e-05
+              },
+              "257_to513": {
+                "maximum": 3.539410346777327e-05,
+                "weighted_rms": 4.881886254705556e-06
+              },
+              "observed_order": {
+                "maximum": 4.43936585245017,
+                "weighted_rms": 4.007265080698597
+              },
+              "513_peak_on_common_nodes": 0.006384844846693864
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.022644786556846597,
+                "weighted_rms": 0.0017995119310563372
+              },
+              "257_to513": {
+                "maximum": 0.0035024755200015064,
+                "weighted_rms": 0.0002390765269228407
+              },
+              "observed_order": {
+                "maximum": 2.6927320687141982,
+                "weighted_rms": 2.912061272561742
+              },
+              "513_peak_on_common_nodes": 0.4049108443501353
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.02104991425232627,
+                "weighted_rms": 0.0016102920941300795
+              },
+              "257_to513": {
+                "maximum": 0.003497136665768873,
+                "weighted_rms": 0.0002174221287454718
+              },
+              "observed_order": {
+                "maximum": 2.5895682746171844,
+                "weighted_rms": 2.888751718165079
+              },
+              "513_peak_on_common_nodes": 0.31246055075817636
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0007793775400872575,
+                "weighted_rms": 8.082770414575412e-05
+              },
+              "257_to513": {
+                "maximum": 3.698929310860876e-05,
+                "weighted_rms": 5.017115309599445e-06
+              },
+              "observed_order": {
+                "maximum": 4.397142721948859,
+                "weighted_rms": 4.009919868089398
+              },
+              "513_peak_on_common_nodes": 0.01002365362139354
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 129,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0284767681335179,
+                "weighted_rms": 0.004114713458911861
+              },
+              "257_to513": {
+                "maximum": 0.005973334631010395,
+                "weighted_rms": 0.0005229394711859559
+              },
+              "observed_order": {
+                "maximum": 2.253176972113365,
+                "weighted_rms": 2.9760760942701836
+              },
+              "513_peak_on_common_nodes": 0.5356996523686365
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.024762021510973276,
+                "weighted_rms": 0.0035871458613707333
+              },
+              "257_to513": {
+                "maximum": 0.005827473557749915,
+                "weighted_rms": 0.0004688062104934046
+              },
+              "observed_order": {
+                "maximum": 2.0871866392295275,
+                "weighted_rms": 2.935772822644011
+              },
+              "513_peak_on_common_nodes": 0.441422880195576
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0014132979102625756,
+                "weighted_rms": 0.0001487209942911046
+              },
+              "257_to513": {
+                "maximum": 9.609269203470076e-05,
+                "weighted_rms": 1.4301899013434573e-05
+              },
+              "observed_order": {
+                "maximum": 3.8784950779407286,
+                "weighted_rms": 3.3783296940863674
+              },
+              "513_peak_on_common_nodes": 0.019733696748646234
+            }
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 8.651742136312e-07,
+                "weighted_rms": 2.7592953361570524e-07
+              },
+              "257_to513": {
+                "maximum": 6.941646182451846e-08,
+                "weighted_rms": 1.932900921357717e-08
+              },
+              "observed_order": {
+                "maximum": 3.639640929058772,
+                "weighted_rms": 3.835460287798242
+              },
+              "513_peak_on_common_nodes": 0.005536768232900961
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.1587399277898995e-07,
+                "weighted_rms": 1.0607802431264658e-07
+              },
+              "257_to513": {
+                "maximum": 2.6628673118942925e-08,
+                "weighted_rms": 7.127928955106891e-09
+              },
+              "observed_order": {
+                "maximum": 3.568296711532916,
+                "weighted_rms": 3.8954990431855054
+              },
+              "513_peak_on_common_nodes": 0.010602459764980409
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.230534213723119e-07,
+                "weighted_rms": 3.97440045242095e-08
+              },
+              "257_to513": {
+                "maximum": 8.01619829540212e-09,
+                "weighted_rms": 2.6617116230994475e-09
+              },
+              "observed_order": {
+                "maximum": 3.940222764073891,
+                "weighted_rms": 3.9003110634785085
+              },
+              "513_peak_on_common_nodes": 7.600494995826311e-05
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 3.983985289428309e-05,
+                "weighted_rms": 1.2380153144499591e-05
+              },
+              "257_to513": {
+                "maximum": 2.233773987612124e-06,
+                "weighted_rms": 6.392925088378812e-07
+              },
+              "observed_order": {
+                "maximum": 4.156657193378917,
+                "weighted_rms": 4.275409162215954
+              },
+              "513_peak_on_common_nodes": 0.08697925381285582
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 2.7143444896068005e-05,
+                "weighted_rms": 6.90820076933059e-06
+              },
+              "257_to513": {
+                "maximum": 1.1181951235701772e-06,
+                "weighted_rms": 3.5500237348730914e-07
+              },
+              "observed_order": {
+                "maximum": 4.601359967623142,
+                "weighted_rms": 4.2824094363643805
+              },
+              "513_peak_on_common_nodes": 0.05272184470911647
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.5100035124219706e-06,
+                "weighted_rms": 6.047407915334524e-07
+              },
+              "257_to513": {
+                "maximum": 3.189592129568251e-07,
+                "weighted_rms": 8.555526442157083e-08
+              },
+              "observed_order": {
+                "maximum": 2.2431080497461577,
+                "weighted_rms": 2.8213883612069934
+              },
+              "513_peak_on_common_nodes": 0.0012824789848158707
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0001373352638086264,
+                "weighted_rms": 4.226227052008129e-05
+              },
+              "257_to513": {
+                "maximum": 8.804689964880186e-06,
+                "weighted_rms": 2.3474134130311924e-06
+              },
+              "observed_order": {
+                "maximum": 3.9632861020242585,
+                "weighted_rms": 4.170226428896375
+              },
+              "513_peak_on_common_nodes": 0.16064388459407342
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00022881431409087726,
+                "weighted_rms": 7.357648625203548e-05
+              },
+              "257_to513": {
+                "maximum": 1.3314271233052443e-05,
+                "weighted_rms": 3.892754781151348e-06
+              },
+              "observed_order": {
+                "maximum": 4.103131937791129,
+                "weighted_rms": 4.240381408009744
+              },
+              "513_peak_on_common_nodes": 0.09449669884590554
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.9100109446188844e-05,
+                "weighted_rms": 6.552803257662076e-06
+              },
+              "257_to513": {
+                "maximum": 1.532335824941765e-06,
+                "weighted_rms": 5.603634186804285e-07
+              },
+              "observed_order": {
+                "maximum": 3.6397764887219433,
+                "weighted_rms": 3.547677533913412
+              },
+              "513_peak_on_common_nodes": 0.005545456888422708
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0012925913161234307,
+                "weighted_rms": 0.0003696934951333728
+              },
+              "257_to513": {
+                "maximum": 0.00020324058500048286,
+                "weighted_rms": 6.612530166497025e-05
+              },
+              "observed_order": {
+                "maximum": 2.6690057774897893,
+                "weighted_rms": 2.483055355143193
+              },
+              "513_peak_on_common_nodes": 0.1638274737342345
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0006555041699333576,
+                "weighted_rms": 0.00023141411039901016
+              },
+              "257_to513": {
+                "maximum": 9.600339963128546e-05,
+                "weighted_rms": 2.5855379611611082e-05
+              },
+              "observed_order": {
+                "maximum": 2.7714475581064213,
+                "weighted_rms": 3.1619404430800304
+              },
+              "513_peak_on_common_nodes": 0.09449669884590554
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 9.955154944400971e-05,
+                "weighted_rms": 3.348393867319958e-05
+              },
+              "257_to513": {
+                "maximum": 1.979838848942026e-05,
+                "weighted_rms": 5.8562196104908375e-06
+              },
+              "observed_order": {
+                "maximum": 2.330060765160525,
+                "weighted_rms": 2.5154276788874905
+              },
+              "513_peak_on_common_nodes": 0.007589538952075329
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 28,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0020698008517785137,
+                "weighted_rms": 0.0011740084607823609
+              },
+              "257_to513": {
+                "maximum": 0.0003509377324082517,
+                "weighted_rms": 0.00016619531973584742
+              },
+              "observed_order": {
+                "maximum": 2.560204985822986,
+                "weighted_rms": 2.8204911458939113
+              },
+              "513_peak_on_common_nodes": 0.17858456782302728
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0013643227097314354,
+                "weighted_rms": 0.0004472619457039689
+              },
+              "257_to513": {
+                "maximum": 9.600339963128546e-05,
+                "weighted_rms": 4.4345573473345515e-05
+              },
+              "observed_order": {
+                "maximum": 3.8289556271753447,
+                "weighted_rms": 3.334258006454606
+              },
+              "513_peak_on_common_nodes": 0.09449669884590554
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00014464974913102897,
+                "weighted_rms": 0.00010160168425915156
+              },
+              "257_to513": {
+                "maximum": 3.1536871632647214e-05,
+                "weighted_rms": 1.6102632106276548e-05
+              },
+              "observed_order": {
+                "maximum": 2.1974523600524987,
+                "weighted_rms": 2.6575558850035654
+              },
+              "513_peak_on_common_nodes": 0.008102749191210165
+            }
+          }
+        }
+      ],
+      "inner_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0006445765722816333,
+                "weighted_rms": 0.00022226786956528374
+              },
+              "257_to513": {
+                "maximum": 0.0003568795027192418,
+                "weighted_rms": 9.250428190466584e-05
+              },
+              "observed_order": {
+                "maximum": 0.8529147103399473,
+                "weighted_rms": 1.2647073586000297
+              },
+              "513_peak_on_common_nodes": 0.01921736284784546
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.0005488784891472306,
+                "weighted_rms": 0.00017549932172557676
+              },
+              "257_to513": {
+                "maximum": 0.00034136178840541234,
+                "weighted_rms": 8.740028533031959e-05
+              },
+              "observed_order": {
+                "maximum": 0.6851852264033291,
+                "weighted_rms": 1.0057555600509394
+              },
+              "513_peak_on_common_nodes": 0.015255551900265488
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 8.528096522853646e-06,
+                "weighted_rms": 5.178052300373417e-06
+              },
+              "257_to513": {
+                "maximum": 1.1330148993510638e-05,
+                "weighted_rms": 5.373316920814073e-06
+              },
+              "observed_order": {
+                "maximum": -0.40987116094537623,
+                "weighted_rms": -0.05340339429990847
+              },
+              "513_peak_on_common_nodes": 0.00028653388464140885
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.004141703586853621,
+                "weighted_rms": 0.0016650711454521
+              },
+              "257_to513": {
+                "maximum": 0.0009437017576521681,
+                "weighted_rms": 0.00032216595988764096
+              },
+              "observed_order": {
+                "maximum": 2.1338214112851124,
+                "weighted_rms": 2.3697078505441285
+              },
+              "513_peak_on_common_nodes": 0.17567463897380597
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.00263148656555083,
+                "weighted_rms": 0.0011419045453736462
+              },
+              "257_to513": {
+                "maximum": 0.000782036568322464,
+                "weighted_rms": 0.0002618132093692399
+              },
+              "observed_order": {
+                "maximum": 1.7505700543195806,
+                "weighted_rms": 2.1248322641761956
+              },
+              "513_peak_on_common_nodes": 0.1403756345532687
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.00013578397790442576,
+                "weighted_rms": 8.515465479386455e-05
+              },
+              "257_to513": {
+                "maximum": 2.0585988450243378e-05,
+                "weighted_rms": 1.3090614926405264e-05
+              },
+              "observed_order": {
+                "maximum": 2.7215786285883175,
+                "weighted_rms": 2.701552524945679
+              },
+              "513_peak_on_common_nodes": 0.002314177524486441
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.021733274210692644,
+                "weighted_rms": 0.008203689405444128
+              },
+              "257_to513": {
+                "maximum": 0.0027318631303226955,
+                "weighted_rms": 0.0007874547216637567
+              },
+              "observed_order": {
+                "maximum": 2.991948429301243,
+                "weighted_rms": 3.381003995310935
+              },
+              "513_peak_on_common_nodes": 0.39067228020605543
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.020030639819762934,
+                "weighted_rms": 0.007225053137691249
+              },
+              "257_to513": {
+                "maximum": 0.0027653538939863605,
+                "weighted_rms": 0.0007713583681643859
+              },
+              "observed_order": {
+                "maximum": 2.856672479379488,
+                "weighted_rms": 3.2275350102694356
+              },
+              "513_peak_on_common_nodes": 0.3044478177675249
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0007679150857910125,
+                "weighted_rms": 0.00036944555272354465
+              },
+              "257_to513": {
+                "maximum": 3.539410346777327e-05,
+                "weighted_rms": 2.2852225203458103e-05
+              },
+              "observed_order": {
+                "maximum": 4.43936585245017,
+                "weighted_rms": 4.014955204278533
+              },
+              "513_peak_on_common_nodes": 0.006384844846693864
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.022644786556846597,
+                "weighted_rms": 0.008592216779802472
+              },
+              "257_to513": {
+                "maximum": 0.0035024755200015064,
+                "weighted_rms": 0.0011212087388061545
+              },
+              "observed_order": {
+                "maximum": 2.6927320687141982,
+                "weighted_rms": 2.9379754986442013
+              },
+              "513_peak_on_common_nodes": 0.4049108443501353
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.02104991425232627,
+                "weighted_rms": 0.007690537943245181
+              },
+              "257_to513": {
+                "maximum": 0.003497136665768873,
+                "weighted_rms": 0.001030399234115317
+              },
+              "observed_order": {
+                "maximum": 2.5895682746171844,
+                "weighted_rms": 2.899881090154799
+              },
+              "513_peak_on_common_nodes": 0.31246055075817636
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0007793775400872575,
+                "weighted_rms": 0.0003727705930276737
+              },
+              "257_to513": {
+                "maximum": 3.698929310860876e-05,
+                "weighted_rms": 2.2852225203458103e-05
+              },
+              "observed_order": {
+                "maximum": 4.397142721948859,
+                "weighted_rms": 4.027881496104354
+              },
+              "513_peak_on_common_nodes": 0.006916369787516018
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 0.0284767681335179,
+                "weighted_rms": 0.019288898197890147
+              },
+              "257_to513": {
+                "maximum": 0.005973334631010395,
+                "weighted_rms": 0.0024784959713906565
+              },
+              "observed_order": {
+                "maximum": 2.253176972113365,
+                "weighted_rms": 2.9602339185554447
+              },
+              "513_peak_on_common_nodes": 0.5356996523686365
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 0.024762021510973276,
+                "weighted_rms": 0.017039891645583637
+              },
+              "257_to513": {
+                "maximum": 0.005827473557749915,
+                "weighted_rms": 0.0022486524098839543
+              },
+              "observed_order": {
+                "maximum": 2.0871866392295275,
+                "weighted_rms": 2.9217835858055183
+              },
+              "513_peak_on_common_nodes": 0.441422880195576
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 0.0014132979102625756,
+                "weighted_rms": 0.0006465842416296219
+              },
+              "257_to513": {
+                "maximum": 9.609269203470076e-05,
+                "weighted_rms": 5.6485906072500474e-05
+              },
+              "observed_order": {
+                "maximum": 3.8784950779407286,
+                "weighted_rms": 3.5168754995271008
+              },
+              "513_peak_on_common_nodes": 0.009940225602798674
+            }
+          }
+        }
+      ],
+      "outer_boundary_0p5kpc": [
+        {
+          "through_myr": 20.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.4117416492520732e-06,
+                "weighted_rms": 4.7053461996806505e-07
+              },
+              "257_to513": {
+                "maximum": 4.522150854749891e-07,
+                "weighted_rms": 1.1785254385227706e-07
+              },
+              "observed_order": {
+                "maximum": 1.6423950725300718,
+                "weighted_rms": 1.9973179747628353
+              },
+              "513_peak_on_common_nodes": 0.00031024097077812475
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 6.487164625160502e-08,
+                "weighted_rms": 2.2257328985699673e-08
+              },
+              "257_to513": {
+                "maximum": 3.1996571939780736e-08,
+                "weighted_rms": 8.193210373541922e-09
+              },
+              "observed_order": {
+                "maximum": 1.0196707052256802,
+                "weighted_rms": 1.4417797070503982
+              },
+              "513_peak_on_common_nodes": 0.00028410756006890865
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 1.8034097387166378e-08,
+                "weighted_rms": 1.0810411363589294e-08
+              },
+              "257_to513": {
+                "maximum": 1.7639684116730007e-08,
+                "weighted_rms": 8.356964261849831e-09
+              },
+              "observed_order": {
+                "maximum": 0.03190249153083447,
+                "weighted_rms": 0.371370550952814
+              },
+              "513_peak_on_common_nodes": 4.640992763301251e-07
+            }
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 9.776557835664331e-06,
+                "weighted_rms": 3.466769777161037e-06
+              },
+              "257_to513": {
+                "maximum": 1.1170322765358943e-06,
+                "weighted_rms": 4.1036100751469875e-07
+              },
+              "observed_order": {
+                "maximum": 3.1296557325588035,
+                "weighted_rms": 3.0786264748178938
+              },
+              "513_peak_on_common_nodes": 0.0030330695566432183
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 1.499212796437343e-06,
+                "weighted_rms": 5.308088548533383e-07
+              },
+              "257_to513": {
+                "maximum": 2.089703656291051e-07,
+                "weighted_rms": 7.356351865493826e-08
+              },
+              "observed_order": {
+                "maximum": 2.842834900811713,
+                "weighted_rms": 2.8511300448657257
+              },
+              "513_peak_on_common_nodes": 0.002674436982829775
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 4.1507435405814954e-07,
+                "weighted_rms": 2.716293868455501e-07
+              },
+              "257_to513": {
+                "maximum": 6.440224923742872e-08,
+                "weighted_rms": 3.943802304663521e-08
+              },
+              "observed_order": {
+                "maximum": 2.688186815583408,
+                "weighted_rms": 2.7839804302116486
+              },
+              "513_peak_on_common_nodes": 1.3036983498066206e-05
+            }
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.2501029238523916e-05,
+                "weighted_rms": 5.531074100203029e-06
+              },
+              "257_to513": {
+                "maximum": 1.3211165636682876e-06,
+                "weighted_rms": 5.206119820186283e-07
+              },
+              "observed_order": {
+                "maximum": 3.242217212188698,
+                "weighted_rms": 3.4092792488398813
+              },
+              "513_peak_on_common_nodes": 0.008569442167127012
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.2101836411128735e-06,
+                "weighted_rms": 1.7797354150797625e-06
+              },
+              "257_to513": {
+                "maximum": 4.0376091784750295e-07,
+                "weighted_rms": 1.9534782852217145e-07
+              },
+              "observed_order": {
+                "maximum": 2.991082653762863,
+                "weighted_rms": 3.1875456546358736
+              },
+              "513_peak_on_common_nodes": 0.00682455872706717
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 6.645110190748956e-07,
+                "weighted_rms": 4.949428895299912e-07
+              },
+              "257_to513": {
+                "maximum": 6.918781598723039e-08,
+                "weighted_rms": 4.9533242635920926e-08
+              },
+              "observed_order": {
+                "maximum": 3.26370321685639,
+                "weighted_rms": 3.3207930915772215
+              },
+              "513_peak_on_common_nodes": 9.305669831313349e-05
+            }
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.4328477895569137e-05,
+                "weighted_rms": 5.702507493590098e-06
+              },
+              "257_to513": {
+                "maximum": 1.8336913749655567e-06,
+                "weighted_rms": 6.739175267859432e-07
+              },
+              "observed_order": {
+                "maximum": 2.966062613953152,
+                "weighted_rms": 3.0809524853219785
+              },
+              "513_peak_on_common_nodes": 0.010383003141192925
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 3.916656266626638e-06,
+                "weighted_rms": 2.053591619239622e-06
+              },
+              "257_to513": {
+                "maximum": 5.055432954544832e-07,
+                "weighted_rms": 2.1109597332674035e-07
+              },
+              "observed_order": {
+                "maximum": 2.9537159631119514,
+                "weighted_rms": 3.2821783488301026
+              },
+              "513_peak_on_common_nodes": 0.008258788219932733
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 7.271860774159054e-07,
+                "weighted_rms": 5.28628404128405e-07
+              },
+              "257_to513": {
+                "maximum": 1.2059990496378458e-07,
+                "weighted_rms": 7.920466792565498e-08
+              },
+              "observed_order": {
+                "maximum": 2.5920958078433345,
+                "weighted_rms": 2.7385965824601697
+              },
+              "513_peak_on_common_nodes": 0.00020843852416034162
+            }
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "shared_nodes": 6,
+          "components": {
+            "U": {
+              "129_to257": {
+                "maximum": 1.4328477895569137e-05,
+                "weighted_rms": 7.599268287871248e-06
+              },
+              "257_to513": {
+                "maximum": 1.841314599890501e-06,
+                "weighted_rms": 8.076572464399611e-07
+              },
+              "observed_order": {
+                "maximum": 2.9600773150749973,
+                "weighted_rms": 3.2340454351189014
+              },
+              "513_peak_on_common_nodes": 0.010383003141192925
+            },
+            "V": {
+              "129_to257": {
+                "maximum": 4.737885942608773e-06,
+                "weighted_rms": 4.070733503226592e-06
+              },
+              "257_to513": {
+                "maximum": 7.040287827755313e-07,
+                "weighted_rms": 5.419143646197503e-07
+              },
+              "observed_order": {
+                "maximum": 2.7505371514951475,
+                "weighted_rms": 2.909151981823958
+              },
+              "513_peak_on_common_nodes": 0.008258788219932733
+            },
+            "S": {
+              "129_to257": {
+                "maximum": 8.861354277283365e-07,
+                "weighted_rms": 7.003666664921422e-07
+              },
+              "257_to513": {
+                "maximum": 1.305985111694103e-07,
+                "weighted_rms": 8.918716273150231e-08
+              },
+              "observed_order": {
+                "maximum": 2.7623887519741253,
+                "weighted_rms": 2.973202447205896
+              },
+              "513_peak_on_common_nodes": 0.00020843852416034162
+            }
+          }
+        }
+      ]
+    }
+  },
+  "summary_code_sha256": "cf97f2c14bf72a62ede25b40160a6ae984537b5fe4e30cb329bab3168fbef587",
+  "scope": "Both differences use exactly the same 129 physical nodes and saved times, with no interpolation or phase alignment. The RMS norm uses the positive SBP(4,2) weights on that common grid, restricted and normalized within each region. Maxima include all saved times through each horizon. Common-node norms do not detect fine-grid structure between those 129 nodes. These empirical orders can be negative or nonasymptotic; three grids do not prove an asymptotic rate. The original pairwise 2%/0.02km/s gates remain separate and unchanged.",
+  "physical_hypothesis_validated": false
+}

@@ -1,0 +1,1196 @@
+{
+  "status": "completed",
+  "scheme": "SBP(4,2)",
+  "cases": {
+    "static": {
+      "pattern_kms_kpc": 0.0,
+      "inputs": {
+        "129": {
+          "file": "evolution_n129_outer12p0_quadrature_static_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "718b48b0ebe8dc3e7686e031e571a7b20cb62d2e0fbdd2f58b0e6e570865e292",
+          "kernel": "kernel_n129_outer12p0_quadrature",
+          "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+          "fluid_operator_sha256": "d38312df2388029d3886dd632f2c44454c2db03d333e7cd1a0bfb80220eb2608"
+        },
+        "257": {
+          "file": "evolution_n257_outer12p0_quadrature_static_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "e6bc7e80619bf3052568bad759b4597facc4e0b42bf558995ce5d35f7d3cac96",
+          "kernel": "kernel_n257_outer12p0_quadrature",
+          "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+          "fluid_operator_sha256": "80c2152453a243d5420ffde0f09ffc435cc6988a1f7ffebe2cf9d8f34a29e1dc"
+        }
+      },
+      "horizons": {
+        "20": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0006244223666803014,
+                "V": 0.0004780357536937972,
+                "S": 3.473160148956013e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03346602948637868,
+                "V": 0.029782064064119936,
+                "S": 0.14234107684567146
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0002440026607865044,
+              "time_myr": 20.0,
+              "radius_kpc": 0.724609375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 3.473160148956013e-05,
+                "relative_to_full_fine_horizon_peak": 0.14234107684567146,
+                "relative_to_method_node_horizon_peak": 0.14234107684567146,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.00014183106515296113,
+                "fine_abs_S_at_error": 0.00016531623511830413,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 4.66810528233956e-05,
+                "relative_to_full_fine_horizon_peak": 0.1913137040101388,
+                "relative_to_method_node_horizon_peak": 0.1913137040101388,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.0001244157303985522,
+                "fine_abs_S_at_error": 0.00016531623511830413,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 7.894218455144178e-06,
+                "relative_to_full_fine_horizon_peak": 0.03235300151932114,
+                "relative_to_method_node_horizon_peak": 0.03236159687066195,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.00023955029489726952,
+                "fine_abs_S_at_error": 0.00024393785284127433,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 8.767615192487056e-07,
+                "V": 8.574986792704286e-07,
+                "S": 1.2292927197684877e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00015935770343854195,
+                "V": 8.401428058467183e-05,
+                "S": 0.0017244991491151857
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 7.128404327709986e-05,
+              "time_myr": 20.0,
+              "radius_kpc": 2.02734375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.2292927197684877e-07,
+                "relative_to_full_fine_horizon_peak": 0.0017244991491151857,
+                "relative_to_method_node_horizon_peak": 0.0017244991491151857,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.1171875,
+                "coarse_abs_S_at_error": 6.751854511798795e-05,
+                "fine_abs_S_at_error": 6.763891700898709e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.2292927197684877e-07,
+                "relative_to_full_fine_horizon_peak": 0.0017244991491151857,
+                "relative_to_method_node_horizon_peak": 0.0017244991491151857,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.1171875,
+                "coarse_abs_S_at_error": 6.751854511798795e-05,
+                "fine_abs_S_at_error": 6.763891700898709e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.2292927197684877e-07,
+                "relative_to_full_fine_horizon_peak": 0.0017244991491151857,
+                "relative_to_method_node_horizon_peak": 0.0017244991491151857,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.1171875,
+                "coarse_abs_S_at_error": 6.751854511798795e-05,
+                "fine_abs_S_at_error": 6.763891700898709e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "100": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.06095970337109904,
+                "V": 0.04832964294403828,
+                "S": 0.0021213502706446236
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.1417109114534048,
+                "V": 0.1319629802503306,
+                "S": 0.3414111186314826
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.006213477402692319,
+              "time_myr": 100.0,
+              "radius_kpc": 0.94921875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0021213502706446236,
+                "relative_to_full_fine_horizon_peak": 0.3414111186314826,
+                "relative_to_method_node_horizon_peak": 0.3414111186314826,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.0036450482391072333,
+                "fine_abs_S_at_error": 0.0016498843512380852,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.00164819924553196,
+                "relative_to_full_fine_horizon_peak": 0.2652619682527195,
+                "relative_to_method_node_horizon_peak": 0.2652619682527195,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.004040617516567693,
+                "fine_abs_S_at_error": 0.0036306990966553172,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.00164819924553196,
+                "relative_to_full_fine_horizon_peak": 0.2652619682527195,
+                "relative_to_method_node_horizon_peak": 0.2652619682527195,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.004040617516567693,
+                "fine_abs_S_at_error": 0.0036306990966553172,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.00023263180383276464,
+                "V": 0.00022710550444164792,
+                "S": 1.8533986362030793e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0011139166715875923,
+                "V": 0.0011692810104576388,
+                "S": 0.006741372694168182
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0027492896777631284,
+              "time_myr": 100.0,
+              "radius_kpc": 2.02734375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.8533986362030793e-05,
+                "relative_to_full_fine_horizon_peak": 0.006741372694168182,
+                "relative_to_method_node_horizon_peak": 0.006741372694168182,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.002759422123569804,
+                "fine_abs_S_at_error": 0.0027492896777631284,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.8533986362030793e-05,
+                "relative_to_full_fine_horizon_peak": 0.006741372694168182,
+                "relative_to_method_node_horizon_peak": 0.006741372694168182,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.002759422123569804,
+                "fine_abs_S_at_error": 0.0027492896777631284,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.8533986362030793e-05,
+                "relative_to_full_fine_horizon_peak": 0.006741372694168182,
+                "relative_to_method_node_horizon_peak": 0.006741372694168182,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.002759422123569804,
+                "fine_abs_S_at_error": 0.0027492896777631284,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "300": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.10056205913946095,
+                "V": 0.08213656848249556,
+                "S": 0.0036667694759007063
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.12202984693855633,
+                "V": 0.11685635895242742,
+                "S": 0.1500206719246405
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0244417614509994,
+              "time_myr": 300.0,
+              "radius_kpc": 0.724609375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0036667694759007063,
+                "relative_to_full_fine_horizon_peak": 0.1500206719246405,
+                "relative_to_method_node_horizon_peak": 0.1500206719246405,
+                "error_time_myr": 170.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.007548572248670599,
+                "fine_abs_S_at_error": 0.003881873599089721,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0026739320320803344,
+                "relative_to_full_fine_horizon_peak": 0.10940013621526447,
+                "relative_to_method_node_horizon_peak": 0.10940013621526447,
+                "error_time_myr": 166.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0009029410998226904,
+                "fine_abs_S_at_error": 0.0021984639087067937,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0026739320320803344,
+                "relative_to_full_fine_horizon_peak": 0.10940013621526447,
+                "relative_to_method_node_horizon_peak": 0.11256910356958995,
+                "error_time_myr": 166.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0009029410998226904,
+                "fine_abs_S_at_error": 0.0021984639087067937,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.011919520943541451,
+                "V": 0.008098972088678897,
+                "S": 0.0007705981929418131
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03391767885173652,
+                "V": 0.02471680226724091,
+                "S": 0.06645069062514193
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.011596541521123839,
+              "time_myr": 300.0,
+              "radius_kpc": 2.20703125
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0007705981929418131,
+                "relative_to_full_fine_horizon_peak": 0.06645069062514193,
+                "relative_to_method_node_horizon_peak": 0.06645069062514193,
+                "error_time_myr": 300.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.01030096456976198,
+                "fine_abs_S_at_error": 0.010564845409401705,
+                "passes_density_2percent_only": false,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0007705981929418131,
+                "relative_to_full_fine_horizon_peak": 0.06645069062514193,
+                "relative_to_method_node_horizon_peak": 0.06645069062514193,
+                "error_time_myr": 300.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.01030096456976198,
+                "fine_abs_S_at_error": 0.010564845409401705,
+                "passes_density_2percent_only": false,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0007705981929418131,
+                "relative_to_full_fine_horizon_peak": 0.06645069062514193,
+                "relative_to_method_node_horizon_peak": 0.06645069062514193,
+                "error_time_myr": 300.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.01030096456976198,
+                "fine_abs_S_at_error": 0.010564845409401705,
+                "passes_density_2percent_only": false,
+                "radial_samples": 28
+              }
+            }
+          }
+        }
+      }
+    },
+    "tw_sensitivity": {
+      "pattern_kms_kpc": 21.3467,
+      "inputs": {
+        "129": {
+          "file": "evolution_n129_outer12p0_quadrature_tw_sensitivity_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "3a5a9355f8bc8941402c95a161d7c7aff5f34508a45cbebcbbc9b79351b731fd",
+          "kernel": "kernel_n129_outer12p0_quadrature",
+          "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+          "fluid_operator_sha256": "df361ec8ae501a5be140fadbd8562698c5d67119ce5fd178d9cb329fc8e120a6"
+        },
+        "257": {
+          "file": "evolution_n257_outer12p0_quadrature_tw_sensitivity_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "69114515c8c500c10d511cea60eed49a098b9509c579411162de20a03161a425",
+          "kernel": "kernel_n257_outer12p0_quadrature",
+          "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+          "fluid_operator_sha256": "6eb395b3206427c6ff8fb40812a8c083e82f48b4440c032c1f49f6c8c976bab0"
+        }
+      },
+      "horizons": {
+        "20": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0006363990557948482,
+                "V": 0.0005277873894089456,
+                "S": 3.078993296111966e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03294966527167875,
+                "V": 0.03388912023773787,
+                "S": 0.11226383869092456
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.00027426403123349396,
+              "time_myr": 20.0,
+              "radius_kpc": 0.6796875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 3.078993296111966e-05,
+                "relative_to_full_fine_horizon_peak": 0.11226383869092456,
+                "relative_to_method_node_horizon_peak": 0.11226383869092456,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.0001619813614880078,
+                "fine_abs_S_at_error": 0.0001847165687983066,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 4.606679975586596e-05,
+                "relative_to_full_fine_horizon_peak": 0.1679651522245989,
+                "relative_to_method_node_horizon_peak": 0.1679651522245989,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.00014170580480072931,
+                "fine_abs_S_at_error": 0.0001847165687983066,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 8.349891432853252e-06,
+                "relative_to_full_fine_horizon_peak": 0.03044471925574737,
+                "relative_to_method_node_horizon_peak": 0.03044471925574737,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0002686940333757346,
+                "fine_abs_S_at_error": 0.00027426403123349396,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 8.708125365679241e-07,
+                "V": 8.466707576830293e-07,
+                "S": 1.25247922185115e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.00015648872186986096,
+                "V": 8.038975333311284e-05,
+                "S": 0.0016695206236278979
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 7.502029050288043e-05,
+              "time_myr": 20.0,
+              "radius_kpc": 2.02734375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.25247922185115e-07,
+                "relative_to_full_fine_horizon_peak": 0.0016695206236278979,
+                "relative_to_method_node_horizon_peak": 0.0016695206236278979,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.162109375,
+                "coarse_abs_S_at_error": 6.811875922953128e-05,
+                "fine_abs_S_at_error": 6.824317255961737e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.2524792243003687e-07,
+                "relative_to_full_fine_horizon_peak": 0.0016695206268926397,
+                "relative_to_method_node_horizon_peak": 0.0016695206268926397,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.162109375,
+                "coarse_abs_S_at_error": 6.811875922940424e-05,
+                "fine_abs_S_at_error": 6.824317255961737e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.2334481740799898e-07,
+                "relative_to_full_fine_horizon_peak": 0.001644152756290155,
+                "relative_to_method_node_horizon_peak": 0.001644152756290155,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.1171875,
+                "coarse_abs_S_at_error": 7.094004163179584e-05,
+                "fine_abs_S_at_error": 7.106288748971554e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "100": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.03313697937539578,
+                "V": 0.02921150621876512,
+                "S": 0.001172938361783924
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.06450744709880134,
+                "V": 0.07147260241762693,
+                "S": 0.14407723687477642
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.008141038704145709,
+              "time_myr": 100.0,
+              "radius_kpc": 0.94921875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.001172938361783924,
+                "relative_to_full_fine_horizon_peak": 0.14407723687477642,
+                "relative_to_method_node_horizon_peak": 0.14407723687477642,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.00190124676613264,
+                "fine_abs_S_at_error": 0.0007579734234575142,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0010909608015868676,
+                "relative_to_full_fine_horizon_peak": 0.1340075684729654,
+                "relative_to_method_node_horizon_peak": 0.1340075684729654,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.004607252578387585,
+                "fine_abs_S_at_error": 0.0035939372195996524,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0010909608015868676,
+                "relative_to_full_fine_horizon_peak": 0.1340075684729654,
+                "relative_to_method_node_horizon_peak": 0.1340075684729654,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.004607252578387585,
+                "fine_abs_S_at_error": 0.0035939372195996524,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.00020558235471461995,
+                "V": 0.0003331086200160486,
+                "S": 1.9867679415478028e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0009710326973516538,
+                "V": 0.0022709060464500418,
+                "S": 0.005170023967110067
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0038428602153238443,
+              "time_myr": 92.0,
+              "radius_kpc": 2.970703125
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.9867679415478028e-05,
+                "relative_to_full_fine_horizon_peak": 0.005170023967110067,
+                "relative_to_method_node_horizon_peak": 0.005170023967110067,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.002388120526140872,
+                "fine_abs_S_at_error": 0.002404359632176322,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.9867679415478028e-05,
+                "relative_to_full_fine_horizon_peak": 0.005170023967110067,
+                "relative_to_method_node_horizon_peak": 0.005170023967110067,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.002388120526140872,
+                "fine_abs_S_at_error": 0.002404359632176322,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.9867679415478028e-05,
+                "relative_to_full_fine_horizon_peak": 0.005170023967110067,
+                "relative_to_method_node_horizon_peak": 0.005176726201676193,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.002388120526140872,
+                "fine_abs_S_at_error": 0.002404359632176322,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "300": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.07200408810524238,
+                "V": 0.06583300884505988,
+                "S": 0.0027905303933795107
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.06835152015266903,
+                "V": 0.0750268478323987,
+                "S": 0.14776571484737006
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.018884829923246412,
+              "time_myr": 264.0,
+              "radius_kpc": 0.76953125
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0027905303933795107,
+                "relative_to_full_fine_horizon_peak": 0.14776571484737006,
+                "relative_to_method_node_horizon_peak": 0.14776571484737006,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.016849514412656825,
+                "fine_abs_S_at_error": 0.01406870084197375,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0027905303933795107,
+                "relative_to_full_fine_horizon_peak": 0.14776571484737006,
+                "relative_to_method_node_horizon_peak": 0.14776571484737006,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.016849514412656825,
+                "fine_abs_S_at_error": 0.01406870084197375,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0027905303933795107,
+                "relative_to_full_fine_horizon_peak": 0.14776571484737006,
+                "relative_to_method_node_horizon_peak": 0.14776571484737006,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.016849514412656825,
+                "fine_abs_S_at_error": 0.01406870084197375,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.0031838606952270237,
+                "V": 0.002025888632428796,
+                "S": 0.00020452836053617363
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.010921208556753036,
+                "V": 0.011668267150383839,
+                "S": 0.035157320803442076
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.005817518396229707,
+              "time_myr": 218.0,
+              "radius_kpc": 2.341796875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.00020452836053617363,
+                "relative_to_full_fine_horizon_peak": 0.035157320803442076,
+                "relative_to_method_node_horizon_peak": 0.035157320803442076,
+                "error_time_myr": 250.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.0020528156630451573,
+                "fine_abs_S_at_error": 0.0022113370628136495,
+                "passes_density_2percent_only": false,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.00020452836053617363,
+                "relative_to_full_fine_horizon_peak": 0.035157320803442076,
+                "relative_to_method_node_horizon_peak": 0.035157320803442076,
+                "error_time_myr": 250.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.0020528156630451573,
+                "fine_abs_S_at_error": 0.0022113370628136495,
+                "passes_density_2percent_only": false,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.00020452836053617363,
+                "relative_to_full_fine_horizon_peak": 0.035157320803442076,
+                "relative_to_method_node_horizon_peak": 0.03541447044483114,
+                "error_time_myr": 250.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.0020528156630451573,
+                "fine_abs_S_at_error": 0.0022113370628136495,
+                "passes_density_2percent_only": false,
+                "radial_samples": 28
+              }
+            }
+          }
+        }
+      }
+    },
+    "offset_sensitivity": {
+      "pattern_kms_kpc": 30.9965,
+      "inputs": {
+        "129": {
+          "file": "evolution_n129_outer12p0_quadrature_offset_sensitivity_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "26d31a69998ee881ac3ebb3101a570976b797668ed19df63e9c8f4aa47fe4faa",
+          "kernel": "kernel_n129_outer12p0_quadrature",
+          "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+          "fluid_operator_sha256": "6cf81580eaa7295bc7047a1352c5cbe51de190bef809f8b0fa619fa833beeec1"
+        },
+        "257": {
+          "file": "evolution_n257_outer12p0_quadrature_offset_sensitivity_sbp42.npz",
+          "fluid_scheme": "SBP(4,2)",
+          "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+          "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+          "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+          "arrays_sha256": "1ee5e2835483dd78adc0ae17a35b92c67ec223e8afb07579e7658c198dc09655",
+          "kernel": "kernel_n257_outer12p0_quadrature",
+          "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+          "fluid_operator_sha256": "9ffc29c738f426ea7b41c736fd7175e9471cd87b0a7719dd27755e0de144433c"
+        }
+      },
+      "horizons": {
+        "20": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 0.0006445745145461914,
+                "V": 0.0005488769343951765,
+                "S": 2.900655711459353e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.03312783436362439,
+                "V": 0.03594738971632232,
+                "S": 0.10129381511191285
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.00028636059449973426,
+              "time_myr": 20.0,
+              "radius_kpc": 0.6796875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 2.900655711459353e-05,
+                "relative_to_full_fine_horizon_peak": 0.10129381511191285,
+                "relative_to_method_node_horizon_peak": 0.10129381511191285,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.00017074251687009359,
+                "fine_abs_S_at_error": 0.0001934857535342616,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 4.629318064633641e-05,
+                "relative_to_full_fine_horizon_peak": 0.1616604432855351,
+                "relative_to_method_node_horizon_peak": 0.1616604432855351,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.00014912485734931125,
+                "fine_abs_S_at_error": 0.0001934857535342616,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 8.528087390943244e-06,
+                "relative_to_full_fine_horizon_peak": 0.029780938979546496,
+                "relative_to_method_node_horizon_peak": 0.029780938979546496,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0002802668051016471,
+                "fine_abs_S_at_error": 0.0002863605944997343,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 8.651724829029199e-07,
+                "V": 8.327282663025402e-07,
+                "S": 1.2781903786747706e-07
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0001562597828125159,
+                "V": 7.854107013203655e-05,
+                "S": 0.0016816981166785608
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 7.600593507229832e-05,
+              "time_myr": 20.0,
+              "radius_kpc": 2.02734375
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.2781903786747706e-07,
+                "relative_to_full_fine_horizon_peak": 0.0016816981166785608,
+                "relative_to_method_node_horizon_peak": 0.0016816981166785608,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.162109375,
+                "coarse_abs_S_at_error": 6.894922830073608e-05,
+                "fine_abs_S_at_error": 6.907521557460785e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.2781903812891793e-07,
+                "relative_to_full_fine_horizon_peak": 0.0016816981201183037,
+                "relative_to_method_node_horizon_peak": 0.0016816981201183037,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.162109375,
+                "coarse_abs_S_at_error": 6.894922830066039e-05,
+                "fine_abs_S_at_error": 6.907521557460785e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.2305330794818153e-07,
+                "relative_to_full_fine_horizon_peak": 0.0016189960406530206,
+                "relative_to_method_node_horizon_peak": 0.0016189960406530206,
+                "error_time_myr": 20.0,
+                "error_radius_kpc": 2.1171875,
+                "coarse_abs_S_at_error": 7.181952521402746e-05,
+                "fine_abs_S_at_error": 7.19425031888505e-05,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "100": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.021733232165920987,
+                "V": 0.02003060301315971,
+                "S": 0.0008056135160876721
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.055386137504680556,
+                "V": 0.06585800350851771,
+                "S": 0.1259078599101189
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0063984370528001235,
+              "time_myr": 100.0,
+              "radius_kpc": 0.94921875
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0008056135160876721,
+                "relative_to_full_fine_horizon_peak": 0.1259078599101189,
+                "relative_to_method_node_horizon_peak": 0.1259078599101189,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.544921875,
+                "coarse_abs_S_at_error": 0.0014252526393315713,
+                "fine_abs_S_at_error": 0.0006827419123180112,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0007679136569871299,
+                "relative_to_full_fine_horizon_peak": 0.12001581802716506,
+                "relative_to_method_node_horizon_peak": 0.12001581802716506,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0034710219282531895,
+                "fine_abs_S_at_error": 0.002706048610354694,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0007679136569871299,
+                "relative_to_full_fine_horizon_peak": 0.12001581802716506,
+                "relative_to_method_node_horizon_peak": 0.12001581802716506,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.0034710219282531895,
+                "fine_abs_S_at_error": 0.002706048610354694,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 0.00013733429390592723,
+                "V": 0.00037273974648475907,
+                "S": 1.9099622914445907e-05
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.0008547854300456174,
+                "V": 0.003929778064682691,
+                "S": 0.0034203607458472866
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.0055840960453177515,
+              "time_myr": 100.0,
+              "radius_kpc": 2.431640625
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 1.9099622914445907e-05,
+                "relative_to_full_fine_horizon_peak": 0.0034203607458472866,
+                "relative_to_method_node_horizon_peak": 0.0034203607458472866,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.00482865494348572,
+                "fine_abs_S_at_error": 0.004843388006311194,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 1.9099622914445907e-05,
+                "relative_to_full_fine_horizon_peak": 0.0034203607458472866,
+                "relative_to_method_node_horizon_peak": 0.0034203607458472866,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.00482865494348572,
+                "fine_abs_S_at_error": 0.004843388006311194,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 1.9099622914445907e-05,
+                "relative_to_full_fine_horizon_peak": 0.0034203607458472866,
+                "relative_to_method_node_horizon_peak": 0.003443933096596404,
+                "error_time_myr": 100.0,
+                "error_radius_kpc": 2.56640625,
+                "coarse_abs_S_at_error": 0.00482865494348572,
+                "fine_abs_S_at_error": 0.004843388006311194,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        },
+        "300": {
+          "whole_domain": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.028476603057224364,
+                "V": 0.02476195349296973,
+                "S": 0.0014132990039545771
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.05304106494366612,
+                "V": 0.056391517963536836,
+                "S": 0.07162137022334245
+              },
+              "passes_weak_control_target": false,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.01973292328179952,
+              "time_myr": 300.0,
+              "radius_kpc": 6.0703125
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0014132990039545771,
+                "relative_to_full_fine_horizon_peak": 0.07162137022334245,
+                "relative_to_method_node_horizon_peak": 0.07162137022334245,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.00932551703849337,
+                "fine_abs_S_at_error": 0.007916468486905491,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0014132990039545771,
+                "relative_to_full_fine_horizon_peak": 0.07162137022334245,
+                "relative_to_method_node_horizon_peak": 0.07162137022334245,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.00932551703849337,
+                "fine_abs_S_at_error": 0.007916468486905491,
+                "passes_density_2percent_only": false,
+                "radial_samples": 257
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0014132990039545771,
+                "relative_to_full_fine_horizon_peak": 0.07162137022334245,
+                "relative_to_method_node_horizon_peak": 0.07162137022334245,
+                "error_time_myr": 298.0,
+                "error_radius_kpc": 0.6796875,
+                "coarse_abs_S_at_error": 0.00932551703849337,
+                "fine_abs_S_at_error": 0.007916468486905491,
+                "passes_density_2percent_only": false,
+                "radial_samples": 129
+              }
+            }
+          },
+          "selected_region": {
+            "original_gate_unchanged": {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 0.002069801010968347,
+                "V": 0.001364322272395107,
+                "S": 0.0001446497554492779
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 0.011583319018848797,
+                "V": 0.014383987191544542,
+                "S": 0.0178485143709821
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            "full_fine_horizon_density_peak": {
+              "value": 0.00810430226531614,
+              "time_myr": 266.0,
+              "radius_kpc": 4.00390625
+            },
+            "methods": {
+              "not_a_knot": {
+                "maximum_absolute_density_error": 0.0001446497554492779,
+                "relative_to_full_fine_horizon_peak": 0.0178485143709821,
+                "relative_to_method_node_horizon_peak": 0.0178485143709821,
+                "error_time_myr": 248.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.000746079239445406,
+                "fine_abs_S_at_error": 0.0008806032355504618,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "natural": {
+                "maximum_absolute_density_error": 0.0001446497554492779,
+                "relative_to_full_fine_horizon_peak": 0.0178485143709821,
+                "relative_to_method_node_horizon_peak": 0.0178485143709821,
+                "error_time_myr": 248.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.000746079239445406,
+                "fine_abs_S_at_error": 0.0008806032355504618,
+                "passes_density_2percent_only": true,
+                "radial_samples": 56
+              },
+              "shared_nodes": {
+                "maximum_absolute_density_error": 0.0001446497554492779,
+                "relative_to_full_fine_horizon_peak": 0.0178485143709821,
+                "relative_to_method_node_horizon_peak": 0.0178485143709821,
+                "error_time_myr": 248.0,
+                "error_radius_kpc": 2.02734375,
+                "coarse_abs_S_at_error": 0.000746079239445406,
+                "fine_abs_S_at_error": 0.0008806032355504618,
+                "passes_density_2percent_only": true,
+                "radial_samples": 28
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "validation": "Strict quadrature_summary scheme, array/kernel digests, sampled-source identity and common physical settings checks; exact matching times and nested radii.",
+  "normalization": "Each region and horizon uses the original fine-grid density peak for every method. Shared-node-only normalization is also reported separately.",
+  "scope": "Saved complex density amplitudes, with no phase alignment or amplitude rescaling. Natural spline and shared-node results are sensitivity diagnostics; original velocity/density gates and thresholds are unchanged. No rerun or physical validation.",
+  "code_sha256": "61a20f91c27673381aa640caf9958584b0dc5a4182d3d2bcd7a0604e76bb1215",
+  "reproduction": "python -m ngc2403_evolution_check.spatial_error_localization"
+}

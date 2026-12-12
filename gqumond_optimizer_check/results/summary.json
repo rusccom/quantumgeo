@@ -1,0 +1,299 @@
+{
+  "original_stopping": {
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "optimality": 3.4770436455647182,
+    "objective": 956.8334286186213,
+    "data_chi2": 841.8666529011591,
+    "prior_chi2": 115.08402998013553,
+    "nfev": 16,
+    "requested_gtol": 0.0001,
+    "meaning": "xtol success indicates a sufficiently small trust-region step; the gradient stopping criterion was not met. Objective stored by the old optimizer used interpolated QUMOND, while saved data_chi2 used direct GQUMOND."
+  },
+  "candidates": {
+    "original": {
+      "objective": 956.9506828812946,
+      "data_chi2": 841.8666529011591,
+      "prior_chi2": 115.08402998013553,
+      "values": [
+        1.719888861278138,
+        0.5171512319972367,
+        2.4896214553207803,
+        -5.60625189828652,
+        1.318388219663945,
+        1.81328865152673,
+        -0.27198077848852964,
+        1.1374194783089866,
+        -0.6732798203149564,
+        6.2089053073454386,
+        -5.420616813203974,
+        0.746728070214942,
+        -1.3601283476474069
+      ],
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "data_chi2": 135.76794784065874,
+          "parameters": {
+            "ml": 0.5632291549943121,
+            "distance": 4.537924291064156,
+            "d": 1.1232485868970683,
+            "inclination": 47.18124430514044,
+            "hi": 1.0659194109831973,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC2403",
+          "data_chi2": 639.2692452680154,
+          "parameters": {
+            "ml": 0.7590997868671749,
+            "distance": 3.1164830754418356,
+            "d": 0.986228821342353,
+            "inclination": 66.41225843492695,
+            "hi": 0.9663360089842522,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC3198",
+          "data_chi2": 66.829459792485,
+          "parameters": {
+            "ml": 2.0886253031814985,
+            "distance": 6.211136461514437,
+            "d": 0.45008235228365484,
+            "inclination": 75.24018421064483,
+            "hi": 0.9319935826176297,
+            "molecule": 1.0
+          }
+        }
+      ]
+    },
+    "coarse_candidate": {
+      "objective": 957.059974017616,
+      "data_chi2": 842.1340459049209,
+      "prior_chi2": 114.92592811269513,
+      "values": [
+        1.7201409197481514,
+        0.5171512319972367,
+        2.4896214553207803,
+        -5.60625189828652,
+        1.318388219663945,
+        1.7853099506838306,
+        -0.18461796359313423,
+        1.1005199969231765,
+        -0.7199698050215156,
+        6.2089053073454386,
+        -5.420616813203974,
+        0.746728070214942,
+        -1.3601283476474069
+      ],
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "data_chi2": 135.7605946602914,
+          "parameters": {
+            "ml": 0.5632291549943121,
+            "distance": 4.537924291064156,
+            "d": 1.1232485868970683,
+            "inclination": 47.18124430514044,
+            "hi": 1.0659194109831973,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC2403",
+          "data_chi2": 639.5363380600517,
+          "parameters": {
+            "ml": 0.7542251314787624,
+            "distance": 3.1304611258250987,
+            "d": 0.9906522550079426,
+            "inclination": 66.30155999076953,
+            "hi": 0.9640015097489242,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC3198",
+          "data_chi2": 66.83711318457776,
+          "parameters": {
+            "ml": 2.0886253031814985,
+            "distance": 6.211136461514437,
+            "d": 0.45008235228365484,
+            "inclination": 75.24018421064483,
+            "hi": 0.9319935826176297,
+            "molecule": 1.0
+          }
+        }
+      ]
+    },
+    "nominal_candidate": {
+      "objective": 956.84378141814,
+      "data_chi2": 841.8321679201408,
+      "prior_chi2": 115.01161349799919,
+      "values": [
+        1.720019241629621,
+        0.5171512319972367,
+        2.4896214553207803,
+        -5.60625189828652,
+        1.318388219663945,
+        1.800957105654629,
+        -0.23335320128310294,
+        1.119525691952616,
+        -0.696680409992698,
+        6.2089053073454386,
+        -5.420616813203974,
+        0.746728070214942,
+        -1.3601283476474069
+      ],
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "data_chi2": 135.7640788387912,
+          "parameters": {
+            "ml": 0.5632291549943121,
+            "distance": 4.537924291064156,
+            "d": 1.1232485868970683,
+            "inclination": 47.18124430514044,
+            "hi": 1.0659194109831973,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC2403",
+          "data_chi2": 639.2347039405413,
+          "parameters": {
+            "ml": 0.7569474232137481,
+            "distance": 3.1226634877947035,
+            "d": 0.9881846480362986,
+            "inclination": 66.35857707585785,
+            "hi": 0.9651659795003651,
+            "molecule": 1.0
+          }
+        },
+        {
+          "name": "NGC3198",
+          "data_chi2": 66.83338514080833,
+          "parameters": {
+            "ml": 2.0886253031814985,
+            "distance": 6.211136461514437,
+            "d": 0.45008235228365484,
+            "inclination": 75.24018421064483,
+            "hi": 0.9319935826176297,
+            "molecule": 1.0
+          }
+        }
+      ]
+    }
+  },
+  "knot_diagnostic": {
+    "old_bank_angles_deg": [
+      46.88073826905907,
+      47.18073826905908,
+      47.480738269059074
+    ],
+    "final_inclination_deg": 47.18124430514044,
+    "distance_to_nearest_knot_deg": 0.0005060360813615716,
+    "old_scipy_relative_step_in_deg": -0.0016818755694859562,
+    "interpolated": {
+      "baseline_ddo_data_plus_prior": 175.4332588166499,
+      "rows": [
+        {
+          "step_inclination_pull": -0.001,
+          "step_deg": -0.003,
+          "objective_change": 0.002800302003777233,
+          "one_sided_derivative": -2.800302003777233
+        },
+        {
+          "step_inclination_pull": -0.0001,
+          "step_deg": -0.00030000000000000003,
+          "objective_change": -0.00030208908094664366,
+          "one_sided_derivative": 3.0208908094664366
+        },
+        {
+          "step_inclination_pull": -1e-05,
+          "step_deg": -3.0000000000000004e-05,
+          "objective_change": -3.053518278761658e-05,
+          "one_sided_derivative": 3.0535182787616573
+        },
+        {
+          "step_inclination_pull": 1e-05,
+          "step_deg": 3.0000000000000004e-05,
+          "objective_change": 3.060768190721319e-05,
+          "one_sided_derivative": 3.0607681907213187
+        },
+        {
+          "step_inclination_pull": 0.0001,
+          "step_deg": 0.00030000000000000003,
+          "objective_change": 0.00030933950910139174,
+          "one_sided_derivative": 3.0933950910139174
+        },
+        {
+          "step_inclination_pull": 0.001,
+          "step_deg": 0.003,
+          "objective_change": 0.003419635780119279,
+          "one_sided_derivative": 3.419635780119279
+        },
+        {
+          "step_inclination_pull": -0.0005606251898286521,
+          "step_deg": -0.0016818755694859562,
+          "objective_change": 0.0009884310058225765,
+          "one_sided_derivative": -1.7630870388194255
+        }
+      ]
+    },
+    "direct_screened": {
+      "baseline_ddo_data_plus_prior": 175.40181607299846,
+      "rows": [
+        {
+          "step_inclination_pull": -0.001,
+          "step_deg": -0.003,
+          "objective_change": -0.0474976513231411,
+          "one_sided_derivative": 47.4976513231411
+        },
+        {
+          "step_inclination_pull": 0.001,
+          "step_deg": 0.003,
+          "objective_change": 0.016919020522777828,
+          "one_sided_derivative": 16.919020522777828
+        }
+      ]
+    },
+    "interpretation": "The original relative finite-difference step crosses a piecewise-linear potential-bank knot; a high reported gradient and small trust-region step do not by themselves imply a large remaining improvement."
+  },
+  "best_direct_label": "nominal_candidate",
+  "direct_improvement": 0.1069014631545997,
+  "best_direct_curve_changes": [
+    {
+      "name": "DDO154",
+      "max_velocity_change_km_s": 0.0009644252210563309
+    },
+    {
+      "name": "NGC2403",
+      "max_velocity_change_km_s": 0.03419446942504578
+    },
+    {
+      "name": "NGC3198",
+      "max_velocity_change_km_s": 0.0028077706267595204
+    }
+  ],
+  "optimality_caution": "Reported optimality uses bound scaling; old 13-coordinate and new narrower five-coordinate values are not directly comparable.",
+  "conclusion": "A positive improvement establishes an available local descent only; this restricted continuation neither proves the best possible fit nor repairs observational systematics.",
+  "scope": {
+    "purpose": "Check local descent and original stopping interpretation; not a replacement global fit.",
+    "active": {
+      "0": "a0_in_1e10",
+      "5": "NGC2403_log_ml_pull",
+      "6": "NGC2403_distance_pull",
+      "7": "NGC2403_inclination_pull",
+      "8": "NGC2403_hi_pull"
+    },
+    "fixed": "DDO154 and NGC3198 nuisance values, ell=0.1pc, original baryon profiles, all observation errors.",
+    "bounds": "a0 +/-0.15e-10 m/s2; NGC2403 M/L,D,HI standardized coordinates +/-0.5; inclination +/-0.2 sigma=0.6deg.",
+    "interpolation": "Direct Newtonian potential bank at saved inclination and +/-0.3,+/-0.6 degrees; original nonlinear action/objective reused.",
+    "optimizer": "Bounded least squares; coarse budget15 and nominal budget8 objective iterations, finite steps recorded separately.",
+    "verification": "Direct screened GQUMOND evaluation of original, coarse and nominal candidates on the nominal spatial grid.",
+    "limits": "No covariance, posterior, confidence level, proof of local/global minimum, full 13-coordinate refit, or theory exclusion.",
+    "context7": "Unavailable in this session; official SciPy least_squares documentation consulted."
+  }
+}

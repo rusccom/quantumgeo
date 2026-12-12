@@ -1,0 +1,3510 @@
+{
+  "scope": {
+    "purpose": "Determine whether a fully specified fluid-dynamical inverse problem is identifiable under known versus unknown geometry.",
+    "model": "Exact stationary two-dimensional isothermal, non-self-gravitating tracer: vx=-a*y, vy=b*x; Sigma=Sigma0 exp[-x\u00b2/(2sx\u00b2)-y\u00b2/(2sy\u00b2)]; b=a sy\u00b2/sx\u00b2; P=cs\u00b2Sigma. External Phi=.5[(ab+cs\u00b2/sx\u00b2)x\u00b2+(ab+cs\u00b2/sy\u00b2)y\u00b2].",
+    "physical_limit": "The harmonic external potential is a local analytic control, not a finite-mass galaxy, not a flat rotation curve and not a self-consistent GQUMOND mass solution. Isotropic line dispersion is assumed equal to the effective isothermal sound speed. Finite-thickness dynamics, shocks, pattern evolution and gas self-gravity are absent.",
+    "velocity_definition": "Vmono(R)=R sqrt(ab+.5cs\u00b2(1/sx\u00b2+1/sy\u00b2)) is the circular speed of the azimuthally averaged potential, not an actual circular orbit in an anisotropic potential.",
+    "brightness": "The analytic Gaussian density supplies the emission. Projected I0=Sigma0/cos(i), sky scale B=sy*cos(i). One global brightness normalization gives the observed median peak SNR; no per-ray amplitude normalization. Real MOM0 is not substituted into this solution.",
+    "observation": "Use the actual783 positions, saved physical distance, PA and restoring beam, and all61 velocity channels. Gaussian brightness times a Gaussian beam is integrated analytically; channel averages use exact Gaussian integrals. Independent native and half-pixel beam quadrature uses the shared mixture implementation.",
+    "noise": "Empirically motivated separable positive covariance from the released cube, with explicit sensitivity models. Its Gaussian realizations define this conditional experiment; this is not a calibrated likelihood for the real galaxy.",
+    "inverse": "Fit six observable combinations: projected brightness amplitude/scales, LOS velocity gradient, line dispersion and systemic speed. Fixed inclination converts them to potential coefficients. Unknown inclination adds one exactly unobservable physical direction.",
+    "degeneracy": "For fixed I0,sx,B,K,cs: sy=B/cos(i), b=K/sin(i), a=b*sx\u00b2/sy\u00b2, Sigma0=I0*cos(i). All projected brightness and velocity profiles are identical while the potential changes. Dynamics alone does not remove this geometry/shape degeneracy.",
+    "selection": "The existing real-data selection determines positions only. Synthetic spectra are not reselected by SNR, fitted width or residual; synthetic failures are retained. Noisy recovery uses all channels directly, not truth-initialized peak extraction.",
+    "statistics": "24 prespecified Gaussian noise realizations; Jacobian uncertainties are conditional on the chosen analytic family and covariance. This small ensemble is a diagnostic, not precise frequentist coverage or a galaxy confidence interval. The first8 also use an incorrect iid likelihood as a sensitivity.",
+    "decision_limit": "An exact counterexample refutes unconditional identifiability for this analytic class. It does not prove NGC2403 or GQUMOND unidentifiable after independent geometry and source-density constraints.",
+    "context7": "No Context7 tools available; official SciPy documentation used.",
+    "sources": [
+      "https://arxiv.org/html/astro-ph/0703688",
+      "https://arxiv.org/html/astro-ph/0510069",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html"
+    ]
+  },
+  "settings": {
+    "reference_radius_kpc": 3.0,
+    "reference_monopole_speed_kms": 110.0,
+    "source_sx_kpc": 3.0,
+    "sound_speed_kms": 10.0,
+    "potential_difference_kms": 5.0,
+    "noise_seeds": [
+      240300,
+      240301,
+      240302,
+      240303,
+      240304,
+      240305,
+      240306,
+      240307,
+      240308,
+      240309,
+      240310,
+      240311,
+      240312,
+      240313,
+      240314,
+      240315,
+      240316,
+      240317,
+      240318,
+      240319,
+      240320,
+      240321,
+      240322,
+      240323
+    ],
+    "iid_fit_seeds": 8
+  },
+  "sample_count": 783,
+  "truth_observables": [
+    -1.4803020151113073,
+    1.0986122886681098,
+    0.1827039025482606,
+    33.46396275729953,
+    2.302585092994046,
+    132.8
+  ],
+  "family": {
+    "reference": {
+      "physical_model": {
+        "sigma0": 0.09106239016007416,
+        "sx_kpc": 3.0000000000000004,
+        "sy_kpc": 3.0,
+        "a_kms_kpc": 36.51483716701109,
+        "b_kms_kpc": 36.51483716701107,
+        "sound_kms": 10.000000000000002,
+        "inclination_deg": 66.41225843492695,
+        "systemic_kms": 132.8,
+        "potential_x_kms2_kpc2": 1344.4444444444448,
+        "potential_y_kms2_kpc2": 1344.4444444444448
+      },
+      "equation_checks": {
+        "max_scaled_continuity_residual": 1.1033124255345368e-16,
+        "max_relative_euler_residual": 2.728484105318784e-16,
+        "positive_density": true,
+        "positive_potential_eigenvalues": true,
+        "domain_physical_kpc": [
+          -5.0,
+          5.0
+        ],
+        "stationary_pattern_speed_kms_kpc": 0.0
+      },
+      "monopole_speed_at_3kpc_kms": 110.00000000000001,
+      "max_spectral_difference_noise_units": 0.0,
+      "rms_spectral_difference_noise_units": 0.0,
+      "intrinsic_density_axis_ratio": 0.9999999999999999
+    },
+    "lower_potential": {
+      "physical_model": {
+        "sigma0": 0.0875308049685103,
+        "sx_kpc": 3.0000000000000004,
+        "sy_kpc": 3.121040307792246,
+        "a_kms_kpc": 33.49553518475874,
+        "b_kms_kpc": 36.25293454557604,
+        "sound_kms": 10.000000000000002,
+        "inclination_deg": 67.37896596135104,
+        "systemic_kms": 132.8,
+        "potential_x_kms2_kpc2": 1225.4225557332088,
+        "potential_y_kms2_kpc2": 1224.5774442667914
+      },
+      "equation_checks": {
+        "max_scaled_continuity_residual": 1.392369230918473e-16,
+        "max_relative_euler_residual": 1.4979595322120502e-16,
+        "positive_density": true,
+        "positive_potential_eigenvalues": true,
+        "domain_physical_kpc": [
+          -5.0,
+          5.0
+        ],
+        "stationary_pattern_speed_kms_kpc": 0.0
+      },
+      "monopole_speed_at_3kpc_kms": 105.0,
+      "max_spectral_difference_noise_units": 0.0,
+      "rms_spectral_difference_noise_units": 0.0,
+      "intrinsic_density_axis_ratio": 1.040346769264082
+    },
+    "higher_potential": {
+      "physical_model": {
+        "sigma0": 0.09451694458345387,
+        "sx_kpc": 3.0000000000000004,
+        "sy_kpc": 2.890351266475944,
+        "a_kms_kpc": 39.631003237763885,
+        "b_kms_kpc": 36.78695229553,
+        "sound_kms": 10.000000000000002,
+        "inclination_deg": 65.45969722416562,
+        "systemic_kms": 132.8,
+        "potential_x_kms2_kpc2": 1469.014936642726,
+        "potential_y_kms2_kpc2": 1469.873952246165
+      },
+      "equation_checks": {
+        "max_scaled_continuity_residual": 1.3065645393498414e-16,
+        "max_relative_euler_residual": 1.2476744842085683e-16,
+        "positive_density": true,
+        "positive_potential_eigenvalues": true,
+        "domain_physical_kpc": [
+          -5.0,
+          5.0
+        ],
+        "stationary_pattern_speed_kms_kpc": 0.0
+      },
+      "monopole_speed_at_3kpc_kms": 115.00000000000006,
+      "max_spectral_difference_noise_units": 0.0,
+      "rms_spectral_difference_noise_units": 0.0,
+      "intrinsic_density_axis_ratio": 0.9634504221586478
+    }
+  },
+  "noiseless_recovery": {
+    "parameters": [
+      -1.480302015111268,
+      1.0986122886680396,
+      0.18270390254822938,
+      33.46396275729946,
+      2.3025850929941547,
+      132.8
+    ],
+    "conditional_covariance": [
+      [
+        3.7709484277011044e-05,
+        -3.0710893300775984e-05,
+        -2.4488922389681992e-05,
+        -1.0792142407208364e-06,
+        4.792893652102886e-06,
+        -9.903732656227402e-08
+      ],
+      [
+        -3.071089330077598e-05,
+        3.969835952279097e-05,
+        1.834269608935394e-05,
+        1.394943244179057e-06,
+        1.3583377725455106e-07,
+        3.280134619635655e-07
+      ],
+      [
+        -2.4488922389681985e-05,
+        1.8342696089353938e-05,
+        2.593542730454447e-05,
+        -2.3261788444693617e-07,
+        2.5573899957780634e-07,
+        -2.8852660972379283e-08
+      ],
+      [
+        -1.0792142407208366e-06,
+        1.3949432441790572e-06,
+        -2.326178844469359e-07,
+        0.00017699804485675602,
+        -3.7053947641964674e-07,
+        -1.4713094048265628e-05
+      ],
+      [
+        4.792893652102884e-06,
+        1.358337772545526e-07,
+        2.5573899957780634e-07,
+        -3.705394764196467e-07,
+        8.211660435049468e-06,
+        3.4255916440714464e-08
+      ],
+      [
+        -9.903732656227414e-08,
+        3.2801346196356556e-07,
+        -2.8852660972379157e-08,
+        -1.471309404826563e-05,
+        3.4255916440714444e-08,
+        0.0007902008584687385
+      ]
+    ],
+    "rank": 6,
+    "condition": 18.806386587227397,
+    "success": true,
+    "evaluations": 7,
+    "optimality": 3.87925072344369e-07,
+    "whitened_rss": 3.44348469650584e-21,
+    "rss_per_nominal_dof": 7.210429249127541e-26
+  },
+  "quadrature": [
+    {
+      "sampling_per_pixel": 1,
+      "max_profile_difference_noise_units": 7.332864502274106e-07,
+      "max_gaussian_velocity_difference_kms": 1.2708626684343471e-07,
+      "within_0_02_kms": true
+    },
+    {
+      "sampling_per_pixel": 2,
+      "max_profile_difference_noise_units": 6.485663934796548e-07,
+      "max_gaussian_velocity_difference_kms": 1.6878647102203104e-07,
+      "within_0_02_kms": true
+    }
+  ],
+  "recovery": [
+    {
+      "seed": 240300,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.490562570053835,
+          1.1047497257577343,
+          0.18686127211194217,
+          33.48864283612712,
+          2.3013098555007137,
+          132.8276020803318
+        ],
+        "conditional_covariance": [
+          [
+            3.8071588548977656e-05,
+            -3.1346004198545904e-05,
+            -2.4898653670964888e-05,
+            -1.081906525230251e-06,
+            4.834072264295838e-06,
+            -9.950111945801976e-08
+          ],
+          [
+            -3.134600419854591e-05,
+            4.092193821194863e-05,
+            1.885800922882001e-05,
+            1.4119415060357086e-06,
+            1.3545904377433906e-07,
+            3.325009681828509e-07
+          ],
+          [
+            -2.4898653670964885e-05,
+            1.8858009228820004e-05,
+            2.6538925534894397e-05,
+            -2.331371582160607e-07,
+            2.567679246086576e-07,
+            -2.886658656105415e-08
+          ],
+          [
+            -1.0819065252302511e-06,
+            1.4119415060357088e-06,
+            -2.331371582160604e-07,
+            0.00017756376340659195,
+            -3.7132942329689167e-07,
+            -1.4820325326979411e-05
+          ],
+          [
+            4.8340722642958375e-06,
+            1.35459043774339e-07,
+            2.567679246086576e-07,
+            -3.713294232968916e-07,
+            8.277980164777632e-06,
+            3.4457581887183016e-08
+          ],
+          [
+            -9.95011194580198e-08,
+            3.3250096818285087e-07,
+            -2.88665865610541e-08,
+            -1.4820325326979411e-05,
+            3.445758188718302e-08,
+            0.0007944957792902988
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.739064039615855,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.008910916900107306,
+        "whitened_rss": 47596.26581601788,
+        "rss_per_nominal_dof": 0.996634332475195
+      },
+      "recovered_monopole_speed_kms": 110.2910549414324,
+      "conditional_speed_sigma_kms": 0.5980271438805301,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.2773503904327,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.30474642595624,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.291054941432407
+    },
+    {
+      "seed": 240300,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4785574129824282,
+          1.092745645127577,
+          0.18880610602467215,
+          33.46401665271453,
+          2.307313339107217,
+          132.81927329813843
+        ],
+        "conditional_covariance": [
+          [
+            1.9213229612851465e-05,
+            -1.5671748770210754e-05,
+            -1.3362537519834237e-05,
+            2.841494711229166e-07,
+            2.2368440439376643e-06,
+            1.0191512856800959e-09
+          ],
+          [
+            -1.5671748770210758e-05,
+            1.907661851152678e-05,
+            9.940131931685543e-06,
+            -3.4624936630167195e-07,
+            2.2200235486994116e-10,
+            1.3334736328007862e-09
+          ],
+          [
+            -1.336253751983424e-05,
+            9.940131931685543e-06,
+            1.3778913934922624e-05,
+            -1.7936753489782641e-07,
+            8.92975086821771e-11,
+            2.043516580520048e-09
+          ],
+          [
+            2.8414947112291655e-07,
+            -3.462493663016719e-07,
+            -1.7936753489782634e-07,
+            0.00010076486789851523,
+            -8.034170067776132e-08,
+            -1.5090856246800987e-05
+          ],
+          [
+            2.236844043937664e-06,
+            2.2200235486994103e-10,
+            8.929750868217704e-11,
+            -8.03417006777613e-08,
+            4.693240663413781e-06,
+            1.5085487942604362e-08
+          ],
+          [
+            1.0191512856801106e-09,
+            1.3334736328007794e-09,
+            2.0435165805200407e-09,
+            -1.5090856246800987e-05,
+            1.5085487942604365e-08,
+            0.00045383149277492164
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.38579278072536,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.037052174557672894,
+        "whitened_rss": 46922.53523872864,
+        "rss_per_nominal_dof": 0.9825268597007484
+      },
+      "recovered_monopole_speed_kms": 108.7066226437268,
+      "conditional_speed_sigma_kms": 0.3887448919665574,
+      "same_data_with_correct_lower_potential_geometry_kms": 103.76644153594657,
+      "same_data_with_correct_higher_potential_geometry_kms": 113.64683900794631,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 3.706622643726803
+    },
+    {
+      "seed": 240301,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.479888922898494,
+          1.0972699614686372,
+          0.1776088103508965,
+          33.46629360188287,
+          2.3007269001023696,
+          132.84900609096547
+        ],
+        "conditional_covariance": [
+          [
+            3.785331831633508e-05,
+            -3.075206564722199e-05,
+            -2.437742863472165e-05,
+            -1.0741290354661485e-06,
+            4.812315870954644e-06,
+            -9.941219316969221e-08
+          ],
+          [
+            -3.075206564722199e-05,
+            3.9632176331718096e-05,
+            1.821112250209154e-05,
+            1.385071185472987e-06,
+            1.374917037784162e-07,
+            3.270209573791767e-07
+          ],
+          [
+            -2.4377428634721647e-05,
+            1.821112250209154e-05,
+            2.5632709307898764e-05,
+            -2.3297096669370612e-07,
+            2.5656451120737587e-07,
+            -2.871996197138453e-08
+          ],
+          [
+            -1.0741290354661493e-06,
+            1.3850711854729875e-06,
+            -2.3297096669370565e-07,
+            0.0001768550597120353,
+            -3.6954004404770014e-07,
+            -1.469070880265857e-05
+          ],
+          [
+            4.812315870954643e-06,
+            1.3749170377841773e-07,
+            2.5656451120737587e-07,
+            -3.695400440477002e-07,
+            8.249832803839425e-06,
+            3.416103370925625e-08
+          ],
+          [
+            -9.941219316969231e-08,
+            3.2702095737917674e-07,
+            -2.871996197138447e-08,
+            -1.4690708802658568e-05,
+            3.416103370925622e-08,
+            0.0007908954570052888
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.802909051095142,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0005924283736385666,
+        "whitened_rss": 47894.73434247778,
+        "rss_per_nominal_dof": 1.0028840660526788
+      },
+      "recovered_monopole_speed_kms": 110.41903230250979,
+      "conditional_speed_sigma_kms": 0.5895502397555591,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.39979835805907,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.43825851011445,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.419032302509791
+    },
+    {
+      "seed": 240301,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4766879492298228,
+          1.110874085263571,
+          0.17981830177117997,
+          33.46645960204836,
+          2.3056428279879895,
+          132.8417495306471
+        ],
+        "conditional_covariance": [
+          [
+            1.9010122242811897e-05,
+            -1.600779432527263e-05,
+            -1.3028843201154239e-05,
+            2.7994519224793146e-07,
+            2.2090833482222008e-06,
+            1.0563212050198017e-09
+          ],
+          [
+            -1.600779432527263e-05,
+            2.0005759951464275e-05,
+            1.0006607850267396e-05,
+            -3.502141302003771e-07,
+            2.358162447006698e-10,
+            1.3151029265387005e-09
+          ],
+          [
+            -1.3028843201154235e-05,
+            1.0006607850267394e-05,
+            1.329276584208757e-05,
+            -1.7415592398950556e-07,
+            9.175408498334528e-11,
+            1.9347936527024396e-09
+          ],
+          [
+            2.7994519224793135e-07,
+            -3.502141302003771e-07,
+            -1.7415592398950553e-07,
+            9.749543160153956e-05,
+            -7.798456957007688e-08,
+            -1.4761913806698501e-05
+          ],
+          [
+            2.209083348222203e-06,
+            2.3581624469847834e-10,
+            9.175408498155184e-11,
+            -7.798456957007686e-08,
+            4.63575566136168e-06,
+            1.4813413479664934e-08
+          ],
+          [
+            1.0563212050198077e-09,
+            1.3151029265387003e-09,
+            1.9347936527024355e-09,
+            -1.4761913806698501e-05,
+            1.4813413479664934e-08,
+            0.000446715447070555
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.31980905991483,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.004459296351781272,
+        "whitened_rss": 46768.283689053256,
+        "rss_per_nominal_dof": 0.9792969342515915
+      },
+      "recovered_monopole_speed_kms": 111.67198381012886,
+      "conditional_speed_sigma_kms": 0.4041641700211111,
+      "same_data_with_correct_lower_potential_geometry_kms": 106.59490356727943,
+      "same_data_with_correct_higher_potential_geometry_kms": 116.74902523081023,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 6.671983810128864
+    },
+    {
+      "seed": 240302,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4762796613435496,
+          1.094847124463454,
+          0.1795343152082248,
+          33.469833062904925,
+          2.3016610701540654,
+          132.79720046200177
+        ],
+        "conditional_covariance": [
+          [
+            3.761584321448618e-05,
+            -3.043047518794406e-05,
+            -2.43004727682973e-05,
+            -1.0727348500031911e-06,
+            4.783597830209615e-06,
+            -9.854558738940471e-08
+          ],
+          [
+            -3.043047518794406e-05,
+            3.909165225792791e-05,
+            1.807729182731303e-05,
+            1.3784104274408868e-06,
+            1.364937735351165e-07,
+            3.2451749693130025e-07
+          ],
+          [
+            -2.4300472768297297e-05,
+            1.807729182731303e-05,
+            2.5611580299497466e-05,
+            -2.3222969949782477e-07,
+            2.5527046491100905e-07,
+            -2.8827802542200525e-08
+          ],
+          [
+            -1.072734850003191e-06,
+            1.3784104274408866e-06,
+            -2.322296994978249e-07,
+            0.00017659018460636116,
+            -3.692622352931774e-07,
+            -1.464649820593964e-05
+          ],
+          [
+            4.783597830209617e-06,
+            1.3649377353511434e-07,
+            2.55270464911006e-07,
+            -3.6926223529317723e-07,
+            8.199766035884994e-06,
+            3.408284541386278e-08
+          ],
+          [
+            -9.854558738940466e-08,
+            3.2451749693130015e-07,
+            -2.882780254220055e-08,
+            -1.464649820593964e-05,
+            3.408284541386279e-08,
+            0.0007875771472332537
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.820058812540985,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0029526211573089904,
+        "whitened_rss": 47886.28929550312,
+        "rss_per_nominal_dof": 1.0027072323534376
+      },
+      "recovered_monopole_speed_kms": 109.95649197420795,
+      "conditional_speed_sigma_kms": 0.5840566374222413,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.95862423741713,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.95436393423672,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.95649197420795
+    },
+    {
+      "seed": 240302,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4794177311305365,
+          1.0913740365997726,
+          0.1824622188112465,
+          33.47723875565456,
+          2.3005143086255817,
+          132.80791003809156
+        ],
+        "conditional_covariance": [
+          [
+            1.927927481182663e-05,
+            -1.5683980627899936e-05,
+            -1.3266041412388031e-05,
+            2.852519047611194e-07,
+            2.248068552214715e-06,
+            1.01126104436023e-09
+          ],
+          [
+            -1.568398062789994e-05,
+            1.9030231725994437e-05,
+            9.840106253945718e-06,
+            -3.465127657586465e-07,
+            2.1841200340552276e-10,
+            1.3268242767890416e-09
+          ],
+          [
+            -1.3266041412388031e-05,
+            9.840106253945713e-06,
+            1.3552946580714497e-05,
+            -1.7811876161474418e-07,
+            8.845936807304742e-11,
+            2.011895317039385e-09
+          ],
+          [
+            2.852519047611196e-07,
+            -3.465127657586466e-07,
+            -1.781187616147443e-07,
+            9.967437022664473e-05,
+            -8.063547622514428e-08,
+            -1.49298754891905e-05
+          ],
+          [
+            2.2480685522147148e-06,
+            2.1841200340633914e-10,
+            8.845936807304754e-11,
+            -8.06354762251443e-08,
+            4.719910201530447e-06,
+            1.5115459536963816e-08
+          ],
+          [
+            1.0112610443602071e-09,
+            1.326824276789067e-09,
+            2.011895317039399e-09,
+            -1.4929875489190503e-05,
+            1.5115459536963816e-08,
+            0.00044994335682353986
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.298878182898008,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0048704875460826,
+        "whitened_rss": 48126.65860633858,
+        "rss_per_nominal_dof": 1.0077404067746838
+      },
+      "recovered_monopole_speed_kms": 109.28394007511373,
+      "conditional_speed_sigma_kms": 0.389756197585004,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.31701762725054,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.25088133862766,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.283940075113733
+    },
+    {
+      "seed": 240303,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4732089165180753,
+          1.0916909323385584,
+          0.17558761938177822,
+          33.450705727863784,
+          2.3018875955259936,
+          132.73666897289584
+        ],
+        "conditional_covariance": [
+          [
+            3.765698529783874e-05,
+            -3.0292528183363244e-05,
+            -2.4167322778147754e-05,
+            -1.0757651285129272e-06,
+            4.791475214336301e-06,
+            -9.905583341980202e-08
+          ],
+          [
+            -3.0292528183363244e-05,
+            3.8704327815068304e-05,
+            1.787453823844124e-05,
+            1.3753376031848439e-06,
+            1.3784917173834416e-07,
+            3.2397142300225494e-07
+          ],
+          [
+            -2.4167322778147757e-05,
+            1.787453823844124e-05,
+            2.5325054034724688e-05,
+            -2.3324533089670653e-07,
+            2.5631419962603033e-07,
+            -2.8892788340513734e-08
+          ],
+          [
+            -1.0757651285129266e-06,
+            1.3753376031848435e-06,
+            -2.3324533089670693e-07,
+            0.00017708537804590982,
+            -3.7039124029847866e-07,
+            -1.4655916314123199e-05
+          ],
+          [
+            4.791475214336298e-06,
+            1.3784917173834622e-07,
+            2.563141996260333e-07,
+            -3.7039124029847866e-07,
+            8.216787207086425e-06,
+            3.411820720420054e-08
+          ],
+          [
+            -9.905583341980206e-08,
+            3.2397142300225484e-07,
+            -2.889278834051369e-08,
+            -1.46559163141232e-05,
+            3.411820720420054e-08,
+            0.0007895958014468028
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.85631527143977,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.00028801943902813663,
+        "whitened_rss": 48327.46480093082,
+        "rss_per_nominal_dof": 1.0119451557034742
+      },
+      "recovered_monopole_speed_kms": 109.98382528140912,
+      "conditional_speed_sigma_kms": 0.5814368119826671,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.9848745587552,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.98278335293016,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.983825281409125
+    },
+    {
+      "seed": 240303,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4685155715937186,
+          1.0925921511721153,
+          0.17787939421292837,
+          33.452770754193956,
+          2.3057331555680287,
+          132.70319831879738
+        ],
+        "conditional_covariance": [
+          [
+            1.9034347685585147e-05,
+            -1.5515579508192115e-05,
+            -1.2997766425451312e-05,
+            2.813047904884219e-07,
+            2.218963566659538e-06,
+            1.0356571883110285e-09
+          ],
+          [
+            -1.5515579508192115e-05,
+            1.884570987615436e-05,
+            9.659257030801293e-06,
+            -3.420520578784001e-07,
+            2.2997640019712175e-10,
+            1.2763101360635553e-09
+          ],
+          [
+            -1.2997766425451315e-05,
+            9.659257030801296e-06,
+            1.3194164998204454e-05,
+            -1.742858048365658e-07,
+            9.258519158900079e-11,
+            1.9493944010156965e-09
+          ],
+          [
+            2.813047904884218e-07,
+            -3.420520578784001e-07,
+            -1.7428580483656572e-07,
+            9.909654142945799e-05,
+            -7.924297528761348e-08,
+            -1.4863150204628857e-05
+          ],
+          [
+            2.218963566659536e-06,
+            2.2997640019843079e-10,
+            9.258519159078879e-11,
+            -7.924297528761352e-08,
+            4.656352717426582e-06,
+            1.4870257431851353e-08
+          ],
+          [
+            1.0356571883110118e-09,
+            1.2763101360635667e-09,
+            1.9493944010157073e-09,
+            -1.4863150204628857e-05,
+            1.4870257431851352e-08,
+            0.0004487792029078062
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.424900312483302,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0008720749941397192,
+        "whitened_rss": 47626.25600580636,
+        "rss_per_nominal_dof": 0.9972623072179233
+      },
+      "recovered_monopole_speed_kms": 109.84107533148006,
+      "conditional_speed_sigma_kms": 0.3889506582975563,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.84881422633651,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.83334982734232,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.841075331480056
+    },
+    {
+      "seed": 240304,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4654481552025245,
+          1.0874962851456764,
+          0.17454698193876123,
+          33.467959560032355,
+          2.306469181651236,
+          132.8104743900903
+        ],
+        "conditional_covariance": [
+          [
+            3.743929249981526e-05,
+            -2.9895918157801034e-05,
+            -2.39818341768502e-05,
+            -1.0872073734617334e-06,
+            4.766720604224827e-06,
+            -9.949217245974592e-08
+          ],
+          [
+            -2.9895918157801044e-05,
+            3.795763058170432e-05,
+            1.7605407963343004e-05,
+            1.3811285660211319e-06,
+            1.3788335777698593e-07,
+            3.2399879156974475e-07
+          ],
+          [
+            -2.39818341768502e-05,
+            1.7605407963343e-05,
+            2.5084581073609913e-05,
+            -2.3453517041840956e-07,
+            2.5650622279333986e-07,
+            -2.91426289133223e-08
+          ],
+          [
+            -1.0872073734617337e-06,
+            1.3811285660211316e-06,
+            -2.345351704184093e-07,
+            0.00017832301566867768,
+            -3.734441805384548e-07,
+            -1.4711664246370749e-05
+          ],
+          [
+            4.766720604224827e-06,
+            1.378833577769875e-07,
+            2.5650622279333997e-07,
+            -3.7344418053845483e-07,
+            8.175586057838115e-06,
+            3.4283527957986755e-08
+          ],
+          [
+            -9.949217245974605e-08,
+            3.2399879156974485e-07,
+            -2.9142628913322214e-08,
+            -1.4711664246370749e-05,
+            3.428352795798672e-08,
+            0.0007930885942933888
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.963828212415788,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0006296872253066338,
+        "whitened_rss": 47402.084672846984,
+        "rss_per_nominal_dof": 0.9925683077422573
+      },
+      "recovered_monopole_speed_kms": 109.70315819404006,
+      "conditional_speed_sigma_kms": 0.5752866078246163,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.71750874146997,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.68883083072262,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.703158194040057
+    },
+    {
+      "seed": 240304,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4629094102528797,
+          1.0659849833823278,
+          0.18139980126273436,
+          33.45564000403019,
+          2.303032721858035,
+          132.8084610637011
+        ],
+        "conditional_covariance": [
+          [
+            1.9138752305465027e-05,
+            -1.4888311442937732e-05,
+            -1.3137979622902754e-05,
+            2.8466800316797233e-07,
+            2.2406156142482453e-06,
+            9.894792570639325e-10
+          ],
+          [
+            -1.488831144293773e-05,
+            1.7379564580532733e-05,
+            9.313023181183509e-06,
+            -3.327248592203213e-07,
+            2.085324097685088e-10,
+            1.2985551836510687e-09
+          ],
+          [
+            -1.3137979622902754e-05,
+            9.31302318118351e-06,
+            1.335773705110946e-05,
+            -1.7722371750720204e-07,
+            8.879428489495424e-11,
+            2.035678574309008e-09
+          ],
+          [
+            2.846680031679723e-07,
+            -3.3272485922032124e-07,
+            -1.77223717507202e-07,
+            0.00010164733182936937,
+            -8.180094620518703e-08,
+            -1.5015311366854084e-05
+          ],
+          [
+            2.2406156142482453e-06,
+            2.0853240976776365e-10,
+            8.879428489495411e-11,
+            -8.180094620518699e-08,
+            4.702984129984524e-06,
+            1.5140032027363706e-08
+          ],
+          [
+            9.894792570639358e-10,
+            1.2985551836510664e-09,
+            2.0356785743090015e-09,
+            -1.5015311366854084e-05,
+            1.5140032027363706e-08,
+            0.0004506958576714489
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.48633966549314,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.032303034902925826,
+        "whitened_rss": 47011.81529770839,
+        "rss_per_nominal_dof": 0.9843963250980671
+      },
+      "recovered_monopole_speed_kms": 106.62689817884956,
+      "conditional_speed_sigma_kms": 0.36833954995590035,
+      "same_data_with_correct_lower_potential_geometry_kms": 101.7832517895603,
+      "same_data_with_correct_higher_potential_geometry_kms": 111.47064614971788,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 1.626898178849558
+    },
+    {
+      "seed": 240305,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4660082044599034,
+          1.091079012009668,
+          0.17214455519261163,
+          33.45625738645917,
+          2.306248501311881,
+          132.81793315345112
+        ],
+        "conditional_covariance": [
+          [
+            3.745934302398869e-05,
+            -3.0098849684826193e-05,
+            -2.3900374197724315e-05,
+            -1.0849772992267623e-06,
+            4.767240489124756e-06,
+            -1.0023966287769076e-07
+          ],
+          [
+            -3.0098849684826204e-05,
+            3.840106514279174e-05,
+            1.7655534282030117e-05,
+            1.38547671787405e-06,
+            1.381013935945197e-07,
+            3.2597541554346185e-07
+          ],
+          [
+            -2.390037419772431e-05,
+            1.7655534282030113e-05,
+            2.4929781620912214e-05,
+            -2.3410721436065205e-07,
+            2.5654062344607204e-07,
+            -2.8806015190600004e-08
+          ],
+          [
+            -1.084977299226763e-06,
+            1.3854767178740506e-06,
+            -2.3410721436065154e-07,
+            0.00017760430663400247,
+            -3.7185073597119633e-07,
+            -1.4683032300140728e-05
+          ],
+          [
+            4.767240489124756e-06,
+            1.3810139359452112e-07,
+            2.56540623446072e-07,
+            -3.718507359711963e-07,
+            8.176826029687485e-06,
+            3.419598931279395e-08
+          ],
+          [
+            -1.0023966287769088e-07,
+            3.259754155434619e-07,
+            -2.8806015190599905e-08,
+            -1.468303230014073e-05,
+            3.4195989312793925e-08,
+            0.0007928886979916704
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.95739370217941,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0006695486068444298,
+        "whitened_rss": 47685.27003948608,
+        "rss_per_nominal_dof": 0.9984980220593019
+      },
+      "recovered_monopole_speed_kms": 110.31709654761374,
+      "conditional_speed_sigma_kms": 0.5804881735600402,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.30311300286687,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.33108769734815,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.317096547613744
+    },
+    {
+      "seed": 240305,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4698314287458114,
+          1.0819186882821543,
+          0.16855702140741297,
+          33.43905880230921,
+          2.2966002607476343,
+          132.85588639930225
+        ],
+        "conditional_covariance": [
+          [
+            1.9295969951851155e-05,
+            -1.5429919258008443e-05,
+            -1.2969743861827596e-05,
+            2.8562426499906763e-07,
+            2.257576541867493e-06,
+            1.0436548409143694e-09
+          ],
+          [
+            -1.5429919258008446e-05,
+            1.8407982013949943e-05,
+            9.450441509171424e-06,
+            -3.412153532937711e-07,
+            1.9480513180596347e-10,
+            1.3066703340145152e-09
+          ],
+          [
+            -1.296974386182759e-05,
+            9.450441509171419e-06,
+            1.2974459362157534e-05,
+            -1.7411620059673877e-07,
+            7.937570066771202e-11,
+            1.9438063940114955e-09
+          ],
+          [
+            2.8562426499906763e-07,
+            -3.412153532937711e-07,
+            -1.7411620059673882e-07,
+            9.926606735839022e-05,
+            -8.092368531613007e-08,
+            -1.4821495426777068e-05
+          ],
+          [
+            2.2575765418674944e-06,
+            1.9480513180465934e-10,
+            7.93757006659217e-11,
+            -8.092368531613002e-08,
+            4.741328497028234e-06,
+            1.5150058315272904e-08
+          ],
+          [
+            1.0436548409143818e-09,
+            1.306670334014509e-09,
+            1.94380639401149e-09,
+            -1.4821495426777068e-05,
+            1.5150058315272908e-08,
+            0.00044830624872325736
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.35929625355818,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0012421151447246411,
+        "whitened_rss": 48150.37171557199,
+        "rss_per_nominal_dof": 1.0082369436013987
+      },
+      "recovered_monopole_speed_kms": 109.65024379405355,
+      "conditional_speed_sigma_kms": 0.3846165851794663,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.66681070153231,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.63369516417339,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.6502437940535515
+    },
+    {
+      "seed": 240306,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4759931006000768,
+          1.0954163955384957,
+          0.18197525873385306,
+          33.45396052754564,
+          2.3028289283143786,
+          132.79082547569917
+        ],
+        "conditional_covariance": [
+          [
+            3.752491760305512e-05,
+            -3.0388661866558736e-05,
+            -2.433838106069243e-05,
+            -1.0767513772426581e-06,
+            4.771731320947077e-06,
+            -9.84640757947066e-08
+          ],
+          [
+            -3.0388661866558733e-05,
+            3.909062002701382e-05,
+            1.8126039797601052e-05,
+            1.384972472843369e-06,
+            1.3569230112104032e-07,
+            3.2525233734148836e-07
+          ],
+          [
+            -2.4338381060692433e-05,
+            1.8126039797601055e-05,
+            2.574025152264173e-05,
+            -2.321441416606076e-07,
+            2.5496199873499934e-07,
+            -2.889784253429648e-08
+          ],
+          [
+            -1.076751377242658e-06,
+            1.3849724728433693e-06,
+            -2.321441416606076e-07,
+            0.00017666387586143993,
+            -3.700363430265216e-07,
+            -1.4655612858776253e-05
+          ],
+          [
+            4.771731320947077e-06,
+            1.356923011210404e-07,
+            2.5496199873499934e-07,
+            -3.700363430265217e-07,
+            8.176722073133605e-06,
+            3.4149429082234066e-08
+          ],
+          [
+            -9.84640757947065e-08,
+            3.2525233734148825e-07,
+            -2.8897842534296552e-08,
+            -1.4655612858776253e-05,
+            3.4149429082234066e-08,
+            0.0007872176919072757
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.82682719224082,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0017841738505776376,
+        "whitened_rss": 48071.485328086725,
+        "rss_per_nominal_dof": 1.0065851148122102
+      },
+      "recovered_monopole_speed_kms": 109.70067117941815,
+      "conditional_speed_sigma_kms": 0.5829927719750877,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.71456325760647,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.68678811451684,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.700671179418151
+    },
+    {
+      "seed": 240306,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.4757644340446228,
+          1.0915757135450896,
+          0.1824279516471896,
+          33.463884210532136,
+          2.303689762011342,
+          132.7391427166527
+        ],
+        "conditional_covariance": [
+          [
+            1.9194132925079356e-05,
+            -1.5620267949674008e-05,
+            -1.3206759905057257e-05,
+            2.83874224499661e-07,
+            2.2373449719120782e-06,
+            1.0171479996004403e-09
+          ],
+          [
+            -1.562026794967401e-05,
+            1.8958659287349378e-05,
+            9.799649789414289e-06,
+            -3.449277276313837e-07,
+            2.3082235116323632e-10,
+            1.307410486897329e-09
+          ],
+          [
+            -1.3206759905057255e-05,
+            9.799649789414289e-06,
+            1.3492065750191874e-05,
+            -1.7724453908249843e-07,
+            9.413780850861014e-11,
+            1.99966754721907e-09
+          ],
+          [
+            2.8387422449966096e-07,
+            -3.4492772763138367e-07,
+            -1.7724453908249835e-07,
+            9.981544356144202e-05,
+            -8.018586703480389e-08,
+            -1.4952888841372571e-05
+          ],
+          [
+            2.2373449719120786e-06,
+            2.3082235116323627e-10,
+            9.413780850861009e-11,
+            -8.018586703480389e-08,
+            4.6959082252337835e-06,
+            1.5026095561328624e-08
+          ],
+          [
+            1.0171479996004293e-09,
+            1.3074104868973361e-09,
+            1.9996675472190784e-09,
+            -1.4952888841372571e-05,
+            1.5026095561328624e-08,
+            0.000450652576701064
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.360583071547406,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.005295529913077192,
+        "whitened_rss": 48790.43469113641,
+        "rss_per_nominal_dof": 1.021639439058911
+      },
+      "recovered_monopole_speed_kms": 109.26911961434361,
+      "conditional_speed_sigma_kms": 0.3889057872459469,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.30302674001335,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.23523486713843,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.269119614343609
+    },
+    {
+      "seed": 240307,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4769010744923075,
+          1.1002108862451108,
+          0.18185732916829367,
+          33.46636750069048,
+          2.3065532655755976,
+          132.79707615777676
+        ],
+        "conditional_covariance": [
+          [
+            3.760355763478977e-05,
+            -3.0710225251259006e-05,
+            -2.4382609204198092e-05,
+            -1.0901274409147333e-06,
+            4.778811449620216e-06,
+            -1.0021842106383828e-07
+          ],
+          [
+            -3.071022525125901e-05,
+            3.9790020679998163e-05,
+            1.8314825155519926e-05,
+            1.4123551539640282e-06,
+            1.3555462757400217e-07,
+            3.315471157306346e-07
+          ],
+          [
+            -2.4382609204198092e-05,
+            1.8314825155519923e-05,
+            2.5801188323137218e-05,
+            -2.334863205458113e-07,
+            2.561116256540144e-07,
+            -2.8804091372229678e-08
+          ],
+          [
+            -1.0901274409147343e-06,
+            1.4123551539640288e-06,
+            -2.334863205458105e-07,
+            0.000177644973744797,
+            -3.724232804880768e-07,
+            -1.4772826914857658e-05
+          ],
+          [
+            4.778811449620223e-06,
+            1.3555462757399616e-07,
+            2.5611162565400833e-07,
+            -3.724232804880768e-07,
+            8.186334970631383e-06,
+            3.440991115771873e-08
+          ],
+          [
+            -1.0021842106383825e-07,
+            3.3154711573063457e-07,
+            -2.8804091372229674e-08,
+            -1.4772826914857658e-05,
+            3.4409911157718756e-08,
+            0.0007942487916096386
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.877853400579337,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.004003606797755565,
+        "whitened_rss": 47771.382384323435,
+        "rss_per_nominal_dof": 1.0003011576171752
+      },
+      "recovered_monopole_speed_kms": 110.27820420890029,
+      "conditional_speed_sigma_kms": 0.5899839418742729,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.26556636393912,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.29084010587874,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.278204208900291
+    },
+    {
+      "seed": 240307,
+      "weighting": "iid_misspecified",
+      "fit": {
+        "parameters": [
+          -1.471107968403776,
+          1.0892361014184733,
+          0.17975182425061056,
+          33.468295749550066,
+          2.3053066632469092,
+          132.7695792199503
+        ],
+        "conditional_covariance": [
+          [
+            1.9140727460949375e-05,
+            -1.551102852368813e-05,
+            -1.3110398080232677e-05,
+            2.8324321143669857e-07,
+            2.232303531524612e-06,
+            1.0302602558917298e-09
+          ],
+          [
+            -1.551102852368813e-05,
+            1.8749979180019754e-05,
+            9.685812469191525e-06,
+            -3.427607510842203e-07,
+            2.2003041822331624e-10,
+            1.2956616737242821e-09
+          ],
+          [
+            -1.3110398080232674e-05,
+            9.685812469191523e-06,
+            1.3338443739600142e-05,
+            -1.760207227613863e-07,
+            8.802792866575591e-11,
+            1.981825712335289e-09
+          ],
+          [
+            2.8324321143669847e-07,
+            -3.427607510842202e-07,
+            -1.7602072276138628e-07,
+            9.994031908417679e-05,
+            -8.002205887036254e-08,
+            -1.4958321820929936e-05
+          ],
+          [
+            2.232303531524614e-06,
+            2.200304182211969e-10,
+            8.80279286639373e-11,
+            -8.00220588703625e-08,
+            4.684627415751754e-06,
+            1.4998109240265436e-08
+          ],
+          [
+            1.030260255891734e-09,
+            1.2956616737242788e-09,
+            1.9818257123352856e-09,
+            -1.4958321820929936e-05,
+            1.499810924026544e-08,
+            0.00045108843931434514
+          ]
+        ],
+        "rank": 6,
+        "condition": 20.42162002663076,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.010545869624011783,
+        "whitened_rss": 47918.62875900298,
+        "rss_per_nominal_dof": 1.0033843993341915
+      },
+      "recovered_monopole_speed_kms": 109.32369755295571,
+      "conditional_speed_sigma_kms": 0.3870427826723318,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.3552993554267,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.29212207624843,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.323697552955707
+    },
+    {
+      "seed": 240308,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4787969926972457,
+          1.0929891622662817,
+          0.17929485894061212,
+          33.46178324704203,
+          2.2996959295371195,
+          132.7688304842586
+        ],
+        "conditional_covariance": [
+          [
+            3.77921638809548e-05,
+            -3.0473291809650375e-05,
+            -2.4405849127627763e-05,
+            -1.0716178233700604e-06,
+            4.807231205587824e-06,
+            -9.830915637561947e-08
+          ],
+          [
+            -3.0473291809650372e-05,
+            3.9035196481067894e-05,
+            1.809544540620166e-05,
+            1.3730998627623698e-06,
+            1.3730323604045763e-07,
+            3.234736841246916e-07
+          ],
+          [
+            -2.440584912762777e-05,
+            1.809544540620167e-05,
+            2.5706792197146733e-05,
+            -2.3276685001309923e-07,
+            2.5609380406880877e-07,
+            -2.8989024687011102e-08
+          ],
+          [
+            -1.07161782337006e-06,
+            1.3730998627623698e-06,
+            -2.327668500130996e-07,
+            0.0001769730993648283,
+            -3.698831504472762e-07,
+            -1.4665086964738619e-05
+          ],
+          [
+            4.8072312055878204e-06,
+            1.3730323604045988e-07,
+            2.5609380406881184e-07,
+            -3.698831504472762e-07,
+            8.241514962315489e-06,
+            3.412687767251745e-08
+          ],
+          [
+            -9.830915637561936e-08,
+            3.2347368412469156e-07,
+            -2.898902468701117e-08,
+            -1.466508696473862e-05,
+            3.412687767251746e-08,
+            0.0007883738399788561
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.792137549339238,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.001045164766597772,
+        "whitened_rss": 47880.158633023,
+        "rss_per_nominal_dof": 1.0025788603350922
+      },
+      "recovered_monopole_speed_kms": 109.75312973661525,
+      "conditional_speed_sigma_kms": 0.5830006635672762,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.76458082175105,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.74168608687182,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.75312973661525
+    },
+    {
+      "seed": 240309,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4903932706396434,
+          1.1010787096948025,
+          0.188571076960109,
+          33.46134476188156,
+          2.3023923031774842,
+          132.81082932116607
+        ],
+        "conditional_covariance": [
+          [
+            3.814864067421371e-05,
+            -3.120761357221697e-05,
+            -2.5017165536675023e-05,
+            -1.092969755490337e-06,
+            4.846572451432471e-06,
+            -9.958142545991617e-08
+          ],
+          [
+            -3.120761357221696e-05,
+            4.053321775923371e-05,
+            1.8825864876550084e-05,
+            1.418585136188966e-06,
+            1.358609190107677e-07,
+            3.3273617973518676e-07
+          ],
+          [
+            -2.5017165536675023e-05,
+            1.8825864876550084e-05,
+            2.6717053351518775e-05,
+            -2.347497183719247e-07,
+            2.5806118367755063e-07,
+            -2.93068057029969e-08
+          ],
+          [
+            -1.0929697554903368e-06,
+            1.4185851361889656e-06,
+            -2.3474971837192498e-07,
+            0.00017900263247951052,
+            -3.751490319498447e-07,
+            -1.4904664155485005e-05
+          ],
+          [
+            4.846572451432471e-06,
+            1.358609190107677e-07,
+            2.5806118367755063e-07,
+            -3.7514903194984464e-07,
+            8.298366517501718e-06,
+            3.4731871238654813e-08
+          ],
+          [
+            -9.958142545991614e-08,
+            3.327361797351867e-07,
+            -2.9306805702996907e-08,
+            -1.4904664155485003e-05,
+            3.4731871238654813e-08,
+            0.0007981691298732292
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.764106575629064,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0012667482848089378,
+        "whitened_rss": 47642.820659699064,
+        "rss_per_nominal_dof": 0.9976091601168219
+      },
+      "recovered_monopole_speed_kms": 109.61718159540169,
+      "conditional_speed_sigma_kms": 0.5928718966805637,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.63460140593244,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.59976517913368,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.617181595401689
+    },
+    {
+      "seed": 240310,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.48320958592357,
+          1.0905089601028508,
+          0.1827393275134757,
+          33.477724275999954,
+          2.2984467184423187,
+          132.8007329214067
+        ],
+        "conditional_covariance": [
+          [
+            3.800939294819432e-05,
+            -3.051773822641934e-05,
+            -2.468767722645409e-05,
+            -1.0745940068388014e-06,
+            4.835927297285856e-06,
+            -9.769053724705407e-08
+          ],
+          [
+            -3.051773822641934e-05,
+            3.897220052377103e-05,
+            1.822661820562008e-05,
+            1.3721431026598158e-06,
+            1.3752192036632664e-07,
+            3.2262770280774396e-07
+          ],
+          [
+            -2.4687677226454087e-05,
+            1.8226618205620072e-05,
+            2.6116659684887956e-05,
+            -2.3378346827570568e-07,
+            2.5698874353217954e-07,
+            -2.9422908939741344e-08
+          ],
+          [
+            -1.074594006838802e-06,
+            1.3721431026598163e-06,
+            -2.3378346827570515e-07,
+            0.0001781598938856383,
+            -3.721999371992447e-07,
+            -1.4746233461929872e-05
+          ],
+          [
+            4.835927297285856e-06,
+            1.3752192036632656e-07,
+            2.569887435321795e-07,
+            -3.7219993719924475e-07,
+            8.289736908910244e-06,
+            3.432173233825717e-08
+          ],
+          [
+            -9.769053724705414e-08,
+            3.22627702807744e-07,
+            -2.942290893974124e-08,
+            -1.4746233461929873e-05,
+            3.4321732338257176e-08,
+            0.0007909052376816764
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.761878985779436,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.00569589226071242,
+        "whitened_rss": 47045.17128419532,
+        "rss_per_nominal_dof": 0.9850947773979798
+      },
+      "recovered_monopole_speed_kms": 109.16018393540622,
+      "conditional_speed_sigma_kms": 0.5806945136994207,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.19887554499334,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.12151185805484,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.1601839354062236
+    },
+    {
+      "seed": 240311,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4794879701583048,
+          1.0899781295966822,
+          0.18839417453259708,
+          33.47670658470688,
+          2.299767115602681,
+          132.8174539940469
+        ],
+        "conditional_covariance": [
+          [
+            3.756724460885446e-05,
+            -3.013819307487405e-05,
+            -2.46291301249837e-05,
+            -1.0701587530693673e-06,
+            4.7795610267008205e-06,
+            -9.612584480919704e-08
+          ],
+          [
+            -3.0138193074874036e-05,
+            3.849953370836293e-05,
+            1.8171015306888402e-05,
+            1.3659288957308133e-06,
+            1.3489337034668294e-07,
+            3.1964118592795914e-07
+          ],
+          [
+            -2.4629130124983696e-05,
+            1.817101530688841e-05,
+            2.62569295050407e-05,
+            -2.316341130513688e-07,
+            2.5409005790133985e-07,
+            -2.945480823607475e-08
+          ],
+          [
+            -1.0701587530693675e-06,
+            1.3659288957308137e-06,
+            -2.3163411305136853e-07,
+            0.0001770316370627046,
+            -3.7049549310646685e-07,
+            -1.4648014902693765e-05
+          ],
+          [
+            4.779561026700828e-06,
+            1.3489337034667553e-07,
+            2.540900579013336e-07,
+            -3.7049549310646706e-07,
+            8.188733095941445e-06,
+            3.4147635040945714e-08
+          ],
+          [
+            -9.612584480919687e-08,
+            3.19641185927959e-07,
+            -2.945480823607489e-08,
+            -1.4648014902693765e-05,
+            3.4147635040945733e-08,
+            0.0007833295715663
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.759992467090118,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0007093877946150411,
+        "whitened_rss": 47400.02265883737,
+        "rss_per_nominal_dof": 0.9925251305324323
+      },
+      "recovered_monopole_speed_kms": 108.48832284898529,
+      "conditional_speed_sigma_kms": 0.574861473716151,
+      "same_data_with_correct_lower_potential_geometry_kms": 103.55790905183564,
+      "same_data_with_correct_higher_potential_geometry_kms": 113.41877014890616,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 3.488322848985291
+    },
+    {
+      "seed": 240312,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4879601052957907,
+          1.1027947051278786,
+          0.18510481906198478,
+          33.46341960195678,
+          2.3003394797511403,
+          132.8205263998644
+        ],
+        "conditional_covariance": [
+          [
+            3.7966415881634417e-05,
+            -3.115043471142996e-05,
+            -2.4757184935645757e-05,
+            -1.0772100241863045e-06,
+            4.8224316547729595e-06,
+            -9.91228558801058e-08
+          ],
+          [
+            -3.1150434711429964e-05,
+            4.053441097412692e-05,
+            1.868409546187617e-05,
+            1.4014467118140761e-06,
+            1.3566942864557224e-07,
+            3.3017788699844254e-07
+          ],
+          [
+            -2.4757184935645747e-05,
+            1.8684095461876162e-05,
+            2.631801631432757e-05,
+            -2.3252345741023438e-07,
+            2.5626436981984934e-07,
+            -2.8793721512112517e-08
+          ],
+          [
+            -1.0772100241863045e-06,
+            1.4014467118140761e-06,
+            -2.3252345741023427e-07,
+            0.00017689878097932484,
+            -3.700889146513676e-07,
+            -1.4747367429959359e-05
+          ],
+          [
+            4.8224316547729544e-06,
+            1.3566942864557602e-07,
+            2.562643698198525e-07,
+            -3.700889146513676e-07,
+            8.259713131718066e-06,
+            3.43130953742506e-08
+          ],
+          [
+            -9.912285588010585e-08,
+            3.3017788699844264e-07,
+            -2.8793721512112447e-08,
+            -1.4747367429959357e-05,
+            3.431309537425058e-08,
+            0.0007911491753599925
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.73687325878739,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0034088823966178044,
+        "whitened_rss": 48015.687128425656,
+        "rss_per_nominal_dof": 1.0054167374086658
+      },
+      "recovered_monopole_speed_kms": 110.18774948810841,
+      "conditional_speed_sigma_kms": 0.5948378055940204,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.17883213809259,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.19665612935157,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.187749488108409
+    },
+    {
+      "seed": 240313,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4825779095357081,
+          1.0998367026958122,
+          0.18887589579420347,
+          33.476236174056346,
+          2.3028739482065888,
+          132.83825748562123
+        ],
+        "conditional_covariance": [
+          [
+            3.760258726797228e-05,
+            -3.069404796697353e-05,
+            -2.467135041682518e-05,
+            -1.0787424663176486e-06,
+            4.777823701584495e-06,
+            -9.805355920196026e-08
+          ],
+          [
+            -3.069404796697353e-05,
+            3.979473400105513e-05,
+            1.8524858905117582e-05,
+            1.3975350887900767e-06,
+            1.3398749126996872e-07,
+            3.275527415094271e-07
+          ],
+          [
+            -2.467135041682518e-05,
+            1.8524858905117586e-05,
+            2.635471219618123e-05,
+            -2.3170016544435916e-07,
+            2.544622619695583e-07,
+            -2.899835754041433e-08
+          ],
+          [
+            -1.0787424663176488e-06,
+            1.397535088790077e-06,
+            -2.3170016544435905e-07,
+            0.00017682864691902545,
+            -3.704732000473892e-07,
+            -1.4712670356362823e-05
+          ],
+          [
+            4.7778237015844965e-06,
+            1.3398749126996658e-07,
+            2.544622619695552e-07,
+            -3.704732000473892e-07,
+            8.181054941493243e-06,
+            3.427854142189329e-08
+          ],
+          [
+            -9.80535592019602e-08,
+            3.2755274150942704e-07,
+            -2.8998357540414337e-08,
+            -1.4712670356362824e-05,
+            3.4278541421893295e-08,
+            0.0007876682103459554
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.776552200331455,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.004926535923082415,
+        "whitened_rss": 46923.7178964596,
+        "rss_per_nominal_dof": 0.9825516237715853
+      },
+      "recovered_monopole_speed_kms": 109.49832239721832,
+      "conditional_speed_sigma_kms": 0.5872091312753471,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.5212721183895,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.47538046683292,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.498322397218317
+    },
+    {
+      "seed": 240314,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4740297009029215,
+          1.0883486469041355,
+          0.18374925707595666,
+          33.444782180536485,
+          2.301470277986698,
+          132.80434852068808
+        ],
+        "conditional_covariance": [
+          [
+            3.746967772006305e-05,
+            -2.9970743777188486e-05,
+            -2.4373467679914786e-05,
+            -1.0748780293320266e-06,
+            4.769199579673367e-06,
+            -9.701942371864282e-08
+          ],
+          [
+            -2.9970743777188486e-05,
+            3.8162807986773006e-05,
+            1.792701890965342e-05,
+            1.3680983400349683e-06,
+            1.3578394698039565e-07,
+            3.20221790884415e-07
+          ],
+          [
+            -2.437346767991478e-05,
+            1.7927018909653418e-05,
+            2.581574399920071e-05,
+            -2.322675450501177e-07,
+            2.5468134963634316e-07,
+            -2.934247497792272e-08
+          ],
+          [
+            -1.074878029332027e-06,
+            1.3680983400349687e-06,
+            -2.3226754505011716e-07,
+            0.00017713174829636812,
+            -3.711839958769426e-07,
+            -1.4634407335855124e-05
+          ],
+          [
+            4.769199579673368e-06,
+            1.3578394698039562e-07,
+            2.5468134963634316e-07,
+            -3.7118399587694264e-07,
+            8.173641252443042e-06,
+            3.41512842114925e-08
+          ],
+          [
+            -9.70194237186429e-08,
+            3.20221790884415e-07,
+            -2.9342474977922657e-08,
+            -1.4634407335855124e-05,
+            3.4151284211492484e-08,
+            0.0007846555505963476
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.820459171558262,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0021778554804629045,
+        "whitened_rss": 48062.568979787255,
+        "rss_per_nominal_dof": 1.0063984123748824
+      },
+      "recovered_monopole_speed_kms": 108.71473526176158,
+      "conditional_speed_sigma_kms": 0.5731020521803714,
+      "same_data_with_correct_lower_potential_geometry_kms": 103.77411330286813,
+      "same_data_with_correct_higher_potential_geometry_kms": 113.65539014299645,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 3.714735261761575
+    },
+    {
+      "seed": 240315,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4795671483832513,
+          1.1053478276013666,
+          0.17702423172000709,
+          33.478129141208576,
+          2.304435765207506,
+          132.78662287436467
+        ],
+        "conditional_covariance": [
+          [
+            3.7756520594234526e-05,
+            -3.111262122738246e-05,
+            -2.4290312424667598e-05,
+            -1.080674227387356e-06,
+            4.794866766230668e-06,
+            -1.010968675224907e-07
+          ],
+          [
+            -3.111262122738246e-05,
+            4.0582823345089236e-05,
+            1.8408826109613016e-05,
+            1.4106249104194658e-06,
+            1.365170494132429e-07,
+            3.3346238792796827e-07
+          ],
+          [
+            -2.4290312424667594e-05,
+            1.8408826109613013e-05,
+            2.554961872479737e-05,
+            -2.3278127960367716e-07,
+            2.5633492104984596e-07,
+            -2.8260906492769127e-08
+          ],
+          [
+            -1.0806742273873565e-06,
+            1.410624910419466e-06,
+            -2.3278127960367676e-07,
+            0.000176473874402437,
+            -3.6898150519128907e-07,
+            -1.4723321047518263e-05
+          ],
+          [
+            4.79486676623067e-06,
+            1.3651704941324064e-07,
+            2.563349210498429e-07,
+            -3.68981505191289e-07,
+            8.216699054176272e-06,
+            3.419782067223017e-08
+          ],
+          [
+            -1.0109686752249078e-07,
+            3.334623879279684e-07,
+            -2.8260906492769054e-08,
+            -1.4723321047518263e-05,
+            3.419782067223017e-08,
+            0.0007938223820477584
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.843112007393067,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0039056085992127737,
+        "whitened_rss": 47958.51980216047,
+        "rss_per_nominal_dof": 1.0042196913993857
+      },
+      "recovered_monopole_speed_kms": 111.41088540754069,
+      "conditional_speed_sigma_kms": 0.5997264680242531,
+      "same_data_with_correct_lower_potential_geometry_kms": 106.34597543009087,
+      "same_data_with_correct_higher_potential_geometry_kms": 116.47576604742622,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 6.41088540754069
+    },
+    {
+      "seed": 240316,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.476610955851136,
+          1.0953081934434827,
+          0.17858862322187483,
+          33.472289347207806,
+          2.302864813877712,
+          132.77337670363178
+        ],
+        "conditional_covariance": [
+          [
+            3.771549784257323e-05,
+            -3.053519546669366e-05,
+            -2.4325833330481123e-05,
+            -1.0793402085181363e-06,
+            4.796136391370683e-06,
+            -9.93281051955272e-08
+          ],
+          [
+            -3.053519546669366e-05,
+            3.924725443914748e-05,
+            1.8110329323900708e-05,
+            1.3877614007838574e-06,
+            1.3702080615531985e-07,
+            3.266909813964804e-07
+          ],
+          [
+            -2.432583333048112e-05,
+            1.8110329323900704e-05,
+            2.5607659682521066e-05,
+            -2.3330076684882014e-07,
+            2.562983143615441e-07,
+            -2.8885158786743803e-08
+          ],
+          [
+            -1.0793402085181363e-06,
+            1.3877614007838574e-06,
+            -2.3330076684882e-07,
+            0.00017736136584326292,
+            -3.709525761886856e-07,
+            -1.4711834938991672e-05
+          ],
+          [
+            4.796136391370686e-06,
+            1.370208061553161e-07,
+            2.56298314361541e-07,
+            -3.7095257618868564e-07,
+            8.221433393075264e-06,
+            3.423027063302656e-08
+          ],
+          [
+            -9.932810519552715e-08,
+            3.2669098139648033e-07,
+            -2.8885158786743826e-08,
+            -1.4711834938991672e-05,
+            3.423027063302658e-08,
+            0.0007916350418406084
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.845310818389077,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.000374637282254379,
+        "whitened_rss": 47141.0175235794,
+        "rss_per_nominal_dof": 0.9871017342709844
+      },
+      "recovered_monopole_speed_kms": 110.11933303637142,
+      "conditional_speed_sigma_kms": 0.5857968373313518,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.11403635190712,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.12463206537609,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.119333036371415
+    },
+    {
+      "seed": 240317,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4795546193373814,
+          1.097569598189073,
+          0.1804390106959073,
+          33.48704804615427,
+          2.30115815490395,
+          132.81077704019398
+        ],
+        "conditional_covariance": [
+          [
+            3.771900337203402e-05,
+            -3.0661181743651734e-05,
+            -2.4405291051982602e-05,
+            -1.0716289340164667e-06,
+            4.794645857131275e-06,
+            -9.871415701326587e-08
+          ],
+          [
+            -3.066118174365174e-05,
+            3.9553606087372495e-05,
+            1.8244029070169988e-05,
+            1.3827670985908586e-06,
+            1.362884503024372e-07,
+            3.259707882677461e-07
+          ],
+          [
+            -2.4405291051982602e-05,
+            1.8244029070169984e-05,
+            2.576203090667778e-05,
+            -2.3210456197402936e-07,
+            2.5532955031607564e-07,
+            -2.8747562811780137e-08
+          ],
+          [
+            -1.071628934016467e-06,
+            1.3827670985908586e-06,
+            -2.321045619740293e-07,
+            0.00017653255285274026,
+            -3.688095124741149e-07,
+            -1.4668258498126392e-05
+          ],
+          [
+            4.794645857131276e-06,
+            1.362884503024372e-07,
+            2.5532955031607564e-07,
+            -3.688095124741149e-07,
+            8.217570229090683e-06,
+            3.40978379640014e-08
+          ],
+          [
+            -9.871415701326587e-08,
+            3.2597078826774616e-07,
+            -2.8747562811780144e-08,
+            -1.466825849812639e-05,
+            3.40978379640014e-08,
+            0.0007884869304806553
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.795886715123686,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0013427289805730605,
+        "whitened_rss": 47469.07078102979,
+        "rss_per_nominal_dof": 0.9939709525520822
+      },
+      "recovered_monopole_speed_kms": 110.20896941013025,
+      "conditional_speed_sigma_kms": 0.5882704314709459,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.19936715630507,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.21856812117342,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.208969410130251
+    },
+    {
+      "seed": 240318,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4926203972649386,
+          1.111101150516319,
+          0.18807761918352542,
+          33.47500155826914,
+          2.3037711774044127,
+          132.82915918530074
+        ],
+        "conditional_covariance": [
+          [
+            3.808617533651704e-05,
+            -3.171216136072391e-05,
+            -2.4957151582152065e-05,
+            -1.09060256598309e-06,
+            4.832007803974732e-06,
+            -1.0082312751973676e-07
+          ],
+          [
+            -3.171216136072392e-05,
+            4.180866861510817e-05,
+            1.9119223248133123e-05,
+            1.437203377096323e-06,
+            1.346195322637966e-07,
+            3.383633633645368e-07
+          ],
+          [
+            -2.4957151582152065e-05,
+            1.9119223248133126e-05,
+            2.6669006702821652e-05,
+            -2.333845436481123e-07,
+            2.5713413917379444e-07,
+            -2.863433820354052e-08
+          ],
+          [
+            -1.0906025659830896e-06,
+            1.4372033770963223e-06,
+            -2.333845436481127e-07,
+            0.00017764187865724538,
+            -3.7210923173127724e-07,
+            -1.4877593723069639e-05
+          ],
+          [
+            4.832007803974728e-06,
+            1.3461953226380068e-07,
+            2.5713413917379767e-07,
+            -3.721092317312771e-07,
+            8.270214736519131e-06,
+            3.4605065561567004e-08
+          ],
+          [
+            -1.0082312751973669e-07,
+            3.3836336336453677e-07,
+            -2.86343382035406e-08,
+            -1.4877593723069639e-05,
+            3.460506556156697e-08,
+            0.0007977957304688147
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.754002698763635,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.010868723601562111,
+        "whitened_rss": 47592.76144983596,
+        "rss_per_nominal_dof": 0.9965609533646578
+      },
+      "recovered_monopole_speed_kms": 110.80830909457018,
+      "conditional_speed_sigma_kms": 0.6058233092909273,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.77071287147963,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.8458787940805,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.808309094570177
+    },
+    {
+      "seed": 240319,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4716723082928647,
+          1.093671082095951,
+          0.17648428657852588,
+          33.45692745938126,
+          2.3044058434806485,
+          132.78013374262656
+        ],
+        "conditional_covariance": [
+          [
+            3.75465218575833e-05,
+            -3.0309449543571707e-05,
+            -2.4130456227544835e-05,
+            -1.081298566383558e-06,
+            4.77616146144716e-06,
+            -9.956730187861379e-08
+          ],
+          [
+            -3.03094495435717e-05,
+            3.884898637966778e-05,
+            1.791115425224972e-05,
+            1.3866246017715993e-06,
+            1.371553461678378e-07,
+            3.26162648449828e-07
+          ],
+          [
+            -2.413045622754483e-05,
+            1.791115425224972e-05,
+            2.5325500894768167e-05,
+            -2.3334211054080833e-07,
+            2.5607209881091867e-07,
+            -2.882890361489166e-08
+          ],
+          [
+            -1.0812985663835583e-06,
+            1.3866246017715998e-06,
+            -2.3334211054080822e-07,
+            0.00017723755854052786,
+            -3.710609390477688e-07,
+            -1.4681939710809735e-05
+          ],
+          [
+            4.776161461447163e-06,
+            1.3715534616783404e-07,
+            2.560720988109156e-07,
+            -3.710609390477688e-07,
+            8.188558495287088e-06,
+            3.4190278090382915e-08
+          ],
+          [
+            -9.956730187861365e-08,
+            3.261626484498279e-07,
+            -2.88289036148917e-08,
+            -1.4681939710809733e-05,
+            3.4190278090382935e-08,
+            0.0007909808935161144
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.890678173314562,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0007350977652647916,
+        "whitened_rss": 47778.70500556877,
+        "rss_per_nominal_dof": 1.0004544884638644
+      },
+      "recovered_monopole_speed_kms": 110.12335983400527,
+      "conditional_speed_sigma_kms": 0.5829100684849776,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.1180378558401,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.12868751737099,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.123359834005271
+    },
+    {
+      "seed": 240320,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4772075717297926,
+          1.0952591787641761,
+          0.1827197364007832,
+          33.45319521491912,
+          2.3051544351994124,
+          132.80461730904463
+        ],
+        "conditional_covariance": [
+          [
+            3.768720332478388e-05,
+            -3.0512018118115768e-05,
+            -2.4471554166920645e-05,
+            -1.0908839553312627e-06,
+            4.792617706253321e-06,
+            -9.947914086453718e-08
+          ],
+          [
+            -3.051201811811577e-05,
+            3.924806110281311e-05,
+            1.82210023085478e-05,
+            1.402878056120331e-06,
+            1.3622188242581808e-07,
+            3.2871792043943145e-07
+          ],
+          [
+            -2.447155416692065e-05,
+            1.8221002308547803e-05,
+            2.5908721809015055e-05,
+            -2.3420426608817574e-07,
+            2.567524744745685e-07,
+            -2.917188727036274e-08
+          ],
+          [
+            -1.090883955331262e-06,
+            1.4028780561203303e-06,
+            -2.3420426608817617e-07,
+            0.0001783557922887685,
+            -3.740393238173155e-07,
+            -1.4790171562679052e-05
+          ],
+          [
+            4.792617706253316e-06,
+            1.3622188242582184e-07,
+            2.5675247447457164e-07,
+            -3.7403932381731544e-07,
+            8.211249628049217e-06,
+            3.449094767836358e-08
+          ],
+          [
+            -9.947914086453726e-08,
+            3.287179204394315e-07,
+            -2.9171887270362698e-08,
+            -1.4790171562679054e-05,
+            3.449094767836357e-08,
+            0.0007943269911877428
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.866725160860057,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0005959003119453858,
+        "whitened_rss": 47500.16087390373,
+        "rss_per_nominal_dof": 0.9946219585380935
+      },
+      "recovered_monopole_speed_kms": 109.60200558666348,
+      "conditional_speed_sigma_kms": 0.583836195080944,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.62054343873604,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.58348140578855,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.602005586663481
+    },
+    {
+      "seed": 240321,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4843840886106714,
+          1.1056880124042376,
+          0.1850325362980934,
+          33.48002941229099,
+          2.304305348890649,
+          132.79215862023364
+        ],
+        "conditional_covariance": [
+          [
+            3.777471954503552e-05,
+            -3.1151645250311204e-05,
+            -2.4626692817312862e-05,
+            -1.0843260126926905e-06,
+            4.796290603795034e-06,
+            -1.0001950164004995e-07
+          ],
+          [
+            -3.115164525031121e-05,
+            4.071501524394998e-05,
+            1.8682050093338733e-05,
+            1.416913969198353e-06,
+            1.347994954872656e-07,
+            3.333720799936946e-07
+          ],
+          [
+            -2.4626692817312862e-05,
+            1.8682050093338733e-05,
+            2.6188902833460947e-05,
+            -2.325827754665804e-07,
+            2.558179978238737e-07,
+            -2.8626792287577376e-08
+          ],
+          [
+            -1.0843260126926903e-06,
+            1.4169139691983524e-06,
+            -2.3258277546658044e-07,
+            0.00017700239612726104,
+            -3.7063442731652244e-07,
+            -1.4774459084979497e-05
+          ],
+          [
+            4.796290603795033e-06,
+            1.3479949548726717e-07,
+            2.5581799782387365e-07,
+            -3.706344273165223e-07,
+            8.213130370353352e-06,
+            3.436725209763163e-08
+          ],
+          [
+            -1.0001950164005005e-07,
+            3.333720799936947e-07,
+            -2.8626792287577313e-08,
+            -1.4774459084979494e-05,
+            3.436725209763161e-08,
+            0.000793171428317236
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.79954795354627,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.0016508771377009618,
+        "whitened_rss": 48222.10416542583,
+        "rss_per_nominal_dof": 1.0097389736672284
+      },
+      "recovered_monopole_speed_kms": 110.56904978669078,
+      "conditional_speed_sigma_kms": 0.5974565125534115,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.54270302933912,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.5953809466011,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.569049786690783
+    },
+    {
+      "seed": 240322,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4803902213666895,
+          1.0990249829806809,
+          0.18831674820177996,
+          33.488132690016904,
+          2.303789230185361,
+          132.81801985510006
+        ],
+        "conditional_covariance": [
+          [
+            3.752371335951617e-05,
+            -3.05856584824072e-05,
+            -2.4596097628115017e-05,
+            -1.0791617030094536e-06,
+            4.768301286837554e-06,
+            -9.804959251775918e-08
+          ],
+          [
+            -3.058565848240719e-05,
+            3.9602771817636784e-05,
+            1.844126958523735e-05,
+            1.3963204518170923e-06,
+            1.339343645815677e-07,
+            3.2712989534462497e-07
+          ],
+          [
+            -2.459609762811502e-05,
+            1.8441269585237355e-05,
+            2.6251894186386285e-05,
+            -2.3169410750053999e-07,
+            2.5420970309316937e-07,
+            -2.9001811375347096e-08
+          ],
+          [
+            -1.0791617030094536e-06,
+            1.3963204518170923e-06,
+            -2.316941075005403e-07,
+            0.00017687983905474982,
+            -3.7050849846952694e-07,
+            -1.4708359267344383e-05
+          ],
+          [
+            4.768301286837554e-06,
+            1.339343645815661e-07,
+            2.5420970309316937e-07,
+            -3.705084984695271e-07,
+            8.165431030333693e-06,
+            3.425818353187264e-08
+          ],
+          [
+            -9.804959251775908e-08,
+            3.2712989534462487e-07,
+            -2.9001811375347146e-08,
+            -1.4708359267344383e-05,
+            3.425818353187266e-08,
+            0.0007876588507152503
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.799574045772047,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.00021576471561089535,
+        "whitened_rss": 47820.31336480817,
+        "rss_per_nominal_dof": 1.0013257399922142
+      },
+      "recovered_monopole_speed_kms": 109.51093398335115,
+      "conditional_speed_sigma_kms": 0.5859812137078846,
+      "same_data_with_correct_lower_potential_geometry_kms": 104.53338778609609,
+      "same_data_with_correct_higher_potential_geometry_kms": 114.48849005614001,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 4.510933983351151
+    },
+    {
+      "seed": 240323,
+      "weighting": "correlated",
+      "fit": {
+        "parameters": [
+          -1.4815815737770655,
+          1.1071757510690003,
+          0.18527021350728035,
+          33.44958194737409,
+          2.3065929648906347,
+          132.81752608107305
+        ],
+        "conditional_covariance": [
+          [
+            3.7604015605873765e-05,
+            -3.1092069999577925e-05,
+            -2.4522165488985674e-05,
+            -1.0900341927240068e-06,
+            4.77419416001202e-06,
+            -1.0054638601133434e-07
+          ],
+          [
+            -3.109206999957792e-05,
+            4.073297948702437e-05,
+            1.865275391875053e-05,
+            1.427568896452274e-06,
+            1.341335815945829e-07,
+            3.3526389106992165e-07
+          ],
+          [
+            -2.452216548898568e-05,
+            1.8652753918750536e-05,
+            2.6093505726225622e-05,
+            -2.3248985103755702e-07,
+            2.5552889333614166e-07,
+            -2.852076181574194e-08
+          ],
+          [
+            -1.0900341927240072e-06,
+            1.4275688964522747e-06,
+            -2.324898510375567e-07,
+            0.00017682142656565315,
+            -3.711237513019056e-07,
+            -1.476620748801028e-05
+          ],
+          [
+            4.774194160012022e-06,
+            1.3413358159458125e-07,
+            2.555288933361416e-07,
+            -3.7112375130190574e-07,
+            8.173212168350942e-06,
+            3.440680751582212e-08
+          ],
+          [
+            -1.0054638601133426e-07,
+            3.352638910699216e-07,
+            -2.8520761815742e-08,
+            -1.4766207488010279e-05,
+            3.4406807515822134e-08,
+            0.0007930246182869924
+          ]
+        ],
+        "rank": 6,
+        "condition": 18.834351421447273,
+        "success": true,
+        "evaluations": 7,
+        "optimality": 0.004709451331603968,
+        "whitened_rss": 47857.468304014365,
+        "rss_per_nominal_dof": 1.0021037398499564
+      },
+      "recovered_monopole_speed_kms": 110.60765424165936,
+      "conditional_speed_sigma_kms": 0.597464299819239,
+      "same_data_with_correct_lower_potential_geometry_kms": 105.57958209436886,
+      "same_data_with_correct_higher_potential_geometry_kms": 115.63571040761038,
+      "lower_truth_with_wrong_reference_geometry_bias_kms": 5.607654241659361
+    }
+  ],
+  "ensemble": {
+    "correlated": {
+      "realizations": 24,
+      "mean_speed_bias_kms": -0.040430821916214534,
+      "recovery_scatter_kms": 0.6434758849730419,
+      "median_conditional_sigma_kms": 0.5858890255196182,
+      "rms_standardized_error": 1.0780142463457132,
+      "within_1_96_sigma_fraction": 0.875,
+      "speed_range_kms": [
+        108.48832284898529,
+        111.41088540754069
+      ],
+      "mean_rss_per_nominal_dof": 0.9989331801188189
+    },
+    "iid_misspecified": {
+      "realizations": 8,
+      "mean_speed_bias_kms": -0.7033023749185148,
+      "recovery_scatter_kms": 1.3908371737030085,
+      "median_conditional_sigma_kms": 0.38882533960625215,
+      "rms_standardized_error": 3.9210799411105377,
+      "within_1_96_sigma_fraction": 0.625,
+      "speed_range_kms": [
+        106.62689817884956,
+        111.67198381012886
+      ],
+      "mean_rss_per_nominal_dof": 0.9980604518796894
+    }
+  },
+  "rank": {
+    "observable_parameters": 6,
+    "observable_rank": 6,
+    "physical_parameters_including_inclination": 7,
+    "physical_rank": 6,
+    "physical_singular_values": [
+      7558.031172317207,
+      663.4536080594211,
+      305.6710517287968,
+      115.81477505628759,
+      83.19041128167368,
+      35.47759083609056,
+      5.745043388908012e-14
+    ],
+    "rank_with_independent_one_degree_inclination_constraint": 7,
+    "meaning": "The extra rank comes from independent geometry information, not from more channels or lower noise."
+  },
+  "inclination_profile": [
+    {
+      "inclination_deg": 60.0,
+      "intrinsic_axis_ratio": 0.7987228431250474,
+      "monopole_speed_3kpc_kms": 145.67672898699672,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 9.769962616701378e-14
+    },
+    {
+      "inclination_deg": 60.25,
+      "intrinsic_axis_ratio": 0.8048128560913815,
+      "monopole_speed_3kpc_kms": 144.2172079977403,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.394884621840902e-14
+    },
+    {
+      "inclination_deg": 60.5,
+      "intrinsic_axis_ratio": 0.8110120106329004,
+      "monopole_speed_3kpc_kms": 142.76495660550114,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 8.704148513061227e-14
+    },
+    {
+      "inclination_deg": 60.75,
+      "intrinsic_axis_ratio": 0.8173230871810401,
+      "monopole_speed_3kpc_kms": 141.31986661833113,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 61.0,
+      "intrinsic_axis_ratio": 0.82374896224131,
+      "monopole_speed_3kpc_kms": 139.88183148203393,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 8.526512829121202e-14
+    },
+    {
+      "inclination_deg": 61.25,
+      "intrinsic_axis_ratio": 0.8302926125692046,
+      "monopole_speed_3kpc_kms": 138.45074624654163,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0658141036401503e-13
+    },
+    {
+      "inclination_deg": 61.5,
+      "intrinsic_axis_ratio": 0.8369571195659128,
+      "monopole_speed_3kpc_kms": 137.02650753316652,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    },
+    {
+      "inclination_deg": 61.75,
+      "intrinsic_axis_ratio": 0.8437456739074459,
+      "monopole_speed_3kpc_kms": 135.60901350270754,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 62.0,
+      "intrinsic_axis_ratio": 0.8506615804217693,
+      "monopole_speed_3kpc_kms": 134.19816382439168,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.815970093361102e-14
+    },
+    {
+      "inclination_deg": 62.25,
+      "intrinsic_axis_ratio": 0.8577082632295766,
+      "monopole_speed_3kpc_kms": 132.79385964563306,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 62.5,
+      "intrinsic_axis_ratio": 0.8648892711654892,
+      "monopole_speed_3kpc_kms": 131.39600356259083,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 62.75,
+      "intrinsic_axis_ratio": 0.8722082834976811,
+      "monopole_speed_3kpc_kms": 130.00449959151035,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 63.0,
+      "intrinsic_axis_ratio": 0.8796691159652822,
+      "monopole_speed_3kpc_kms": 128.61925314083146,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 63.25,
+      "intrinsic_axis_ratio": 0.8872757271543371,
+      "monopole_speed_3kpc_kms": 127.24017098405014,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 63.5,
+      "intrinsic_axis_ratio": 0.8950322252346885,
+      "monopole_speed_3kpc_kms": 125.86716123331894,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 63.75,
+      "intrinsic_axis_ratio": 0.9029428750818344,
+      "monopole_speed_3kpc_kms": 124.50013331377514,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 8.526512829121202e-14
+    },
+    {
+      "inclination_deg": 64.0,
+      "intrinsic_axis_ratio": 0.9110121058096845,
+      "monopole_speed_3kpc_kms": 123.13899793858266,
+      "profile_rss_minus_minimum": 1.4551915228366852e-11,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    },
+    {
+      "inclination_deg": 64.25,
+      "intrinsic_axis_ratio": 0.919244518742129,
+      "monopole_speed_3kpc_kms": 121.78366708467985,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.993605777301127e-14
+    },
+    {
+      "inclination_deg": 64.5,
+      "intrinsic_axis_ratio": 0.9276448958535387,
+      "monopole_speed_3kpc_kms": 120.43405396922184,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 64.75,
+      "intrinsic_axis_ratio": 0.9362182087106998,
+      "monopole_speed_3kpc_kms": 119.09007302670952,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 65.0,
+      "intrinsic_axis_ratio": 0.944969627951276,
+      "monopole_speed_3kpc_kms": 117.75163988679817,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 65.25,
+      "intrinsic_axis_ratio": 0.9539045333367432,
+      "monopole_speed_3kpc_kms": 116.41867135277857,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0658141036401503e-14
+    },
+    {
+      "inclination_deg": 65.5,
+      "intrinsic_axis_ratio": 0.9630285244208218,
+      "monopole_speed_3kpc_kms": 115.09108538072677,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 9.592326932761353e-14
+    },
+    {
+      "inclination_deg": 65.75,
+      "intrinsic_axis_ratio": 0.9723474318778306,
+      "monopole_speed_3kpc_kms": 113.76880105931772,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0658141036401503e-14
+    },
+    {
+      "inclination_deg": 66.0,
+      "intrinsic_axis_ratio": 0.9818673295390747,
+      "monopole_speed_3kpc_kms": 112.4517385903011,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    },
+    {
+      "inclination_deg": 66.25,
+      "intrinsic_axis_ratio": 0.9915945471894484,
+      "monopole_speed_3kpc_kms": 111.139819269637,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 8.704148513061227e-14
+    },
+    {
+      "inclination_deg": 66.5,
+      "intrinsic_axis_ratio": 1.001535684180851,
+      "monopole_speed_3kpc_kms": 109.83296546929301,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 66.75,
+      "intrinsic_axis_ratio": 1.0116976239239084,
+      "monopole_speed_3kpc_kms": 108.53110061970426,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 67.0,
+      "intrinsic_axis_ratio": 1.0220875493248216,
+      "monopole_speed_3kpc_kms": 107.23414919289861,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 8.704148513061227e-14
+    },
+    {
+      "inclination_deg": 67.25,
+      "intrinsic_axis_ratio": 1.032712959240043,
+      "monopole_speed_3kpc_kms": 105.94203668629409,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 67.5,
+      "intrinsic_axis_ratio": 1.043581686027951,
+      "monopole_speed_3kpc_kms": 104.65468960717368,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 67.75,
+      "intrinsic_axis_ratio": 1.0547019142837961,
+      "monopole_speed_3kpc_kms": 103.37203545784783,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.993605777301127e-14
+    },
+    {
+      "inclination_deg": 68.0,
+      "intrinsic_axis_ratio": 1.066082200852048,
+      "monopole_speed_3kpc_kms": 102.09400272151521,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.4210854715202004e-14
+    },
+    {
+      "inclination_deg": 68.25,
+      "intrinsic_axis_ratio": 1.0777314962189175,
+      "monopole_speed_3kpc_kms": 100.82052084883497,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 68.5,
+      "intrinsic_axis_ratio": 1.0896591673974008,
+      "monopole_speed_3kpc_kms": 99.55152024522657,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    },
+    {
+      "inclination_deg": 68.75,
+      "intrinsic_axis_ratio": 1.1018750224277507,
+      "monopole_speed_3kpc_kms": 98.28693225891635,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.815970093361102e-14
+    },
+    {
+      "inclination_deg": 69.0,
+      "intrinsic_axis_ratio": 1.1143893366279998,
+      "monopole_speed_3kpc_kms": 97.02668916975162,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 69.25,
+      "intrinsic_axis_ratio": 1.1272128807421276,
+      "monopole_speed_3kpc_kms": 95.77072417880791,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 69.5,
+      "intrinsic_axis_ratio": 1.1403569511478637,
+      "monopole_speed_3kpc_kms": 94.51897139881771,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    },
+    {
+      "inclination_deg": 69.75,
+      "intrinsic_axis_ratio": 1.1538334023021284,
+      "monopole_speed_3kpc_kms": 93.27136584545244,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.394884621840902e-14
+    },
+    {
+      "inclination_deg": 70.0,
+      "intrinsic_axis_ratio": 1.1676546816198923,
+      "monopole_speed_3kpc_kms": 92.02784342949552,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0835776720341528e-13
+    },
+    {
+      "inclination_deg": 70.25,
+      "intrinsic_axis_ratio": 1.1818338670020816,
+      "monopole_speed_3kpc_kms": 90.7883409499471,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 9.592326932761353e-14
+    },
+    {
+      "inclination_deg": 70.5,
+      "intrinsic_axis_ratio": 1.19638470725026,
+      "monopole_speed_3kpc_kms": 89.55279608810817,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0658141036401503e-13
+    },
+    {
+      "inclination_deg": 70.75,
+      "intrinsic_axis_ratio": 1.2113216656305301,
+      "monopole_speed_3kpc_kms": 88.32114740269529,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.815970093361102e-14
+    },
+    {
+      "inclination_deg": 71.0,
+      "intrinsic_axis_ratio": 1.2266599668766984,
+      "monopole_speed_3kpc_kms": 87.09333432604679,
+      "profile_rss_minus_minimum": 0.0,
+      "max_spectral_difference_noise_units": 0.0
+    },
+    {
+      "inclination_deg": 71.25,
+      "intrinsic_axis_ratio": 1.2424156479537163,
+      "monopole_speed_3kpc_kms": 85.86929716148566,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.0658141036401503e-14
+    },
+    {
+      "inclination_deg": 71.5,
+      "intrinsic_axis_ratio": 1.2586056129370904,
+      "monopole_speed_3kpc_kms": 84.64897708191396,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 1.4210854715202004e-14
+    },
+    {
+      "inclination_deg": 71.75,
+      "intrinsic_axis_ratio": 1.275247692402944,
+      "monopole_speed_3kpc_kms": 83.43231612972262,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 6.572520305780927e-14
+    },
+    {
+      "inclination_deg": 72.0,
+      "intrinsic_axis_ratio": 1.2923607077672772,
+      "monopole_speed_3kpc_kms": 82.21925721810939,
+      "profile_rss_minus_minimum": 7.275957614183426e-12,
+      "max_spectral_difference_noise_units": 7.460698725481052e-14
+    }
+  ],
+  "geometry_requirements": {
+    "conditional_geometry_ranges": [
+      {
+        "speed_tolerance_kms": 1.0,
+        "allowed_inclination_deg": [
+          66.22060810379347,
+          66.60447472165684
+        ],
+        "offset_from_reference_deg": [
+          -0.19165033113348784,
+          0.192216286729888
+        ]
+      },
+      {
+        "speed_tolerance_kms": 2.0,
+        "allowed_inclination_deg": [
+          66.02952531130329,
+          66.79725532942896
+        ],
+        "offset_from_reference_deg": [
+          -0.38273312362366596,
+          0.38499689450200947
+        ]
+      },
+      {
+        "speed_tolerance_kms": 5.0,
+        "allowed_inclination_deg": [
+          65.45969722416562,
+          67.37896596135104
+        ],
+        "offset_from_reference_deg": [
+          -0.9525612107613313,
+          0.9667075264240879
+        ]
+      }
+    ],
+    "interpretation": "Deterministic bounds inside this toy family with exact projected observables. These are not measured NGC2403 uncertainties or a universal observing requirement."
+  },
+  "decision": {
+    "exact_geometry_degeneracy_demonstrated": true,
+    "next_step": "constrain_geometry_and_intrinsic_shape_before_general_joint_fit",
+    "galaxy_gravity_law_excluded": false,
+    "interpretation": "The chosen fluid equations alone are insufficient for unconditional potential recovery. The real-galaxy follow-up requires independent geometry/source constraints and a dynamics model appropriate to its rotation curve."
+  },
+  "source_sha256": {
+    "ngc2403_recovery_check\\config.py": "a0f71e2db5054374ca041f2b0fac889e1cc4b23a55afa573ac2cdfb30e1a3399",
+    "ngc2403_recovery_check\\constraints.py": "225cfa5ddcbd558e99d4321a2616c942cd21d59c3ce1b30e70191fd2317f5a20",
+    "ngc2403_recovery_check\\equations.py": "5244a07f6bd9fa6dceb6296fc71175eeb35da9bc6436f0863738b2e446c87fff",
+    "ngc2403_recovery_check\\fitting.py": "cdd4094d1ae09ef7f6f47f9a7f64f7fea32e6759159f8ddd5808d10f74496c44",
+    "ngc2403_recovery_check\\forward.py": "82279dec625b40100958d7962260b6c0aadd603c8a69477fa15dd461d6252a10",
+    "ngc2403_recovery_check\\identifiability.py": "fcc1b88cb3ea08c2fde82c49ab853b58d8fc7eb28f2152973ef7006dc4fc190f",
+    "ngc2403_recovery_check\\injection.py": "b15eb4794308f2d634f630dbab465e2e2a8dbe35eeb847745fad8b22646a3e40",
+    "ngc2403_recovery_check\\model.py": "a4b7d52f41aed41cfaf8d59928bc6d22d4b5d277fe65b57eb87b517f5b0b2038",
+    "ngc2403_recovery_check\\quadrature.py": "9db31ea22c8aeb28f76104e1a9af76e97c4774efb668e48605854e9aa38653b9",
+    "ngc2403_recovery_check\\recovery.py": "51149e9730ef6b72846442fc681c97c19b294d77e6221c9f853b445a13ab8d08",
+    "ngc2403_recovery_check\\report.py": "e84c21f7e2ead4778b8d1bcfd91a7db1ad806164f0abcd0d4fbe7b34d84841d5",
+    "ngc2403_recovery_check\\run.py": "0f0ec38800d8a3211f1e9af035edd930e2ee453faf5c9b81d8c809bf78d93bc4",
+    "ngc2403_recovery_check\\sky.py": "c7060a262f4e46adef6c3ecbbf60e6436bc9427e02686bd7d406782b9eebf7f5",
+    "ngc2403_recovery_check\\stage.py": "a2391019ce6d0bb6484f961c0b26a0117226d3c152ae66ceff9dd51ee7a1186a",
+    "ngc2403_recovery_check\\__init__.py": "1b482666a7b44c7ce6d3f1c839dae9bd4cd72b54fb920a8dae98e417da04370d",
+    "ngc2403_noise_check\\config.py": "7dfab780b448cfac4b28bfbfab3491d174f9a60c522c39b6933ed669272c239f",
+    "ngc2403_noise_check\\diagnostics.py": "0e380c45f54f6a1e6b5b09ad6451efcc95ad8aa550f7b2c8c641c2563e5585af",
+    "ngc2403_noise_check\\inputs.py": "93363703c364d24b79aee8f8871af85946993a5712bad490ee9bb4f6d12aaf4a",
+    "ngc2403_noise_check\\model.py": "e29e098e4b7a8520076a4395001b51100293b33e16bc261d3d0fd5782eb8242c",
+    "ngc2403_noise_check\\report.py": "c3aa07751152eddd38a2cd20c06381a825ba35fc55e9c9ad8607f85e68532ede",
+    "ngc2403_noise_check\\run.py": "96e9be803101c21bb550f4f4cc5971dd3675c7038590b9d9edbd07ebb2dd330c",
+    "ngc2403_noise_check\\spatial.py": "fefd6db449c5e96d9169994387a2488bc6905066e61fb7cf0443b511fa0f3b3f",
+    "ngc2403_noise_check\\spectral.py": "d43bad39a2b820430d52bba610cdb3169a67d857d38da84b4e0e8c7846f8bed7",
+    "ngc2403_noise_check\\__init__.py": "19a206858ca80203e80268bd20223feba1eb37d262526346abe1036a25b3cf1a",
+    "gqumond_kinematics_check\\results\\spectral_profile_check.npz": "37920a5aa11da1be967e8fdb13c8f2c603e455f2dda3a3fc2685e6b1b0093991",
+    "gqumond_disk_check\\results\\nuisance_fit.json": "b7385e727a7aed6894f774027d99aae027003df193147dd10fb66834a29b29e9"
+  },
+  "noise_model_diagnostics": {
+    "name": "empirical_mask80",
+    "exclusion_kms": 80.0,
+    "channel_means_removed": false,
+    "spectral": {
+      "lags": [
+        {
+          "lag": 1,
+          "correlation": 0.18688677534788473,
+          "pixel_channel_pairs": 22785,
+          "distinct_channel_pairs": 60,
+          "sightlines": 783
+        },
+        {
+          "lag": 2,
+          "correlation": 0.023479688407420145,
+          "pixel_channel_pairs": 21572,
+          "distinct_channel_pairs": 59,
+          "sightlines": 783
+        },
+        {
+          "lag": 3,
+          "correlation": 0.03635004853351707,
+          "pixel_channel_pairs": 20408,
+          "distinct_channel_pairs": 58,
+          "sightlines": 783
+        },
+        {
+          "lag": 4,
+          "correlation": 0.03702379409891936,
+          "pixel_channel_pairs": 19281,
+          "distinct_channel_pairs": 57,
+          "sightlines": 783
+        },
+        {
+          "lag": 5,
+          "correlation": 0.019678180884205684,
+          "pixel_channel_pairs": 18192,
+          "distinct_channel_pairs": 56,
+          "sightlines": 783
+        },
+        {
+          "lag": 8,
+          "correlation": -0.012663116162268423,
+          "pixel_channel_pairs": 15154,
+          "distinct_channel_pairs": 53,
+          "sightlines": 783
+        },
+        {
+          "lag": 12,
+          "correlation": -0.04275411737418506,
+          "pixel_channel_pairs": 11495,
+          "distinct_channel_pairs": 46,
+          "sightlines": 783
+        }
+      ],
+      "raw_minimum_eigenvalue": 0.6603699307794734,
+      "shrinkage": 0.1,
+      "retained_max_lag": 4,
+      "modeled_lag1": 0.16819809781309625
+    },
+    "spatial": {
+      "pairs": [
+        {
+          "spatial_pairs": 1187,
+          "pixel_channel_products": 35923,
+          "distinct_channels": 61,
+          "correlation": 0.21963134658888017,
+          "beam_prediction": 0.26398129321201425,
+          "distance_arcsec": [
+            0.0,
+            9.0
+          ],
+          "model_prediction": 0.22384652821029424
+        },
+        {
+          "spatial_pairs": 1113,
+          "pixel_channel_products": 33514,
+          "distinct_channels": 61,
+          "correlation": 0.1292346536438302,
+          "beam_prediction": 0.070755870143007,
+          "distance_arcsec": [
+            9.0,
+            13.0
+          ],
+          "model_prediction": 0.11443649191649558
+        },
+        {
+          "spatial_pairs": 3022,
+          "pixel_channel_products": 90186,
+          "distinct_channels": 61,
+          "correlation": 0.09940625741404804,
+          "beam_prediction": 0.0027887570322717467,
+          "distance_arcsec": [
+            13.0,
+            18.0
+          ],
+          "model_prediction": 0.07595147170476847
+        },
+        {
+          "spatial_pairs": 1833,
+          "pixel_channel_products": 54210,
+          "distinct_channels": 61,
+          "correlation": 0.08617500715148632,
+          "beam_prediction": 2.2231993346499682e-05,
+          "distance_arcsec": [
+            18.0,
+            25.0
+          ],
+          "model_prediction": 0.07438498216054108
+        },
+        {
+          "spatial_pairs": 6693,
+          "pixel_channel_products": 195835,
+          "distinct_channels": 61,
+          "correlation": 0.07495444486503917,
+          "beam_prediction": 8.11006383359182e-07,
+          "distance_arcsec": [
+            25.0,
+            35.0
+          ],
+          "model_prediction": 0.07437285295453981
+        },
+        {
+          "spatial_pairs": 18147,
+          "pixel_channel_products": 515626,
+          "distinct_channels": 61,
+          "correlation": 0.06933944364073724,
+          "beam_prediction": 1.8259768291739946e-12,
+          "distance_arcsec": [
+            35.0,
+            60.0
+          ],
+          "model_prediction": 0.07437239373940835
+        },
+        {
+          "spatial_pairs": 48379,
+          "pixel_channel_products": 1273007,
+          "distinct_channels": 61,
+          "correlation": 0.06304594559018138,
+          "beam_prediction": 2.5954394781719246e-32,
+          "distance_arcsec": [
+            60.0,
+            120.0
+          ],
+          "model_prediction": 0.07437239373837443
+        },
+        {
+          "spatial_pairs": 118691,
+          "pixel_channel_products": 2363198,
+          "distinct_channels": 61,
+          "correlation": 0.04432240926859415,
+          "beam_prediction": 2.1910382964399715e-118,
+          "distance_arcsec": [
+            120.0,
+            240.0
+          ],
+          "model_prediction": 0.07437239373837443
+        }
+      ],
+      "beam_weight": 0.5662300258218335,
+      "coherent_fraction": 0.07437239373837443,
+      "max_absolute_binned_correlation_residual": 0.03004998446978028,
+      "nugget_fraction": 0.3593975804397921,
+      "fit_weighting": "Equal distance-bin weights; descriptive NNLS, not inverse-variance likelihood"
+    },
+    "beam": {
+      "major_arcsec": 8.75088,
+      "minor_arcsec": 7.64856,
+      "pa_deg": 25.16
+    },
+    "normalized_std": 1.0660269071237618,
+    "channel_mean_rms": 0.2477789578505308,
+    "channel_means": [
+      0.3009015227033962,
+      0.4395212099460688,
+      0.2831594930919837,
+      0.2669374637010713,
+      0.23768308385725445,
+      0.1410585529265971,
+      -0.02030970628527251,
+      -0.04914686671162178,
+      -0.09949279233863992,
+      -0.198648364843488,
+      -0.23909180034790545,
+      -0.1939997313570881,
+      -0.08353502785543453,
+      -0.14902887308326657,
+      0.007188636757520318,
+      -0.048448709519914694,
+      0.07295431205171515,
+      0.03743817098193286,
+      0.01570777580177937,
+      0.10181128786274682,
+      0.08437523441461493,
+      0.06482561033918048,
+      0.14720910521720604,
+      -0.03575251744649911,
+      0.03135806361452977,
+      -0.036685134012128445,
+      -0.0576011651575284,
+      0.055175609340522146,
+      -0.03969136756427999,
+      -0.07935122029544316,
+      -0.24590088164514087,
+      -0.2821460897630545,
+      -0.2945505346267291,
+      -0.3495514439387447,
+      -0.4831562872019087,
+      -0.37439859834754646,
+      -0.4761408664492285,
+      -0.4099264669071146,
+      -0.46175640161528436,
+      -0.4054947200280993,
+      -0.2875971235914124,
+      -0.3188695299987141,
+      -0.310073262141051,
+      -0.3949595583106129,
+      -0.24947922117225693,
+      -0.29020399609029063,
+      -0.33093939341430145,
+      -0.27103000292557655,
+      -0.16120606189289405,
+      -0.08212478151802098,
+      0.07781824480638345,
+      0.16555325671748553,
+      0.1833068714759544,
+      -0.03804358496450074,
+      0.06936130408190204,
+      0.17420343549402553,
+      0.5428951324798847,
+      0.13016446942192908,
+      0.18113142566644735,
+      0.42725721425633384,
+      0.2496730860297114
+    ],
+    "tail_fraction_abs_gt3": 0.007319609066333957,
+    "standard_gaussian_tail_fraction_abs_gt3": 0.0026997960632601918,
+    "normalized_off_line_mean": -0.01300499733831206,
+    "spatial_psd": {
+      "minimum_eigenvalue": 0.5107614136345218,
+      "maximum_eigenvalue": 59.73884537616682,
+      "factor_max_absolute_error": 2.220446049250313e-16,
+      "effective_rank": 142.74957355733255,
+      "positive_definite": true,
+      "factor_pass": true
+    },
+    "channel_psd": {
+      "minimum_eigenvalue": 0.6943329377015262,
+      "maximum_eigenvalue": 1.508080377993347,
+      "factor_max_absolute_error": 2.220446049250313e-16,
+      "effective_rank": 57.51310956477461,
+      "positive_definite": true,
+      "factor_pass": true
+    },
+    "support": {
+      "off_line_channels_per_ray_quantiles": [
+        29.0,
+        30.0,
+        30.0,
+        33.0,
+        35.0
+      ],
+      "globally_off_line_channels": [],
+      "channel_coverage_counts": [
+        604,
+        577,
+        557,
+        538,
+        514,
+        494,
+        471,
+        452,
+        439,
+        425,
+        408,
+        391,
+        378,
+        365,
+        348,
+        337,
+        324,
+        314,
+        297,
+        284,
+        279,
+        275,
+        260,
+        241,
+        227,
+        208,
+        196,
+        191,
+        217,
+        235,
+        253,
+        243,
+        238,
+        244,
+        248,
+        267,
+        289,
+        311,
+        331,
+        343,
+        358,
+        374,
+        391,
+        405,
+        418,
+        434,
+        446,
+        458,
+        468,
+        486,
+        499,
+        503,
+        508,
+        523,
+        542,
+        556,
+        575,
+        589,
+        607,
+        636,
+        656
+      ],
+      "off_line_pixel_channel_count": 24045,
+      "conditional_effective_channels_per_ray_quantiles": [
+        27.376696542065886,
+        28.373662013240974,
+        28.384253546180982,
+        31.14373942302683,
+        33.02726249823562
+      ],
+      "effective_rank_all_channels": 57.51310956477461
+    }
+  },
+  "paired_noise_sensitivity": {
+    "same_realizations": [
+      240300,
+      240301,
+      240302,
+      240303,
+      240304,
+      240305,
+      240306,
+      240307
+    ],
+    "ensemble": {
+      "correlated": {
+        "realizations": 8,
+        "mean_speed_bias_kms": 0.08119182869143948,
+        "recovery_scatter_kms": 0.28419794859355324,
+        "median_conditional_sigma_kms": 0.5835247046986645,
+        "rms_standardized_error": 0.4742091015278787,
+        "within_1_96_sigma_fraction": 1.0,
+        "speed_range_kms": [
+          109.70067117941815,
+          110.41903230250979
+        ],
+        "mean_rss_per_nominal_dof": 1.0015154236019663
+      },
+      "iid_misspecified": {
+        "realizations": 8,
+        "mean_speed_bias_kms": -0.7033023749185148,
+        "recovery_scatter_kms": 1.3908371737030085,
+        "median_conditional_sigma_kms": 0.38882533960625215,
+        "rms_standardized_error": 3.9210799411105377,
+        "within_1_96_sigma_fraction": 0.625,
+        "speed_range_kms": [
+          106.62689817884956,
+          111.67198381012886
+        ],
+        "mean_rss_per_nominal_dof": 0.9980604518796894
+      }
+    },
+    "interpretation": "Compare the same eight noisy cubes. This small subset cannot establish a universal covariance-error factor or precise coverage."
+  }
+}

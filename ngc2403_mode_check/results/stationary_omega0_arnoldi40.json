@@ -1,0 +1,120 @@
+{
+  "completed_steps": 40,
+  "breakdown": false,
+  "basis_orthogonality_error": 1.1875219553087788e-15,
+  "projected_nonnormality": 0.8912303505532599,
+  "weighted_norm": "sum_i normalized(R_i SigmaHI0_i deltaR_i) |S_i|^2; endpoints S=0.",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "pattern_kms_kpc": 0.0,
+    "mode": 2,
+    "boundary": "density",
+    "nodes": 801,
+    "tolerance": 1e-06
+  },
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "options": {
+    "steps": 40,
+    "verify_modes": 3,
+    "seconds": 1200.0,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 512,
+      "angular_count": 768
+    },
+    "ritz_tolerance": 1e-05
+  },
+  "ritz_modes_nearest_one": [
+    {
+      "eigenvalue_K": {
+        "real": 0.9967313785355546,
+        "imaginary": -3.4452363903420696e-09
+      },
+      "distance_to_one": 0.003268621464447214,
+      "direct_absolute_residual": 3.9867874429566495e-08,
+      "direct_relative_residual": 3.999861476032016e-08,
+      "stored_action_residual": 3.9588971719352346e-15,
+      "direct_superposition_error": 3.986787456136406e-08,
+      "passes_residual_tolerance": true
+    },
+    {
+      "eigenvalue_K": {
+        "real": 0.760123372442489,
+        "imaginary": 2.4391869676871886e-09
+      },
+      "distance_to_one": 0.23987662755751107,
+      "direct_absolute_residual": 4.0506446409703665e-08,
+      "direct_relative_residual": 5.3289305234155776e-08,
+      "stored_action_residual": 5.170066630395857e-15,
+      "direct_superposition_error": 4.050644949476382e-08,
+      "passes_residual_tolerance": true
+    },
+    {
+      "eigenvalue_K": {
+        "real": 0.6142065054093051,
+        "imaginary": -1.422077361771262e-09
+      },
+      "distance_to_one": 0.3857934945906949,
+      "direct_absolute_residual": 3.662912028978471e-08,
+      "direct_relative_residual": 5.963649028004872e-08,
+      "stored_action_residual": 3.961742751633829e-15,
+      "direct_superposition_error": 3.662912179030464e-08,
+      "passes_residual_tolerance": true
+    }
+  ],
+  "restricted_singular_diagnostic": {
+    "restricted_sigma_min": 0.0027294300811396837,
+    "direct_residual_norm": 0.0027294324009113093,
+    "inverse_norm_lower_bound_if_invertible": 366.3765402895187,
+    "bound_direction": "sigma_min(A) <= restricted minimum; ||A^-1|| >= 1/||A v|| for unit v, if invertible.",
+    "scope": "A=I-K in the stated weighted norm. Neither a certified global minimum nor a full condition number."
+  },
+  "forced_response": {
+    "weighted_response_over_forcing": 10.02582461427196,
+    "direct_relative_equation_residual": 1.149413847230733e-06,
+    "scope": "Forced least-squares solution restricted to this Krylov subspace; not a replacement physical model."
+  },
+  "runtime_seconds_after_preparation": 138.16490460000023,
+  "field_counters": {
+    "field_calls": 47,
+    "full_field_calls": 1,
+    "linear_field_calls": 46
+  },
+  "temporal_stability_assessed": false,
+  "scope": "Spatial self-consistency at fixed real pattern speed and finite-annulus BC. Missing Ritz modes are not excluded; no time evolution, outgoing-wave boundary or growth rate is inferred.",
+  "stellar_forcing_strength": 0.05,
+  "numerical_control_pattern_speed_only": true,
+  "sources": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigs.html",
+    "https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html",
+    "https://arxiv.org/html/astro-ph/0510069"
+  ],
+  "saved_coupling_baseline": {
+    "source": "analytic_coupling_l512_candidate.npz",
+    "weighted_response_over_forcing": 10.025428893222374,
+    "weighted_relative_equation_residual": 7.148573422672531e-06,
+    "nearest_ritz_weighted_overlap": 0.9988059344154826,
+    "nearest_ritz_orthogonal_projection_fraction": 0.9976132946235853,
+    "projection_scope": "Geometric alignment with one normalized right Ritz vector, not a nonnormal modal decomposition."
+  },
+  "ritz_interpretation": "Direct residual certifies an approximate eigenvector. For a nonnormal operator it is not by itself an eigenvalue-error bound; dimension refinement is reported separately.",
+  "projected_nearest_pole": {
+    "available": true,
+    "projected_eigenvalue_condition": 1.1986838843883565,
+    "left_forcing_coupling_fraction": 0.03253943230683565,
+    "pole_response_gain": 9.955093503719215,
+    "scope": "Nearest projected simple eigenpair with left-right pairing=1; not a full-operator modal completeness claim."
+  }
+}

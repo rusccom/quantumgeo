@@ -1,0 +1,76 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+  "kernel": "kernel_n257_outer12p0_quadrature",
+  "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+  "operator_resolution_established": false,
+  "step_myr": 0.25,
+  "arrays_sha256": "5dc7b11475544340142760bb7cd6a60b232ac0d25237e19f59770e0f1f3a0a63",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 257,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.003125
+  },
+  "pattern_kms_kpc": 0.0,
+  "fluid_scheme": "SBP(2,1)",
+  "corotation_brackets_kpc": [],
+  "diagnostics": {
+    "time_samples": 151,
+    "duration_myr": 300.0,
+    "density_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "velocity_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "density_positivity": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "peak_density_fraction": 0.024632265291864665,
+    "peak_selected_density_fraction": 0.011791934166471245,
+    "last_sample_remainder": {
+      "available": true,
+      "max_quadratic_euler_over_centripetal": 0.00036568332779977344,
+      "max_quadratic_continuity_over_omega": 0.0007324706892003649,
+      "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+    },
+    "interpretation": "Formal linear evolution after a failed gate is saved for diagnostics only. Passing amplitude gates alone does not establish nonlinear validity."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "SBP(2,1) derivative: second-order interior and first-order endpoint rows, with conservative interior radial mass divergence. Endpoint continuity equations are replaced by S=0; the interior mass balance uses effective half-cell face fluxes, not exact pointwise edge fluxes. Potential sampled from the same analytic GQUMOND variation. Time step and radial refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed axisymmetric equilibrium with its verified m2 action derivative; same finite vertical density and midplane-force closure. No update of nonlinear gas monopole or higher harmonics.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "time_step_refinement": {
+    "whole_domain": {
+      "max_U_difference": 8.068112339074804e-09,
+      "max_V_difference": 5.6125120051994045e-09,
+      "max_S_difference": 6.890562688288586e-10
+    },
+    "selected_region": {
+      "max_U_difference": 5.978710783432804e-09,
+      "max_V_difference": 2.410093122184335e-09,
+      "max_S_difference": 5.714592411812727e-10
+    }
+  },
+  "runtime_seconds": 4.316136700001152,
+  "spatial_refinement_artifact": "quadrature_summary.json",
+  "whole_annulus_spatial_targets_pass": false,
+  "spatial_refinement_scope": "Selected-direction gravity controls and fluid-grid comparison are separate. This is a conditional linear experiment, not a validated nonlinear galaxy prediction."
+}

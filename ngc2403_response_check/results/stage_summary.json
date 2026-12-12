@@ -1,0 +1,190 @@
+{
+  "status": "completed_linear_applicability_stage",
+  "created_utc": "2026-11-06T00:30:45.877075+00:00",
+  "physical_hypothesis_validated": false,
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "conclusions_ru": [
+    "\u0420\u0435\u0430\u043b\u0438\u0437\u043e\u0432\u0430\u043d\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u044f\u0435\u043c\u0430\u044f \u0446\u0435\u043f\u043e\u0447\u043a\u0430: \u0444\u043e\u0440\u043c\u0430 \u0437\u0432\u0451\u0437\u0434\u043d\u043e\u0439 \u043c\u0430\u0441\u0441\u044b \u043f\u043e \u0438\u0437\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u044e \u2192 \u0435\u0434\u0438\u043d\u043e\u0435 GQUMOND-\u043f\u043e\u043b\u0435 \u2192 \u0434\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u0438 \u0441\u0430\u043c\u043e\u0433\u0440\u0430\u0432\u0438\u0442\u0430\u0446\u0438\u044f \u0433\u0430\u0437\u0430 \u2192 \u0444\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u0430\u044f HI-\u044d\u043c\u0438\u0441\u0441\u0438\u044f.",
+    "\u0420\u0430\u0434\u0438\u0430\u043b\u044c\u043d\u0430\u044f \u043d\u043e\u0440\u043c\u0438\u0440\u043e\u0432\u043a\u0430 \u043c\u0430\u0441\u0441\u044b \u043e\u0441\u0442\u0430\u0451\u0442\u0441\u044f \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u043e\u0439 SPARC-\u043c\u043e\u0434\u0435\u043b\u044c\u044e; \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u044b\u043c \u043e\u0442 \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u0435\u0439 \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u043e\u043c \u0441\u043b\u0443\u0436\u0438\u0442 \u0438\u0437\u043c\u0435\u0440\u0435\u043d\u043d\u0430\u044f \u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u043d\u0435\u043e\u0441\u0435\u0441\u0438\u043c\u043c\u0435\u0442\u0440\u0438\u0447\u043d\u0430\u044f \u0444\u043e\u0440\u043c\u0430 IRAC1.",
+    "\u0412\u044b\u044f\u0432\u043b\u0435\u043d\u0430 \u0438 \u0443\u0441\u0442\u0440\u0430\u043d\u0435\u043d\u0430 \u043b\u043e\u0436\u043d\u0430\u044f \u0441\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u044c: \u0433\u0440\u0443\u0431\u043e\u0435 \u0443\u0433\u043b\u043e\u0432\u043e\u0435 \u0440\u0430\u0437\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0437\u0430\u043d\u0438\u0436\u0430\u043b\u043e \u0441\u0430\u043c\u043e\u0433\u0440\u0430\u0432\u0438\u0442\u0438\u0440\u0443\u044e\u0449\u0438\u0439 \u043e\u0442\u043a\u043b\u0438\u043a. \u0410\u043d\u0430\u043b\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u043d\u0430\u044f \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u044f \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u0430 \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u043e, \u043f\u043e\u0441\u043b\u0435 \u0447\u0435\u0433\u043e \u0432\u044b\u043f\u043e\u043b\u043d\u0435\u043d\u044b \u0443\u0433\u043b\u043e\u0432\u043e\u0435, \u0440\u0430\u0434\u0438\u0430\u043b\u044c\u043d\u043e\u0435 \u0438 \u043f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u043d\u043e\u0435 \u0443\u0442\u043e\u0447\u043d\u0435\u043d\u0438\u044f.",
+    "\u0423 \u0441\u043b\u0430\u0431\u043e\u0433\u043e \u0438\u0441\u043a\u0443\u0441\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0433\u043e \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044f strength=0.005 \u043e\u0442\u043d\u043e\u0441\u0438\u0442\u0435\u043b\u044c\u043d\u0430\u044f \u043d\u0435\u0432\u044f\u0437\u043a\u0430 \u043b\u0438\u043d\u0435\u0439\u043d\u043e\u0433\u043e \u0437\u0430\u043c\u044b\u043a\u0430\u043d\u0438\u044f 3.55532e-07, \u0437\u0430\u043c\u044b\u043a\u0430\u043d\u0438\u044f \u0447\u0435\u0440\u0435\u0437 \u043f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043b\u0435 1.03301e-05.",
+    "\u0412 \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u043e\u0439 \u0441\u0442\u0430\u0446\u0438\u043e\u043d\u0430\u0440\u043d\u043e\u0439 \u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0435 \u0434\u0430\u0436\u0435 5% \u0438\u0437\u043c\u0435\u0440\u0435\u043d\u043d\u043e\u0439 \u0437\u0432\u0451\u0437\u0434\u043d\u043e\u0439 \u043d\u0435\u043e\u0434\u043d\u043e\u0440\u043e\u0434\u043d\u043e\u0441\u0442\u0438 \u0434\u0430\u044e\u0442 max|S|=1.378, \u0442\u043e \u0435\u0441\u0442\u044c \u043e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u0443\u044e \u043f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u044c \u043f\u0440\u0438 \u043d\u0435\u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u0443\u0433\u043b\u0430\u0445. \u042d\u0442\u0430 \u0432\u0435\u0442\u0432\u044c \u043d\u0435 \u0434\u0430\u0451\u0442 \u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u043e\u0433\u043e \u043f\u0440\u043e\u0433\u043d\u043e\u0437\u0430 \u0434\u043b\u044f \u0438\u0437\u043c\u0435\u0440\u0435\u043d\u043d\u043e\u0433\u043e \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430.",
+    "\u0421\u043b\u0430\u0431\u044b\u0439 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c \u043f\u0440\u043e\u0432\u0435\u0440\u044f\u0435\u0442 \u043c\u0435\u0442\u043e\u0434, \u043d\u043e \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043c\u043e\u0434\u0435\u043b\u044c\u044e \u043d\u0430\u0431\u043b\u044e\u0434\u0430\u0435\u043c\u043e\u0439 \u0433\u0430\u043b\u0430\u043a\u0442\u0438\u043a\u0438. \u0421\u0442\u0430\u0440\u044b\u0439 \u0433\u0440\u0443\u0431\u044b\u0439 \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0439 \u0440\u0430\u0441\u0447\u0451\u0442 \u0438 \u0435\u0433\u043e \u0441\u043f\u0435\u043a\u0442\u0440\u044b \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u044b \u0442\u043e\u043b\u044c\u043a\u043e \u043a\u0430\u043a \u043e\u0442\u043a\u043b\u043e\u043d\u0451\u043d\u043d\u044b\u0435 \u0434\u0438\u0430\u0433\u043d\u043e\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0430\u0440\u0442\u0435\u0444\u0430\u043a\u0442\u044b; \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043d\u043d\u043e\u0433\u043e \u043d\u0435\u043b\u0438\u043d\u0435\u0439\u043d\u043e\u0433\u043e \u0433\u0430\u0437\u043e\u0432\u043e\u0433\u043e \u0440\u0435\u0448\u0435\u043d\u0438\u044f \u043d\u0435\u0442.",
+    "\u042d\u0442\u043e \u043e\u0433\u0440\u0430\u043d\u0438\u0447\u0435\u043d\u0438\u0435 \u0432\u044b\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e \u043f\u0440\u0438\u0431\u043b\u0438\u0436\u0435\u043d\u0438\u044f \u0438 \u043f\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0438, \u0430 \u043d\u0435 \u043e\u043f\u0440\u043e\u0432\u0435\u0440\u0436\u0435\u043d\u0438\u0435 GQUMOND \u0438 \u043d\u0435 \u043f\u043e\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043d\u0438\u0435 \u0438\u0441\u0445\u043e\u0434\u043d\u043e\u0439 \u043a\u0432\u0430\u043d\u0442\u043e\u0432\u043e-\u0433\u0440\u0430\u0432\u0438\u0442\u0430\u0446\u0438\u043e\u043d\u043d\u043e\u0439 \u0433\u0438\u043f\u043e\u0442\u0435\u0437\u044b."
+  ],
+  "physical_findings": {
+    "measured_strength_cowling_invalid_count": 8,
+    "measured_strength_cowling_case_count": 8,
+    "coupled_linear_relative_density_residual": 3.555315114163475e-07,
+    "weak_stellar_m2_strength": 0.005,
+    "weak_response_resolution_validated": true,
+    "formal_strength005_max_density_fraction": 1.3778320935575292,
+    "measured_strength_linear_extrapolation_max_density_fraction": 27.556641871150585,
+    "weak_max_density_fraction": 0.13778320935575294,
+    "weak_full_field_remainder": {
+      "max_euler_remainder_over_full_monopole_force": 0.007225642162096195,
+      "max_continuity_remainder_over_omega": 0.022355738731650563,
+      "scope": "Original linear candidate evaluated against its full nonlinear action field, including m4; no replacement fluid fit."
+    },
+    "weak_full_action_density_closure": {
+      "available": true,
+      "relative_max_density_fixedpoint_residual": 1.033012644163179e-05,
+      "absolute_surface_fraction_residual": 1.4224528745260014e-06,
+      "maximum_absolute_surface_density_difference_msun_pc2": 8.490255564793723e-06,
+      "relative_tolerance": 0.002,
+      "passes": true,
+      "scope": "Diagnostic fluid target for the full nonlinear action field; the original candidate is retained."
+    },
+    "scope": "Fixed geometry, Omega_p=0, finite0.5-12kpc annulus with S=0 edges. Full-strength continuation is a formal inadmissible extrapolation, not a physical velocity prediction. Weak0.005 is an artificial linear control. Full-field closure still uses a linear fluid BVP; small full-equation remainders do not establish an exact nonlinear Euler solution, uniqueness or dynamical stability."
+  },
+  "numerical_findings": {
+    "fluid_exact_controls_count": 3,
+    "fluid_exact_controls_all_pass": true,
+    "gravity_analytic_all_pass": true,
+    "gravity_axisymmetric_control_pass": true,
+    "gravity_grid_checks_count": 7,
+    "gravity_grid_checks_all_pass": true,
+    "analytic_action_derivative_all_pass": true,
+    "weak_coupled_resolution_pass": true,
+    "coupling_resolution_file": "resolved_numerics.json",
+    "forward_quadrature_file": "forward_quadrature_validation.json",
+    "scope": "Specific published control and convergence targets, not a general code-correctness or physical-stability theorem."
+  },
+  "observational_controls": {
+    "axisymmetric_control": {
+      "stellar_m2_strength": 0.0,
+      "comparison": {
+        "samples": 783,
+        "channels": 61,
+        "matched_gaussian_velocity_rms_kms": 7.032978180608276,
+        "matched_gaussian_velocity_mean_residual_kms": -0.9508591886607674,
+        "matched_gaussian_width_median_kms": 10.715274057537009,
+        "brightness": {
+          "prediction_over_MOM0_quantiles": [
+            0.5720970373905729,
+            0.8711050327907905,
+            1.3771200309341969
+          ],
+          "relative_spatial_brightness_rms": 0.35744177916449626,
+          "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+        },
+        "cube": {
+          "raw_rms_original_noise_units": 2.275847109332323,
+          "whitened_rms_conditional_noise_model": 1.7546183831427669,
+          "single_global_flux_factor_diagnostic": 1.098733757974651,
+          "whitened_rms_after_diagnostic_global_factor": 1.746872001047092,
+          "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+        }
+      },
+      "scope": "Artificial controlled source; gas gravity perturbation frozen. This is not the measured-strength self-consistent NGC2403 hypothesis."
+    },
+    "weak_cowling_control": {
+      "stellar_m2_strength": 0.05,
+      "comparison": {
+        "samples": 783,
+        "channels": 61,
+        "matched_gaussian_velocity_rms_kms": 6.9743068010492895,
+        "matched_gaussian_velocity_mean_residual_kms": -1.047802886015146,
+        "matched_gaussian_width_median_kms": 10.665241827139475,
+        "brightness": {
+          "prediction_over_MOM0_quantiles": [
+            0.5686008644230257,
+            0.8681652989260847,
+            1.362895640969105
+          ],
+          "relative_spatial_brightness_rms": 0.3584439717230546,
+          "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+        },
+        "cube": {
+          "raw_rms_original_noise_units": 2.275649935327591,
+          "whitened_rms_conditional_noise_model": 1.755691478336719,
+          "single_global_flux_factor_diagnostic": 1.1015385214341926,
+          "whitened_rms_after_diagnostic_global_factor": 1.747550228038062,
+          "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+        }
+      },
+      "scope": "Artificial controlled source; gas gravity perturbation frozen. This is not the measured-strength self-consistent NGC2403 hypothesis."
+    },
+    "resolved_weak_control": {
+      "stellar_m2_strength": 0.005,
+      "comparison": {
+        "samples": 783,
+        "channels": 61,
+        "matched_gaussian_velocity_rms_kms": 7.032314448447984,
+        "matched_gaussian_velocity_mean_residual_kms": -0.9480902288864377,
+        "matched_gaussian_width_median_kms": 10.724705440034302,
+        "brightness": {
+          "prediction_over_MOM0_quantiles": [
+            0.5700127829896107,
+            0.8698586679486238,
+            1.3756830709456327
+          ],
+          "relative_spatial_brightness_rms": 0.35718019374966714,
+          "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+        },
+        "cube": {
+          "raw_rms_original_noise_units": 2.2745017440384623,
+          "whitened_rms_conditional_noise_model": 1.7540055378972361,
+          "single_global_flux_factor_diagnostic": 1.0989192088194188,
+          "whitened_rms_after_diagnostic_global_factor": 1.7462246192556292,
+          "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+        }
+      },
+      "scope": "Numerically verified artificial strength0.005 linear control. Full-action residual and closure checks passed their stated tolerances. This does not establish a nonlinear Euler solution, boundary independence, dynamical stability or a measured-strength galaxy fit."
+    }
+  },
+  "scope": {
+    "chain": "Independent IRAC stellar morphology and fixed radial mass calibration -> one GQUMOND action for all potential modes -> isothermal Euler/continuity response -> predicted HI density and spectra.",
+    "gas": "Two-dimensional atomic HI+He surface fluid with constant effective sound speed. Gravity and emission use the same prescribed sech\u00b2 vertical source profile; planar dynamics use the midplane force and height-independent velocities. This closure does not solve vertical hydrostatic equilibrium. Molecular gas contributes a fixed monopole. Pressure-supported equilibrium uses Omega\u00b2=(Phi0'+cs\u00b2 dlnSigma0/dR)/R.",
+    "linear_response": "Re[(U,V,S) exp(im(theta-Omega_p*t))], W=Phi_m+cs\u00b2S. Both Euler components and continuity are solved simultaneously. The first-order W,U system has no division by kappa\u00b2-omega\u00b2. Corotation omega=m(Omega-Omega_p)=0 is excluded across the entire domain.",
+    "coordinates": "Physical kpc at the saved distance. NE-positive far side: X=east*sin(PA)+north*cos(PA); Y=(-east*cos(PA)+north*sin(PA))/cos(i). LOS=Vsys+sin(i)*(vphi*cos(theta)+vR*sin(theta)). Complex amplitudes mean Re[A exp(im theta)].",
+    "boundaries": "Finite-annulus controls: S=0 at both edges (primary), U=0 at both edges (sensitivity). These are not asserted as measured galactic boundaries or outgoing-wave conditions. Domain changes expose the unknown wave response. No clipping at Lindblad turning points or artificial damping.",
+    "feedback": "The first response freezes gas perturbation gravity (Cowling). The coupled calculation directly solves (I-LJ)S=b, with J the verified analytic GQUMOND action derivative about the axisymmetric source. Atomic Sigma0*S is confined to the annulus with S=0 edges. Angular, radial and feedback-density grid checks are separate from algebraic residuals. Full-action forces and density closure are checked separately; this is a finite-annulus linear closure, not a global nonlinear gas simulation. The failed relaxed iteration remains only a diagnostic.",
+    "emission": "The predicted positive atomic Sigma0*(1+Re[S exp(2i theta)]) supplies the brightness, integrated through the same prescribed sech\u00b2 height as the gravitational source. Beyond the finite fluid annulus, retain the axisymmetric density/pressure-supported velocity and set U,V,S to zero; report the exterior flux fraction and possible boundary velocity discontinuity. No fluid spline extrapolation. Convolve once with beam and channels, retain physical HI conversion without per-ray amplitude rescaling. One global flux factor is diagnostic only.",
+    "comparison": "Same 783 selected spectra; fixed parameter comparisons are conditional predictions, not independent gravity validation. Velocity and density morphology are compared separately. No new selection, rotation-curve chi2 or significance claim. Coarse coupled spectra that failed refinement are retained only as illustrations, never as validated predictions.",
+    "validity": "Density positivity, small linear perturbations, exact linear-equation residuals, nonlinear remainder, potential m4, resolution and boundary changes are retained as separate gates. Numerical convergence does not establish physical validity.",
+    "parameters": "Saved mass/distance/geometry/a0 and ell0.1pc are reference inputs. Stellar m2 scale and sound/pattern/boundary changes are stated sensitivities, not measured confidence intervals or tuned velocity harmonics.",
+    "context7": "Context7 tools unavailable; official SciPy documentation consulted.",
+    "sources": [
+      "https://arxiv.org/html/astro-ph/0510069",
+      "https://arxiv.org/html/2305.01589",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_bvp.html"
+    ]
+  },
+  "next_stage": [
+    {
+      "priority": 1,
+      "task_ru": "\u041d\u0430 \u0440\u0430\u0437\u0440\u0435\u0448\u0451\u043d\u043d\u043e\u043c \u043e\u043f\u0435\u0440\u0430\u0442\u043e\u0440\u0435 \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u0444\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0433\u0440\u0430\u043d\u0438\u0447\u043d\u044b\u0435 \u0443\u0441\u043b\u043e\u0432\u0438\u044f, \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c \u0443\u0437\u043e\u0440\u0430 \u0438 \u0432\u043b\u0438\u044f\u043d\u0438\u0435 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0445 \u043c\u043e\u0434; \u043d\u0435 \u0432\u044b\u0431\u0438\u0440\u0430\u0442\u044c \u0438\u0445 \u043f\u043e \u0443\u043b\u0443\u0447\u0448\u0435\u043d\u0438\u044e \u043e\u0434\u043d\u043e\u0439 \u043a\u0440\u0438\u0432\u043e\u0439 \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u0435\u0439.",
+      "reason": "The resolved coupled branch is conditional on imposed finite-annulus density boundaries and a static perturbation."
+    },
+    {
+      "priority": 2,
+      "task_ru": "\u0414\u043b\u044f \u0438\u0437\u043c\u0435\u0440\u0435\u043d\u043d\u043e\u0433\u043e \u0438\u0441\u0442\u043e\u0447\u043d\u0438\u043a\u0430 \u043f\u0435\u0440\u0435\u0439\u0442\u0438 \u043a \u043d\u0435\u043b\u0438\u043d\u0435\u0439\u043d\u043e\u0439 \u043a\u043e\u043d\u0441\u0435\u0440\u0432\u0430\u0442\u0438\u0432\u043d\u043e\u0439 \u044d\u0432\u043e\u043b\u044e\u0446\u0438\u0438 \u043f\u043e\u043b\u043e\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0439 \u043f\u043b\u043e\u0442\u043d\u043e\u0441\u0442\u0438 \u0433\u0430\u0437\u0430; \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u043c\u0430\u0441\u0441\u0443, \u0438\u043c\u043f\u0443\u043b\u044c\u0441, \u0443\u0434\u0430\u0440\u043d\u044b\u0435 \u0432\u043e\u043b\u043d\u044b \u0438 \u0440\u0430\u0437\u0440\u0435\u0448\u0435\u043d\u0438\u0435.",
+      "reason": "The measured-strength linear extrapolations are inadmissible."
+    },
+    {
+      "priority": 3,
+      "task_ru": "\u041d\u0430 \u043a\u0430\u0436\u0434\u043e\u043c \u0448\u0430\u0433\u0435 \u0432\u044b\u0447\u0438\u0441\u043b\u044f\u0442\u044c \u043f\u043e\u0442\u0435\u043d\u0446\u0438\u0430\u043b \u0438\u0437 \u0442\u0435\u043a\u0443\u0449\u0435\u0439 \u043c\u0430\u0441\u0441\u044b \u0442\u0435\u043c \u0436\u0435 GQUMOND-\u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435\u043c; \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u0442\u043e\u0447\u043d\u043e\u0441\u0442\u044c \u043f\u043e\u043b\u044f \u0438 \u043e\u0431\u0440\u0430\u0442\u043d\u043e\u0439 \u0441\u0432\u044f\u0437\u0438 \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e \u043e\u0442 \u0441\u0445\u043e\u0434\u0438\u043c\u043e\u0441\u0442\u0438 \u0433\u0430\u0437\u043e\u0432\u043e\u0433\u043e \u0440\u0435\u0448\u0430\u0442\u0435\u043b\u044f.",
+      "reason": "A small force residual is not a closed mass-to-potential-to-density fixed point."
+    },
+    {
+      "priority": 4,
+      "task_ru": "\u041f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u0441\u0432\u044f\u0437\u0430\u043d\u043d\u044b\u0435 \u0440\u0435\u0448\u0435\u043d\u0438\u044f \u043f\u0440\u0438 \u0434\u0440\u0443\u0433\u0438\u0445 \u0433\u0440\u0430\u043d\u0438\u0446\u0430\u0445, \u0433\u0435\u043e\u043c\u0435\u0442\u0440\u0438\u0438 \u0438 \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u0438 \u0443\u0437\u043e\u0440\u0430; \u043e\u0442\u0434\u0435\u043b\u044c\u043d\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u0438\u0442\u044c \u0432\u0435\u0440\u0442\u0438\u043a\u0430\u043b\u044c\u043d\u043e\u0435 \u0440\u0430\u0432\u043d\u043e\u0432\u0435\u0441\u0438\u0435 \u0438 \u043a\u0430\u043b\u0438\u0431\u0440\u043e\u0432\u043a\u0443 \u0437\u0432\u0451\u0437\u0434\u043d\u043e\u0439 \u043c\u0430\u0441\u0441\u044b.",
+      "reason": "Current solutions are conditional finite-annulus controls; imaging shape does not determine pattern speed."
+    },
+    {
+      "priority": 5,
+      "task_ru": "\u0422\u043e\u043b\u044c\u043a\u043e \u0434\u043b\u044f \u0447\u0438\u0441\u043b\u0435\u043d\u043d\u043e \u043f\u0440\u043e\u0432\u0435\u0440\u0435\u043d\u043d\u044b\u0445 \u0438 \u0444\u0438\u0437\u0438\u0447\u0435\u0441\u043a\u0438 \u0434\u043e\u043f\u0443\u0441\u0442\u0438\u043c\u044b\u0445 \u0440\u0435\u0448\u0435\u043d\u0438\u0439 \u0441\u0440\u0430\u0432\u043d\u0438\u0432\u0430\u0442\u044c \u0441\u043a\u043e\u0440\u043e\u0441\u0442\u044c, \u044f\u0440\u043a\u043e\u0441\u0442\u044c \u0438 \u0444\u043e\u0440\u043c\u0443 \u0442\u0435\u0445 \u0436\u0435 HI-\u0441\u043f\u0435\u043a\u0442\u0440\u043e\u0432 \u0441 \u0443\u0447\u0451\u0442\u043e\u043c \u043a\u043e\u0440\u0440\u0435\u043b\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u043e\u0433\u043e \u0448\u0443\u043c\u0430.",
+      "reason": "Weak artificial controls and failed-grid illustrations are not fits to the measured-strength galaxy."
+    }
+  ],
+  "plots": [
+    "angular_convergence.png",
+    "stage_diagnostics.png",
+    "response_diagnostics.png"
+  ],
+  "superseded_diagnostics": {
+    "linear_coupling.json": "Coarse operator; failed refinement, superseded by analytic angular series.",
+    "weak_coupled_control.json": "Illustration only, failed spatial refinement."
+  }
+}

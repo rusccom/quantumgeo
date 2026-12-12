@@ -1,0 +1,13 @@
+{
+  "cases": {
+    "129": {
+      "weighted_adjoint_defect_frobenius_relative": 0.0207050247681718
+    },
+    "257": {
+      "weighted_adjoint_defect_frobenius_relative": 0.8569960707747408
+    }
+  },
+  "metric": "W_i=R_i*SigmaHI0_i*dR; compare B=sqrt(W) J_interior invsqrt(W) with B.T. Fractional density amplitudes S and Dirichlet S=0 endpoints.",
+  "interpretation": "Receiver is midplane potential while the source is a finite-height sech^2 column. These are not the conjugate 3D action projections (which would vertically average the force/potential with the same source weight). A nonzero defect need not be an action-derivative implementation bug; source interpolation and quadrature also contribute. Do not symmetrize J silently.",
+  "energy_claim": "The acoustic no-self-gravity control does not establish conservation of the combined planar-fluid and 3D-gravity energy. Vertical equilibrium and consistent vertical projection remain unresolved."
+}

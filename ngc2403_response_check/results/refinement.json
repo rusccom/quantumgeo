@@ -1,0 +1,243 @@
+{
+  "gravity_grid_response_change_full": {
+    "available": true,
+    "domain_kpc": [
+      2.0,
+      4.5
+    ],
+    "max_radial_amplitude_change_kms": 0.13762201278688543,
+    "max_tangential_amplitude_change_kms": 0.10673862119724019,
+    "max_density_amplitude_change": 0.006964943232990488,
+    "scope": "Differences of complex response amplitudes; not observed LOS velocities and not uncertainty intervals."
+  },
+  "gravity_grid_response_change_weak": {
+    "available": true,
+    "domain_kpc": [
+      2.0,
+      4.5
+    ],
+    "max_radial_amplitude_change_kms": 0.007077302348419805,
+    "max_tangential_amplitude_change_kms": 0.005494922149244589,
+    "max_density_amplitude_change": 0.00036099951901505454,
+    "scope": "Differences of complex response amplitudes; not observed LOS velocities and not uncertainty intervals."
+  },
+  "nonlinear_remainder_8001_radial_samples_weak": {
+    "max_euler_remainder_over_axisymmetric_force": 0.007677378067129996,
+    "max_continuity_remainder_over_omega": 0.02144595123060926,
+    "angular_samples": 192,
+    "radial_samples": 8001,
+    "scope": "Exact isothermal equations evaluated on the truncated m=2 response; the omitted gravitational m=4 is assessed separately."
+  },
+  "forced_fourth_mode_full": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 110.41776664289809,
+      "minimum_kappa2": 223.80542907872902,
+      "minimum_abs_shifted_frequency_kms_kpc": 42.031943403634926,
+      "domain_physical_kpc": [
+        0.5,
+        12.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 4,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_density_fraction": 0.00416117610022812,
+      "minimum_surface_fraction_all_angles": 0.9958388238997719,
+      "positive_density": true,
+      "max_velocity_fraction": 0.0023387349095740527,
+      "max_radial_velocity_kms": 0.08686941987828212,
+      "max_tangential_velocity_kms": 0.1244452218462224
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 0.0015884390497630308,
+      "minimum_surface_fraction_all_angles": 0.998411560950237,
+      "positive_density": true,
+      "max_velocity_fraction": 0.0009271286471999977,
+      "max_radial_velocity_kms": 0.0868696717312691,
+      "max_tangential_velocity_kms": 0.10520206081427796
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 0.00013096395537898786,
+      "max_azimuthal_euler_residual_kms2_kpc": 7.944109290391274e-15,
+      "max_continuity_residual_kms_kpc": 1.3085789876856705e-05
+    },
+    "nonlinear_equations": {
+      "max_euler_remainder_over_axisymmetric_force": 1.1959359480390886e-05,
+      "max_continuity_remainder_over_omega": 5.3604499596473814e-05,
+      "angular_samples": 192,
+      "radial_samples": 4001,
+      "scope": "Exact isothermal equations evaluated on the truncated m=2 response; the omitted gravitational m=4 is assessed separately."
+    },
+    "mesh_nodes": 1024,
+    "max_collocation_residual": 9.883377860662386e-07,
+    "valid_linear_response": true,
+    "scope": "Separate forced m4 response from the same full-action field, gas perturbation gravity frozen. It is a truncation diagnostic, not a combined nonlinear solution."
+  },
+  "forced_fourth_mode_weak": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 110.4252827640422,
+      "minimum_kappa2": 223.7856774013246,
+      "minimum_abs_shifted_frequency_kms_kpc": 42.03337393339577,
+      "domain_physical_kpc": [
+        0.5,
+        12.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 4,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_density_fraction": 1.0601140300316777e-05,
+      "minimum_surface_fraction_all_angles": 0.9999893988596997,
+      "positive_density": true,
+      "max_velocity_fraction": 6.052048608308463e-06,
+      "max_radial_velocity_kms": 0.00021884863346093947,
+      "max_tangential_velocity_kms": 0.0003225851631711419
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 4.019147116707388e-06,
+      "minimum_surface_fraction_all_angles": 0.9999959808528833,
+      "positive_density": true,
+      "max_velocity_fraction": 2.325755492129484e-06,
+      "max_radial_velocity_kms": 0.00021884874607303075,
+      "max_tangential_velocity_kms": 0.00026409296627168664
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 2.0916560394204176e-05,
+      "max_azimuthal_euler_residual_kms2_kpc": 4.2207643840401616e-17,
+      "max_continuity_residual_kms_kpc": 2.4526561216242224e-06
+    },
+    "nonlinear_equations": {
+      "max_euler_remainder_over_axisymmetric_force": 3.817445898783468e-09,
+      "max_continuity_remainder_over_omega": 2.7110763581283958e-08,
+      "angular_samples": 192,
+      "radial_samples": 4001,
+      "scope": "Exact isothermal equations evaluated on the truncated m=2 response; the omitted gravitational m=4 is assessed separately."
+    },
+    "mesh_nodes": 801,
+    "max_collocation_residual": 2.0558894446614315e-07,
+    "valid_linear_response": true,
+    "scope": "Separate forced m4 response from the same full-action field, gas perturbation gravity frozen. It is a truncation diagnostic, not a combined nonlinear solution."
+  },
+  "ell190pc_sensitivity": {
+    "fluid": {
+      "success": true,
+      "reason": "The algorithm converged to the desired accuracy.",
+      "domain": {
+        "stable_rotating_equilibrium": true,
+        "corotation_free": true,
+        "minimum_omega2": 110.15794765297528,
+        "minimum_kappa2": 219.03648097625407,
+        "minimum_abs_shifted_frequency_kms_kpc": 20.991231279081777,
+        "domain_physical_kpc": [
+          0.5,
+          12.0
+        ],
+        "lindblad_turning_points_bracketed": 0,
+        "lindblad_relative_zero_tolerance": 1e-08,
+        "lindblad_near_zero_samples": 0
+      },
+      "settings": {
+        "inner_kpc": 0.5,
+        "outer_kpc": 12.0,
+        "sound_kms": 10.0,
+        "pattern_kms_kpc": 0.0,
+        "mode": 2,
+        "boundary": "density",
+        "nodes": 801,
+        "tolerance": 1e-06
+      },
+      "whole_domain": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "max_density_fraction": 1.7076632703291341,
+        "minimum_surface_fraction_all_angles": -0.7076632703291341,
+        "positive_density": false,
+        "max_velocity_fraction": 1.5368300956915029,
+        "max_radial_velocity_kms": 80.3565504921394,
+        "max_tangential_velocity_kms": 71.00161014535698
+      },
+      "selected_region": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "max_density_fraction": 0.8564053395203658,
+        "minimum_surface_fraction_all_angles": 0.1435946604796342,
+        "positive_density": true,
+        "max_velocity_fraction": 0.46068733184502136,
+        "max_radial_velocity_kms": 44.208539514898526,
+        "max_tangential_velocity_kms": 44.14251673279389
+      },
+      "linear_equations": {
+        "max_radial_euler_residual_kms2_kpc": 0.0014105177045458657,
+        "max_azimuthal_euler_residual_kms2_kpc": 2.5011104298755527e-12,
+        "max_continuity_residual_kms_kpc": 7.908606141963895e-05
+      },
+      "nonlinear_equations": {
+        "skipped": "negative predicted density"
+      },
+      "mesh_nodes": 2352,
+      "max_collocation_residual": 9.998158163287893e-07,
+      "valid_linear_response": false
+    },
+    "change": {
+      "available": true,
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_radial_amplitude_change_kms": 5.550587043028641,
+      "max_tangential_amplitude_change_kms": 4.7159068415927585,
+      "max_density_amplitude_change": 0.3936219830653595,
+      "scope": "Differences of complex response amplitudes; not observed LOS velocities and not uncertainty intervals."
+    }
+  }
+}

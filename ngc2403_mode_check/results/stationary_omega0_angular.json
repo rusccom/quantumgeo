@@ -1,0 +1,132 @@
+{
+  "completed_steps": 40,
+  "breakdown": false,
+  "basis_orthogonality_error": 1.1533210577774514e-15,
+  "projected_nonnormality": 0.8912303694014855,
+  "weighted_norm": "sum_i normalized(R_i SigmaHI0_i deltaR_i) |S_i|^2; endpoints S=0.",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "pattern_kms_kpc": 0.0,
+    "mode": 2,
+    "boundary": "density",
+    "nodes": 801,
+    "tolerance": 1e-06
+  },
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 768,
+    "angular_count": 1024,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "options": {
+    "steps": 40,
+    "verify_modes": 3,
+    "seconds": 1200.0,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 768,
+      "angular_count": 1024
+    },
+    "ritz_tolerance": 1e-05
+  },
+  "ritz_modes_nearest_one": [
+    {
+      "eigenvalue_K": {
+        "real": 0.9967314433062736,
+        "imaginary": -3.44523815503869e-09
+      },
+      "distance_to_one": 0.0032685566937282035,
+      "direct_absolute_residual": 3.986788660297679e-08,
+      "direct_relative_residual": 3.9998624374415634e-08,
+      "stored_action_residual": 4.81938858412104e-15,
+      "direct_superposition_error": 3.986788687442294e-08,
+      "passes_residual_tolerance": true
+    },
+    {
+      "eigenvalue_K": {
+        "real": 0.760123427964538,
+        "imaginary": 2.4391868913672296e-09
+      },
+      "distance_to_one": 0.23987657203546198,
+      "direct_absolute_residual": 4.0506516454543414e-08,
+      "direct_relative_residual": 5.3289393491017566e-08,
+      "stored_action_residual": 3.410850809506987e-15,
+      "direct_superposition_error": 4.050651552033407e-08,
+      "passes_residual_tolerance": true
+    },
+    {
+      "eigenvalue_K": {
+        "real": 0.6142065565496652,
+        "imaginary": -1.4220787432878743e-09
+      },
+      "distance_to_one": 0.38579344345033484,
+      "direct_absolute_residual": 3.662902658013874e-08,
+      "direct_relative_residual": 5.963633274431986e-08,
+      "stored_action_residual": 4.8065521016583446e-15,
+      "direct_superposition_error": 3.662902766983381e-08,
+      "passes_residual_tolerance": true
+    }
+  ],
+  "restricted_singular_diagnostic": {
+    "restricted_sigma_min": 0.002729375876244737,
+    "direct_residual_norm": 0.002729378196023199,
+    "inverse_norm_lower_bound_if_invertible": 366.3838164520532,
+    "bound_direction": "sigma_min(A) <= restricted minimum; ||A^-1|| >= 1/||A v|| for unit v, if invertible.",
+    "scope": "A=I-K in the stated weighted norm. Neither a certified global minimum nor a full condition number."
+  },
+  "forced_response": {
+    "weighted_response_over_forcing": 10.026022046462577,
+    "direct_relative_equation_residual": 1.1494451726399327e-06,
+    "scope": "Forced least-squares solution restricted to this Krylov subspace; not a replacement physical model."
+  },
+  "runtime_seconds_after_preparation": 197.7439658000003,
+  "field_counters": {
+    "field_calls": 47,
+    "full_field_calls": 1,
+    "linear_field_calls": 46
+  },
+  "temporal_stability_assessed": false,
+  "ritz_interpretation": "A direct residual verifies an approximate eigenvector; for a nonnormal operator it is not an eigenvalue-error bound.",
+  "scope": "Spatial self-consistency at fixed real pattern speed and finite-annulus BC. Missing Ritz modes are not excluded; no time evolution, outgoing-wave boundary or growth rate is inferred.",
+  "stellar_forcing_strength": 0.05,
+  "numerical_control_pattern_speed_only": true,
+  "spatial_case": "l768_angular1024_radial1801",
+  "reference": "stationary_omega0_arnoldi40",
+  "sources": [
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.eigs.html",
+    "https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html",
+    "https://arxiv.org/html/astro-ph/0510069"
+  ],
+  "saved_coupling_baseline": {
+    "source": "analytic_coupling_l768_candidate.npz",
+    "weighted_response_over_forcing": 10.025626310060881,
+    "weighted_relative_equation_residual": 7.1487277318670345e-06,
+    "nearest_ritz_weighted_overlap": 0.9988059815192657,
+    "nearest_ritz_orthogonal_projection_fraction": 0.9976133887186637,
+    "projection_scope": "Geometric right-vector alignment, not a nonnormal modal decomposition."
+  },
+  "old_grid_candidate_in_new_operator": {
+    "source": "analytic_coupling_l512_candidate.npz",
+    "weighted_response_over_forcing": 10.02542862757416,
+    "weighted_relative_equation_residual": 7.83664338577502e-06,
+    "nearest_ritz_weighted_overlap": 0.9988059335491175,
+    "nearest_ritz_orthogonal_projection_fraction": 0.9976132928929241,
+    "projection_scope": "Geometric right-vector alignment, not a nonnormal modal decomposition."
+  },
+  "projected_nearest_pole": {
+    "available": true,
+    "projected_eigenvalue_condition": 1.1986839156325093,
+    "left_forcing_coupling_fraction": 0.03253943354610589,
+    "pole_response_gain": 9.955291156045556,
+    "scope": "Nearest projected simple eigenpair with left-right pairing=1; not a full-operator modal completeness claim."
+  },
+  "all_saved_arrays_finite": true,
+  "primary_source_unchanged": true
+}

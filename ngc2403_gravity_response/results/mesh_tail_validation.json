@@ -1,0 +1,297 @@
+{
+  "status": "completed",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "directions": {
+    "226": {
+      "column_zero_based": 226,
+      "fluid_nodes": 257,
+      "center_radius_kpc": 10.697265625
+    },
+    "254": {
+      "column_zero_based": 254,
+      "fluid_nodes": 257,
+      "center_radius_kpc": 11.955078125
+    }
+  },
+  "receiver": {
+    "bounds_kpc": [
+      0.5,
+      16.0
+    ],
+    "maximum_step_kpc": 0.0025,
+    "points": 6449
+  },
+  "scope": "Same fixed cardinal sources and finite-height gravity. Local physical step .01 kpc, varying only the local interval upper end or logarithmic tail density. Dense receiver comparison; no kernel, time evolution or angular convergence claim.",
+  "grids": {
+    "primary": {
+      "options": {
+        "r_min_kpc": 1e-06,
+        "r_max_kpc": 300.0,
+        "radial_count": 1801,
+        "max_degree": 512,
+        "angular_count": 768,
+        "azimuth_count": 16,
+        "a0_kms2_kpc": 5307.022501902667,
+        "ell_kpc": 0.0001,
+        "radial_refinement": {
+          "inner_kpc": 0.25,
+          "outer_kpc": 12.5,
+          "step_kpc": 0.01
+        }
+      },
+      "nodes": 2667,
+      "seconds": 14.193809999998848
+    },
+    "extended_local": {
+      "options": {
+        "r_min_kpc": 1e-06,
+        "r_max_kpc": 300.0,
+        "radial_count": 1801,
+        "max_degree": 512,
+        "angular_count": 768,
+        "azimuth_count": 16,
+        "a0_kms2_kpc": 5307.022501902667,
+        "ell_kpc": 0.0001,
+        "radial_refinement": {
+          "inner_kpc": 0.25,
+          "outer_kpc": 16.0,
+          "step_kpc": 0.01
+        }
+      },
+      "nodes": 2994,
+      "seconds": 18.17286309999872
+    },
+    "finer_tails": {
+      "options": {
+        "r_min_kpc": 1e-06,
+        "r_max_kpc": 300.0,
+        "radial_count": 3001,
+        "max_degree": 512,
+        "angular_count": 768,
+        "azimuth_count": 16,
+        "a0_kms2_kpc": 5307.022501902667,
+        "ell_kpc": 0.0001,
+        "radial_refinement": {
+          "inner_kpc": 0.25,
+          "outer_kpc": 12.5,
+          "step_kpc": 0.01
+        }
+      },
+      "nodes": 3626,
+      "seconds": 20.795741800000542
+    }
+  },
+  "comparisons": {
+    "extended_local": {
+      "226": {
+        "fluid_annulus": {
+          "phi2_kms2": {
+            "max_absolute_difference": 1.7113450745398495e-07,
+            "max_difference_over_refined_peak": 1.0191369921181318e-08,
+            "refined_peak_absolute": 16.792100451412928,
+            "runtime_peak_absolute": 16.792100446248234,
+            "max_difference_radius_kpc": 12.0
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 2.6305070921495144e-07,
+            "max_difference_over_refined_peak": 1.1550830244886798e-08,
+            "refined_peak_absolute": 22.77331617191725,
+            "runtime_peak_absolute": 22.773316298945343,
+            "max_difference_radius_kpc": 12.0
+          }
+        },
+        "selected_2_to4p5": {
+          "phi2_kms2": {
+            "max_absolute_difference": 3.1511711018339383e-09,
+            "max_difference_over_refined_peak": 2.635889355351735e-09,
+            "refined_peak_absolute": 1.1954868649687473,
+            "runtime_peak_absolute": 1.1954868618175762,
+            "max_difference_radius_kpc": 4.5
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 1.4337862008773072e-09,
+            "max_difference_over_refined_peak": 2.6268696193438717e-09,
+            "refined_peak_absolute": 0.545815517572369,
+            "runtime_peak_absolute": 0.5458155161385828,
+            "max_difference_radius_kpc": 4.5
+          }
+        },
+        "outer_probe_12_to16": {
+          "phi2_kms2": {
+            "max_absolute_difference": 2.1981807236670647e-06,
+            "max_difference_over_refined_peak": 2.870239854602526e-07,
+            "refined_peak_absolute": 7.658526238294017,
+            "runtime_peak_absolute": 7.658526067159509,
+            "max_difference_radius_kpc": 12.5675
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 2.7542617329068264e-06,
+            "max_difference_over_refined_peak": 1.027795880477861e-06,
+            "refined_peak_absolute": 2.6797750265609803,
+            "runtime_peak_absolute": 2.6797752896116895,
+            "max_difference_radius_kpc": 12.57
+          }
+        }
+      },
+      "254": {
+        "fluid_annulus": {
+          "phi2_kms2": {
+            "max_absolute_difference": 2.851531204939306e-06,
+            "max_difference_over_refined_peak": 1.8019314583531658e-07,
+            "refined_peak_absolute": 15.824859440244182,
+            "runtime_peak_absolute": 15.824857037204303,
+            "max_difference_radius_kpc": 12.0
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 1.1581351213152402e-05,
+            "max_difference_over_refined_peak": 6.110775688144502e-07,
+            "refined_peak_absolute": 18.952342229843826,
+            "runtime_peak_absolute": 18.95235368968899,
+            "max_difference_radius_kpc": 12.0
+          }
+        },
+        "selected_2_to4p5": {
+          "phi2_kms2": {
+            "max_absolute_difference": 1.3692382005991988e-08,
+            "max_difference_over_refined_peak": 1.5502636831929684e-08,
+            "refined_peak_absolute": 0.8832292309003044,
+            "runtime_peak_absolute": 0.8832292445926864,
+            "max_difference_radius_kpc": 4.5
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 6.707433553021502e-09,
+            "max_difference_over_refined_peak": 1.6867457142254636e-08,
+            "refined_peak_absolute": 0.3976552894993711,
+            "runtime_peak_absolute": 0.3976552962068047,
+            "max_difference_radius_kpc": 4.5
+          }
+        },
+        "outer_probe_12_to16": {
+          "phi2_kms2": {
+            "max_absolute_difference": 0.00010612020228606411,
+            "max_difference_over_refined_peak": 6.951026688560477e-06,
+            "refined_peak_absolute": 15.266838560799869,
+            "runtime_peak_absolute": 15.266835709268664,
+            "max_difference_radius_kpc": 12.565
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 0.00028215632277373004,
+            "max_difference_over_refined_peak": 1.4972759081631677e-05,
+            "refined_peak_absolute": 18.84464454650009,
+            "runtime_peak_absolute": 18.8446561278513,
+            "max_difference_radius_kpc": 12.575000000000001
+          }
+        }
+      }
+    },
+    "finer_tails": {
+      "226": {
+        "fluid_annulus": {
+          "phi2_kms2": {
+            "max_absolute_difference": 1.417808643822127e-07,
+            "max_difference_over_refined_peak": 8.443307300953662e-09,
+            "refined_peak_absolute": 16.792100456440657,
+            "runtime_peak_absolute": 16.792100446248234,
+            "max_difference_radius_kpc": 12.0
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 2.2356879725293766e-07,
+            "max_difference_over_refined_peak": 9.817138404517768e-09,
+            "refined_peak_absolute": 22.77331621911871,
+            "runtime_peak_absolute": 22.773316298945343,
+            "max_difference_radius_kpc": 12.0
+          }
+        },
+        "selected_2_to4p5": {
+          "phi2_kms2": {
+            "max_absolute_difference": 1.3368597340246424e-09,
+            "max_difference_over_refined_peak": 1.1182554783556358e-09,
+            "refined_peak_absolute": 1.195486863154436,
+            "runtime_peak_absolute": 1.1954868618175762,
+            "max_difference_radius_kpc": 4.5
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 6.397579133121667e-10,
+            "max_difference_over_refined_peak": 1.1721138253604772e-09,
+            "refined_peak_absolute": 0.5458155167783407,
+            "runtime_peak_absolute": 0.5458155161385828,
+            "max_difference_radius_kpc": 4.5
+          }
+        },
+        "outer_probe_12_to16": {
+          "phi2_kms2": {
+            "max_absolute_difference": 2.07474295788046e-06,
+            "max_difference_over_refined_peak": 2.709062946678248e-07,
+            "refined_peak_absolute": 7.658526208940374,
+            "runtime_peak_absolute": 7.658526067159509,
+            "max_difference_radius_kpc": 12.5725
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 2.7283617280993155e-06,
+            "max_difference_over_refined_peak": 1.0181308732483167e-06,
+            "refined_peak_absolute": 2.6797750660428923,
+            "runtime_peak_absolute": 2.6797752896116895,
+            "max_difference_radius_kpc": 12.575000000000001
+          }
+        }
+      },
+      "254": {
+        "fluid_annulus": {
+          "phi2_kms2": {
+            "max_absolute_difference": 2.4870280839195402e-06,
+            "max_difference_over_refined_peak": 1.5715957169441497e-07,
+            "refined_peak_absolute": 15.824859135881207,
+            "runtime_peak_absolute": 15.824857037204303,
+            "max_difference_radius_kpc": 12.0
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 1.0019225573643098e-05,
+            "max_difference_over_refined_peak": 5.286536426238958e-07,
+            "refined_peak_absolute": 18.952343776379035,
+            "runtime_peak_absolute": 18.95235368968899,
+            "max_difference_radius_kpc": 12.0
+          }
+        },
+        "selected_2_to4p5": {
+          "phi2_kms2": {
+            "max_absolute_difference": 1.3640442553253251e-08,
+            "max_difference_over_refined_peak": 1.544383052013231e-08,
+            "refined_peak_absolute": 0.8832292309522438,
+            "runtime_peak_absolute": 0.8832292445926864,
+            "max_difference_radius_kpc": 4.5
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 6.60258442364281e-09,
+            "max_difference_over_refined_peak": 1.6603788749331746e-08,
+            "refined_peak_absolute": 0.39765528960422025,
+            "runtime_peak_absolute": 0.3976552962068047,
+            "max_difference_radius_kpc": 4.5
+          }
+        },
+        "outer_probe_12_to16": {
+          "phi2_kms2": {
+            "max_absolute_difference": 9.960413668963497e-05,
+            "max_difference_over_refined_peak": 6.524215126207062e-06,
+            "refined_peak_absolute": 15.266838196296748,
+            "runtime_peak_absolute": 15.266835709268664,
+            "max_difference_radius_kpc": 12.5725
+          },
+          "dphi2_kms2_kpc": {
+            "max_absolute_difference": 0.000282552030321348,
+            "max_difference_over_refined_peak": 1.4993756247405249e-05,
+            "refined_peak_absolute": 18.844646108625728,
+            "runtime_peak_absolute": 18.8446561278513,
+            "max_difference_radius_kpc": 12.58
+          }
+        }
+      }
+    }
+  },
+  "code_sha256_at_report_time": {
+    "gqumond_disk_check\\multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "ngc2403_gravity_response\\radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "ngc2403_gravity_response\\solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1"
+  },
+  "cache_validation_file": "radial_grid_validation.json"
+}

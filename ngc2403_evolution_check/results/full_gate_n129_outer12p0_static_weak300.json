@@ -1,0 +1,185 @@
+{
+  "kernel": "kernel_n129_outer12p0",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "run_file": "evolution_n129_outer12p0_static.npz",
+  "run_sha256": "badfa0ee227ba5a7018a67746a901d7b0b4c43f49bd35d8961dc2209efc7b137",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 129,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0
+  },
+  "pattern_kms_kpc": 0.0,
+  "state_scale_factor": 1.0,
+  "spatial_derivative": "Natural CubicSpline through saved state nodes; original analytic background derivatives. SBP closure is reported separately.",
+  "time_derivative": "right_hand_side/KMS_KPC_TO_MYR minus i*m*Omega_p times each amplitude, at fixed inertial theta.",
+  "ramp_scope": "The applicability times depend on this prescribed 50Myr smooth ramp and zero initial perturbation; they are not measured galaxy ages or pattern lifetimes.",
+  "gravity_scope": "Exact action evaluated on instantaneous m0+m2 sources, projected onto m0,m2,m4. Same prescribed sech\u00b2 height and source interpolation; higher potential harmonics remain unassessed.",
+  "pattern_scope": "Pattern0 and literature-inspired21.3467/30.9965 are conditional sensitivities, not identified measurements of the observed IRAC m2.",
+  "selection": {
+    "first_amplitude_failure_bracket_myr": null,
+    "first_failed_amplitude_criteria": {},
+    "selected_time_myr": 300.0,
+    "scope": "Last saved sample before the first nodal amplitude failure; not a sufficient nonlinear-validity time."
+  },
+  "time_myr": 300.0,
+  "amplitudes": {
+    "max_density_fraction": 0.02275245463731855,
+    "max_velocity_fraction": 0.01761176800382578,
+    "minimum_density_over_axisymmetric": 0.9772475453626814,
+    "positive_density": true,
+    "passes_amplitude_gate": true,
+    "scope": "Necessary amplitude screen only, evaluated on the continuum interpolation."
+  },
+  "residuals": {
+    "whole_domain": {
+      "full_total": {
+        "max_euler_over_full_monopole_force": 0.0017176977315395735,
+        "peak_euler_radius_kpc": 0.904296875,
+        "max_interior_euler_over_full_monopole_force": 0.0017176977315395735,
+        "max_log_continuity_over_omega": 0.025594236585039436,
+        "peak_log_continuity_radius_kpc": 1.083984375,
+        "max_conservative_continuity_over_omega": 0.02591282633258019,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 515,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "continuum_linear_truncation": {
+        "max_euler_over_full_monopole_force": 0.0016740933218446089,
+        "peak_euler_radius_kpc": 0.994140625,
+        "max_interior_euler_over_full_monopole_force": 0.0016740933218446089,
+        "max_log_continuity_over_omega": 0.025504670310781217,
+        "peak_log_continuity_radius_kpc": 1.083984375,
+        "max_conservative_continuity_over_omega": 0.025504670310781217,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 515,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "fluid_nonlinear_remainder": {
+        "max_euler_over_full_monopole_force": 0.0004980338069694957,
+        "peak_euler_radius_kpc": 0.6123046875,
+        "max_interior_euler_over_full_monopole_force": 0.0004980338069694957,
+        "max_log_continuity_over_omega": 0.0011483925305615461,
+        "peak_log_continuity_radius_kpc": 0.5000000000000001,
+        "max_conservative_continuity_over_omega": 0.0011483925305615461,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 515,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "nonlinear_gravity_remainder": {
+        "max_euler_over_full_monopole_force": 2.1027347566800102e-07,
+        "peak_euler_radius_kpc": 0.5000000000000001,
+        "max_interior_euler_over_full_monopole_force": 2.1027347566800102e-07,
+        "max_log_continuity_over_omega": 0.0,
+        "peak_log_continuity_radius_kpc": 0.5000000000000001,
+        "max_conservative_continuity_over_omega": 0.0,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 515,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      }
+    },
+    "selected_region": {
+      "full_total": {
+        "max_euler_over_full_monopole_force": 0.00015368118774618537,
+        "peak_euler_radius_kpc": 2.0048828125,
+        "max_interior_euler_over_full_monopole_force": 0.00015368118774618537,
+        "max_log_continuity_over_omega": 0.0018072851621519827,
+        "peak_log_continuity_radius_kpc": 2.072265625,
+        "max_conservative_continuity_over_omega": 0.0018251040282967336,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 112,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "continuum_linear_truncation": {
+        "max_euler_over_full_monopole_force": 0.00010688605186092738,
+        "peak_euler_radius_kpc": 2.0048828125,
+        "max_interior_euler_over_full_monopole_force": 0.00010688605186092738,
+        "max_log_continuity_over_omega": 0.001773179495537739,
+        "peak_log_continuity_radius_kpc": 2.072265625,
+        "max_conservative_continuity_over_omega": 0.001773179495537739,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 112,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "fluid_nonlinear_remainder": {
+        "max_euler_over_full_monopole_force": 5.424304230995969e-05,
+        "peak_euler_radius_kpc": 2.0498046875,
+        "max_interior_euler_over_full_monopole_force": 5.424304230995969e-05,
+        "max_log_continuity_over_omega": 0.0001997192249533053,
+        "peak_log_continuity_radius_kpc": 2.611328125,
+        "max_conservative_continuity_over_omega": 0.00019944803000196727,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 112,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "nonlinear_gravity_remainder": {
+        "max_euler_over_full_monopole_force": 8.678012795446573e-08,
+        "peak_euler_radius_kpc": 3.5322265625,
+        "max_interior_euler_over_full_monopole_force": 8.678012795446573e-08,
+        "max_log_continuity_over_omega": 0.0,
+        "peak_log_continuity_radius_kpc": 2.0048828125,
+        "max_conservative_continuity_over_omega": 0.0,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 112,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      }
+    }
+  },
+  "sbp_linear_closure": {
+    "max_complex_euler_bound_over_monopole": 1.9609382808093364e-17,
+    "max_continuity_over_omega_interior": 1.012372896227674e-17,
+    "scope": "Algebraic closure of the saved semidiscrete equations; no continuum accuracy claim."
+  },
+  "source_expansion_error": {
+    "max_monopole_change_over_axisymmetric_force": 6.310522504921876e-08,
+    "peak_m2_change_over_peak_linear_m2_force": 1.1285007994526422e-07,
+    "peak_m4_over_peak_linear_m2_force": 0.00011173194102572551,
+    "max_m4_over_full_monopole_force": 1.9912637267158315e-07,
+    "scope": "Full nonlinear action projected onto m0,m2,m4 versus its analytic tangent; m6 and higher are not included."
+  },
+  "instantaneous_stellar_strength": 0.005,
+  "gates": {
+    "passes_amplitude_gate": true,
+    "passes_full_equation_residual_screen": true,
+    "passes_both_screens": true,
+    "euler_threshold": 0.1,
+    "log_continuity_threshold": 0.1,
+    "is_nonlinear_solution": false,
+    "scope": "Necessary screens of a linear candidate, not numerical convergence, nonlinear closure or observational validation."
+  },
+  "full_action_azimuth_count": 32,
+  "residual_sampling": {
+    "previous_uniform_grid_max_log_continuity": 0.025594236585039436,
+    "one_sided_interior_boundary_limits_added": true,
+    "scope": "Endpoints excluded; nextafter probes measure one-sided open-annulus limits of the declared Cubic reconstruction, not an exact continuum solution."
+  },
+  "gravity_gradient_discretization": {
+    "kernel_potential_superposition_error_over_peak": 1.3215626944172736e-15,
+    "sbp_radial_force_error_over_peak_linear_m2_force": 0.04041175238233047,
+    "cubic_radial_force_error_over_peak_linear_m2_force": 0.025972900095814933,
+    "sbp_radial_force_error_over_axisymmetric_force": 7.202099192548384e-05,
+    "scope": "Same nodal potential versus the analytic tangent radial force; independent of nonlinear source expansion."
+  },
+  "spatial_validation": {
+    "available": true,
+    "report_file": "spatial_convergence.json",
+    "report_sha256": "632e522b8eeab112dabe4534399caa55573c84ce9e5ce0d65d41fb74a296c045",
+    "whole_domain_prediction_validated": false,
+    "scope": "Passing a full-equation residual screen cannot override failed spatial convergence; selected-region time horizons are reported separately."
+  },
+  "operator_scope": "Checks these saved state directions only, not operator-norm convergence, all-direction kernel accuracy or a global energy identity.",
+  "primary_source_unchanged": true
+}

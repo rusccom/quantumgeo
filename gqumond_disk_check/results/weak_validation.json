@@ -1,0 +1,161 @@
+{
+  "normalization": "G=M=a0=Plummer scale=1; radial force=positive potential gradient",
+  "comparison_radius_range": [
+    0.03,
+    10
+  ],
+  "tensor_scalar": "chi=r^2*exp(-r^2)*P_2(cos(theta))",
+  "tensor_exact_solutions": {
+    "isotropic": "T=chi I implies delta_Phi=-chi",
+    "hessian": "T=Hessian(chi) implies delta_Phi=-Laplacian(chi)"
+  },
+  "scope": "Analytic field-equation benchmarks, not observational fits",
+  "tensor_cases": [
+    {
+      "kind": "isotropic",
+      "radial_count": 1001,
+      "max_absolute_error": 5.96938429520133e-08,
+      "max_error_over_peak_reference": 2.0331680937457323e-07
+    },
+    {
+      "kind": "isotropic",
+      "radial_count": 2001,
+      "max_absolute_error": 3.724671904237198e-09,
+      "max_error_over_peak_reference": 1.268620631687915e-08
+    },
+    {
+      "kind": "isotropic",
+      "radial_count": 4001,
+      "max_absolute_error": 2.327224524201199e-10,
+      "max_error_over_peak_reference": 7.926401706896791e-10
+    },
+    {
+      "kind": "hessian",
+      "radial_count": 1001,
+      "max_absolute_error": 8.953093005581447e-07,
+      "max_error_over_peak_reference": 2.48073187484318e-07
+    },
+    {
+      "kind": "hessian",
+      "radial_count": 2001,
+      "max_absolute_error": 5.600853243692416e-08,
+      "max_error_over_peak_reference": 1.551752228418816e-08
+    },
+    {
+      "kind": "hessian",
+      "radial_count": 4001,
+      "max_absolute_error": 3.658632563574571e-09,
+      "max_error_over_peak_reference": 1.013647561625749e-09
+    }
+  ],
+  "plummer_cases": [
+    {
+      "ell_over_scale": 0.1,
+      "radial_count": 1001,
+      "qumond": {
+        "max_absolute_error": 1.3322676295501878e-15,
+        "max_error_over_peak_reference": 1.951565715896532e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 4.2825991662448146e-10,
+        "max_error_over_peak_reference": 6.838030142760942e-09
+      }
+    },
+    {
+      "ell_over_scale": 0.1,
+      "radial_count": 2001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.0328809540588876e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 2.6754365921050766e-11,
+        "max_error_over_peak_reference": 4.271872139250846e-10
+      }
+    },
+    {
+      "ell_over_scale": 0.1,
+      "radial_count": 4001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.032872674477799e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 1.683592880993151e-12,
+        "max_error_over_peak_reference": 2.684528041306821e-11
+      }
+    },
+    {
+      "ell_over_scale": 0.001,
+      "radial_count": 1001,
+      "qumond": {
+        "max_absolute_error": 1.3322676295501878e-15,
+        "max_error_over_peak_reference": 1.951565715896532e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 1.308893585964116e-14,
+        "max_error_over_peak_reference": 8.538464083413818e-10
+      }
+    },
+    {
+      "ell_over_scale": 0.001,
+      "radial_count": 2001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.0328809540588876e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 9.782163279273628e-16,
+        "max_error_over_peak_reference": 6.381317069152273e-11
+      }
+    },
+    {
+      "ell_over_scale": 0.001,
+      "radial_count": 4001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.032872674477799e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 4.3487518544983034e-16,
+        "max_error_over_peak_reference": 2.8158205534724797e-11
+      }
+    },
+    {
+      "ell_over_scale": 0.0001,
+      "radial_count": 1001,
+      "qumond": {
+        "max_absolute_error": 1.3322676295501878e-15,
+        "max_error_over_peak_reference": 1.951565715896532e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 4.10323167850056e-16,
+        "max_error_over_peak_reference": 2.7052967772799533e-09
+      }
+    },
+    {
+      "ell_over_scale": 0.0001,
+      "radial_count": 2001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.0328809540588876e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 3.7769976915999236e-16,
+        "max_error_over_peak_reference": 2.4902078370122676e-09
+      }
+    },
+    {
+      "ell_over_scale": 0.0001,
+      "radial_count": 4001,
+      "qumond": {
+        "max_absolute_error": 1.3877787807814457e-15,
+        "max_error_over_peak_reference": 2.032872674477799e-15
+      },
+      "screened_delta": {
+        "max_absolute_error": 3.756618732361669e-16,
+        "max_error_over_peak_reference": 2.4586122189803117e-09
+      }
+    }
+  ]
+}

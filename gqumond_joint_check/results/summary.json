@@ -1,0 +1,222 @@
+{
+  "best_fine": {
+    "a0_m_s2": 1.731821026098992e-10,
+    "ell_pc": 190.1047742830419,
+    "data_chi2": 817.1087663643608,
+    "conditional_objective": 817.895916031843,
+    "constant_prior_chi2": 115.08402998013553,
+    "Q2_s2": 3.0138001090177664e-30,
+    "quoted_cassini_pull": -0.8872145554949902,
+    "solar_chi2": 0.787149667482173,
+    "DDO154_data_chi2": 125.87607964684658,
+    "DDO154_max_velocity_change_km_s": 0.8268882326391083,
+    "DDO154_max_velocity_change_over_sigma": 0.8732946745273533,
+    "NGC2403_data_chi2": 628.355449848943,
+    "NGC2403_max_velocity_change_km_s": 1.753315045024614,
+    "NGC2403_max_velocity_change_over_sigma": 1.38804336944105,
+    "NGC3198_data_chi2": 62.87723686857129,
+    "NGC3198_max_velocity_change_km_s": 1.395457066926845,
+    "NGC3198_max_velocity_change_over_sigma": 0.48037596269481825
+  },
+  "reference_ell_0_1_fine": {
+    "a0_m_s2": 1.719888861278138e-10,
+    "ell_pc": 0.1,
+    "data_chi2": 841.859772301776,
+    "conditional_objective": 846.5481154049843,
+    "constant_prior_chi2": 115.08402998013553,
+    "Q2_s2": 5.4974647726945185e-27,
+    "quoted_cassini_pull": 2.1652582070525104,
+    "solar_chi2": 4.688343103208252,
+    "DDO154_data_chi2": 135.7688793585052,
+    "DDO154_max_velocity_change_km_s": 5.158037943431282e-07,
+    "DDO154_max_velocity_change_over_sigma": 4.1557486933167337e-07,
+    "NGC2403_data_chi2": 639.2635617218857,
+    "NGC2403_max_velocity_change_km_s": 7.992104187337645e-07,
+    "NGC2403_max_velocity_change_over_sigma": 6.276128544868697e-07,
+    "NGC3198_data_chi2": 66.82733122138512,
+    "NGC3198_max_velocity_change_km_s": 1.0075273095822013e-06,
+    "NGC3198_max_velocity_change_over_sigma": 3.607275609531577e-07
+  },
+  "fine_data_chi2_improvement": 24.751005937415243,
+  "fine_vs_nominal": [
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 0.0002945102395059962,
+          "max_velocity_change_over_sigma": 0.0011214751480181917
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.008956944344618023,
+          "max_velocity_change_over_sigma": 0.007279294229375857
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.014412000544808734,
+          "max_velocity_change_over_sigma": 0.004804000181602912
+        }
+      ],
+      "data_chi2_change": -0.005660497501935424,
+      "within_target": true,
+      "label": "best"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 2.183341721462284e-05,
+          "max_velocity_change_over_sigma": 7.277805738207614e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.00352525819857874,
+          "max_velocity_change_over_sigma": 0.0024081311231835146
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.001101654833178145,
+          "max_velocity_change_over_sigma": 0.00036721827772604837
+        }
+      ],
+      "data_chi2_change": -0.006880588375338448,
+      "within_target": true,
+      "label": "reference_ell_0"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 2.1833339900467763e-05,
+          "max_velocity_change_over_sigma": 7.277779966822588e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.003525254612526396,
+          "max_velocity_change_over_sigma": 0.0024081288675148467
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.001101649801256599,
+          "max_velocity_change_over_sigma": 0.00036721660041886633
+        }
+      ],
+      "data_chi2_change": -0.006880599381815955,
+      "within_target": true,
+      "label": "reference_ell_0_1"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 2.1869673311414317e-05,
+          "max_velocity_change_over_sigma": 7.289891103804773e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.00353080364931202,
+          "max_velocity_change_over_sigma": 0.0024120190824967426
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.0011034934756821713,
+          "max_velocity_change_over_sigma": 0.00036783115856072374
+        }
+      ],
+      "data_chi2_change": -0.006866604988317704,
+      "within_target": true,
+      "label": "best_a0_ell_0"
+    }
+  ],
+  "domain_vs_nominal": [
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 0.0001625111812728619,
+          "max_velocity_change_over_sigma": 0.0005417039375762064
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.0046803634764387425,
+          "max_velocity_change_over_sigma": 0.0030143296046822973
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.00012804285753986733,
+          "max_velocity_change_over_sigma": 6.402142876993366e-05
+        }
+      ],
+      "data_chi2_change": -0.057801136413218046,
+      "within_target": true,
+      "label": "best"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 1.7615861274578037e-05,
+          "max_velocity_change_over_sigma": 5.8719537581926794e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.0023687818633959523,
+          "max_velocity_change_over_sigma": 0.0012419825517489308
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.0002634449596143895,
+          "max_velocity_change_over_sigma": 0.00013172247980719476
+        }
+      ],
+      "data_chi2_change": 0.007462658005465528,
+      "within_target": true,
+      "label": "reference_ell_0"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 1.761579847681105e-05,
+          "max_velocity_change_over_sigma": 5.871932825603684e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.0023687798375817692,
+          "max_velocity_change_over_sigma": 0.0012419815400375811
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.00026344484905393983,
+          "max_velocity_change_over_sigma": 0.00013172242452696992
+        }
+      ],
+      "data_chi2_change": 0.007462638478386907,
+      "within_target": true,
+      "label": "reference_ell_0_1"
+    },
+    {
+      "galaxies": [
+        {
+          "name": "DDO154",
+          "max_velocity_change_km_s": 1.764510251689444e-05,
+          "max_velocity_change_over_sigma": 5.881700838964814e-05
+        },
+        {
+          "name": "NGC2403",
+          "max_velocity_change_km_s": 0.0023724991650055927,
+          "max_velocity_change_over_sigma": 0.0012439173312982022
+        },
+        {
+          "name": "NGC3198",
+          "max_velocity_change_km_s": 0.00026387094848701054,
+          "max_velocity_change_over_sigma": 0.00013193547424350527
+        }
+      ],
+      "data_chi2_change": 0.007360694128465184,
+      "within_target": true,
+      "label": "best_a0_ell_0"
+    }
+  ],
+  "interpretation": "Conditional scan and local numerical minimization, not a full nuisance refit, posterior, p-value or model-independent exclusion."
+}

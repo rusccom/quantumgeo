@@ -1,0 +1,72 @@
+{
+  "purpose": "Independent derivation for distance, inclination and baryon-amplitude nuisance fits of the existing finite-thickness GQUMOND solver.",
+  "status": "Analytical identities and implementation guidance; this file does not report a fitted posterior or numerical interpolation accuracy.",
+  "sources": [
+    {
+      "title": "Li et al. 2018, Fitting the radial acceleration relation to individual SPARC galaxies",
+      "url": "https://arxiv.org/html/1803.00022v2",
+      "sections": "2.1, Eqs. 4 and 5; 2.2; 4.1",
+      "supported_facts": "Distance changes tabulated radii by D/D0 and baryonic component speeds by sqrt(D/D0), leaving Newtonian acceleration unchanged. Inclination changes both tabulated observed speed and its error by sin(i0)/sin(i). The analysis uses Gaussian distance and inclination priors, and a 0.1 dex stellar mass-to-light prior around 0.5 for disks. Published rotation-curve errors include fitting errors and approaching/receding asymmetry; they need not be independent Gaussian samples. A single inclination per galaxy is a simplification even when the original rotation-curve extraction accounts for warps."
+    },
+    {
+      "title": "Milgrom 2023, Generalizations of quasilinear MOND",
+      "url": "https://arxiv.org/html/2305.01589",
+      "sections": "II.2 and III.1, Eqs. 7 and 13-16",
+      "supported_facts": "The chosen action depends on the Newtonian gradient and Hessian through f=u/(1+u), with u=p.p/(ell^2 H:H). The Hessian contributions must remain in the effective Poisson source."
+    }
+  ],
+  "homology": {
+    "definitions": "d=D/D0>0; c>0 is a common multiplier of all surface-density components; x is a position in the nominal-distance model; x_new=d*x.",
+    "assumptions": "All radial lengths and vertical heights change by d, preserving angular geometry. No fixed external acceleration or additional physical length is silently introduced. The same dimensionless action and Q(0)=0 convention are retained.",
+    "density": "rho_new(d*x)=(c/d)*rho_base(x)",
+    "mass": "M_new=c*d^2*M_base",
+    "newtonian_potential": "psi_new(d*x)=c*d*psi_base(x), up to an additive constant",
+    "newtonian_gradient": "p_new(d*x)=c*p_base(x)",
+    "newtonian_hessian": "H_new(d*x)=(c/d)*H_base(x)",
+    "action_invariant": "p_new^2+ell^2*(H_new:H_new)=c^2*[p_base^2+(ell/d)^2*(H_base:H_base)]",
+    "gqumond_acceleration": "g_new(d*x; a0, ell)=c*g_base(x; a0/c, ell/d)",
+    "circular_speed": "V_new(d*R; a0, ell)^2=d*c*V_base(R; a0/c, ell/d)^2",
+    "distance_only": "With c=1 evaluate the nominal spatial grid with ell_eff=ell/d and unchanged a0, then multiply predicted speeds by sqrt(d). QUMOND is the ell=0 special case.",
+    "amplitude_only": "With d=1 a common density multiplier c can be absorbed into a0_eff=a0/c and an overall acceleration c; unequal stellar and gas multipliers require combining their Newtonian fields before the nonlinear action.",
+    "height_convention": "Choosing h_new=d*h0 means fixed angular thickness. Re-evaluating the empirical h proportional to Rd^0.633 at the changed distance would instead give h proportional to d^0.633 and break this homology. Neither choice is an observed vertical profile; record the adopted choice explicitly.",
+    "derivation": "The Newtonian potential identity follows from Poisson scaling. In the action coefficients, p/a0 and ell*H/a0 then equal their base-model counterparts with a0/c and ell/d. Every term in the weak Poisson solution carries the same overall factor c after coordinate derivatives and Green kernels are scaled. This includes the second-derivative tensor term, not just the vector flux."
+  },
+  "inclination": {
+    "pixel_geometry": "At fixed position angle and nominal distance, rotate tangent-plane coordinates to major X and minor Y. The trial radius is R_i=sqrt(X^2+Y^2/cos(i)^2).",
+    "hi_surface_density": "Convert each moment-zero pixel to projected column density and multiply by cos(i), then re-bin using R_i. Changing inclination only in the velocity projection is insufficient for a map-based density model.",
+    "hi_mass_check": "For complete coverage of a fixed image and exact area weighting, the inferred optically thin gas mass at fixed distance is independent of inclination. Finite rings, masks, map edges, thresholds and fitted outer tails can spoil numerical equality; report those differences.",
+    "stellar_cosine_only": "Multiplying a fixed tabulated face-on radial profile by cos(i)/cos(i0) is a restricted approximation. It changes the integrated luminosity and does not represent exact re-extraction of the photometry.",
+    "synthetic_stellar_image": {
+      "definition": "Assume that the nominal profile Sigma0(R) describes an axisymmetric, constant-inclination projected image. Reconstruct that image analytically and azimuthally average it over trial ellipses.",
+      "formula": "Let k=cos(i)/cos(i0), q(phi)=sqrt(cos(phi)^2+k^2*sin(phi)^2). Then Sigma_i(R)=k/(2*pi)*integral_0^(2*pi) Sigma0(R*q(phi)) dphi.",
+      "flux_identity": "The complete radial integral is conserved because k*mean_phi[1/q(phi)^2]=1. This identity applies to any integrable nominal radial profile, including a consistently transformed outer tail.",
+      "scope": "This is re-binning of a synthetic projected image inferred from a one-dimensional profile. It is not re-analysis of original Spitzer pixels, does not determine a unique three-dimensional stellar density, and does not include warps, non-axisymmetry or inclination-dependent dust attenuation."
+    },
+    "molecular_gas": "If only an already deprojected one-dimensional H2 profile is available, apply and label an explicit approximation such as the same synthetic-image construction. Do not claim exact map re-extraction for H2 without the original CO map."
+  },
+  "fixed_data_likelihood": {
+    "data": "z_j=V_SPARC,j*sin(i0); sigma_z,j=error_SPARC,j*sin(i0), both held fixed during fitting.",
+    "model": "m_j=V_model(d*R0_j; nuisance parameters)*sin(i).",
+    "chi_square": "chi2_data=sum_j[(m_j-z_j)/sigma_z,j]^2 under the chosen independent Gaussian approximation.",
+    "equivalent_residual": "The same standardized residual is obtained by comparing V_model to V_SPARC*sin(i0)/sin(i), provided the errors are transformed by the same factor.",
+    "normalization": "If a likelihood density is written in the trial-inclination deprojected velocities, the parameter-dependent coordinate Jacobian must also be included. Adding sum log(error_deprojected) without that Jacobian creates an artificial inclination preference. The fixed projected-data convention avoids this ambiguity.",
+    "limitation": "The projected quantities reconstructed from the SPARC table are a consistent compressed-data convention, not the raw velocity-field pixels. A new tilted-ring reduction can also alter radii, inclination as a function of radius, and error covariance.",
+    "nuisance_priors": "Use measured distance/inclination errors for Gaussian penalties. A lognormal stellar M/L prior centered on 0.5 with width 0.1 dex is a literature convention. An adopted HI calibration width is a modeling assumption unless justified for the actual maps. Azimuthal ring scatter is not a calibration error or an independent Gaussian error divided by sqrt(pixel count).",
+    "reported_statistics": "Report data chi2 separately from prior penalty. A penalized optimum is a MAP/profile fit under stated parameter coordinates and priors; it is not a marginal posterior, credible interval or evidence integral. For log-M/L and log-HI fitting coordinates, state priors in those coordinates to avoid ambiguity about density Jacobians."
+  },
+  "efficient_inclination_bank": {
+    "construction": "Re-extract HI and synthetic stellar profiles at inclination nodes. At each node, solve linear Newtonian component fields. Keep stellar, HI and H2 components separate if their amplitudes are fitted separately.",
+    "interpolation": "Apply the same linear or cubic interpolation in inclination to all Newtonian potential/gradient/Hessian component arrays; then combine components and evaluate the nonlinear GQUMOND action at every likelihood call. Interpolating final MOND accelerations in M/L or a0 is a separate approximation and is not required.",
+    "consistency": "Common interpolation weights commute with spatial differentiation, preserving the gradient/Hessian relationships of the node fields. Cubic interpolation may have negative weights and does not guarantee positive interpolated density, so check interpolated profiles/density and finite fields.",
+    "initial_resolution": "A 3 degree inclination spacing with Lmax=256 is a possible initial computational grid, not an accuracy guarantee. Rebuild or refine to Lmax=512 for final candidates and report comparison results.",
+    "accuracy_checks": "Directly compute midpoint inclinations around the optimum and within the high-weight prior region. Compare line-of-sight speeds and data chi2. A useful initial tolerance is max_j(abs(delta V_LOS,j)/sigma_LOS,j)<0.1, tightened if parameter shifts or the total chi2 remain material. Halve inclination spacing where needed.",
+    "final_check": "Recompute the final fitted inclination directly from the source profiles/maps, without bank interpolation. Re-optimize or bracket locally if the direct objective differs materially. Evaluate both screened and unscreened equations at that same fitted baryon model.",
+    "memory": "Store multipole potential coefficients rather than every full radial-angular jet if the inclination bank is too large; reconstruct the jet from consistently interpolated coefficients. For direct jet storage use a bounded cache and release coarse banks before constructing fine banks."
+  },
+  "interpretation_of_previous_chi2": {
+    "valid_statement": "The previous chi2 measures disagreement for three fixed reconstructed baryon models and the tabulated errors, with shared a0 and fitted stellar M/L.",
+    "not_established": "It is not a model-independent rejection of MOND, a calibrated goodness-of-fit p-value, or an uncertainty-marginalized comparison. Reconstruction assumptions, galaxy-scale nuisance errors and correlated velocity systematics were fixed.",
+    "next_comparison": "Compare the new free-geometry data chi2 with a newly evaluated fixed-geometry baseline using the same profiles, priors and likelihood convention. If the model reconstruction changes, show a corresponding fixed-geometry baseline to separate a geometry improvement from an implementation change.",
+    "selection_scope": "Three selected galaxies are a pilot calculation; even a successful fit does not establish agreement across the full SPARC sample or other observational domains."
+  }
+}

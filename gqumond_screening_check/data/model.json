@@ -1,0 +1,62 @@
+{
+  "model": "Milgrom 2023 GQUMOND, equations 13-16, fixed f(u)=u/(1+u), standard nu_2",
+  "primary_source": "https://arxiv.org/html/2305.01589",
+  "lagrangian": "L = -[2 grad(Phi).grad(psi) - a0^2 P]/(8 pi G) - rho Phi",
+  "auxiliary_equation": "Laplacian(psi) = 4 pi G rho",
+  "action_function": "P = (p.p/D) Q(D/a0^2); p=grad(psi); H=Hessian(psi); D=p.p+ell0^2 H:H",
+  "interpolation": "Q'(Y) = nu(sqrt(Y)); nu(s) = sqrt([1+sqrt(1+4/s^2)]/2)",
+  "primitive_choice": {
+    "condition": "Q(0)=0, the standard deep-MOND asymptote with no additive constant",
+    "reason": "An additive constant in Q is irrelevant in ordinary QUMOND but changes f Q and its field equation in this screened action.",
+    "formula": "t=[Y+sqrt(Y^2+4Y)]/2; Q(Y)=sqrt(t)(t-1)/sqrt(1+t)+asinh(sqrt(t))",
+    "stable_excess": "s_mu=sqrt[t/(1+t)]; Q-Y=asinh(sqrt(t))-(t+s_mu)/[(1+t)(1+s_mu)]",
+    "small_acceleration_series": "With z=sqrt(t): Q=4 z^3/3-4 z^5/5+9 z^7/14-5 z^9/9+175 z^11/352+O(z^13)"
+  },
+  "source_equation": "rho_hat=a0^2/(8 pi G) [partial_i(P_p_i)-partial_i partial_j(P_H_ij)]; rho_phantom=rho_hat-rho",
+  "quadrupole_convention": "deltaPhi=-(Q2/2)[(r.ehat)^2-r.r/3]; Q2=(3G/2) integral rho_phantom (3 cos(theta)^2-1)/r^3 d^3r",
+  "dimensionless_variables": {
+    "definitions": "rM=sqrt(GM/a0); x=r/rM; lambda=ell0/rM; e=g_Newtonian_external/a0; c=cos(theta)",
+    "point_mass_external_field": "p/a0=x^-2 n-e ez; H rM/a0=x^-3(I-3 n n); H:H=6(GM)^2/r^6",
+    "scalars": "U=x^-4+e^2-2 e c x^-2; Y=U+6 lambda^2 x^-6; f=U/Y; R=Q(Y)/Y; C=nu(sqrt(Y))-R",
+    "coefficients": "delta_alpha=(nu-1)-(1-f)C; beta=f C"
+  },
+  "weak_integral": {
+    "radius_form": "Q2=-3a0/(4rM) integral_0^infinity dx integral_-1^1 dc {delta_alpha[x^-4(3-9c^2)+e x^-2(15c^3-9c)]-36 lambda^2 beta x^-6(3c^2-1)}",
+    "inverse_radius_form": "v=1/x; Q2=-3a0/(4rM) integral_0^infinity dv integral_-1^1 dc {delta_alpha[v^2(3-9c^2)+e(15c^3-9c)]-36 lambda^2 beta v^4(3c^2-1)}",
+    "kernel_identity": "K=x^-3(3c^2-1); Laplacian(K)=0; [x^-3(I-3nn)]:Hessian(K)=-36x^-8(3c^2-1)",
+    "qumond_limit": "At lambda=0, v=1/x and c=-xi recover the earlier q integral exactly: Q2=-3a0 q/(2rM).",
+    "constant_angular_subtraction": "Subtracting the c=0 values of delta_alpha and beta is exact because their multiplying angular polynomials integrate to zero."
+  },
+  "integration_boundaries": {
+    "newtonian_subtraction": "Subtract P_p_Newtonian=2p/a0^2 before integration by parts. This removes the point-mass Newtonian distribution from the singular quadrupole kernel.",
+    "inner_limit": "For lambda=0 the dimensionless subtracted first-derivative flux is O(x^2). For lambda>0 it is O(x^4 log x), while beta H_dimensionless=O(x^5 log x). All inner surface terms vanish.",
+    "outer_limit": "The subtracted first-derivative flux is bounded, beta H_dimensionless=O(x^-3), and K=O(x^-3); outer surface terms vanish.",
+    "point_mass_contact_term": "There is no additional contact quadrupole after Newtonian subtraction under these limits.",
+    "finite_radius_warning": "A truncated weak integral is not a physical cumulative density contribution without its finite-radius surface term.",
+    "finite_radius_correction": "Define M(x)=integral dc (3c^2-1) delta_alpha(x^-2-e c), B2(x)=integral dc (3c^2-1) beta. Q2_true(<x)=Q2_weak(<x)+3a0/(4rM){M/x+lambda^2[2x^-4 B2_prime+6x^-5 B2]}."
+  },
+  "independent_numeric_reference": {
+    "method": "Gauss-Legendre angle quadrature and adaptive integration in log(x), independently implemented as a read-only calculation",
+    "a0_m_s2": 1.628406388757005e-10,
+    "solar_gm_m3_s2": 1.3271244004127942e20,
+    "e_newtonian": 1.1661229874160126,
+    "r_mond_au": 6034.607195084008,
+    "log_radius_limits": [-12, 14],
+    "angular_orders_checked": [96, 192, 384, 768],
+    "Q2_in_1e_minus_27_s2": [
+      {"ell_over_r_mond": 0, "Q2": 29.942795106},
+      {"ell_over_r_mond": 1, "Q2": 15.5275048735},
+      {"ell_over_r_mond": 10, "Q2": 1.8253715752},
+      {"ell_over_r_mond": 100, "Q2": 0.1839752060}
+    ],
+    "fixed_parameter_upper_3sigma_threshold": {"Q2_in_1e_minus_27_s2": 7.0, "ell_over_r_mond": 2.4965406049933527, "ell_pc": 0.0730402930670794}
+  },
+  "scope": [
+    "This is a conditional effective action with a universal extra length, not a derivation from the project's thermodynamic assumptions.",
+    "The solar calculation uses a point Sun and uniform Newtonian external field with fixed calibrated a0.",
+    "The threshold for ell is conditional on those inputs, not a measurement or evidence for a nonzero length.",
+    "A successful Cassini quadrupole comparison does not establish a joint fit to galaxy rotation curves or the viability of all Solar System observables.",
+    "A complete SPARC disk calculation with density geometry and observational nuisance parameters has not been performed in this screening calculation.",
+    "Static equations follow from the action; relativistic completion, dynamical stability, lensing and cosmology remain unestablished."
+  ]
+}

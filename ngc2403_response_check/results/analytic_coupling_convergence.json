@@ -1,0 +1,169 @@
+{
+  "cases": [
+    "l128",
+    "l192",
+    "l320",
+    "l512",
+    "l768"
+  ],
+  "pairs": [
+    {
+      "from": "l128",
+      "to": "l192",
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "max_complex_amplitude_change": {
+          "U": 3.389416914900867,
+          "V": 2.1743236953805796,
+          "S": 0.2363691862638763
+        },
+        "max_density_fraction": {
+          "l128": 0.2863838104960297,
+          "l192": 0.5221606862653286
+        },
+        "density_change_over_refined_peak": 0.45267518693233944,
+        "within_selected_targets": false
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "max_complex_amplitude_change": {
+          "U": 13.247308237190211,
+          "V": 10.562587427746964,
+          "S": 0.5935635584288765
+        },
+        "max_density_fraction": {
+          "l128": 0.6003681574643426,
+          "l192": 1.1932342367059245
+        },
+        "density_change_over_refined_peak": 0.49744093839235165,
+        "within_selected_targets": false
+      }
+    },
+    {
+      "from": "l192",
+      "to": "l320",
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "max_complex_amplitude_change": {
+          "U": 1.0280811914763048,
+          "V": 0.6595177457255094,
+          "S": 0.07169572016801364
+        },
+        "max_density_fraction": {
+          "l192": 0.5221606862653286,
+          "l320": 0.5937696376265899
+        },
+        "density_change_over_refined_peak": 0.12074669303502122,
+        "within_selected_targets": false
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "max_complex_amplitude_change": {
+          "U": 4.018192974160733,
+          "V": 3.2038597370385715,
+          "S": 0.18004053222469307
+        },
+        "max_density_fraction": {
+          "l192": 1.1932342367059245,
+          "l320": 1.3731226196744664
+        },
+        "density_change_over_refined_peak": 0.13111759259153147,
+        "within_selected_targets": false
+      }
+    },
+    {
+      "from": "l320",
+      "to": "l512",
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "max_complex_amplitude_change": {
+          "U": 0.02675939381015533,
+          "V": 0.017166216701287772,
+          "S": 0.0018661336809534755
+        },
+        "max_density_fraction": {
+          "l320": 0.5937696376265899,
+          "l512": 0.5956337847247622
+        },
+        "density_change_over_refined_peak": 0.003133021881584171,
+        "within_selected_targets": true
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "max_complex_amplitude_change": {
+          "U": 0.104588077548837,
+          "V": 0.0833921008629919,
+          "S": 0.004686207327536739
+        },
+        "max_density_fraction": {
+          "l320": 1.3731226196744664,
+          "l512": 1.377804920517041
+        },
+        "density_change_over_refined_peak": 0.003401212506759064,
+        "within_selected_targets": false
+      }
+    },
+    {
+      "from": "l512",
+      "to": "l768",
+      "selected": {
+        "domain_kpc": [
+          2.0,
+          4.5
+        ],
+        "max_complex_amplitude_change": {
+          "U": 0.00015529502452248065,
+          "V": 9.962234261196563e-05,
+          "S": 1.0829884389554797e-05
+        },
+        "max_density_fraction": {
+          "l512": 0.5956337847247622,
+          "l768": 0.5956446031191673
+        },
+        "density_change_over_refined_peak": 1.818178882649613e-05,
+        "within_selected_targets": true
+      },
+      "whole": {
+        "domain_kpc": [
+          0.5,
+          12.0
+        ],
+        "max_complex_amplitude_change": {
+          "U": 0.0006069608623276169,
+          "V": 0.0004839535272714634,
+          "S": 2.7195701957955033e-05
+        },
+        "max_density_fraction": {
+          "l512": 1.377804920517041,
+          "l768": 1.3778320935575292
+        },
+        "density_change_over_refined_peak": 1.973803780962627e-05,
+        "within_selected_targets": true
+      }
+    }
+  ],
+  "final_selected_comparison_pass": true,
+  "targets": {
+    "velocity_amplitude_change_kms": 0.05,
+    "density_change_over_refined_peak": 0.01
+  },
+  "scope": "Resolution diagnostics for the formal stellar-strength0.05 linear response; physical validity is separate. No eigenmode stability or observational fit is established."
+}

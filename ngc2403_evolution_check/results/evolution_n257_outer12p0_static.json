@@ -1,0 +1,71 @@
+{
+  "kernel": "kernel_n257_outer12p0",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "step_myr": 0.25,
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 257,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0
+  },
+  "pattern_kms_kpc": 0.0,
+  "corotation_brackets_kpc": [],
+  "diagnostics": {
+    "time_samples": 151,
+    "duration_myr": 300.0,
+    "density_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "velocity_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "density_positivity": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "peak_density_fraction": 0.024632013773501424,
+    "peak_selected_density_fraction": 0.011791966437076126,
+    "last_sample_remainder": {
+      "available": true,
+      "max_quadratic_euler_over_centripetal": 0.00036567368242888115,
+      "max_quadratic_continuity_over_omega": 0.0007324645351338074,
+      "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+    },
+    "interpretation": "Formal linear evolution after a failed gate is saved for diagnostics only. Passing amplitude gates alone does not establish nonlinear validity."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "SBP(2,1) derivative: second-order interior and first-order endpoint rows, with conservative interior radial mass divergence. Endpoint continuity equations are replaced by S=0; the interior mass balance uses effective half-cell face fluxes, not exact pointwise edge fluxes. Potential sampled from the same analytic GQUMOND variation. Time step and radial refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed axisymmetric equilibrium with its verified m2 action derivative; same finite vertical density and midplane-force closure. No update of nonlinear gas monopole or higher harmonics.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "time_step_refinement": {
+    "whole_domain": {
+      "max_U_difference": 8.067808778813972e-09,
+      "max_V_difference": 5.6124299251300595e-09,
+      "max_S_difference": 6.8908074266528e-10
+    },
+    "selected_region": {
+      "max_U_difference": 5.9785307399216664e-09,
+      "max_V_difference": 2.410029253113293e-09,
+      "max_S_difference": 5.714399443592418e-10
+    }
+  },
+  "runtime_seconds": 7.252302900000359,
+  "spatial_refinement_status": "Whole-annulus refinement targets fail; amplitude or residual screens do not validate the numerical trajectory.",
+  "spatial_refinement_artifact": "spatial_convergence.json",
+  "whole_annulus_spatial_targets_pass": false,
+  "operator_resolution_established": false,
+  "kernel_resolution_note": "Smooth snapshot fields converge, but targeted narrow-basis refinement exposes unresolved directions of the discretized gravity kernel; these trajectories remain diagnostic."
+}

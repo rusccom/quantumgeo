@@ -1,0 +1,90 @@
+{
+  "created_utc": "2026-11-09T22:21:11.909264+00:00",
+  "compiled_files": 43,
+  "code_rule_violations": [],
+  "code_sha256": {
+    "gqumond_disk_check\\multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "ngc2403_gravity_response\\action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response\\comparison.py": "19905b02641a05bd11ea1720c8c5232f1bd338a1aa0de131367e446b8bd3d798",
+    "ngc2403_gravity_response\\config.py": "f9863d4a11508862b8dc0ba2bfdc4bb97f0279fcf02e1ab1606f46797d6039e1",
+    "ngc2403_gravity_response\\consistency.py": "62157807d5b0cdefdfb0d10100f944733d9b448a8e6c8466cfc165677f3dbbab",
+    "ngc2403_gravity_response\\experiments.py": "ba00a8b8bf38ef8ec19050871ffbf5ea3c5c36b3ee55a0f78d13da7428bd9dea",
+    "ngc2403_gravity_response\\harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response\\inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response\\linear.py": "ee64eddc4a9e67283b44fb32842edc353f16148e02b94b17f81ea8326fd714ea",
+    "ngc2403_gravity_response\\newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response\\radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "ngc2403_gravity_response\\report.py": "3a1da69e4b6916240241609b9dc59736e7095c08ce957f3f37af14c19d47a561",
+    "ngc2403_gravity_response\\run.py": "5cb60dd627a4bc2bc4aa6d7b3c93134fa5913a17cdd608b8a71bd196d6ef309b",
+    "ngc2403_gravity_response\\solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response\\weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response\\__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_evolution_check\\analytic_wave.py": "54473481689433aaa61a47646eeddf399f1b105eef2b4aa718e53bcd62197d1a",
+    "ngc2403_evolution_check\\boundary_diagnostic.py": "dc41816c1b3e4d7d17e2488334a63e4fa43a7cf966906271a9658f8cd0c30ccd",
+    "ngc2403_evolution_check\\config.py": "650668efb035c8e20615bf7035981d7bc0a97d72f1a1a1623fbf74203c7602a1",
+    "ngc2403_evolution_check\\controls.py": "ac1e03ddfed262e76faaad0fe2eb64be24ef09016fc3d2801b5b1507059a3a72",
+    "ngc2403_evolution_check\\convergence.py": "6d2457b80311982449e9cbe8585f69e19f2c05fe2449ed1856fe1d3ffd170559",
+    "ngc2403_evolution_check\\diagnostics.py": "1f8bbcd4571207d6afb1c14cba9de04fbe1fa9e8b0e585ab683019854f8d9af3",
+    "ngc2403_evolution_check\\dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2",
+    "ngc2403_evolution_check\\full_equations.py": "a1636e8d5012e29003a55496f0ed92e48af2293d6838d180ee9c0937ee511a22",
+    "ngc2403_evolution_check\\full_gate_run.py": "e70dad694a778398302d031891d15cdb504cbe56cef4dcdac47d4643af840d29",
+    "ngc2403_evolution_check\\gravity_convergence.py": "1f11a14da57aa3df8b5ba3f98cbe588aeb2abfc6c7cbedaba7f75fde59f1f164",
+    "ngc2403_evolution_check\\kernel.py": "e3cc89f487df7fcab06df0cc28fc386208f6b4ce9c7498b39dc0862c5afa9360",
+    "ngc2403_evolution_check\\kernel_basis_diagnostic.py": "3cd75398d8f6697bf0460cb671a7e49882c1532412fe7688bd7ffd7ee3f8d8c3",
+    "ngc2403_evolution_check\\kernel_resolution_controls.py": "80c034c4ae55ff6e006e2b0589957c664535e267f360b194f7355715fb794ef2",
+    "ngc2403_evolution_check\\kernel_restriction.py": "17c391cd8beac38ffa0f76871c97c21b6c3605d7047ef7812cd0eaf2adf4f216",
+    "ngc2403_evolution_check\\plot.py": "17f43075755a17c583d9f450ccdecd346580d303b55672e7c1f8b2539727a135",
+    "ngc2403_evolution_check\\provenance.py": "64a1692ce49e63037c55ceb6676709dccd430da31f9267ad8b4004af814cbfd0",
+    "ngc2403_evolution_check\\quadrature_plot.py": "076758497f7ba12fbaf2ea6d0d78289cf3d255e92d2e311ac4937d77a884bb43",
+    "ngc2403_evolution_check\\quadrature_run.py": "a2af49668b1dd87643d110ad8494df0f8e090b9c14e9053097c41d7e72913a04",
+    "ngc2403_evolution_check\\quadrature_summary.py": "9956c371436c82ef3076f30e367a6831c73e79a099cef08cc91041e467d2a033",
+    "ngc2403_evolution_check\\radial_derivative.py": "a58407816e18531bf1e0afdc424cbecb3dc66de1cc0db05e8cfe5a9c896db7ca",
+    "ngc2403_evolution_check\\ramp_summary.py": "31a9a63cfc94fc23b41e46f9a50aaa24907c6af90608f403f730c0002234a41d",
+    "ngc2403_evolution_check\\resolution_outcome.py": "3ce8f5903b5249a17636ac0c537c8466aba0f998a6f41e05cfb48c44e6389752",
+    "ngc2403_evolution_check\\run.py": "911ea68a6b1c1134dda8f02805b71c79464bb096157fe183ea412c954a40491f",
+    "ngc2403_evolution_check\\sbp42_summary.py": "5393afed614026d2becab95b02d5ef354644f7016df36982756f2de57d3509cb",
+    "ngc2403_evolution_check\\source_edges.py": "67eac80adfc76da0f507f262cbe142639666a0c9b197cd7b6813774519276cc4",
+    "ngc2403_evolution_check\\source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check\\spatial_error_localization.py": "61a20f91c27673381aa640caf9958584b0dc5a4182d3d2bcd7a0604e76bb1215"
+  },
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  },
+  "primary_trajectory_checks": [
+    [
+      129,
+      "static",
+      "source_NPZ_scheme_operator_PASS"
+    ],
+    [
+      129,
+      "tw_sensitivity",
+      "source_NPZ_scheme_operator_PASS"
+    ],
+    [
+      129,
+      "offset_sensitivity",
+      "source_NPZ_scheme_operator_PASS"
+    ],
+    [
+      257,
+      "static",
+      "source_NPZ_scheme_operator_PASS"
+    ],
+    [
+      257,
+      "tw_sensitivity",
+      "source_NPZ_scheme_operator_PASS"
+    ],
+    [
+      257,
+      "offset_sensitivity",
+      "source_NPZ_scheme_operator_PASS"
+    ]
+  ],
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "controls_sbp42_all_pass": true,
+  "scope": "Scientific analytic controls, refinement experiments, compiled code, structural constraints and artifact identities. No unit-test files created. No nonlinear or whole-annulus physical validation is inferred."
+}

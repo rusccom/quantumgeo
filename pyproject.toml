@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "null-cone-mosco-bridge"
+version = "0.1.0"
+description = "Quantum circuit realization of null-cone Raychaudhuri truncation and variable-space Mosco convergence of modular flows"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "mpmath>=1.3.0",
+    "numpy>=2.0.0",
+    "python-dotenv>=1.0.0",
+    "qiskit>=2.0.0",
+    "qiskit-ibm-runtime>=0.40.0",
+    "scipy>=1.13.0",
+    "sympy>=1.13.0",
+]
+
+[project.scripts]
+diamond-bridge-verify = "null_cone_mosco_bridge.run:main"
+diamond-no-go-benchmarks = "oct_dec_2026_check.run:main"
+diamond-ibm-qpu = "null_cone_mosco_bridge.ibm_qpu_runner:main"
+
+[tool.setuptools.packages.find]
+include = ["null_cone_mosco_bridge*", "oct_dec_2026_check*"]
+
+[tool.ruff]
+line-length = 105
+target-version = "py311"

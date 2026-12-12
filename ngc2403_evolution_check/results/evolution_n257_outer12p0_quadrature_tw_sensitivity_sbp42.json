@@ -1,0 +1,84 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "derived_source_sha256": "809ae9a4d346b45afb2c1c232b3b514ed0ae8de87da20207924fa6e121b9447f",
+  "kernel": "kernel_n257_outer12p0_quadrature",
+  "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+  "operator_resolution_established": false,
+  "step_myr": 0.25,
+  "arrays_sha256": "69114515c8c500c10d511cea60eed49a098b9509c579411162de20a03161a425",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 257,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.003125
+  },
+  "pattern_kms_kpc": 21.3467,
+  "fluid_scheme": "SBP(4,2)",
+  "fluid_operator_sha256": "6eb395b3206427c6ff8fb40812a8c083e82f48b4440c032c1f49f6c8c976bab0",
+  "assembled_fluid_operator_sha256": "aba315edfdffcb4f2b038f1bfbb4c9671e25888617589a4b2b109e731582c6c7",
+  "fluid_operator_identity": "Exact equation sources, units, settings, D, H, radius and kernel inputs; assembled BLAS result is diagnostic only.",
+  "corotation_brackets_kpc": [
+    [
+      5.576171875,
+      5.62109375
+    ]
+  ],
+  "diagnostics": {
+    "time_samples": 151,
+    "duration_myr": 300.0,
+    "density_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "velocity_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "density_positivity": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "peak_density_fraction": 0.018884829923246412,
+    "peak_selected_density_fraction": 0.005817518396229707,
+    "last_sample_remainder": {
+      "available": true,
+      "max_quadratic_euler_over_centripetal": 0.0002661581312306724,
+      "max_quadratic_continuity_over_omega": 0.00047233043405699713,
+      "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+    },
+    "interpretation": "Formal linear evolution after a failed gate is saved for diagnostics only. Passing amplitude gates alone does not establish nonlinear validity."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "One diagonal-norm SBP(4,2) derivative: fourth-order interior and second-order four-row boundary closures. Pressure gradient and Gamma-weighted divergence use the same D; HD+D^T H=B. Endpoint continuity equations are replaced by S=0. The weighted interior harmonic balance includes H0*(D F)0+HN*(D F)N in addition to F0-FN; it is not an exact pointwise-edge flux balance. Potential uses the same analytic GQUMOND variation. Temporal, fluid spatial and source/gravity refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed axisymmetric equilibrium with its verified m2 action derivative; same finite vertical density and midplane-force closure. No update of nonlinear gas monopole or higher harmonics.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "time_step_refinement": {
+    "whole_domain": {
+      "max_U_difference": 4.796157588633591e-09,
+      "max_V_difference": 2.191637412940417e-09,
+      "max_S_difference": 4.6531060391488775e-10
+    },
+    "selected_region": {
+      "max_U_difference": 4.796157588633591e-09,
+      "max_V_difference": 1.5146428032643255e-09,
+      "max_S_difference": 4.6531060391488775e-10
+    }
+  },
+  "runtime_seconds": 4.687749599999734,
+  "spatial_refinement_artifact": "sbp42_summary.json",
+  "whole_annulus_spatial_targets_pass": false,
+  "spatial_refinement_scope": "Fixed physical inputs and boundary condition; no phase alignment or amplitude rescaling. Finite-resolution comparisons do not validate the full nonlinear observed galaxy."
+}

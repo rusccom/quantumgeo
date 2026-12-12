@@ -1,0 +1,133 @@
+{
+  "converged": false,
+  "linear_system_converged": true,
+  "reason": "linear_closure_or_validity_gate_failed",
+  "history": [
+    0.8723621007854989,
+    0.6002576695874294,
+    0.28140921911998695,
+    0.2804767628090872,
+    0.11869739027594033,
+    0.08774988306671375,
+    0.08489221468738199,
+    0.05677487267816072,
+    0.037918414796134545,
+    0.032377838930561786,
+    0.026191973209766076,
+    0.02346632509364163,
+    0.02261161930023714,
+    0.021759275970180472,
+    0.02144651565572666,
+    0.019453372155156117,
+    0.017213853024519853,
+    0.015446398271333381,
+    0.009467706102336203,
+    0.004020247444171183,
+    0.002507438038825062,
+    0.0007818294090898498,
+    0.0002297125430218573,
+    0.00010531395698297142,
+    0.00010380663054754917,
+    3.608289063514446e-05,
+    1.3576207422000298e-05,
+    3.1542724422979284e-06
+  ],
+  "field_calls": 32,
+  "operator_calls": 29,
+  "runtime_seconds": 67.81606840000313,
+  "density_residual": {
+    "relative_max_density_residual": 1.062587741921554e-06,
+    "absolute_surface_fraction_residual": 1.2672758839550735e-06,
+    "gmres_info": 0
+  },
+  "diagnostics": {
+    "success": true,
+    "reason": "The algorithm converged to the desired accuracy.",
+    "domain": {
+      "stable_rotating_equilibrium": true,
+      "corotation_free": true,
+      "minimum_omega2": 110.42530164458584,
+      "minimum_kappa2": 223.7856278498904,
+      "minimum_abs_shifted_frequency_kms_kpc": 21.01668876341712,
+      "domain_physical_kpc": [
+        0.5,
+        12.0
+      ],
+      "lindblad_turning_points_bracketed": 0,
+      "lindblad_relative_zero_tolerance": 1e-08,
+      "lindblad_near_zero_samples": 0
+    },
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "pattern_kms_kpc": 0.0,
+      "mode": 2,
+      "boundary": "density",
+      "nodes": 801,
+      "tolerance": 1e-06
+    },
+    "whole_domain": {
+      "domain_kpc": [
+        0.5,
+        12.0
+      ],
+      "max_density_fraction": 1.1932342367059245,
+      "minimum_surface_fraction_all_angles": -0.19323423670592454,
+      "positive_density": false,
+      "max_velocity_fraction": 0.47273412143026955,
+      "max_radial_velocity_kms": 24.808318811409052,
+      "max_tangential_velocity_kms": 19.365726889216006
+    },
+    "selected_region": {
+      "domain_kpc": [
+        2.0,
+        4.5
+      ],
+      "max_density_fraction": 0.522157916873651,
+      "minimum_surface_fraction_all_angles": 0.477842083126349,
+      "positive_density": true,
+      "max_velocity_fraction": 0.06789348298362677,
+      "max_radial_velocity_kms": 6.532703481033509,
+      "max_tangential_velocity_kms": 5.783666167128817
+    },
+    "linear_equations": {
+      "max_radial_euler_residual_kms2_kpc": 0.0010978816287342634,
+      "max_azimuthal_euler_residual_kms2_kpc": 9.685706818332526e-13,
+      "max_continuity_residual_kms_kpc": 8.72271593611004e-05
+    },
+    "nonlinear_equations": {
+      "skipped": "negative predicted density"
+    },
+    "mesh_nodes": 1594,
+    "max_collocation_residual": 9.995198793448673e-07,
+    "valid_linear_response": false
+  },
+  "options": {
+    "seconds": 600.0,
+    "relative_tolerance": 1e-05,
+    "restart": 60,
+    "cycles": 2,
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 192,
+      "angular_count": 384
+    }
+  },
+  "full_field_calls": 1,
+  "linear_field_calls": 31,
+  "gravity_settings": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 192,
+    "angular_count": 384,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "scope": "Fixed axisymmetric equilibrium; analytic action derivative; finite-annulus linear closure, before full-action verification.",
+  "stellar_m2_strength": 0.05,
+  "series_case": "l192",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f"
+}

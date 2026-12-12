@@ -1,0 +1,22 @@
+{
+  "retrieved": "2026-09-14",
+  "orbit_source": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+  "orbit_table": "Table 1, J2000 elements, fitted interval 1800-2050; scale estimates, not an ephemeris integration",
+  "constant_source": "https://ssd.jpl.nasa.gov/astro_par.html",
+  "au_m": 149597870700.0,
+  "solar_gm_m3_s2": 1.32712440041279419e20,
+  "century_s": 3155760000.0,
+  "planets": [
+    {"name": "Mercury", "a_au": 0.38709927, "e": 0.20563593},
+    {"name": "Venus", "a_au": 0.72333566, "e": 0.00677672},
+    {"name": "Earth", "a_au": 1.00000261, "e": 0.01671123},
+    {"name": "Mars", "a_au": 1.52371034, "e": 0.09339410},
+    {"name": "Jupiter", "a_au": 5.20288700, "e": 0.04838624},
+    {"name": "Saturn", "a_au": 9.53667594, "e": 0.05386179}
+  ],
+  "notes": [
+    "Earth uses the Earth-Moon barycentre elements.",
+    "A test-particle spherical solar field is assumed; planet masses, mutual perturbations and external-field effects are not modelled.",
+    "All reported precessions are additional to standard Newtonian/relativistic dynamics."
+  ]
+}

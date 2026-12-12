@@ -1,0 +1,608 @@
+{
+  "status": "completed_consistent_gas_height_stage",
+  "updated_utc": "2026-11-12T00:00:29.699066+00:00",
+  "physical_hypothesis_validated": false,
+  "implementation": "Single three-dimensional GQ action solver with the same fixed gas-height potential/force receiver for the axisymmetric background, stellar forcing and gas feedback.",
+  "numerical_controls": {
+    "height_receiver_controls": {
+      "json_sha256": "0596320f409cac572bba30ad4edf87ab0420e958e6451d2a7dd6853c40254417",
+      "arrays_sha256": "8e74617e79c4155440526ea35dce7369a1db75903e450c7e1a4474035d9bdfb2",
+      "finite_array_count": 82,
+      "declared_controls_pass": true,
+      "source": {
+        "scope": "Manufactured fields independent of the galaxy source"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_gravity_controls": {
+      "json_sha256": "f5d15f89db6e4d0076ff87c12f2c03715a923292f1e5d076da22d1acf9c8d569",
+      "arrays_sha256": "eb9d530a2cc164dc790959a160b8cc2acb01dbc4cb6437fe1ef423309d83b8ad",
+      "finite_array_count": 32,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_background_controls": {
+      "json_sha256": "2a274970585f873d50dbd6ea882094e1cf67d1f33e35cdbbe0cff7983c312377",
+      "arrays_sha256": "5dc4f48b35ef604b6cd1329fc6bead36c4ad9faf168ea216e1d1b91e5fdfa063",
+      "finite_array_count": 60,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "height_narrow_controls": {
+      "json_sha256": "6053858ecd18eefceca621920e3c55cd64c31e37864304a516adf4948e8345c1",
+      "arrays_sha256": "ab7affd815ddb9f9b3886963e1ddde11a20cae8af0776b650317560739d00763",
+      "finite_array_count": 63,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    },
+    "vertical_balance_diagnostic": {
+      "json_sha256": "c87f27acc100c45e5ae89d97dcec0629b303188de81f4e7175f038766b21ea58",
+      "arrays_sha256": "d871f44fd4230ba3ab1cc54e6db4f0b32e21d24006dcf15993f24e383577a734",
+      "finite_array_count": 28,
+      "declared_controls_pass": true,
+      "source": {
+        "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+        "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918"
+      },
+      "scope": "Only the declared control directions and norms are checked; no full operator-norm or physical validation."
+    }
+  },
+  "pending": [],
+  "vertical_support": {
+    "report": "vertical_balance_diagnostic.json",
+    "figure": "vertical_balance_plot.png",
+    "gas_height_kpc": 0.19724576426847062,
+    "formula": "c_req^2=h_g*(dPhi/dz)/(2*tanh(z/h_g))",
+    "joint_force_refinement": {
+      "maximum_pointwise_relative_by_region": {
+        "whole": 1.0262024173186098e-05,
+        "selected": 5.290870574119928e-11
+      },
+      "all_sampled_heights_maximum": 2.9450691355524547e-05,
+      "passes_requested_points": true,
+      "scope": "One joint radial/angular refinement at selected local points; no separate convergence order or certified error bound."
+    },
+    "selected_rows": [
+      {
+        "radius_kpc": 2.0,
+        "required_isothermal_speed_squared_range": [
+          295.03540425273434,
+          425.01278741595627
+        ],
+        "required_speed_kms_range_if_nonnegative": [
+          17.176594664040202,
+          20.615838266147613
+        ],
+        "relative_height_variation": 0.30581993533294377,
+        "maximum_conditional_cs10_residual": 0.7647129616781838
+      },
+      {
+        "radius_kpc": 3.0,
+        "required_isothermal_speed_squared_range": [
+          178.34464429908968,
+          270.3476365819949
+        ],
+        "required_speed_kms_range_if_nonnegative": [
+          13.354573909304994,
+          16.44225156668012
+        ],
+        "relative_height_variation": 0.3403136548412223,
+        "maximum_conditional_cs10_residual": 0.6301058841708403
+      },
+      {
+        "radius_kpc": 4.5,
+        "required_isothermal_speed_squared_range": [
+          108.94160553984973,
+          160.74748021560808
+        ],
+        "required_speed_kms_range_if_nonnegative": [
+          10.437509546814782,
+          12.678622962120455
+        ],
+        "relative_height_variation": 0.3222810995623194,
+        "maximum_conditional_cs10_residual": 0.3779062672343506
+      }
+    ],
+    "interpretation": "The specified sech^2 density is not in vertical hydrostatic balance under the additional isotropic, vertically isothermal cs=10 km/s hypothesis. c_req varies with height; it is a local support diagnostic, not an observed or non-isothermal velocity dispersion. The constrained horizontal calculation remains conditional."
+  },
+  "observational_scope": {
+    "sech2_rms_height_kpc": 0.17888212091402222,
+    "sech2_full_width_half_maximum_kpc": 0.34769441355542635,
+    "independent_sigma_z_identified": false,
+    "scope": "Targeted primary-source review, not a comprehensive literature exclusion or a new fit. LOS dispersion does not uniquely identify vertical dispersion; the anomalous HI component must be separated.",
+    "sources": [
+      {
+        "citation": "Sicking1997, thesis Chapter4, section4.3 and Table4.6, printed pp94-99; Chapter5 section5.1 p101; Chapter6 p115",
+        "urls": [
+          "https://pure.rug.nl/ws/portalfiles/portal/3212065/c4.pdf",
+          "https://pure.rug.nl/ws/portalfiles/portal/3212066/c5.pdf",
+          "https://pure.rug.nl/ws/portalfiles/portal/3212067/c6.pdf"
+        ],
+        "finding": "Kinematic rms thickness estimate 200 +/- 200 pc; signal depends on local velocity gradients and spiral correlations, so tabulated formal errors do not cover full systematics. Equality of random LOS and vertical dispersion is separately assumed."
+      },
+      {
+        "citation": "Fraternali et al.2002, sections3.1-3.2 and Table4",
+        "url": "https://arxiv.org/pdf/astro-ph/0203405",
+        "finding": "Cold disk dispersion about8-12 km/s; anomalous component20-50 km/s is separate. Gas scaleheight0.2 kpc is adopted in the mass model."
+      },
+      {
+        "citation": "Bacchini et al.2019, section2.1, Figures2-3 and AppendixB",
+        "url": "https://arxiv.org/pdf/1810.03616",
+        "finding": "Scalar HI dispersion fit14.7 exp(-R/22.5kpc) km/s; isotropy and vertical isothermality are assumptions. The plotted hydrostatic height uses a chosen gravity model and is not an independent constraint on another gravity law."
+      },
+      {
+        "citation": "Adamczyk et al.2023, section3.2 and AppendixC Eqs25-28",
+        "url": "https://arxiv.org/html/2306.07374v1",
+        "finding": "LOS dispersion mixes radial, azimuthal and vertical components and, generally, covariance terms. It cannot alone supply sigma_z."
+      }
+    ]
+  },
+  "limits": [
+    "Narrow-direction controls do not establish a full gravity operator norm bound.",
+    "The height projection is continuously conjugate; an exact discrete Galerkin gravity-energy identity is not established.",
+    "Fixed radial pressure boundaries, imposed stellar pattern and ramp, and the physical gas vertical support remain conditional.",
+    "The old rotation-curve fit is not revalidated after changing the receiving projection.",
+    "No conservative nonlinear positive-density evolution or observed-pattern identification is claimed."
+  ],
+  "reduced_action_derivation": {
+    "source": "rho_g(R,phi,z)=Sigma_g(R,phi)*f_g(z), f_g=sech^2(z/h_g)/(2*h_g), fixed h_g",
+    "variation": "delta E_g = integral R dR dphi delta Sigma_g(R,phi) integral dz f_g(z) Phi(R,phi,z)",
+    "receiving_potential": "Phi_bar_g=integral dz f_g(z)*Phi; the receiving weight remains the gas profile for stellar and gas source contributions alike.",
+    "cylindrical_gradient": "At fixed z: partial_R = sin(theta)*partial_r + cos(theta)/r*partial_theta. The receiver differentiates the same Hermite/Legendre potential interpolant.",
+    "horizontal_forces": "a_R=-partial_R Phi_bar_g; a_phi,m=-i*m*Phi_bar_g,m/R. The fluid scheme applies its common SBP derivative to the projected nodal potential.",
+    "limitation": "Continuous conjugacy of the density lift and height receiver does not make radial natural-cubic collocation an exact discrete Galerkin variation. No matrix symmetrization is used."
+  },
+  "prespecified_numerical_criteria": {
+    "narrow_potential_relative": 0.001,
+    "narrow_cylindrical_force_relative": 0.005,
+    "fluid_density_relative_over_fine_peak": 0.02,
+    "fluid_velocity_difference_kms": 0.02,
+    "horizons_myr": [
+      20,
+      50,
+      100,
+      200,
+      300
+    ],
+    "selected_region_kpc": [
+      2.0,
+      4.5
+    ]
+  },
+  "completed": [
+    "Single gas-height receiver and joint background/stellar/gas rebuild",
+    "Independent analytic, source, radial, angular, height and tangent controls",
+    "513-node kernel with exact natural-cubic restrictions to257 and129",
+    "Nine finite-time scenarios, each repeated with half the time step",
+    "Matched-grid convergence and explicitly archived midplane comparison",
+    "Conditional vertical support and primary observational-source review",
+    "One finite-amplitude static300 full-action residual screen",
+    "Final artifact and source-code integrity audit"
+  ],
+  "primary_kernel": "kernel_n513_outer12p0_height",
+  "primary_scheme": "SBP(4,2)",
+  "new_fluid_spatial_refinement": {
+    "pair": [
+      257,
+      513
+    ],
+    "all_whole_domain_targets_pass": false,
+    "regions": {
+      "whole_domain": {
+        "passed": 9,
+        "total": 15,
+        "maximum_density_relative": 0.07445146147743247,
+        "maximum_velocity_difference_kms": 0.011199106810211627
+      },
+      "selected_region": {
+        "passed": 15,
+        "total": 15,
+        "maximum_density_relative": 0.006079967548927428,
+        "maximum_velocity_difference_kms": 0.0009459963573049228
+      }
+    },
+    "whole_domain_through300": {
+      "static": {
+        "through_myr": 300.0,
+        "maximum_difference": {
+          "U": 0.00862904531318948,
+          "V": 0.007540203636432008,
+          "S": 0.00027051746099250335
+        },
+        "relative_difference_over_fine_peak": {
+          "U": 0.013865054344557187,
+          "V": 0.014315017100981315,
+          "S": 0.013658284503955011
+        },
+        "passes_weak_control_target": true,
+        "target": {
+          "velocity_kms": 0.02,
+          "density_relative_to_horizon_peak": 0.02
+        }
+      },
+      "tw_sensitivity": {
+        "through_myr": 300.0,
+        "maximum_difference": {
+          "U": 0.011199106810211627,
+          "V": 0.01078256746398862,
+          "S": 0.00012100377589367604
+        },
+        "relative_difference_over_fine_peak": {
+          "U": 0.013979257125389314,
+          "V": 0.01646328223392559,
+          "S": 0.008455299380877662
+        },
+        "passes_weak_control_target": true,
+        "target": {
+          "velocity_kms": 0.02,
+          "density_relative_to_horizon_peak": 0.02
+        }
+      },
+      "offset_sensitivity": {
+        "through_myr": 300.0,
+        "maximum_difference": {
+          "U": 0.004943577793340794,
+          "V": 0.005133541959198297,
+          "S": 8.845363928496362e-05
+        },
+        "relative_difference_over_fine_peak": {
+          "U": 0.011417271566598133,
+          "V": 0.014460646825457108,
+          "S": 0.004696191349135256
+        },
+        "passes_weak_control_target": true,
+        "target": {
+          "velocity_kms": 0.02,
+          "density_relative_to_horizon_peak": 0.02
+        }
+      }
+    },
+    "maximum_density_locations_through300": {
+      "static": {
+        "radius_kpc": 0.58984375,
+        "time_myr": 300.0,
+        "absolute_difference": 0.0002485597756695459
+      },
+      "tw_sensitivity": {
+        "radius_kpc": 0.58984375,
+        "time_myr": 278.0,
+        "absolute_difference": 0.0001090685821242485
+      },
+      "offset_sensitivity": {
+        "radius_kpc": 0.58984375,
+        "time_myr": 278.0,
+        "absolute_difference": 7.22981207029293e-05
+      }
+    },
+    "scope": "Prespecified comparisons through each time horizon; later horizon peak normalization does not erase early relative-error failures. Selected-region convergence does not establish independence from the physical radial boundary."
+  },
+  "time_step_refinement": {
+    "primary_step_myr": 0.25,
+    "refined_step_myr": 0.125,
+    "maximum_absolute_changes_all_nine_runs": {
+      "U": 1.2686547621653963e-08,
+      "V": 9.33981027772312e-09,
+      "S": 7.647162647799973e-10
+    },
+    "formal_acceptance_threshold_assigned": false
+  },
+  "model_change": {
+    "analysis": "height_stage_analysis.json",
+    "figure": "height_stage_diagnostics.png",
+    "n513_gas_kernel": {
+      "relative_frobenius_over_archived": 0.045148012403424635,
+      "relative_frobenius_over_height": 0.046696763788836006,
+      "maximum_entry_change_kms2": 0.8127594683447059,
+      "archived_diagonal_weighted_asymmetry": 0.014401428574950635,
+      "height_diagonal_weighted_asymmetry": 0.00797983981875272,
+      "scope": "Same natural-cubic fractional-density basis on identical nodes. These matrix and diagonal R Sigma0 dR metrics describe the model change; they establish neither operator-norm convergence nor an exact discrete gravity-energy identity."
+    },
+    "n513_profiles": {
+      "whole_domain": {
+        "force0": {
+          "maximum_absolute_change": 392.4088260852732,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.07113995933496184,
+          "relative_over_height_peak": 0.07597041066707336,
+          "archived_peak_magnitude": 5516.011391539035,
+          "height_peak_magnitude": 5165.285045054372
+        },
+        "force0_prime": {
+          "maximum_absolute_change": 641.0131957358614,
+          "radius_of_maximum_kpc": 0.6123046875,
+          "relative_over_archived_peak": 0.2601829875861551,
+          "relative_over_height_peak": 0.21674553257391535,
+          "archived_peak_magnitude": 2463.701419077606,
+          "height_peak_magnitude": 2957.445941900836
+        },
+        "star_phi": {
+          "maximum_absolute_change": 47.59004385151624,
+          "radius_of_maximum_kpc": 0.6796875,
+          "relative_over_archived_peak": 0.04756481061711003,
+          "relative_over_height_peak": 0.048848570457468335,
+          "archived_peak_magnitude": 1000.530502152302,
+          "height_peak_magnitude": 974.2361630204128
+        },
+        "gas_rotation_kms": {
+          "maximum_absolute_change": 1.908167921010687,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.015132387615317815,
+          "relative_over_height_peak": 0.015154081120517696,
+          "archived_peak_magnitude": 126.09827143729368,
+          "height_peak_magnitude": 125.91775811646835
+        },
+        "circular_speed_kms": {
+          "maximum_absolute_change": 1.916375612974015,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.015058878434262155,
+          "relative_over_height_peak": 0.01508007376445446,
+          "archived_peak_magnitude": 127.25885406006415,
+          "height_peak_magnitude": 127.07998932280702
+        },
+        "omega_kms_kpc": {
+          "maximum_absolute_change": 3.816335842021374,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.036439194171691815,
+          "relative_over_height_peak": 0.03781722331510516,
+          "archived_peak_magnitude": 104.73162013517127,
+          "height_peak_magnitude": 100.9152842931499
+        },
+        "kappa2": {
+          "maximum_absolute_change": 1860.7084336884072,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.05275506518028792,
+          "relative_over_height_peak": 0.055693161547840556,
+          "archived_peak_magnitude": 35270.70675260328,
+          "height_peak_magnitude": 33409.99831891487
+        },
+        "stellar_radial_force": {
+          "maximum_absolute_change": 24.724816091799322,
+          "radius_of_maximum_kpc": 1.0390625,
+          "relative_over_archived_peak": 0.03070764426621926,
+          "relative_over_height_peak": 0.03134751860427676,
+          "archived_peak_magnitude": 805.1681163637321,
+          "height_peak_magnitude": 788.7327990428596
+        },
+        "stellar_azimuthal_force": {
+          "maximum_absolute_change": 185.44045451542996,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.10265934393726991,
+          "relative_over_height_peak": 0.11439970592205892,
+          "archived_peak_magnitude": 1806.367032977958,
+          "height_peak_magnitude": 1620.9871609440277
+        },
+        "stellar_force_norm": {
+          "maximum_absolute_change": 174.99785469896415,
+          "radius_of_maximum_kpc": 0.5,
+          "relative_over_archived_peak": 0.08848599061799238,
+          "relative_over_height_peak": 0.09707584272674483,
+          "archived_peak_magnitude": 1977.6899538194332,
+          "height_peak_magnitude": 1802.692099120469
+        }
+      },
+      "selected_region": {
+        "force0": {
+          "maximum_absolute_change": 110.56835941931422,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.02389055130596363,
+          "relative_over_height_peak": 0.024467336931873244,
+          "archived_peak_magnitude": 4628.120883577677,
+          "height_peak_magnitude": 4519.018956872189
+        },
+        "force0_prime": {
+          "maximum_absolute_change": 120.38164538081969,
+          "radius_of_maximum_kpc": 2.4990234375,
+          "relative_over_archived_peak": 0.08967818692223017,
+          "relative_over_height_peak": 0.09796739201730505,
+          "archived_peak_magnitude": 1342.373764594682,
+          "height_peak_magnitude": 1228.7929983841498
+        },
+        "star_phi": {
+          "maximum_absolute_change": 34.90605239200592,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.03488754447457362,
+          "relative_over_height_peak": 0.035829148739241104,
+          "archived_peak_magnitude": 1000.530502152302,
+          "height_peak_magnitude": 974.2361630204128
+        },
+        "gas_rotation_kms": {
+          "maximum_absolute_change": 1.1731044631631988,
+          "radius_of_maximum_kpc": 2.162109375,
+          "relative_over_archived_peak": 0.010080632207631684,
+          "relative_over_height_peak": 0.010123618420346701,
+          "archived_peak_magnitude": 116.3721122842954,
+          "height_peak_magnitude": 115.87798101965836
+        },
+        "circular_speed_kms": {
+          "maximum_absolute_change": 1.1735896048299708,
+          "radius_of_maximum_kpc": 2.162109375,
+          "relative_over_archived_peak": 0.010035812719992912,
+          "relative_over_height_peak": 0.010078190424191457,
+          "archived_peak_magnitude": 116.94016594111967,
+          "height_peak_magnitude": 116.44844515072003
+        },
+        "omega_kms_kpc": {
+          "maximum_absolute_change": 0.5773212254121276,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.012014518897763646,
+          "relative_over_height_peak": 0.01216062293178617,
+          "archived_peak_magnitude": 48.05196365537273,
+          "height_peak_magnitude": 47.4746424299606
+        },
+        "kappa2": {
+          "maximum_absolute_change": 145.8207777232028,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.020975797006169847,
+          "relative_over_height_peak": 0.021425207816136122,
+          "archived_peak_magnitude": 6951.858738922336,
+          "height_peak_magnitude": 6806.037961199133
+        },
+        "stellar_radial_force": {
+          "maximum_absolute_change": 12.63428663540698,
+          "radius_of_maximum_kpc": 2.1845703125,
+          "relative_over_archived_peak": 0.06827462688371899,
+          "relative_over_height_peak": 0.07146984165631477,
+          "archived_peak_magnitude": 185.05098031403224,
+          "height_peak_magnitude": 176.77787361224225
+        },
+        "stellar_azimuthal_force": {
+          "maximum_absolute_change": 34.82104008710576,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.037214893456353496,
+          "relative_over_height_peak": 0.03865262040466537,
+          "archived_peak_magnitude": 935.6748563030201,
+          "height_peak_magnitude": 900.8713955885604
+        },
+        "stellar_force_norm": {
+          "maximum_absolute_change": 33.0294294857988,
+          "radius_of_maximum_kpc": 2.0048828125,
+          "relative_over_archived_peak": 0.034905608383522004,
+          "relative_over_height_peak": 0.03616807711943813,
+          "archived_peak_magnitude": 946.2499298935326,
+          "height_peak_magnitude": 913.2205004077338
+        }
+      }
+    },
+    "selected_density_change_through300": {
+      "static": {
+        "through_myr": 300.0,
+        "maximum_absolute_change": {
+          "U": 0.054781268332188486,
+          "V": 0.038254171840181,
+          "S": 0.0018174231526485755
+        },
+        "relative_change_over_height_peak": {
+          "U": 0.1528388791241137,
+          "V": 0.11500860502972426,
+          "S": 0.16793581683169614
+        },
+        "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+      },
+      "tw_sensitivity": {
+        "through_myr": 300.0,
+        "maximum_absolute_change": {
+          "U": 0.034892748766910134,
+          "V": 0.022913589371004413,
+          "S": 0.0011266703067806466
+        },
+        "relative_change_over_height_peak": {
+          "U": 0.12878466258196422,
+          "V": 0.13839933030289098,
+          "S": 0.228775716086716
+        },
+        "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+      },
+      "offset_sensitivity": {
+        "through_myr": 300.0,
+        "maximum_absolute_change": {
+          "U": 0.02040248183104267,
+          "V": 0.012827930092897132,
+          "S": 0.0010948167071284005
+        },
+        "relative_change_over_height_peak": {
+          "U": 0.11979898327493169,
+          "V": 0.14014048365096668,
+          "S": 0.1453909426340564
+        },
+        "interpretation": "Projection/model change at fixed fluid nodes; this is not a spatial-error gate or observational residual."
+      }
+    },
+    "scope": "Coherent receiving-projection change at identical physical source and gravity resolution; neither an observational residual nor a numerical error estimate."
+  },
+  "full_action_screen": {
+    "report": "full_gate_n513_outer12p0_height_static_sbp42_weak300.json",
+    "gates": {
+      "passes_amplitude_gate": true,
+      "passes_full_equation_residual_screen": true,
+      "passes_both_screens": true,
+      "euler_threshold": 0.1,
+      "log_continuity_threshold": 0.1,
+      "is_nonlinear_solution": false,
+      "scope": "Necessary screens of a linear candidate, not numerical convergence, nonlinear closure or observational validation."
+    },
+    "whole_domain_residuals": {
+      "max_euler_over_full_monopole_force": 0.0002574220706869176,
+      "peak_euler_radius_kpc": 0.64599609375,
+      "max_interior_euler_over_full_monopole_force": 0.0002574220706869176,
+      "max_log_continuity_over_omega": 0.0017619905007659675,
+      "peak_log_continuity_radius_kpc": 0.5000000000000001,
+      "max_conservative_continuity_over_omega": 0.0017619905007659675,
+      "continuity_endpoints_excluded": true,
+      "radial_samples": 2051,
+      "angular_samples": 256,
+      "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+    },
+    "scope": "One actual static weak-forcing N513 snapshot at300 Myr. Other patterns, measured strength, azimuth convergence and nonlinear time evolution are not established by this screen."
+  },
+  "artifact_integrity": {
+    "passes": true,
+    "files": 45,
+    "finite_array_count": 622,
+    "current_code_files_verified": 66,
+    "file_sha256": {
+      "height_receiver_controls.json": "0596320f409cac572bba30ad4edf87ab0420e958e6451d2a7dd6853c40254417",
+      "height_receiver_controls.npz": "8e74617e79c4155440526ea35dce7369a1db75903e450c7e1a4474035d9bdfb2",
+      "height_gravity_controls.json": "f5d15f89db6e4d0076ff87c12f2c03715a923292f1e5d076da22d1acf9c8d569",
+      "height_gravity_controls.npz": "eb9d530a2cc164dc790959a160b8cc2acb01dbc4cb6437fe1ef423309d83b8ad",
+      "height_background_controls.json": "2a274970585f873d50dbd6ea882094e1cf67d1f33e35cdbbe0cff7983c312377",
+      "height_background_controls.npz": "5dc4f48b35ef604b6cd1329fc6bead36c4ad9faf168ea216e1d1b91e5fdfa063",
+      "height_narrow_controls.json": "6053858ecd18eefceca621920e3c55cd64c31e37864304a516adf4948e8345c1",
+      "height_narrow_controls.npz": "ab7affd815ddb9f9b3886963e1ddde11a20cae8af0776b650317560739d00763",
+      "vertical_balance_diagnostic.json": "c87f27acc100c45e5ae89d97dcec0629b303188de81f4e7175f038766b21ea58",
+      "vertical_balance_diagnostic.npz": "d871f44fd4230ba3ab1cc54e6db4f0b32e21d24006dcf15993f24e383577a734",
+      "kernel_n129_outer12p0_height.json": "9313fa6d23b5e4bdf0b51592f043dd37ccf688b2289d360ac5e7e8dba37633ea",
+      "kernel_n129_outer12p0_height.npz": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+      "kernel_n257_outer12p0_height.json": "a30ffb47382870e21168f8f7ec0e56e8e86d1ff76a860b6ec3e2b6c59ec6f123",
+      "kernel_n257_outer12p0_height.npz": "d75d940614f6a6f36e569b76be3ea3298dcc06b2fb4aa046e24ea56b578498db",
+      "kernel_n513_outer12p0_height.json": "2d6fdebaa3e169e76064ec4810911fe327817c62898a253a9ad53960ce132108",
+      "kernel_n513_outer12p0_height.npz": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+      "evolution_n129_outer12p0_height_static_sbp42.json": "d1af999b63f60a25695a2d79227e8d9e74312e9fba4a8ca9b7a91a4f0f05cb0d",
+      "evolution_n129_outer12p0_height_static_sbp42.npz": "95cf2f78a8f67c23b8209f6221ad81864989581896df02658e8b1b857eae18d6",
+      "evolution_n129_outer12p0_height_tw_sensitivity_sbp42.json": "d66c2faad4c703e4a15bc1daab7908962d6f54209bd172c8adf7686d8c72cf69",
+      "evolution_n129_outer12p0_height_tw_sensitivity_sbp42.npz": "6ad63f4690d70ede648eeea65971c05b4b5b3f458b99b86498c79f5d4b1bf464",
+      "evolution_n129_outer12p0_height_offset_sensitivity_sbp42.json": "eac0e39f4d94ba857181120db5d788d1c8c58b4f47a1b8060cb2b86d0a3eaa9d",
+      "evolution_n129_outer12p0_height_offset_sensitivity_sbp42.npz": "12f58adc02fcfc43b00dd9869ec7c7638df51fcca575bf35e346d5926374009e",
+      "evolution_n257_outer12p0_height_static_sbp42.json": "ed9078b8e4e396405fbb565834bc90d6c4ceac45b10f8ba6f62338b1efad9296",
+      "evolution_n257_outer12p0_height_static_sbp42.npz": "dbdd033c68d14b3a3d37a5e910f0bc37c96f2bf8a00c29ff28a162c069339c88",
+      "evolution_n257_outer12p0_height_tw_sensitivity_sbp42.json": "c2b96b2c16c6ca0cb89b4b9954a3412e2d7b8a38a7f55bca4e9829e0f76672db",
+      "evolution_n257_outer12p0_height_tw_sensitivity_sbp42.npz": "fc2d36570464e92cb8249e7b08f652c9b028649a1b956411235b14e2181f7447",
+      "evolution_n257_outer12p0_height_offset_sensitivity_sbp42.json": "7dd05116f9d4e5fdc6dbb41a5c2a2f8dbba155cb332edad6b4a2b3fd8b7edbd6",
+      "evolution_n257_outer12p0_height_offset_sensitivity_sbp42.npz": "175bc1371d39447af11d5c0a31262d1b98c0b343920663da01774aa7717de0d7",
+      "evolution_n513_outer12p0_height_static_sbp42.json": "87610db24e3a8846bdcfe7f2d08abcd513b2762fb45ec4a60f498bcf152feada",
+      "evolution_n513_outer12p0_height_static_sbp42.npz": "29595d8d6e4d90a0f6e92a0ea3b7b53ab48f22c899ae39b80c852c6826dfe2b4",
+      "evolution_n513_outer12p0_height_tw_sensitivity_sbp42.json": "709ed34f33ccfc60c11ea2020663891b61de683a21f163ea10fbfa2b323e34c7",
+      "evolution_n513_outer12p0_height_tw_sensitivity_sbp42.npz": "de6ad81b17e2831820ffb6651b7e269c7ad60b776f4c0264b2405a2d0c36afe6",
+      "evolution_n513_outer12p0_height_offset_sensitivity_sbp42.json": "41489bad31b1ba7c4ea4b5cbe262254fd0fc4812fa3a90cc481f898503c00bd2",
+      "evolution_n513_outer12p0_height_offset_sensitivity_sbp42.npz": "f8f21d2080dd5090822c2079d95442d287133c138ab145c0f31fa8c924568576",
+      "full_gate_n513_outer12p0_height_static_sbp42_weak300.json": "bbeacfe46fd863875b4b137552b25865626cb37ae329f1b1bb620d0c23d1d72f",
+      "full_gate_n513_outer12p0_height_static_sbp42_weak300.npz": "a0fd18684da1c7ce9adff49fc055dd5714028865c05f433eec7c1d80b28299a9",
+      "height129_257_summary.json": "52d4530d6f9fd81c236567fd14f45c13222b5145928b41c6753520d7a1ea9982",
+      "height257_513_summary.json": "3ebda2cb3a56c2a9638d25fc4fd0d24e0c88a05d808a2a5ca2217757cf412e8d",
+      "height_spatial_summary.json": "3ebda2cb3a56c2a9638d25fc4fd0d24e0c88a05d808a2a5ca2217757cf412e8d",
+      "height_stage_analysis.json": "69510cb06982aac404bca5d0f94e193b2dd61a4e294ae7df7edc53872f2fcaa0",
+      "height_stage_profiles.npz": "055447c60a929470217432273e7952700ab69d203fd85ed831b27b46770e226b",
+      "height_stage_validation.json": "74b66352d16449933ea2a101e80dbccd59ec799557e5c608650a002a14946729",
+      "height_stage_diagnostics.png": "8ed027805a63e037e8e3d4a384f90733723430b0197c0f014a9ec56d4c01f34c",
+      "vertical_balance_plot.png": "40622b7969190366669b9a9fedf6723a3e3f179f32098a0ac0dd9b1083078f7f",
+      "vertical_balance_plot.json": "d9c55338cf3374eab046fdf6c26297f71f64eba700f7c22bd5e436ca56c53623"
+    }
+  },
+  "conclusions_ru": [
+    "Усреднение по высоте теперь согласовано с трёхмерным источником и применяется одновременно к фону, звёздному воздействию и самогравитации газа.",
+    "В выбранной области 2–4,5 кпк все 15 сравнений сеток257 и513 проходят прежние пороги; вся область не проходит их на всех ранних горизонтах.",
+    "Фиксированный газовый профиль не находится в вертикальном равновесии при дополнительной гипотезе изотропного изотермического давления со скоростью10км/с. Это ограничение совместных допущений, не статистическое исключение закона гравитации.",
+    "Наблюдательная подгонка и точное дискретное энергетическое тождество не установлены."
+  ]
+}

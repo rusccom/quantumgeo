@@ -1,0 +1,44 @@
+{
+  "status": "completed_height_projection_stage_with_physical_limits",
+  "physical_hypothesis_validated": false,
+  "completed": [
+    "observational_constraints",
+    "stationary_boundary_series",
+    "feedback_modes",
+    "local_WKB_controls",
+    "linear_time_evolution_through_corotation",
+    "consistent_gas_height_projection",
+    "conditional_vertical_support_diagnostic"
+  ],
+  "next_stage": [
+    {
+      "task": "Resolve the vertical pressure model and gas density profile jointly with the same GQ field.",
+      "condition": "Preserve the measured surface density; distinguish radial effective sound speed, vertical support and nonthermal or anisotropic stresses. Use LOS data and the weak thickness constraint with their systematics; do not treat gravity-derived scale heights as independent measurements."
+    },
+    {
+      "task": "Resolve remaining fully coupled radial boundary errors and boundary-location sensitivity.",
+      "condition": "Retain the2% density and0.02km/s criteria. The current selected-region comparisons pass, but early whole-annulus comparisons fail near the inner edge. Earlier Cowling boundary conclusions are not a substitute for the current coupled model."
+    },
+    {
+      "task": "Establish a discrete variational gas-gravity coupling.",
+      "condition": "Derive the source and receiving mass/quadrature pairing; the current diagonal weighted asymmetry remains0.00798 at513nodes. Do not impose matrix symmetrization as an energy proof."
+    },
+    {
+      "task": "Reassess the rotation-curve fit, stellar pattern and deprojection independently.",
+      "condition": "The averaged-force model changes the equilibrium and weak perturbation trajectories. Previous fit parameters and pattern speeds are conditional inputs, not newly validated measurements."
+    },
+    {
+      "task": "Develop conservative positive-density nonlinear evolution with updated same-action gravity.",
+      "condition": "Include monopole and higher fluid harmonics after the background and boundaries are physically justified. A single weak static residual screen is not nonlinear evolution."
+    }
+  ],
+  "active_stage": {
+    "status": "completed",
+    "report": "../../ngc2403_evolution_check/results/height_stage_summary.json",
+    "physical_hypothesis_validated": false,
+    "primary_kernel": "kernel_n513_outer12p0_height",
+    "scope": "Completed numerical projection stage; global boundary convergence and physical vertical equilibrium remain unresolved."
+  },
+  "latest_report": "../../ngc2403_evolution_check/results/height_stage_summary.json",
+  "primary_scheme": "SBP(4,2)"
+}

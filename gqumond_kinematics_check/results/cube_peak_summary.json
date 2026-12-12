@@ -1,0 +1,8 @@
+{
+  "sampled_spectra": 36697,
+  "stride_pixels": 8,
+  "snr8_accepted": 8559,
+  "noise_median_jy_beam": 0.00037084362868918105,
+  "velocity_convention": "FITS nonlinear FELO-HEL spectral WCS; optical heliocentric km/s",
+  "scope": "Diagnostic peak estimator, not a Hermite/bulk fit or a 3D tilted-ring model. Threshold sensitivity and matched-pixel comparison are required."
+}

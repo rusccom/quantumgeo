@@ -1,0 +1,41 @@
+{
+  "purpose": "Calculate the same screened GQUMOND action on three real, finite-thickness disk reconstructions, comparing both the change from QUMOND and residuals against measured rotation curves.",
+  "action": "../data/disk_equations.json defines the exact weak multipole equations; Q(0)=0 and the standard nu_2 are unchanged from the solar calculation.",
+  "shared_parameters": {
+    "a0_m_s2": 1.628406388757005e-10,
+    "ell_pc": 0.1,
+    "status": "Held fixed to the earlier solar screening comparison. This a0 was calibrated on overlapping SPARC data; it is not an independently measured holdout parameter."
+  },
+  "baryons": {
+    "radial": "Published SPARC face-on stellar SBdisk, and fixed-geometry annular reduction of THINGS HI maps plus detected Leroy H2; all adopted gas surfaces include helium.",
+    "stars": "Surface luminosity multiplied by a constant M/L within each galaxy. A fixed M/L=0.5 prediction and separate one-parameter QUMOND/GQUMOND fits bounded to [0.1,1.0] are saved.",
+    "vertical": "rho(R,z)=Sigma(R)*sech(z/h)^2/(2h). Stellar h=sqrt(24)/pi times the SPARC exponential scale height, matching its vertical variance; gas h=0.2 kpc is adopted.",
+    "interpolation": "Cubic spline of log positive surface density, flat central slope, exponential outer tail. C2 inside the interpolation interval; the outer join is C1. No density is inferred by a spherical inversion of V^2/R.",
+    "gas_tail": "Tail logarithmic slope from the final five positive radial samples, forced negative with absolute slope at least 1/R_last. The slope is varied by factors 0.5 and 2.",
+    "unresolved": "Flat central continuation is an assumption. DDO154 photometry starts at 0.49 kpc; the innermost stellar mass profile is not measured by these inputs."
+  },
+  "field_solution": {
+    "geometry": "Isolated, reflection-symmetric, axisymmetric system; galaxy-scale external fields, warps and noncircular motion are not fitted.",
+    "newtonian": "Legendre angular projection of the 3D density, exact Green radial multipoles on logarithmic radius. Gradient and Hessian are derived from the same projected potential; no unprojected trace repair is applied.",
+    "screening": "Exact action coefficient difference, then weak vector/tensor multipoles including the local tensor contribution at the Green-function kink. The small difference is computed directly, rather than subtracting two Poisson solutions or imposing an algebraic MOND law.",
+    "units": "Internal length kpc, velocity km/s, mass solar masses; a0 converted to (km/s)^2/kpc and ell to 0.0001 kpc."
+  },
+  "comparison": {
+    "fixed": "D, inclination, position angle, gas distribution, scale heights, a0 and ell are fixed during each M/L fit. Both theories are separately optimized against the same observations.",
+    "statistic": "chi2=sum[(Vmodel-Vobs)/sigma_V]^2 and unweighted RMS residual. Only the published velocity errors are used. Correlation and baryonic/systematic errors are not included, so chi2/N is a conditional residual diagnostic, not a definitive theory exclusion probability.",
+    "geometry_scan": "At nominal fitted M/L, vary both heights by 0.5/2, the gas tail slope by 0.5/2, and HI normalization to the independent SPARC total HI mass. These are sensitivity scenarios, not a joint refit or a probability interval.",
+    "resolution": "Nominal L512 with 1601 radial nodes; L256 and L1024 checks, doubled radial count, and expanded radial domain are saved. Separate analytic Newtonian, spherical GQUMOND and tensor Green-function benchmarks are included."
+  },
+  "joint_calibration": {
+    "command": "python -B gqumond_disk_check/joint_fit.py",
+    "objective": "Additional shared-a0 fit to all 128 points of these three galaxies; free a0 in [0.3,3.0]*1e-10 m/s^2 and one M/L per galaxy in [0.1,1.0], with all other adopted geometry inputs and ell fixed.",
+    "method": "Coarse and nominal-grid QUMOND least squares followed by the exact screened objective. The same refitted a0 is then used to recompute the solar external-field mapping, MOND radius and Q2.",
+    "scope": "This is a three-galaxy conditional calibration, not a new global SPARC determination of a0 or a posterior over distances, inclinations, gas or external fields."
+  },
+  "interpretation_limits": [
+    "Small GQUMOND-minus-QUMOND rotation-curve changes establish conditional preservation of these reconstructed curves; they do not establish agreement of either curve with data.",
+    "Large residuals with this fixed geometry do not rule out every choice of distance, inclination, a0, external field, gas profile or the whole GQUMOND class.",
+    "These three galaxies are a selected pilot, not all 175 SPARC galaxies or a joint Solar System/galaxy posterior fit.",
+    "No relativistic completion, stability, lensing, cosmology or thermodynamic derivation is established by this calculation."
+  ]
+}

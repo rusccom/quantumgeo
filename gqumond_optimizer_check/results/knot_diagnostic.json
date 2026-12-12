@@ -1,0 +1,75 @@
+{
+  "old_bank_angles_deg": [
+    46.88073826905907,
+    47.18073826905908,
+    47.480738269059074
+  ],
+  "final_inclination_deg": 47.18124430514044,
+  "distance_to_nearest_knot_deg": 0.0005060360813615716,
+  "old_scipy_relative_step_in_deg": -0.0016818755694859562,
+  "interpolated": {
+    "baseline_ddo_data_plus_prior": 175.4332588166499,
+    "rows": [
+      {
+        "step_inclination_pull": -0.001,
+        "step_deg": -0.003,
+        "objective_change": 0.002800302003777233,
+        "one_sided_derivative": -2.800302003777233
+      },
+      {
+        "step_inclination_pull": -0.0001,
+        "step_deg": -0.00030000000000000003,
+        "objective_change": -0.00030208908094664366,
+        "one_sided_derivative": 3.0208908094664366
+      },
+      {
+        "step_inclination_pull": -1e-05,
+        "step_deg": -3.0000000000000004e-05,
+        "objective_change": -3.053518278761658e-05,
+        "one_sided_derivative": 3.0535182787616573
+      },
+      {
+        "step_inclination_pull": 1e-05,
+        "step_deg": 3.0000000000000004e-05,
+        "objective_change": 3.060768190721319e-05,
+        "one_sided_derivative": 3.0607681907213187
+      },
+      {
+        "step_inclination_pull": 0.0001,
+        "step_deg": 0.00030000000000000003,
+        "objective_change": 0.00030933950910139174,
+        "one_sided_derivative": 3.0933950910139174
+      },
+      {
+        "step_inclination_pull": 0.001,
+        "step_deg": 0.003,
+        "objective_change": 0.003419635780119279,
+        "one_sided_derivative": 3.419635780119279
+      },
+      {
+        "step_inclination_pull": -0.0005606251898286521,
+        "step_deg": -0.0016818755694859562,
+        "objective_change": 0.0009884310058225765,
+        "one_sided_derivative": -1.7630870388194255
+      }
+    ]
+  },
+  "direct_screened": {
+    "baseline_ddo_data_plus_prior": 175.40181607299846,
+    "rows": [
+      {
+        "step_inclination_pull": -0.001,
+        "step_deg": -0.003,
+        "objective_change": -0.0474976513231411,
+        "one_sided_derivative": 47.4976513231411
+      },
+      {
+        "step_inclination_pull": 0.001,
+        "step_deg": 0.003,
+        "objective_change": 0.016919020522777828,
+        "one_sided_derivative": 16.919020522777828
+      }
+    ]
+  },
+  "interpretation": "The original relative finite-difference step crosses a piecewise-linear potential-bank knot; a high reported gradient and small trust-region step do not by themselves imply a large remaining improvement."
+}

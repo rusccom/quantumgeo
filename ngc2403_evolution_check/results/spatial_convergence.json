@@ -1,0 +1,569 @@
+{
+  "radial_nodes": [
+    129,
+    257
+  ],
+  "source_grid_kpc": 0.025,
+  "comparisons": {
+    "static": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.0004805815792528094,
+            "V": 0.00030487974766178647,
+            "S": 3.8727835648633546e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.026043962411005157,
+            "V": 0.0189777311199826,
+            "S": 0.159725742060482
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.005857411377488862,
+            "V": 0.003584406648363936,
+            "S": 0.00035464361251373746
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.034157522793436035,
+            "V": 0.023792034138952096,
+            "S": 0.17894403355943292
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.06797958421632745,
+            "V": 0.054327278519990245,
+            "S": 0.003051461367037156
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.1572569296233976,
+            "V": 0.14632477952739975,
+            "S": 0.5048551296916697
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.21146083793102552,
+            "V": 0.17468663399420883,
+            "S": 0.009233004745859977
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.4068370238729204,
+            "V": 0.39984589258051595,
+            "S": 0.6279493772237115
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.21399625960544036,
+            "V": 0.17647959165239485,
+            "S": 0.009463082868351751
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.2549511935193907,
+            "V": 0.2504265021748141,
+            "S": 0.38417820627121957
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 1.1424510971883165e-05,
+            "V": 4.519184907916665e-06,
+            "S": 6.43604784791294e-07
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0020756012238843146,
+            "V": 0.0004428181306666989,
+            "S": 0.009041906543521695
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.00013330980477589002,
+            "V": 6.489723262011636e-05,
+            "S": 1.006540584955393e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.001797974931860252,
+            "V": 0.0009198759016993769,
+            "S": 0.011866342253516198
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.0012755140966090469,
+            "V": 0.001030038357875667,
+            "S": 9.796443517125642e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.00610263279060689,
+            "V": 0.00530001803831064,
+            "S": 0.035688987228118474
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.002969242830759135,
+            "V": 0.002398291591285397,
+            "S": 0.0002014564095991125
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.008502383411880398,
+            "V": 0.0073977107964848365,
+            "S": 0.024791829807208687
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.012554483131623509,
+            "V": 0.009725934335002599,
+            "S": 0.0005141164563570717
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.03565939723237159,
+            "V": 0.029625964936365934,
+            "S": 0.04359887378415481
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ]
+    },
+    "tw_sensitivity": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.0004909699772358121,
+            "V": 0.00031160028215147486,
+            "S": 3.759899959075358e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.025667435353573853,
+            "V": 0.020061663337692177,
+            "S": 0.13808589123525225
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.002953707921476691,
+            "V": 0.001425856642309345,
+            "S": 0.00016026674007441706
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.016177302493159275,
+            "V": 0.009583363443765574,
+            "S": 0.07171471917888661
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.04567132113619192,
+            "V": 0.040233585205160155,
+            "S": 0.0018550109392008558
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.08861317493465724,
+            "V": 0.09845411064893167,
+            "S": 0.23024060517171474
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.10433403377572237,
+            "V": 0.09827013426260649,
+            "S": 0.003754252754980837
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.10392729252307402,
+            "V": 0.12095249366742236,
+            "S": 0.20555682766760677
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.19282523985260844,
+            "V": 0.16156648302444887,
+            "S": 0.0041226887190307804
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.181344828866748,
+            "V": 0.18142458282393423,
+            "S": 0.21516140326752808
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 1.145409845975057e-05,
+            "V": 4.644792234968167e-06,
+            "S": 6.755112552691615e-07
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0020573033595575846,
+            "V": 0.00044106532105922655,
+            "S": 0.009017245489418829
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.00012043775128936026,
+            "V": 6.954727363702498e-05,
+            "S": 1.0629973249018995e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.001414680333043321,
+            "V": 0.001183061185312576,
+            "S": 0.009197952639827077
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.0009025670627980268,
+            "V": 0.0012451835763196716,
+            "S": 6.660881160515588e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.004260034008307659,
+            "V": 0.008506492084583232,
+            "S": 0.017362308259707093
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.0027003983274645482,
+            "V": 0.0018966814772032822,
+            "S": 0.00017550540819563775
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.009248835862435694,
+            "V": 0.010926144882809758,
+            "S": 0.032907564002162396
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.005301642353708947,
+            "V": 0.0029670133919310884,
+            "S": 0.0004722393235957007
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.018158069286330143,
+            "V": 0.017091967512266368,
+            "S": 0.08083055882487243
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ]
+    },
+    "offset_sensitivity": {
+      "whole_domain": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.000496257414981729,
+            "V": 0.0003137260690864691,
+            "S": 3.72861567907642e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.025739437479760187,
+            "V": 0.020604460826415677,
+            "S": 0.1311772833908092
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.0020878294220214124,
+            "V": 0.0014676792685681843,
+            "S": 0.00013954847144665965
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.011852032461592488,
+            "V": 0.010575951624291303,
+            "S": 0.05908632109244253
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.03363399130935382,
+            "V": 0.031035309257930268,
+            "S": 0.0013780584551084918
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0854528891182261,
+            "V": 0.10205252683235184,
+            "S": 0.21676758654988765
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.04418809262518967,
+            "V": 0.04130086720932128,
+            "S": 0.0017599314037470566
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.1083422270709129,
+            "V": 0.13146544176897476,
+            "S": 0.1759615842819343
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.0798773295743468,
+            "V": 0.06626236243287076,
+            "S": 0.0021417222345529265
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.14953793509066302,
+            "V": 0.15001113309821004,
+            "S": 0.10898672798157787
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ],
+      "selected_region": [
+        {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 1.1403037250691314e-05,
+            "V": 4.65783385437238e-06,
+            "S": 6.850526555704317e-07
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.002058392701299484,
+            "V": 0.0004393694409713955,
+            "S": 0.009025898944046462
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.00012250266239194614,
+            "V": 7.463143727266926e-05,
+            "S": 1.0213858408378503e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0014080579175099756,
+            "V": 0.0014151360754541514,
+            "S": 0.007964439467485061
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 0.0006026418001494809,
+            "V": 0.0012574403368404768,
+            "S": 7.68654943229983e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0037510858437974494,
+            "V": 0.013291739510972556,
+            "S": 0.013750134884768617
+          },
+          "passes_weak_control_target": true,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.0030491512665426455,
+            "V": 0.0017415663157592718,
+            "S": 0.00025654901148616647
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.01858805597279062,
+            "V": 0.018409180246532136,
+            "S": 0.03378708489810902
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        },
+        {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.008585089794823197,
+            "V": 0.0033134090023185883,
+            "S": 0.0007814406673248311
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.047786200566040084,
+            "V": 0.035024301401679406,
+            "S": 0.09536390871614332
+          },
+          "passes_weak_control_target": false,
+          "target": {
+            "velocity_kms": 0.02,
+            "density_relative_to_horizon_peak": 0.02
+          }
+        }
+      ]
+    }
+  },
+  "scope": "Two spatial resolutions, with a separately established second-order acoustic control. No phase or amplitude alignment. Passing a finite horizon is not proof of all-time convergence or a nonlinear model.",
+  "gravity_scope": "Same L512/r1801 gravity discretization; instantaneous source-force refinement is a separate diagnostic."
+}

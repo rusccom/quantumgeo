@@ -1,0 +1,144 @@
+{
+  "stellar_m2_strength": 0.005,
+  "cases": {
+    "expanded": {
+      "primary_artifact": "expanded_primary",
+      "refined_artifact": "expanded_angular",
+      "linear_closure_pass": true,
+      "weak_max_density_fraction": 0.02496124910694112,
+      "angular_refinement": {
+        "whole": {
+          "domain_kpc": [
+            0.35,
+            16.0
+          ],
+          "max_amplitude_difference": {
+            "S": 9.13535387693038e-07,
+            "U": 2.5616877920154018e-05,
+            "V": 2.3058504000043416e-05
+          },
+          "density_relative_to_fine_peak": 3.659814393819762e-05,
+          "passes": true
+        },
+        "selected": {
+          "domain_kpc": [
+            2.0,
+            4.5
+          ],
+          "max_amplitude_difference": {
+            "S": 2.8674321430461983e-07,
+            "U": 4.837825346047227e-06,
+            "V": 3.4948865309062967e-06
+          },
+          "density_relative_to_fine_peak": 3.692253167956485e-05,
+          "passes": true
+        }
+      }
+    },
+    "contracted": {
+      "primary_artifact": "contracted_bvp",
+      "refined_artifact": "contracted_angular",
+      "linear_closure_pass": true,
+      "weak_max_density_fraction": 0.0053895863692758695,
+      "angular_refinement": {
+        "whole": {
+          "domain_kpc": [
+            0.7,
+            10.0
+          ],
+          "max_amplitude_difference": {
+            "S": 1.3273573871147974e-10,
+            "U": 2.6639032849483144e-09,
+            "V": 1.8047452424792732e-09
+          },
+          "density_relative_to_fine_peak": 2.4628186583697657e-08,
+          "passes": true
+        },
+        "selected": {
+          "domain_kpc": [
+            2.0,
+            4.5
+          ],
+          "max_amplitude_difference": {
+            "S": 5.925796673823477e-11,
+            "U": 1.0512231019552622e-09,
+            "V": 7.858581530202042e-10
+          },
+          "density_relative_to_fine_peak": 1.099487573890829e-08,
+          "passes": true
+        }
+      }
+    },
+    "pattern3": {
+      "primary_artifact": "pattern3_primary",
+      "refined_artifact": "pattern3_angular",
+      "linear_closure_pass": true,
+      "weak_max_density_fraction": 0.059310471407258473,
+      "angular_refinement": {
+        "whole": {
+          "domain_kpc": [
+            0.5,
+            12.0
+          ],
+          "max_amplitude_difference": {
+            "S": 1.9311470944887317e-07,
+            "U": 1.4590123282761786e-05,
+            "V": 1.0961682989890866e-05
+          },
+          "density_relative_to_fine_peak": 3.255996873180131e-06,
+          "passes": true
+        },
+        "selected": {
+          "domain_kpc": [
+            2.0,
+            4.5
+          ],
+          "max_amplitude_difference": {
+            "S": 1.6384698051152032e-07,
+            "U": 3.2066951006253006e-06,
+            "V": 2.6234196044315075e-06
+          },
+          "density_relative_to_fine_peak": 9.787026809219893e-06,
+          "passes": true
+        }
+      }
+    },
+    "pattern6": {
+      "primary_artifact": "pattern6_primary",
+      "refined_artifact": "pattern6_angular",
+      "linear_closure_pass": true,
+      "weak_max_density_fraction": 0.06370116620821038,
+      "angular_refinement": {
+        "whole": {
+          "domain_kpc": [
+            0.5,
+            12.0
+          ],
+          "max_amplitude_difference": {
+            "S": 1.8183187829454918e-06,
+            "U": 4.903006186835419e-05,
+            "V": 4.117299567717432e-05
+          },
+          "density_relative_to_fine_peak": 2.854451325117389e-05,
+          "passes": true
+        },
+        "selected": {
+          "domain_kpc": [
+            2.0,
+            4.5
+          ],
+          "max_amplitude_difference": {
+            "S": 1.220648473959966e-06,
+            "U": 3.2695539579182765e-05,
+            "V": 2.796071959417462e-05
+          },
+          "density_relative_to_fine_peak": 2.3854924153447587e-05,
+          "passes": true
+        }
+      }
+    }
+  },
+  "all_angular_checks_pass": true,
+  "scope": "Artificial weak stationary controls, with separate angular and algebraic checks. No observation fixes these finite-annulus density boundaries. New radial/source-grid checks are not inferred from a different boundary case.",
+  "krylov_adjustment": "The L2 GMRES target was tightened relative to the independently checked max-density closure. A loose successful GMRES exit alone is not accepted as max-norm convergence."
+}

@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 257,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0
+  },
+  "gravity": {
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "validation": {
+    "complex_superposition_relative_error": 1.318863922623467e-15,
+    "passes": true,
+    "scope": "Exact basis superposition within this radial interpolation; separate from spatial convergence."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "SBP(2,1) derivative: second-order interior and first-order endpoint rows, with conservative interior radial mass divergence. Endpoint continuity equations are replaced by S=0; the interior mass balance uses effective half-cell face fluxes, not exact pointwise edge fluxes. Potential sampled from the same analytic GQUMOND variation. Time step and radial refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed axisymmetric equilibrium with its verified m2 action derivative; same finite vertical density and midplane-force closure. No update of nonlinear gas monopole or higher harmonics.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "radial_sampling": {
+    "fluid_spacing_kpc": 0.044921875,
+    "largest_gravity_spacing_kpc": 0.13012734504294735,
+    "largest_gravity_to_fluid_spacing_ratio": 2.896747854869089,
+    "source_table_spacing_kpc": 0.02500000000000213,
+    "all_direction_operator_convergence_established": false,
+    "scope": "A basis can vary on one fluid cell. Complex superposition or smooth-direction convergence does not resolve narrow basis columns; direct radial quadrature refinement is required."
+  }
+}

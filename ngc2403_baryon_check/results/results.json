@@ -1,0 +1,482 @@
+{
+  "galaxy": "NGC2403",
+  "sources": {
+    "files": {
+      "SPARC_BulgeDiskDec_LTG.zip": "0733de0d357cbd45c673fd4321a3b339e160abf68530684c09d28e413855fb6d",
+      "SPARC_MassModels_Lelli2016c.mrt": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+      "SPARC_Lelli2016c.mrt": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+      "NGC_2403_NA_MOM0_THINGS.FITS": "93082ffbe2cade7d47a58567b16c761d1f8f3af38a142044964b60af1622e313"
+    },
+    "references": [
+      {
+        "url": "https://astroweb.cwru.edu/SPARC/",
+        "finding": "Dense decomposition is uncorrected for inclination; MassModels SBdisk is corrected."
+      },
+      {
+        "url": "https://arxiv.org/html/1606.09251",
+        "finding": "Published total luminosity and Newtonian disk contribution provide independent checks."
+      }
+    ],
+    "normalization_scope": "Transfer to published face-on SBdisk or total luminosity; neither determines unique 3D deprojection.",
+    "context7": "No Context7 tools are exposed in this session; official NumPy/SciPy documentation consulted."
+  },
+  "scope": {
+    "status": "Controlled baryonic-input sensitivity, not a uniquely corrected mass model or a refit.",
+    "dense_overlap": "One multiplicative transfer factor from published face-on SBdisk at overlapping SB>1 Lsun/pc2; detailed radial shape retained.",
+    "dense_luminosity": "Same raw dense shape, independently normalized to published total luminosity.",
+    "inner_only": "Raw dense inner shape normalized at the first published face-on point; all original outer input nodes retained.",
+    "center": "Below each first input radius the shared spline has zero central slope and equal endpoint values; it is not a constant continuation and may overshoot.",
+    "projection": "Saved final a0, M/L, distance, inclination and HI amplitude are fixed; synthetic axisymmetric stellar reprojection preserves luminosity.",
+    "statistics": "Catalogue diagonal velocity-error objective only; no covariance, confidence level, posterior or exclusion.",
+    "next_step": "Apply the same beam/channel/mask estimator to theory and a flexible circular control; these curves alone do not identify the cause of the residual."
+  },
+  "fixed_parameters": {
+    "ml": 0.7590997868671749,
+    "distance": 3.1164830754418356,
+    "d": 0.986228821342353,
+    "inclination": 66.41225843492695,
+    "hi": 0.9663360089842522,
+    "molecule": 1.0,
+    "a0_m_s2": 1.719888861278138e-10,
+    "ell_pc": 0.1
+  },
+  "saved_fit_sha256": "b7385e727a7aed6894f774027d99aae027003df193147dd10fb66834a29b29e9",
+  "profile_transfer": {
+    "overlap_radius_kpc": [
+      0.16,
+      0.26,
+      0.36,
+      0.46,
+      0.56,
+      0.66,
+      0.76,
+      0.86,
+      0.96,
+      1.06,
+      1.16,
+      1.27,
+      1.36,
+      1.47,
+      1.57,
+      1.67,
+      1.77,
+      1.87,
+      1.97,
+      2.08,
+      2.18,
+      2.28,
+      2.37,
+      2.47,
+      2.57,
+      2.68,
+      2.78,
+      2.88,
+      2.98,
+      3.08,
+      3.19,
+      3.29,
+      3.39,
+      3.49,
+      3.59,
+      3.69,
+      3.79,
+      3.9,
+      3.99,
+      4.47,
+      4.97,
+      5.47,
+      5.96,
+      6.46,
+      6.96,
+      7.45,
+      7.95,
+      8.45,
+      8.94
+    ],
+    "published_to_dense_ratio": [
+      0.5783432819089211,
+      0.5784821159853037,
+      0.5853403901534542,
+      0.5782404874414822,
+      0.578369699711036,
+      0.5789750071945899,
+      0.5847357439370312,
+      0.571821009436075,
+      0.5784826848449147,
+      0.5784841483361265,
+      0.5776600915215757,
+      0.5774143479388173,
+      0.5809497025749024,
+      0.5764783373181414,
+      0.5782681390019302,
+      0.5784355672611167,
+      0.580308514789846,
+      0.5814814902816721,
+      0.5721515099206257,
+      0.5782655050119256,
+      0.598580996289017,
+      0.5854616242723023,
+      0.5641319787116237,
+      0.5644017430876084,
+      0.5791176035672573,
+      0.5829645894868085,
+      0.5774585288711322,
+      0.5706830584673649,
+      0.5707200791665683,
+      0.5780675282932538,
+      0.5757093702097271,
+      0.5755120544383,
+      0.5784882252488035,
+      0.5826306622453397,
+      0.5853057632840631,
+      0.5783122023372836,
+      0.5792374050694442,
+      0.5806515648827962,
+      0.580306304988098,
+      0.5780739160799702,
+      0.5796230978576778,
+      0.5753766985355704,
+      0.5773988565137447,
+      0.577317742916088,
+      0.5763871863137711,
+      0.5768377646897097,
+      0.5767208165781723,
+      0.5788004449622507,
+      0.5801474238532012
+    ],
+    "overlap_count": 49,
+    "minimum_faceon_surface_lsun_pc2": 1.0,
+    "median_factor": 0.5783432819089211,
+    "factor_quantiles_05_50_95": [
+      0.5706978667470463,
+      0.5783432819089211,
+      0.5853265394056978
+    ],
+    "fractional_residual_rms": 0.008912565145152516,
+    "raw_profile_integral_lsun": 17350711161.947815,
+    "catalogue_luminosity": {
+      "luminosity_lsun": 10041000000.0,
+      "luminosity_error_lsun": 28000000.0
+    },
+    "total_luminosity_factor": 0.5787082677061165,
+    "cos_63deg": 0.4539904997395468,
+    "dense_first_radius_kpc": 0.04596,
+    "extra_inner_samples": 14,
+    "variant_luminosities_lsun": {
+      "baseline": 10036324686.97829,
+      "dense_overlap": 10034667236.854652,
+      "dense_luminosity": 10041000000.000006,
+      "inner_only": 10039421308.46247
+    },
+    "central_profiles": {
+      "baseline": {
+        "first_input_radius_kpc": 0.16,
+        "luminosity_inside_016_kpc_lsun": 89821170.00945267,
+        "unresolved_core_fraction": 0.008949607830642612,
+        "central_surface_lsun_pc2": 1105.79,
+        "max_overshoot_inside_first_radius_fraction": 0.014818401261600167
+      },
+      "dense_overlap": {
+        "first_input_radius_kpc": 0.04596,
+        "luminosity_inside_016_kpc_lsun": 93302002.64068896,
+        "unresolved_core_fraction": 0.0008278150665075746,
+        "central_surface_lsun_pc2": 1188.5452512462707,
+        "max_overshoot_inside_first_radius_fraction": 0.07941100750105878
+      },
+      "dense_luminosity": {
+        "first_input_radius_kpc": 0.04596,
+        "luminosity_inside_016_kpc_lsun": 93360884.46205515,
+        "unresolved_core_fraction": 0.0008278150665075745,
+        "central_surface_lsun_pc2": 1189.295328492084,
+        "max_overshoot_inside_first_radius_fraction": 0.0794110075010579
+      },
+      "inner_only": {
+        "first_input_radius_kpc": 0.04596,
+        "luminosity_inside_016_kpc_lsun": 93302918.2537163,
+        "unresolved_core_fraction": 0.000827423062620698,
+        "central_surface_lsun_pc2": 1188.5452512462707,
+        "max_overshoot_inside_first_radius_fraction": 0.07941100748757934
+      }
+    }
+  },
+  "settings": {
+    "nominal": {
+      "r_min": 1e-07,
+      "r_max": 1000.0,
+      "radial_count": 1601,
+      "max_degree": 512,
+      "angular_count": 1024,
+      "height_factor": 1.0
+    },
+    "fine": {
+      "r_min": 1e-07,
+      "r_max": 1000.0,
+      "radial_count": 2401,
+      "max_degree": 1024,
+      "angular_count": 1536,
+      "height_factor": 1.0
+    }
+  },
+  "nominal_baseline_reproduction": {
+    "max_absolute_km_s": 5.684341886080802e-14,
+    "rms_km_s": 1.8982247663327697e-14
+  },
+  "gas": {
+    "nominal": {
+      "map_flux_jy_kms": 1063.2885975002705,
+      "map_hi_mass_msun": 2501500580.2832146,
+      "sparc_hi_mass_msun": 3199000000.0,
+      "nominal_profile": {
+        "mass_with_helium_msun": 3467178826.7709084,
+        "last_radius_kpc": 17.61811262211233,
+        "last_surface_msun_pc2": 0.6165673956148102
+      },
+      "fitted_inclination_profile": {
+        "mass_with_helium_msun": 3588612756.428337,
+        "last_radius_kpc": 17.61811262211233,
+        "last_surface_msun_pc2": 0.8023695597717324
+      },
+      "profile_hi_to_sparc_ratio": 0.7969353535964612,
+      "observations_beyond_nominal_profile": 7,
+      "gas_scope": "Same measured HI, scale height, positive log spline and assumed outer tail; no gas refit or new molecular measurements.",
+      "published_h2_omission_msun": 19456925.16831371,
+      "existing_fixed_parameter_sensitivities": "gqumond_disk_check/results/nuisance_gas_sensitivity.json"
+    },
+    "fine": {
+      "map_flux_jy_kms": 1063.2885975002705,
+      "map_hi_mass_msun": 2501500580.2832146,
+      "sparc_hi_mass_msun": 3199000000.0,
+      "nominal_profile": {
+        "mass_with_helium_msun": 3467178826.7709084,
+        "last_radius_kpc": 17.61811262211233,
+        "last_surface_msun_pc2": 0.6165673956148102
+      },
+      "fitted_inclination_profile": {
+        "mass_with_helium_msun": 3588612756.428337,
+        "last_radius_kpc": 17.61811262211233,
+        "last_surface_msun_pc2": 0.8023695597717324
+      },
+      "profile_hi_to_sparc_ratio": 0.7969353535964612,
+      "observations_beyond_nominal_profile": 7,
+      "gas_scope": "Same measured HI, scale height, positive log spline and assumed outer tail; no gas refit or new molecular measurements.",
+      "published_h2_omission_msun": 19456925.16831371,
+      "existing_fixed_parameter_sensitivities": "gqumond_disk_check/results/nuisance_gas_sensitivity.json"
+    }
+  },
+  "variants": [
+    {
+      "name": "baseline",
+      "statistics": {
+        "conditional_chi2": 639.2635617218863,
+        "inner_2_4_chi2": 390.49863124073994,
+        "rms_km_s": 4.533680333030256,
+        "newtonian_stars_vs_sparc": {
+          "max_absolute_km_s": 1.9779852583669637,
+          "rms_km_s": 0.7699608646954845
+        },
+        "newtonian_gas_vs_sparc": {
+          "max_absolute_km_s": 10.932555368885794,
+          "rms_km_s": 6.906061281548636
+        }
+      },
+      "luminosity_lsun": 10036324686.978285,
+      "inclination_flux_ratio": 1.0000000000000009,
+      "change_from_baseline": {
+        "max_absolute_km_s": 0.0,
+        "rms_km_s": 0.0
+      },
+      "inner_2_4_change": {
+        "max_absolute_km_s": 0.0,
+        "rms_km_s": 0.0
+      },
+      "convergence": {
+        "qumond": {
+          "max_absolute_km_s": 0.005830706396153573,
+          "rms_km_s": 0.00046874101048569803
+        },
+        "gqumond": {
+          "max_absolute_km_s": 0.00583070102376837,
+          "rms_km_s": 0.0004687406044278406
+        },
+        "inner_2_4_gqumond": {
+          "max_absolute_km_s": 2.3373751815825017e-05,
+          "rms_km_s": 1.0118288684109104e-05
+        },
+        "newtonian_stars": {
+          "max_absolute_km_s": 3.410409313175933e-05,
+          "rms_km_s": 9.459387731664779e-06
+        },
+        "newtonian_gas": {
+          "max_absolute_km_s": 0.006728148614890017,
+          "rms_km_s": 0.0010740587442412816
+        },
+        "inner_tolerance_km_s": 0.02,
+        "inner_within_tolerance": true
+      },
+      "maximum_screening_change_on_export_grid_mm_s": 18.218948966364223,
+      "maximum_screening_change_at_observed_radii_mm_s": 0.7992104187337645
+    },
+    {
+      "name": "dense_overlap",
+      "statistics": {
+        "conditional_chi2": 634.7746511883814,
+        "inner_2_4_chi2": 383.66374810075695,
+        "rms_km_s": 4.520169460732322,
+        "newtonian_stars_vs_sparc": {
+          "max_absolute_km_s": 2.034826313880046,
+          "rms_km_s": 0.7558353164678804
+        },
+        "newtonian_gas_vs_sparc": {
+          "max_absolute_km_s": 10.932555368885794,
+          "rms_km_s": 6.906061281548636
+        }
+      },
+      "luminosity_lsun": 10034667236.854652,
+      "inclination_flux_ratio": 1.0000000000000007,
+      "change_from_baseline": {
+        "max_absolute_km_s": 0.8222790801658197,
+        "rms_km_s": 0.38309062941616856
+      },
+      "inner_2_4_change": {
+        "max_absolute_km_s": 0.16572331376596594,
+        "rms_km_s": 0.07161126258432146
+      },
+      "convergence": {
+        "qumond": {
+          "max_absolute_km_s": 0.005825744760130647,
+          "rms_km_s": 0.00046866250909245375
+        },
+        "gqumond": {
+          "max_absolute_km_s": 0.005825739389820228,
+          "rms_km_s": 0.0004686621031146673
+        },
+        "inner_2_4_gqumond": {
+          "max_absolute_km_s": 1.939331890810081e-05,
+          "rms_km_s": 6.7784686605333875e-06
+        },
+        "newtonian_stars": {
+          "max_absolute_km_s": 5.765520401723734e-05,
+          "rms_km_s": 1.073074930999683e-05
+        },
+        "newtonian_gas": {
+          "max_absolute_km_s": 0.006728148614890017,
+          "rms_km_s": 0.0010740587442412816
+        },
+        "inner_tolerance_km_s": 0.02,
+        "inner_within_tolerance": true
+      },
+      "maximum_screening_change_on_export_grid_mm_s": 21.714622488122615,
+      "maximum_screening_change_at_observed_radii_mm_s": 0.877963856282804
+    },
+    {
+      "name": "dense_luminosity",
+      "statistics": {
+        "conditional_chi2": 634.7754742692532,
+        "inner_2_4_chi2": 385.7019461468621,
+        "rms_km_s": 4.524255136937843,
+        "newtonian_stars_vs_sparc": {
+          "max_absolute_km_s": 2.0153492071041725,
+          "rms_km_s": 0.7379709614921318
+        },
+        "newtonian_gas_vs_sparc": {
+          "max_absolute_km_s": 10.932555368885794,
+          "rms_km_s": 6.906061281548636
+        }
+      },
+      "luminosity_lsun": 10040999999.999996,
+      "inclination_flux_ratio": 1.000000000000002,
+      "change_from_baseline": {
+        "max_absolute_km_s": 0.8238847511139573,
+        "rms_km_s": 0.3844870150517013
+      },
+      "inner_2_4_change": {
+        "max_absolute_km_s": 0.1423374846946075,
+        "rms_km_s": 0.07031537557173388
+      },
+      "convergence": {
+        "qumond": {
+          "max_absolute_km_s": 0.00582393756516808,
+          "rms_km_s": 0.0004685172734326268
+        },
+        "gqumond": {
+          "max_absolute_km_s": 0.005823932196648229,
+          "rms_km_s": 0.00046851686758631365
+        },
+        "inner_2_4_gqumond": {
+          "max_absolute_km_s": 1.9398267198766916e-05,
+          "rms_km_s": 6.7783343380142e-06
+        },
+        "newtonian_stars": {
+          "max_absolute_km_s": 5.767339392548365e-05,
+          "rms_km_s": 1.0734134804247723e-05
+        },
+        "newtonian_gas": {
+          "max_absolute_km_s": 0.006728148614890017,
+          "rms_km_s": 0.0010740587442412816
+        },
+        "inner_tolerance_km_s": 0.02,
+        "inner_within_tolerance": true
+      },
+      "maximum_screening_change_on_export_grid_mm_s": 21.71772478742895,
+      "maximum_screening_change_at_observed_radii_mm_s": 0.8778528766129057
+    },
+    {
+      "name": "inner_only",
+      "statistics": {
+        "conditional_chi2": 635.2521111640464,
+        "inner_2_4_chi2": 392.1194140734928,
+        "rms_km_s": 4.519603505161464,
+        "newtonian_stars_vs_sparc": {
+          "max_absolute_km_s": 1.8334928938656958,
+          "rms_km_s": 0.6938978262381881
+        },
+        "newtonian_gas_vs_sparc": {
+          "max_absolute_km_s": 10.932555368885794,
+          "rms_km_s": 6.906061281548636
+        }
+      },
+      "luminosity_lsun": 10039421308.462471,
+      "inclination_flux_ratio": 0.9999999999999997,
+      "change_from_baseline": {
+        "max_absolute_km_s": 0.8090892023221574,
+        "rms_km_s": 0.367934971333883
+      },
+      "inner_2_4_change": {
+        "max_absolute_km_s": 0.024434423821546147,
+        "rms_km_s": 0.017503669376676717
+      },
+      "convergence": {
+        "qumond": {
+          "max_absolute_km_s": 0.005828531668527148,
+          "rms_km_s": 0.00046867008184705086
+        },
+        "gqumond": {
+          "max_absolute_km_s": 0.005828526297165126,
+          "rms_km_s": 0.0004686696758838316
+        },
+        "inner_2_4_gqumond": {
+          "max_absolute_km_s": 2.5394099139930404e-05,
+          "rms_km_s": 9.473955146059039e-06
+        },
+        "newtonian_stars": {
+          "max_absolute_km_s": 3.4095495820452015e-05,
+          "rms_km_s": 9.457715997331887e-06
+        },
+        "newtonian_gas": {
+          "max_absolute_km_s": 0.006728148614890017,
+          "rms_km_s": 0.0010740587442412816
+        },
+        "inner_tolerance_km_s": 0.02,
+        "inner_within_tolerance": true
+      },
+      "maximum_screening_change_on_export_grid_mm_s": 21.76653749863533,
+      "maximum_screening_change_at_observed_radii_mm_s": 0.7909352888191279
+    }
+  ],
+  "all_inner_convergence_pass": true,
+  "curve_convention": "radius_nominal_kpc = angular radius times D0=3.16 Mpc; velocity_nominal_kms=Vc(physical radius)*sin(i_fit)/sin(63deg). Physical radius is nominal*d; LOS amplitude is nominal velocity*sin(63deg).",
+  "export_radius_nominal_kpc": [
+    0.01,
+    25.0
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "retrieved_utc": "2026-09-14T21:14:20.428107+00:00",
+  "files": [
+    {
+      "path": "SPARC_Lelli2016c.mrt",
+      "url": "https://astroweb.cwru.edu/SPARC/SPARC_Lelli2016c.mrt",
+      "sha256": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+      "bytes": 28259
+    },
+    {
+      "path": "SPARC_MassModels_Lelli2016c.mrt",
+      "url": "https://astroweb.cwru.edu/SPARC/MassModels_Lelli2016c.mrt",
+      "sha256": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+      "bytes": 269518
+    },
+    {
+      "path": "SPARC_sfb_LTG.zip",
+      "url": "https://astroweb.cwru.edu/SPARC/sfb_LTG.zip",
+      "sha256": "2ca5c5e16517d2096dde47247f2b78837e33fed2e323ea77b0412cf6de66eb27",
+      "bytes": 131423
+    },
+    {
+      "path": "SPARC_BulgeDiskDec_LTG.zip",
+      "url": "https://astroweb.cwru.edu/SPARC/BulgeDiskDec_LTG.zip",
+      "sha256": "0733de0d357cbd45c673fd4321a3b339e160abf68530684c09d28e413855fb6d",
+      "bytes": 140366
+    },
+    {
+      "path": "leroy2008_ReadMe.txt",
+      "url": "https://cdsarc.cds.unistra.fr/ftp/J/AJ/136/2782/ReadMe",
+      "sha256": "4a009dade546a513c3c382648aa542c9c6862cb08fd77015ca0974c171949239",
+      "bytes": 7668
+    },
+    {
+      "path": "leroy2008_sample.tsv",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/136/2782/sample&-out.all&-out.max=unlimited",
+      "sha256": "3b9d46b109f5bd50db7f67213b1c3d01bebf0006c8bbbd2d4a81207955b6f658",
+      "bytes": 8178
+    },
+    {
+      "path": "leroy2008_table7.tsv",
+      "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/AJ/136/2782/table7&-out.all&-out.max=unlimited",
+      "sha256": "21f8e061282c14d300d350caf3712acff684d0676a8b30e3df8f9676c5f790bd",
+      "bytes": 67266
+    },
+    {
+      "path": "DDO154_NA_MOM0_THINGS.FITS",
+      "url": "https://things.www3.mpia.de/Data_files/DDO154_NA_MOM0_THINGS.FITS",
+      "sha256": "49d84c9f3e9efa826ecf3c03fdba7bac4e22b627f3e5f704efe703b389031a7c",
+      "bytes": 4242240
+    },
+    {
+      "path": "NGC_2403_NA_MOM0_THINGS.FITS",
+      "url": "https://things.www3.mpia.de/Data_files/NGC_2403_NA_MOM0_THINGS.FITS",
+      "sha256": "93082ffbe2cade7d47a58567b16c761d1f8f3af38a142044964b60af1622e313",
+      "bytes": 16822080
+    },
+    {
+      "path": "NGC_3198_NA_MOM0_THINGS.FITS",
+      "url": "https://things.www3.mpia.de/Data_files/NGC_3198_NA_MOM0_THINGS.FITS",
+      "sha256": "6d98f314fa8b03bc2c048c84bdc629eccfa3f97b1f06ca4d52ce05162386448e",
+      "bytes": 4282560
+    }
+  ],
+  "sources": {
+    "sparc": "https://arxiv.org/abs/1606.09251",
+    "things_maps": "https://arxiv.org/abs/0810.2125",
+    "gas_comparison": "https://arxiv.org/abs/0810.2556",
+    "centers_position_angles": "https://arxiv.org/abs/0810.2100",
+    "leroy_dataset": "https://cdsarc.cds.unistra.fr/viz-bin/cat/J/AJ/136/2782"
+  },
+  "selection": [
+    "DDO154",
+    "NGC2403",
+    "NGC3198"
+  ],
+  "stellar_input": {
+    "source": "Published inclination-corrected SBdisk column in SPARC MassModels, multiplied by common M/L=0.5 Msun/Lsun. This is photometry, not density inverted from a rotation curve.",
+    "raw_dense_photometry_use": "Downloaded for audit only. A simple cos(kinematic inclination) correction to the uncorrected dense profile fails to reproduce published face-on SBdisk; its extra normalization is not inferred or fitted.",
+    "quality_audit": [
+      {
+        "name": "DDO154",
+        "dense_cos_kinematic_inclination_to_published_faceon_median": 0.48900886248385345,
+        "faceon_observations": 12,
+        "stellar_input_inner_radius_kpc": 0.49,
+        "stellar_input_outer_radius_kpc": 5.92,
+        "bulge_zero": true,
+        "stellar_mass_trapezoid_between_input_endpoints_msun": 18841040.634651203
+      },
+      {
+        "name": "NGC2403",
+        "dense_cos_kinematic_inclination_to_published_faceon_median": 0.7863897108255461,
+        "faceon_observations": 73,
+        "stellar_input_inner_radius_kpc": 0.16,
+        "stellar_input_outer_radius_kpc": 20.87,
+        "bulge_zero": true,
+        "stellar_mass_trapezoid_between_input_endpoints_msun": 4975444353.888399
+      },
+      {
+        "name": "NGC3198",
+        "dense_cos_kinematic_inclination_to_published_faceon_median": 0.7175127859697095,
+        "faceon_observations": 43,
+        "stellar_input_inner_radius_kpc": 0.32,
+        "stellar_input_outer_radius_kpc": 44.08,
+        "bulge_zero": true,
+        "stellar_mass_trapezoid_between_input_endpoints_msun": 18807967430.025944
+      }
+    ]
+  },
+  "gas_reduction": {
+    "input": "THINGS natural-weighted primary-beam corrected, residual-scaled, blanked moment-zero FITS images. Blank signal pixels inside image count as zero when averaging annuli.",
+    "units": "Input FITS BUNIT=JY/B*M/S; divide by1000 for Jy/beam km/s. Tb=(1.222e6/nu_GHz^2)/(Bmaj_arcsec*Bmin_arcsec) times flux. Sigma_atomic_with_He=0.020*cos(i)*integral(Tb dv), Msun/pc2, following Leroy2008EqA1. Already includes helium; do not multiply by1.33 or1.36 again.",
+    "beam": "Last AIPS CLEAN BMAJ/BMIN in FITS HISTORY, converted from degrees to arcsec; agrees with Walter2008Table6.",
+    "geometry": "WCS exact celestial positions, gnomonic tangent projection about deBlok2008Table2 centers; fixed PA from that table; fixed inclination and distance from SPARC. No radial warp model or tilted-ring re-fit.",
+    "bin_width": "20arcsec at SPARC distance, with minimum0.15kpc.",
+    "mean": "Full-annulus arithmetic average; azimuth_rms is spatial scatter, not a standard error or independent likelihood uncertainty. Signal_fraction is fraction nonzero in blanked map, not footprint coverage.",
+    "radial_stop": "Only complete annuli contained within FITS image. Among those, last mean Sigma_atomic_with_He>0.05Msun/pc2 plus three annuli, capped at image boundary. The0.05 value is a low-density bookkeeping cutoff, not a statistically determined SNR threshold. No channel-noise covariance reconstructed.",
+    "tails": "Density beyond last retained annulus is unmeasured in the adopted profile; any continuation is a model assumption handled by disk_model. NGC2403 ends at image footprint while Sigma remains0.617Msun/pc2 and its outermost SPARC velocities lie outside the complete-annulus range.",
+    "mass_check": "Map flux integral checked against Walter2008Table8. The HI-only map and annular masses in map_reduction.json use approximate conversion constants differing at~1%; both are kept. No renormalization to SPARC MHI or rotation velocities.",
+    "catalogue_fluxes_jy_kms": {
+      "DDO154": 82.1,
+      "NGC2403": 1054,
+      "NGC3198": 227
+    }
+  },
+  "molecular_gas": {
+    "source": "Leroy2008Table7 includes helium. Radius multiplied by D_SPARC/D_Leroy; surface density multiplied by cos(i_SPARC)/cos(i_Leroy). This amplitude correction does not redo the original tilted-ring averaging.",
+    "NGC3198": "Detected SigmaH2 values interpolated; tabulated upper limits (1Msun/pc2 with no measurement error), missing entries and radii outside coverage set to zero in baseline and flagged as such.",
+    "DDO154_NGC2403": "No resolved H2 profile in this table; zero is an adopted omission, not a measured zero.",
+    "stellar_column": "Leroy stellar surface densities are not used as mass inputs; SPARC face-on photometry supplies stars."
+  },
+  "vertical_structure": {
+    "stars_primary": "Lelli2016SecIII.3 uses an exponential vertical profile with z_d=0.196(R_d/kpc)^0.633 kpc. Metadata star_height_kpc stores this exponential scale only.",
+    "sech2_alternative": "deBlok2008SecV.2 uses rho proportional to sech^2(z/z0), z0=Rdisk/5; changing vertical shape or matching rms thickness is a modeling choice, not a direct height measurement.",
+    "gas": "SPARC and deBlok use thin gas disks. Finite gas height in GQUMOND is an adopted smooth-density assumption and must be varied."
+  },
+  "limitations": [
+    "Axisymmetric reconstruction smooths actual spiral structure and ignores outer warps, strongest for DDO154.",
+    "Gas and kinematics are from different observational compilations with differing HI fluxes; this is an explicit source systematic.",
+    "Outer HI profiles, unmeasured inner stellar density, M/L, distance, inclination and vertical structure are not fixed by the raw data alone.",
+    "These three galaxies are a selected controlled calculation, not a full SPARC fit or statistical sample."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "relative_kernel_changes": {
+    "quadrature128": 1.981409088155269e-14,
+    "z1h": 0.1632122181728452,
+    "z2h": 0.20648744004845068,
+    "background_fine": 1.288140534943128e-05,
+    "ell0": 2.489995099329128e-05
+  },
+  "max_omega2_change_over_kappa2": {
+    "quadrature128": 2.534923722428716e-13,
+    "z1h": 0.10045046068062374,
+    "z2h": 0.18154650413912946,
+    "background_fine": 4.088490550563077e-05,
+    "ell0": 8.88253724837015e-05
+  },
+  "scans": {
+    "whole_formal": {
+      "sample_count": 41811,
+      "negative_count": 0,
+      "minimum_omega2_kms2_kpc2": 125.96935448591114,
+      "minimum_at_radius_kpc": 12.0,
+      "minimum_at_wavelength_kpc": 7.2577014354610165,
+      "shortest_growth_time_myr": null,
+      "growth_time_scope": "1/sqrt(-omega^2) of the frozen operator only; no global growth rate."
+    },
+    "selected_formal": {
+      "sample_count": 9231,
+      "negative_count": 0,
+      "minimum_omega2_kms2_kpc2": 1359.0191420049207,
+      "minimum_at_radius_kpc": 4.5,
+      "minimum_at_wavelength_kpc": 5.973341181240627,
+      "shortest_growth_time_myr": null,
+      "growth_time_scope": "1/sqrt(-omega^2) of the frozen operator only; no global growth rate."
+    },
+    "whole_guarded": {
+      "sample_count": 27449,
+      "negative_count": 0,
+      "minimum_omega2_kms2_kpc2": 208.3892580234088,
+      "minimum_at_radius_kpc": 9.8,
+      "minimum_at_wavelength_kpc": 4.04625982352026,
+      "shortest_growth_time_myr": null,
+      "growth_time_scope": "1/sqrt(-omega^2) of the frozen operator only; no global growth rate."
+    },
+    "selected_guarded": {
+      "sample_count": 5894,
+      "negative_count": 0,
+      "minimum_omega2_kms2_kpc2": 1837.139794544115,
+      "minimum_at_radius_kpc": 4.5,
+      "minimum_at_wavelength_kpc": 2.096960591329847,
+      "shortest_growth_time_myr": null,
+      "growth_time_scope": "1/sqrt(-omega^2) of the frozen operator only; no global growth rate."
+    }
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "background_npz_sha256": "84ba443dd2916c415abd00f51f59c577b314afa384b372231ebcacd126eb8871",
+  "action_parameters": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 192,
+    "angular_count": 384,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001
+  },
+  "controls": {
+    "same_variation_flux_relative_error": 6.415305200361397e-16,
+    "pure_newtonian_symbol_error": 0.0,
+    "qumond_thin_nu_plus_half_dnu_relative_error": 3.9912899810506033e-16,
+    "newtonian_finite_height_integral_relative_error": 6.405193515400744e-08,
+    "newtonian_thin_kernel_error": 0.0,
+    "thin_order_of_limits": "Set ell=0 first, then h=0; the finite-ell thin-sheet limit is not asserted."
+  },
+  "refinement": {
+    "wavelength181_to361_max_change_in_min_omega2_over_kappa2": 5.700363794295983e-05,
+    "wavelength361_minimum_omega2_kms2_kpc2": 125.96296608358907,
+    "equilibrium1801_l768_to3001_l512_max_relative_kappa2_change": 5.59589092992141e-05,
+    "fine_equilibrium_npz_sha256": "f4c5bec64fe51bdfa799b87c7c98b7ba36321852330eabcc8a7194fef5bf4299",
+    "scope": "Each term is refined separately; positivity remains a frozen-operator diagnostic."
+  },
+  "assumptions": {
+    "status": "frozen_coefficient_local_WKB_diagnostic_not_global_stability",
+    "perturbation": "Axisymmetric radial plane wave exp[i(k_R x-omega t)]; fixed sech^2(z/h)/(2h) profile, h=source gas height; only atomic HI+He responds. Stars and H2 are rigid background.",
+    "dynamics": "Same existing planar isothermal gas closure, c_s=10 km/s, height-independent velocity and midplane force. kappa includes the same background pressure gradient. No vertical hydrostatic or vertical-mode solution.",
+    "action": "Same nu2, Q(0)=0, f=U/(U+ell^2 W), a0 and ell=0.1pc. Newtonian g and H include both finite-height source components; no imposed external field, matching this galaxy solver.",
+    "symbol": "D=g.g+ell^2 H:H; f=g.g/D; C=nu-Q(s^2)/s^2; N=dnu/dln(s); alpha=nu-(1-f)C; beta=f C. M(K)=alpha+ell^2 beta K^2+[f N+4(1-f)C](g.K)^2/(D K^2)+ell^4 f(N-4C)(H:KK)^2/(D K^2). Mixed imaginary terms cancel.",
+    "kernel": "Fhat(q)=pi*h*q/[2*sinh(pi*h*q/2)]. B(k)=2*k*integral_{-infinity}^{infinity} Fhat(q) M(k,q)/(k^2+q^2) dq/(2*pi). A single Fhat uses the midplane force, not the vertically averaged force (which would use Fhat^2 for constant coefficients).",
+    "dispersion": "omega^2=kappa^2+c_s^2*k^2-2*pi*G*Sigma_HIHe*abs(k)*B(k). Positive values apply only to this gas-only frozen-coefficient local model, not global m=2 stability or transient amplification.",
+    "freezing": "All action coefficients, g and H are held constant at each midplane point. Gradients of these coefficients in the linearized action operator are omitted. The finite-height source kernel is exact only for that frozen operator.",
+    "guards": "Report epsilon_R=max(1/R,|dlnSigma/dR|,|dlnkappa/dR|,|dlng_R/dR|)/k. Chosen screening guard epsilon_R<=0.1; vertical kernel change with coefficients frozen at z=h <=10%. These are heuristic ordering diagnostics, not error bounds or proof of WKB validity.",
+    "vertical_sensitivity": "Recompute the even-q kernel after freezing the actual background at z=h and 2h. These are sensitivity comparisons, not a vertically variable-coefficient solution; z=h contains only tanh(1)=76.2% of the gas column.",
+    "resolution": "R=0.5..12kpc; lambda=0.1..8kpc sampled analytically in the local kernel. Compare vertical quadrature128/256 and background1801/l192/theta384 versus3001/l320/theta512. Eight samples per wavelength of the existing source/gravity grid is reported only as global-grid comparability, not as a restriction on the analytic Fourier kernel.",
+    "Q_N": "Q_N=c_s*kappa/(pi*G*Sigma_HIHe) is a Newtonian razor-thin gas reference with the same actual rotation; Q_N>1 does not establish GQUMOND stability.",
+    "limitations": "No collisionless stellar response, multi-component modes, nonaxisymmetric modes, finite-annulus boundary eigenmodes, pattern speed or corotation calculation; no eigenvalue stability or nonlinear evolution claim.",
+    "sources": [
+      "https://arxiv.org/html/1808.10545",
+      "https://arxiv.org/abs/2305.01589",
+      "https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.roots_legendre.html"
+    ],
+    "context7": "Unavailable in current tool catalog; official primary documentation consulted."
+  },
+  "Q_N_range": [
+    3.1567427058337545,
+    24.723706870821808
+  ],
+  "global_stability_established": false,
+  "runtime_seconds": 4.377260600000227,
+  "numerical_evaluation": {
+    "checks": {
+      "analytic_and_newtonian_controls": true,
+      "quadrature_kernel": true,
+      "newtonian_background_kernel": true,
+      "wavelength_minimum": true,
+      "equilibrium_kappa2": true
+    },
+    "all_pass": true,
+    "scope": "Numerical evaluation of the frozen local model only; not physical or global stability."
+  },
+  "physical_parameters_and_margins": {
+    "sound_kms": 10.0,
+    "gas_height_kpc": 0.19724576426847062,
+    "radius_count": 231,
+    "wavelength_count": 181,
+    "wavelength_range_kpc": [
+      0.1,
+      8.0
+    ],
+    "minimum_omega2_over_kappa2_formal": 0.5308384097404399,
+    "minimum_omega2_over_kappa2_guarded": 0.6363029250196144,
+    "minimum_omega2_over_kappa2_selected_guarded": 1.071597150183558,
+    "guarded_wavelength_extent_kpc": [
+      0.1,
+      4.145973185687288
+    ],
+    "guarded_extent_scope": "Extent over all radii; not every radius supports every wavelength in this interval."
+  }
+}

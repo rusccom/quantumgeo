@@ -1,0 +1,586 @@
+{
+  "audit_date": "2026-12-10",
+  "window_covered": "2026-10-01 to 2026-12-10",
+  "iris_von_neumann": {
+    "paper": "arXiv:2612.05431 (Dec 3, 2026)",
+    "cases": [
+      {
+        "L": 12,
+        "ell": 6,
+        "delta": 0.0,
+        "modular_quotient_residual": 0.025866426797578838,
+        "araki_relative_entropy": 0.0005453226424692939,
+        "iris_integral_relative_entropy": 0.0005745825615117972,
+        "iris_araki_rel_diff": 0.05365616015870974,
+        "iris_hausdorff_from_diagonal": 0.006359822838806045,
+        "total_variation_distance": 0.008994147712948009
+      },
+      {
+        "L": 16,
+        "ell": 6,
+        "delta": 0.0,
+        "modular_quotient_residual": 0.009037019751090853,
+        "araki_relative_entropy": 0.000245697881050645,
+        "iris_integral_relative_entropy": 0.0002772764854698358,
+        "iris_araki_rel_diff": 0.12852615693776204,
+        "iris_hausdorff_from_diagonal": 0.005170382516213326,
+        "total_variation_distance": 0.007312025077090995
+      },
+      {
+        "L": 20,
+        "ell": 6,
+        "delta": 0.0,
+        "modular_quotient_residual": 0.0092592319944906,
+        "araki_relative_entropy": 0.00025307753916715525,
+        "iris_integral_relative_entropy": 0.0002844907196228033,
+        "iris_araki_rel_diff": 0.12412472698693316,
+        "iris_hausdorff_from_diagonal": 0.0053170608859027845,
+        "total_variation_distance": 0.007519459616856396
+      },
+      {
+        "L": 12,
+        "ell": 6,
+        "delta": 0.5,
+        "modular_quotient_residual": 0.02820802107511269,
+        "araki_relative_entropy": 0.0015496590637398668,
+        "iris_integral_relative_entropy": 0.0015789703257848805,
+        "iris_araki_rel_diff": 0.018914652087585904,
+        "iris_hausdorff_from_diagonal": 0.012108346233401701,
+        "total_variation_distance": 0.017123787461185827
+      },
+      {
+        "L": 16,
+        "ell": 6,
+        "delta": 0.5,
+        "modular_quotient_residual": 0.041194638338200355,
+        "araki_relative_entropy": 0.0017789413657859797,
+        "iris_integral_relative_entropy": 0.0018083286779427955,
+        "iris_araki_rel_diff": 0.016519550740691134,
+        "iris_hausdorff_from_diagonal": 0.014116014126634359,
+        "total_variation_distance": 0.019963058624536564
+      },
+      {
+        "L": 20,
+        "ell": 6,
+        "delta": 0.5,
+        "modular_quotient_residual": 0.04468819820713141,
+        "araki_relative_entropy": 0.0020598026996464435,
+        "iris_integral_relative_entropy": 0.002089127148182006,
+        "iris_araki_rel_diff": 0.014236532722573714,
+        "iris_hausdorff_from_diagonal": 0.01547588922778219,
+        "total_variation_distance": 0.021886212435713294
+      },
+      {
+        "L": 12,
+        "ell": 6,
+        "delta": 0.8,
+        "modular_quotient_residual": 0.025731245431456357,
+        "araki_relative_entropy": 0.001454314334051535,
+        "iris_integral_relative_entropy": 0.0014836124857575868,
+        "iris_araki_rel_diff": 0.020145680352631014,
+        "iris_hausdorff_from_diagonal": 0.011790465111455237,
+        "total_variation_distance": 0.016674235667306737
+      },
+      {
+        "L": 16,
+        "ell": 6,
+        "delta": 0.8,
+        "modular_quotient_residual": 0.039996667994736654,
+        "araki_relative_entropy": 0.0017317372046219952,
+        "iris_integral_relative_entropy": 0.0017611003292382866,
+        "iris_araki_rel_diff": 0.016955877911452956,
+        "iris_hausdorff_from_diagonal": 0.01393388483812884,
+        "total_variation_distance": 0.01970548891462661
+      },
+      {
+        "L": 20,
+        "ell": 6,
+        "delta": 0.8,
+        "modular_quotient_residual": 0.044283910665958125,
+        "araki_relative_entropy": 0.002043236981527815,
+        "iris_integral_relative_entropy": 0.002072554122318929,
+        "iris_araki_rel_diff": 0.014348380073461864,
+        "iris_hausdorff_from_diagonal": 0.015382992341725429,
+        "total_variation_distance": 0.021754836399549546
+      }
+    ],
+    "max_frenkel_iris_relative_error": 0.12852615693776204
+  },
+  "near_inclusions_obstruction": {
+    "paper": "openai/math Near-Inclusions-of-von-Neumann-Algebras (Oct 5-6, 2026)",
+    "companion": "openai/math Family 290 Bounded-recovery-for-modular-spectral-averages",
+    "fourier_moments": {
+      "t": 0.5,
+      "S0": 13.0,
+      "S1": 16.0,
+      "C_exact": 68778.66666666666,
+      "C_upper_2S02_S12": 86528.0
+    },
+    "sequence": [
+      {
+        "n": 4,
+        "commutator_norm_nu": 1.4142135623730951,
+        "near_inclusion_gap_upper": 97267.72320193831,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 1.4142135623730951,
+        "matrix_commuting_distance_lower_bound": 0.1464466094067262
+      },
+      {
+        "n": 8,
+        "commutator_norm_nu": 0.76536686473018,
+        "near_inclusion_gap_upper": 52640.9124669888,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.7653668647301801,
+        "matrix_commuting_distance_lower_bound": 0.30865828381745497
+      },
+      {
+        "n": 16,
+        "commutator_norm_nu": 0.39018064403225666,
+        "near_inclusion_gap_upper": 26836.1044556799,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.39018064403225666,
+        "matrix_commuting_distance_lower_bound": 0.40245483899193585
+      },
+      {
+        "n": 32,
+        "commutator_norm_nu": 0.19603428065912124,
+        "near_inclusion_gap_upper": 13482.976444693479,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.19603428065912124,
+        "matrix_commuting_distance_lower_bound": 0.45099142983521967
+      },
+      {
+        "n": 64,
+        "commutator_norm_nu": 0.09813534865483696,
+        "near_inclusion_gap_upper": 6749.618433348145,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.09813534865483697,
+        "matrix_commuting_distance_lower_bound": 0.4754661628362908
+      },
+      {
+        "n": 128,
+        "commutator_norm_nu": 0.04908245704582551,
+        "near_inclusion_gap_upper": 3375.8259523358174,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.04908245704582554,
+        "matrix_commuting_distance_lower_bound": 0.48772938573854363
+      },
+      {
+        "n": 256,
+        "commutator_norm_nu": 0.024543076571440905,
+        "near_inclusion_gap_upper": 1688.04008248161,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.024543076571440923,
+        "matrix_commuting_distance_lower_bound": 0.49386423085713976
+      },
+      {
+        "n": 1024,
+        "commutator_norm_nu": 0.006135913525932587,
+        "near_inclusion_gap_upper": 422.0199510956087,
+        "exel_loring_winding_kappa": 1.0,
+        "group_commutator_dist_to_I": 0.006135913525932555,
+        "matrix_commuting_distance_lower_bound": 0.49846602161851683
+      }
+    ],
+    "asymptotic_gap_limit": 0.0,
+    "persistent_winding_invariant": 1
+  },
+  "holographic_cone_uv_divergence": {
+    "paper": "arXiv:2611.21726 (Nov 16, 2026)",
+    "bell_pair_AB_divergence_coeff": 2.0,
+    "critical_1d_rings": [
+      {
+        "L": 28,
+        "block_m": 4,
+        "ju_czech_eq14_value": 14.112712949750428,
+        "mmi_value": 0.0069010609582162985
+      },
+      {
+        "L": 56,
+        "block_m": 8,
+        "ju_czech_eq14_value": 17.06739884712752,
+        "mmi_value": 0.0016096352032837213
+      },
+      {
+        "L": 112,
+        "block_m": 16,
+        "ju_czech_eq14_value": 20.059289092035073,
+        "mmi_value": 0.0003983342463786954
+      },
+      {
+        "L": 224,
+        "block_m": 32,
+        "ju_czech_eq14_value": 23.06000717602172,
+        "mmi_value": 9.935099175306661e-05
+      }
+    ],
+    "area_law_2d_qwz_chern": [
+      {
+        "boundary_len": 2,
+        "ju_czech_eq14_value": 46.569872686430614,
+        "mmi_superbalanced_value": 0.006812458397654986
+      },
+      {
+        "boundary_len": 4,
+        "ju_czech_eq14_value": 68.45179969567306,
+        "mmi_superbalanced_value": 0.0061344900892663645
+      },
+      {
+        "boundary_len": 6,
+        "ju_czech_eq14_value": 90.15447278101206,
+        "mmi_superbalanced_value": 0.00662956467310849
+      },
+      {
+        "boundary_len": 8,
+        "ju_czech_eq14_value": 111.85057213563357,
+        "mmi_superbalanced_value": 0.00721864290295926
+      },
+      {
+        "boundary_len": 10,
+        "ju_czech_eq14_value": 133.54622986660598,
+        "mmi_superbalanced_value": 0.007818552357708342
+      }
+    ],
+    "qwz_2d_linear_area_divergence_slope": 10.867574340015564
+  },
+  "cat0_and_nonlocal_modular": {
+    "papers": [
+      "openai/math Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors (Nov 24, 2026)",
+      "arXiv:2611.21739 (Arias & Fondevila, Nov 16, 2026)",
+      "arXiv:2612.09766 (Casini & Saba, Dec 6, 2026)"
+    ],
+    "cat0_berg_nikolaev_tests": [
+      {
+        "L": 24,
+        "delta": 0.0,
+        "chord_control": {
+          "quartets": 10626,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0
+        },
+        "arc_circle": {
+          "quartets": 10626,
+          "cat0_st_violations": 3810,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 10626,
+          "cat0_st_violations": 744,
+          "cat0_st_worst_ratio": 1.0611194385017892
+        },
+        "entropy_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 84,
+          "cat0_st_worst_ratio": 1.0033017509110356
+        },
+        "arrival_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 2412,
+          "cat0_st_worst_ratio": 2.9433170473987413
+        }
+      },
+      {
+        "L": 80,
+        "delta": 0.0,
+        "chord_control": {
+          "quartets": 1581580,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0000000000000004
+        },
+        "arc_circle": {
+          "quartets": 1581580,
+          "cat0_st_violations": 514380,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 1581580,
+          "cat0_st_violations": 10760,
+          "cat0_st_worst_ratio": 1.0643776944315624
+        },
+        "entropy_coarse": {
+          "quartets": 246820,
+          "cat0_st_violations": 620,
+          "cat0_st_worst_ratio": 1.000218018724914
+        },
+        "arrival_coarse": {
+          "quartets": 246820,
+          "cat0_st_violations": 214420,
+          "cat0_st_worst_ratio": 2.2169239076214105
+        }
+      },
+      {
+        "L": 160,
+        "delta": 0.0,
+        "chord_control": {
+          "quartets": 26294360,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0000000000000004
+        },
+        "arc_circle": {
+          "quartets": 26294360,
+          "cat0_st_violations": 8314280,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 26294360,
+          "cat0_st_violations": 48960,
+          "cat0_st_worst_ratio": 1.0645827135871482
+        },
+        "entropy_coarse": {
+          "quartets": 3675240,
+          "cat0_st_violations": 2360,
+          "cat0_st_worst_ratio": 1.0000582107716145
+        },
+        "arrival_coarse": {
+          "quartets": 3675240,
+          "cat0_st_violations": 3148080,
+          "cat0_st_worst_ratio": 2.1114707989142625
+        }
+      },
+      {
+        "L": 20,
+        "delta": 0.5,
+        "chord_control": {
+          "quartets": 4845,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0000000000000004
+        },
+        "arc_circle": {
+          "quartets": 4845,
+          "cat0_st_violations": 1850,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 4845,
+          "cat0_st_violations": 520,
+          "cat0_st_worst_ratio": 1.0683598271494716
+        },
+        "entropy_coarse": {
+          "quartets": 825,
+          "cat0_st_violations": 50,
+          "cat0_st_worst_ratio": 1.0047188449199789
+        },
+        "arrival_coarse": {
+          "quartets": 825,
+          "cat0_st_violations": 750,
+          "cat0_st_worst_ratio": 2.9388087272319154
+        }
+      },
+      {
+        "L": 24,
+        "delta": 0.5,
+        "chord_control": {
+          "quartets": 10626,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0
+        },
+        "arc_circle": {
+          "quartets": 10626,
+          "cat0_st_violations": 3810,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 10626,
+          "cat0_st_violations": 816,
+          "cat0_st_worst_ratio": 1.0695757968969337
+        },
+        "entropy_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 96,
+          "cat0_st_worst_ratio": 1.0044080888517517
+        },
+        "arrival_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 2418,
+          "cat0_st_worst_ratio": 2.9019081356838026
+        }
+      },
+      {
+        "L": 24,
+        "delta": 0.8,
+        "chord_control": {
+          "quartets": 10626,
+          "cat0_st_violations": 0,
+          "cat0_st_worst_ratio": 1.0
+        },
+        "arc_circle": {
+          "quartets": 10626,
+          "cat0_st_violations": 3810,
+          "cat0_st_worst_ratio": 2.0
+        },
+        "entropy_all": {
+          "quartets": 10626,
+          "cat0_st_violations": 912,
+          "cat0_st_worst_ratio": 1.0781599672652307
+        },
+        "entropy_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 108,
+          "cat0_st_worst_ratio": 1.0068529112451212
+        },
+        "arrival_coarse": {
+          "quartets": 2730,
+          "cat0_st_violations": 2454,
+          "cat0_st_worst_ratio": 2.9399788596730123
+        }
+      }
+    ],
+    "massive_interval_kernels": [
+      {
+        "mL": 0.05,
+        "correlator_product_offdiag_ratio": 0.9792809438080604,
+        "top_eigenvalue_nu2": 179.1398911113969
+      },
+      {
+        "mL": 0.5,
+        "correlator_product_offdiag_ratio": 0.9617410697944095,
+        "top_eigenvalue_nu2": 91.06492697742003
+      },
+      {
+        "mL": 1.0,
+        "correlator_product_offdiag_ratio": 0.9485932324982503,
+        "top_eigenvalue_nu2": 66.14878242073468
+      },
+      {
+        "mL": 2.0,
+        "correlator_product_offdiag_ratio": 0.9269106922443244,
+        "top_eigenvalue_nu2": 43.86568867987626
+      },
+      {
+        "mL": 3.0,
+        "correlator_product_offdiag_ratio": 0.908532708353397,
+        "top_eigenvalue_nu2": 32.83372049235159
+      }
+    ],
+    "maxwell_spherical_modular_locality_filter": [
+      {
+        "spacetime_D": 3,
+        "spatial_d": 2,
+        "maxwell_stress_trace_factor_4_minus_D": 1,
+        "conformal_invariant": false,
+        "ball_modular_flow_angular_local": false,
+        "radial_wilson_loop_nonlocality": true
+      },
+      {
+        "spacetime_D": 4,
+        "spatial_d": 3,
+        "maxwell_stress_trace_factor_4_minus_D": 0,
+        "conformal_invariant": true,
+        "ball_modular_flow_angular_local": true,
+        "radial_wilson_loop_nonlocality": false
+      },
+      {
+        "spacetime_D": 5,
+        "spatial_d": 4,
+        "maxwell_stress_trace_factor_4_minus_D": -1,
+        "conformal_invariant": false,
+        "ball_modular_flow_angular_local": false,
+        "radial_wilson_loop_nonlocality": false
+      },
+      {
+        "spacetime_D": 6,
+        "spatial_d": 5,
+        "maxwell_stress_trace_factor_4_minus_D": -2,
+        "conformal_invariant": false,
+        "ball_modular_flow_angular_local": false,
+        "radial_wilson_loop_nonlocality": false
+      }
+    ]
+  },
+  "horizon_type_ii_and_null_cone": {
+    "papers": [
+      "arXiv:2611.22731 (Tsilioukas, Nov 17, 2026)",
+      "arXiv:2611.34924 (Chandrasekaran, Nov 25, 2026)",
+      "arXiv:2612.11352 (Longo & Palumbo, Dec 7, 2026)"
+    ],
+    "desitter_observed": {
+      "lambda_m_minus2": 1.090432732162236e-52,
+      "horizon_area_m2": 3.4572615743406164e+53,
+      "S_dS": 3.3086626208981175e+122,
+      "tsilioukas_topological_constant_at_planck_alpha": 12.566370614359172,
+      "required_alpha_GB_in_planck_units_to_match_S_dS": 2.632950055696606e+121,
+      "topological_constant_explains_10_122_without_tuning": false
+    },
+    "null_cone_causal_diamond_desitter": {
+      "bekenstein_hawking_s": 3.3086626208981175e+122,
+      "radiative_graviton_log_d_bound": 7.757814017889193e+91,
+      "radiative_to_bh_fraction": 2.3446978150293783e-31,
+      "sen_chandrasekaran_1loop_log_term": -1329.0606263806678
+    },
+    "null_cone_schwarzschild_solar_mass": {
+      "bekenstein_hawking_s": 1.0488914254904616e+77,
+      "radiative_graviton_log_d_bound": 5.828380565111831e+57,
+      "radiative_to_bh_fraction": 5.556705320940612e-20,
+      "sen_chandrasekaran_1loop_log_term": -835.5004139583722
+    },
+    "charged_sector_entropy_shifts": {
+      "U1_abelian": {
+        "statistical_dim": 1.0,
+        "delta_S_gibbs": 0.0
+      },
+      "SU2_spin_half_k2": {
+        "statistical_dim": 1.4142135623730951,
+        "delta_S_gibbs": 0.3465735902799727
+      },
+      "SU3_fundamental_large_k": {
+        "statistical_dim": 3.0,
+        "delta_S_gibbs": 1.0986122886681098
+      },
+      "Haagerup_minimal": {
+        "statistical_dim": 3.302775637731995,
+        "delta_S_gibbs": 1.1947632172871094
+      }
+    }
+  },
+  "mixed_mond_gravity_inertia": {
+    "paper": "arXiv:2610.21699 (Milgrom, Oct 15, 2026)",
+    "sparc_points": 2681,
+    "family_scan": [
+      {
+        "eta": 0.0,
+        "a0_fit_m_s2": 1.7367349851148633e-10,
+        "sparc_log_rms_dex": 0.14253220419452428,
+        "gravity_sector_mars_precession_mas_cy": -0.0003178480062759424,
+        "gravity_efe_quadrupole_factor_vs_pure_mg": 1.0,
+        "cluster_profile_physical": false,
+        "cluster_mass_drop_fraction": 0.43863816478238116
+      },
+      {
+        "eta": 0.25,
+        "a0_fit_m_s2": 1.6981575698421002e-10,
+        "sparc_log_rms_dex": 0.14111430244198125,
+        "gravity_sector_mars_precession_mas_cy": -0.0002279132741040807,
+        "gravity_efe_quadrupole_factor_vs_pure_mg": 0.75,
+        "cluster_profile_physical": false,
+        "cluster_mass_drop_fraction": 0.4146869519384877
+      },
+      {
+        "eta": 0.5,
+        "a0_fit_m_s2": 1.6693440084437265e-10,
+        "sparc_log_rms_dex": 0.14004948384454088,
+        "gravity_sector_mars_precession_mas_cy": -0.00014682975550797529,
+        "gravity_efe_quadrupole_factor_vs_pure_mg": 0.5,
+        "cluster_profile_physical": false,
+        "cluster_mass_drop_fraction": 0.39642008350877256
+      },
+      {
+        "eta": 0.75,
+        "a0_fit_m_s2": 1.6467492552699008e-10,
+        "sparc_log_rms_dex": 0.13921673702527324,
+        "gravity_sector_mars_precession_mas_cy": -7.144097054853177e-05,
+        "gravity_efe_quadrupole_factor_vs_pure_mg": 0.25,
+        "cluster_profile_physical": false,
+        "cluster_mass_drop_fraction": 0.3824272808542809
+      },
+      {
+        "eta": 1.0,
+        "a0_fit_m_s2": 1.6284086645165842e-10,
+        "sparc_log_rms_dex": 0.1385461201286809,
+        "gravity_sector_mars_precession_mas_cy": -0.0,
+        "gravity_efe_quadrupole_factor_vs_pure_mg": 0.0,
+        "cluster_profile_physical": false,
+        "cluster_mass_drop_fraction": 0.3711318840586503
+      }
+    ]
+  }
+}

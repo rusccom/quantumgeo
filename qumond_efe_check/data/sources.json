@@ -1,0 +1,111 @@
+{
+  "verified_on": "2026-09-14",
+  "external_field": {
+    "mean_m_s2": 2.32e-10,
+    "sigma_m_s2": 1.6e-11,
+    "one_sigma_range_m_s2": [2.16e-10, 2.48e-10],
+    "primary_range_m_s2": [2.0e-10, 2.48e-10],
+    "formal_3sigma_range_m_s2": [1.84e-10, 2.8e-10],
+    "measurement": "Magnitude of the Solar System barycentre acceleration from Gaia EDR3 quasar astrometry; physical total field, not the Newtonian baryonic field.",
+    "uncertainty": "Gaia Table 2 gives bootstrap one-sigma uncertainties; magnitude is a Euclidean norm and can be biased. Formal three-sigma range is an arithmetic sensitivity range, not a new joint confidence interval.",
+    "primary_range_basis": "Desmond et al. 2024 Section 3.3 use [2.00,2.48]e-10 m/s^2 or a Gaussian with mean 2.32e-10 and sigma 0.16e-10 truncated above 2.48e-10; their Galactic-kinematic reasoning disfavors a larger upper field.",
+    "galactic_direction_degrees": {"longitude": 358.9, "longitude_sigma": 4.1, "latitude": -3.3, "latitude_sigma": 4.6},
+    "galactic_disk_surface_density_msun_pc2": 47.0,
+    "disk_mapping": "g_ext = nu(sqrt(g_N_ext^2 + (2*pi*G*Sigma_b)^2)/a0) * g_N_ext",
+    "disk_mapping_status": "Park et al. 2026 Eq. 12 gives an approximate disk correction, not an exact solution for the Milky Way.",
+    "surface_density_basis": "Park et al. 2026 use 47 Msun/pc^2 from Bland-Hawthorn and Gerhard 2016. McKee, Parravano and Hollenbach 2015 give 47.1 +/- 3.4 Msun/pc^2 integrated over all height.",
+    "references": ["gaia2021", "desmond2024", "park2026", "mckee2015"]
+  },
+  "cassini": {
+    "hees2014": {
+      "mean_s2": 3e-27,
+      "sigma_s2": 3e-27,
+      "sigma_level": 1,
+      "source_location": "PDF page 7, Table I and Eq. 12; potential definition on page 2, Eq. 6.",
+      "data": "Cassini tracking May 2004-April 2013 with DE430-era dynamical modeling.",
+      "qualification": "Published fitted uncertainty; spacecraft-orbit correlations and outlier weighting addressed, subset stability checked. No additional separately quantified universal systematic-error budget.",
+      "reference": "hees2014"
+    },
+    "park2026": {
+      "mean_s2": 1.6e-27,
+      "sigma_s2": 1.8e-27,
+      "sigma_level": 1,
+      "source_location": "arXiv v2 PDF page 7, Table I and Section III B; potential Eq. 6.",
+      "data": "All data used for DE440, Cassini ranging through August 2017 and SAT441 post-reconstruction orbit, fitting Q2 simultaneously with ephemeris parameters.",
+      "qualification": "Recommended All Data solution. Subset estimates (-1.6 +/- 3.6) and (-2.4 +/- 3.9), all in 1e-27 s^-2. Formal fitted one-sigma uncertainty with stability checks.",
+      "reference": "park2026"
+    },
+    "combination_policy": "Display separately. The 2014 and 2026 estimates share Cassini observations and are not independent likelihoods to multiply."
+  },
+  "conventions": {
+    "potential": "Phi = -GM/r - Q2/2 * ((e_hat dot x)^2 - r^2/3)",
+    "acceleration": "a_anomalous = Q2 * ((e_hat dot x)*e_hat - x/3)",
+    "Q2_from_q": "Q2 = -3*a0^(3/2)*q/(2*sqrt(GM))",
+    "dimensionless_physical_field": "eta = g_ext/a0",
+    "dimensionless_newtonian_field": "eN = g_N_ext/a0; eN*nu(eN)=eta in the algebraic spherical mapping",
+    "standard_mapping": "For mu(x)=x/sqrt(1+x^2), eN=eta^2/sqrt(1+eta^2)",
+    "q_integral": "q = (3/2) integral_0^infinity dv integral_-1^1 dxi [nu(sqrt(eN^2+v^4+2*eN*v^2*xi))-1]*[eN*(3*xi-5*xi^3)+v^2*(1-3*xi^2)]",
+    "scope": "QUMOND with the Sun as the internal source and uniform external Newtonian field; conversion from measured physical Galactic field uses an explicit approximate Galactic mapping.",
+    "source_location": "Desmond et al. 2024 Eqs. 10-12; Park et al. 2026 Eqs. 6, 9, 12; Hees et al. 2014 Eqs. 6 and 8."
+  },
+  "benchmarks": {
+    "hees2016_nu2": [
+      {"a0_m_s2": 1.6e-10, "ge_m_s2": 1.9e-10, "eta_table": 1.2, "minus_q": 0.1, "Q2_s2": 2.6e-26},
+      {"a0_m_s2": 1.6e-10, "ge_m_s2": 2.4e-10, "eta_table": 1.5, "minus_q": 0.113, "Q2_s2": 3.0e-26}
+    ],
+    "hees2016_location": "Table 2, arXiv PDF page 8 (published MNRAS page 454). Values, including eta, are rounded; use a tolerance appropriate to the published precision.",
+    "park2026_RAR_disk": {
+      "interpolation": "nu_RAR(y) = 1/(1-exp(-sqrt(y)))",
+      "a0_m_s2": 1.02e-10,
+      "ge_m_s2": 2.32e-10,
+      "surface_density_msun_pc2": 47,
+      "eN_spherical": 1.643,
+      "eN_disk": 1.659,
+      "Q2_spherical_s2": 3.387e-26,
+      "Q2_disk_s2": 3.411e-26,
+      "source_location": "Park et al. 2026 v2 PDF page 9, Section IV B 1; this benchmark uses the RAR function, not nu2."
+    }
+  },
+  "references": {
+    "hees2014": {
+      "title": "Constraints on MOND theory from radio tracking data of the Cassini spacecraft",
+      "authors": "A. Hees, W. M. Folkner, R. A. Jacobson, R. S. Park",
+      "url": "https://arxiv.org/abs/1402.6950",
+      "doi": "10.1103/PhysRevD.89.102002",
+      "pdf_file": "hees2014_cassini.pdf"
+    },
+    "hees2016": {
+      "title": "Combined Solar System and rotation curve constraints on MOND",
+      "url": "https://arxiv.org/abs/1510.01369",
+      "doi": "10.1093/mnras/stv2330",
+      "pdf_file": "hees2016_combined.pdf"
+    },
+    "gaia2021": {
+      "title": "Gaia Early Data Release 3: Acceleration of the Solar System from Gaia astrometry",
+      "url": "https://arxiv.org/abs/2012.02036",
+      "doi": "10.1051/0004-6361/202039734",
+      "source_location": "Table 2, arXiv PDF page 14; all uncertainties are one-sigma bootstrap estimates.",
+      "pdf_file": "gaia2021_acceleration.pdf"
+    },
+    "desmond2024": {
+      "title": "On the tension between the Radial Acceleration Relation and Solar System quadrupole in modified gravity MOND",
+      "authors": "H. Desmond, A. Hees, B. Famaey",
+      "url": "https://arxiv.org/html/2401.04796v2",
+      "pdf_file": "desmond2024_tension.pdf"
+    },
+    "park2026": {
+      "title": "Improved constraints on modified Newtonian gravity from Cassini radio tracking data",
+      "authors": "R. S. Park, A. Hees, B. Famaey, H. Desmond, A. Durakovic",
+      "url": "https://arxiv.org/abs/2602.17884v2",
+      "doi": "10.1103/r7n8-kw38",
+      "version_date": "2026-07-28",
+      "pdf_file": "park2026_cassini.pdf"
+    },
+    "mckee2015": {
+      "title": "Stars, Gas, and Dark Matter in the Solar Neighborhood",
+      "authors": "C. F. McKee, A. Parravano, D. J. Hollenbach",
+      "url": "https://arxiv.org/abs/1509.05334",
+      "source_location": "Abstract; total baryonic surface density 47.1 +/- 3.4 Msun/pc^2."
+    }
+  }
+}

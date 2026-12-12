@@ -1,0 +1,255 @@
+{
+  "scope": {
+    "purpose": "Production SBP(4,2) evolution operator used directly; no galaxy or self-gravity stability claim.",
+    "operator": "Fourth-order centered interior, second-order first/last four rows, positive diagonal H. HD+D^T H=diag(-1,0,...,0,1).",
+    "boundary": "Only S=0 at both endpoints. These degrees of freedom remain eliminated from the state, equivalent to an H-orthogonal homogeneous boundary projection. U,V remain free; no damping or extra wall condition.",
+    "equations": "m=0, no perturbation gravity, Gamma=R Sigma0=1, Omega=30, kappa^2=4 Omega^2, cs=10. U_t=2Omega V-cs^2 D S; V_t=-2Omega U; S_t=-D U in the interior, with km/s/kpc converted to Myr^-1.",
+    "energy": "E=sum H Gamma(|U|^2+|V|^2+cs^2|S|^2). The semidiscrete operator is skew-adjoint in this positive metric. S_edge=0 sets the pressure boundary energy flux to zero. This statement is limited to this solid-body no-gravity control.",
+    "wave": "Same analytic sine density and cosine epicyclic-pressure velocities as analytic_wave.py: R=1..5 kpc, epsilon=.001, k=2pi/4 kpc^-1, initial U=V=0. No SBP2 modified-wavenumber formula is used.",
+    "separation": "Spatial error uses expm(t A) versus the continuum solution at 2 Myr samples through 200 Myr. Temporal error uses production RK4 versus this same SBP4 semidiscrete solution. Expm one-step recurrence is checked against direct expm(200 A).",
+    "order_guard": "Boundary derivative accuracy is 2, interior accuracy 4; a fourth-order global solution claim is not assumed. Report the measured max-norm and energy-norm spatial rates.",
+    "reference": "https://ntrs.nasa.gov/api/citations/20140004064/downloads/20140004064.pdf#page=34",
+    "expm_documentation": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.expm.html",
+    "context7": "Unavailable in the tool catalog; primary SBP paper and official SciPy documentation consulted."
+  },
+  "fluid_scheme": "SBP(4,2)",
+  "algebraic": [
+    {
+      "nodes": 9,
+      "SBP_max_absolute_residual": 2.220446049250313e-16,
+      "metric_minimum": 0.17708333333333334,
+      "energy_skew_adjoint_relative_residual": 2.0354389458926198e-16,
+      "polynomial_errors": {
+        "boundary_degrees_0_to_2": [
+          3.885780586188048e-16,
+          4.440892098500626e-16,
+          0.0
+        ],
+        "interior_degrees_0_to_4": [
+          0.0,
+          2.220446049250313e-16,
+          2.220446049250313e-16,
+          0.0,
+          5.551115123125783e-17
+        ],
+        "coordinate": "x=(R-Rin)/(Rout-Rin), derivative with respect to x"
+      },
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "density_endpoints_after_step": 0.0
+    },
+    {
+      "nodes": 65,
+      "SBP_max_absolute_residual": 2.220446049250313e-16,
+      "metric_minimum": 0.022135416666666668,
+      "energy_skew_adjoint_relative_residual": 4.070877891785238e-16,
+      "polynomial_errors": {
+        "boundary_degrees_0_to_2": [
+          3.1086244689504383e-15,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14
+        ],
+        "interior_degrees_0_to_4": [
+          0.0,
+          5.10702591327572e-15,
+          2.6645352591003757e-15,
+          4.440892098500626e-15,
+          2.6645352591003757e-15
+        ],
+        "coordinate": "x=(R-Rin)/(Rout-Rin), derivative with respect to x"
+      },
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "density_endpoints_after_step": 0.0
+    },
+    {
+      "nodes": 129,
+      "SBP_max_absolute_residual": 2.220446049250313e-16,
+      "metric_minimum": 0.011067708333333334,
+      "energy_skew_adjoint_relative_residual": 4.070877891785238e-16,
+      "polynomial_errors": {
+        "boundary_degrees_0_to_2": [
+          6.217248937900877e-15,
+          2.842170943040401e-14,
+          3.552713678800501e-15
+        ],
+        "interior_degrees_0_to_4": [
+          0.0,
+          9.992007221626409e-15,
+          5.329070518200751e-15,
+          9.769962616701378e-15,
+          5.329070518200751e-15
+        ],
+        "coordinate": "x=(R-Rin)/(Rout-Rin), derivative with respect to x"
+      },
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "density_endpoints_after_step": 0.0
+    },
+    {
+      "nodes": 257,
+      "SBP_max_absolute_residual": 2.220446049250313e-16,
+      "metric_minimum": 0.005533854166666667,
+      "energy_skew_adjoint_relative_residual": 4.070877891785238e-16,
+      "polynomial_errors": {
+        "boundary_degrees_0_to_2": [
+          1.2434497875801753e-14,
+          5.329070518200751e-15,
+          5.684341886080802e-14
+        ],
+        "interior_degrees_0_to_4": [
+          0.0,
+          2.042810365310288e-14,
+          1.0658141036401503e-14,
+          2.042810365310288e-14,
+          1.0658141036401503e-14
+        ],
+        "coordinate": "x=(R-Rin)/(Rout-Rin), derivative with respect to x"
+      },
+      "zero_state_after_step": 0.0,
+      "zero_forcing": 0.0,
+      "density_endpoints_after_step": 0.0
+    }
+  ],
+  "exact_rational": {
+    "nodes": 17,
+    "nonzero_entries_in_exact_rational_SBP_residual": 0,
+    "scope": "Rational reconstruction of the implemented h=1 stencil, denominator limit 10000; floating identity is checked independently on all control grids."
+  },
+  "spatial": [
+    {
+      "nodes": 65,
+      "max_scaled_U_V_S": [
+        0.0003913343759066922,
+        0.00038227577623412695,
+        0.0003071212606070876
+      ],
+      "max_normalized_energy_norm_error": 0.00017589755178063423,
+      "max_expm_energy_drift": 7.815970093361102e-14,
+      "expm_direct_consistency": 1.0562212861059059e-13
+    },
+    {
+      "nodes": 129,
+      "max_scaled_U_V_S": [
+        5.081768091762164e-05,
+        4.77635492303341e-05,
+        4.387271868307283e-05
+      ],
+      "max_normalized_energy_norm_error": 2.2495367253838713e-05,
+      "max_expm_energy_drift": 1.5054624213917123e-13,
+      "expm_direct_consistency": 2.0469737016526324e-13
+    },
+    {
+      "nodes": 257,
+      "max_scaled_U_V_S": [
+        6.205706212358136e-06,
+        5.830245667498568e-06,
+        5.590758959753692e-06
+      ],
+      "max_normalized_energy_norm_error": 2.8100474434733754e-06,
+      "max_expm_energy_drift": 7.605027718682322e-14,
+      "expm_direct_consistency": 3.016961951530367e-13
+    }
+  ],
+  "temporal": [
+    {
+      "nodes": 257,
+      "step_myr": 1.0,
+      "max_scaled_U_V_S": [
+        5.527557314318789e-07,
+        3.758511160287248e-07,
+        2.475646016311672e-07
+      ],
+      "max_relative_energy_drift_all_steps": 1.1599169069675952e-08,
+      "density_endpoints_final": 0.0
+    },
+    {
+      "nodes": 257,
+      "step_myr": 0.5,
+      "max_scaled_U_V_S": [
+        3.67046394526057e-08,
+        2.3340798694856946e-08,
+        1.802083796857007e-08
+      ],
+      "max_relative_energy_drift_all_steps": 3.626116074073593e-10,
+      "density_endpoints_final": 0.0
+    },
+    {
+      "nodes": 257,
+      "step_myr": 0.25,
+      "max_scaled_U_V_S": [
+        2.3067596823574815e-09,
+        1.4601210865383685e-09,
+        1.139634719059257e-09
+      ],
+      "max_relative_energy_drift_all_steps": 1.1332490501558823e-11,
+      "density_endpoints_final": 0.0
+    }
+  ],
+  "convergence": {
+    "errors": {
+      "spatial_max_norm": [
+        0.0003913343759066922,
+        5.081768091762164e-05,
+        6.205706212358136e-06
+      ],
+      "spatial_energy_norm": [
+        0.00017589755178063423,
+        2.2495367253838713e-05,
+        2.8100474434733754e-06
+      ],
+      "temporal_max_norm": [
+        5.527557314318789e-07,
+        3.67046394526057e-08,
+        2.3067596823574815e-09
+      ]
+    },
+    "observed_orders": {
+      "spatial_max_norm": [
+        2.944999402054004,
+        3.033663234806343
+      ],
+      "spatial_energy_norm": [
+        2.96703557757989,
+        3.0009615266686227
+      ],
+      "temporal_max_norm": [
+        3.9126077433661393,
+        3.9920228133480484
+      ]
+    },
+    "error_scales": "U,V divided by cs*epsilon; S divided by epsilon. Energy norm divided by initial state energy norm. Max over 2 Myr samples through 200 Myr."
+  },
+  "validation": {
+    "checks": {
+      "exact_rational_SBP": true,
+      "floating_algebra_and_BC": true,
+      "polynomial_exactness": true,
+      "positive_metric": true,
+      "expm_energy_and_reference": true,
+      "RK4_energy_drift": true,
+      "RK4_order": true,
+      "spatial_improves_beyond_second_order": true,
+      "corotation_regular_and_correct_phase": true,
+      "forcing_sign_and_units": true
+    },
+    "all_pass": true,
+    "scope": "Only the stated no-gravity analytical control and the SBP operator identities; these are not convergence or stability gates for the galaxy calculation."
+  },
+  "corotation": {
+    "mode": 2,
+    "pattern_kms_kpc": 30.0,
+    "all_radii_at_corotation": true,
+    "finite_operator": true,
+    "zero_state_after_step": 0.0,
+    "pattern_derivative_relative_error": 1.0279564586948087e-09,
+    "scope": "Regular finite initial-value operator and the correct advection sign at Omega=Omega_p; no stationary corotation solution or global stability claim."
+  },
+  "forcing": {
+    "relative_linear_potential_acceleration_error": 3.5294449763549423e-15,
+    "scope": "Phi_star=a R: radial acceleration -a and azimuthal -im a, including complex phase and Myr conversion."
+  },
+  "production_operator_sha256_n257": "24524062889a788ed0119d57a111c9af8cb35fc547fc4f2076f540895d3cf66a",
+  "runtime_seconds": 3.2380481000000145,
+  "dynamics_sha256": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2"
+}

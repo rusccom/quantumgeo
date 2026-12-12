@@ -1,0 +1,38 @@
+{
+  "from": "l512",
+  "to": "r3001",
+  "selected": {
+    "domain_kpc": [
+      2.0,
+      4.5
+    ],
+    "max_complex_amplitude_change": {
+      "U": 0.027695068949270252,
+      "V": 0.017739343036315275,
+      "S": 0.0019382733090508053
+    },
+    "max_density_fraction": {
+      "l512": 0.5956337847247622,
+      "r3001": 0.5975701291733959
+    },
+    "density_change_over_refined_peak": 0.003243591361790408,
+    "within_selected_targets": true
+  },
+  "whole": {
+    "domain_kpc": [
+      0.5,
+      12.0
+    ],
+    "max_complex_amplitude_change": {
+      "U": 0.10858203333394138,
+      "V": 0.08657673965177731,
+      "S": 0.00486572216033697
+    },
+    "max_density_fraction": {
+      "l512": 1.377804920517041,
+      "r3001": 1.3826666626043194
+    },
+    "density_change_over_refined_peak": 0.0035190854686350413,
+    "within_selected_targets": false
+  }
+}

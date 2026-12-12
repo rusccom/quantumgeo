@@ -1,0 +1,52 @@
+[
+  {
+    "path": "gqumond_kinematics_check\\data\\NGC_2403_NA_MOM1_THINGS.FITS",
+    "url": "https://things.www3.mpia.de/Data_files/NGC_2403_NA_MOM1_THINGS.FITS",
+    "bytes": 16822080,
+    "sha256": "d0a8d698d1e2685e8cc3d6f03642dacbc30202bc4c2daa20dd14a25a0ccbca1a",
+    "shape": [
+      1,
+      1,
+      2048,
+      2048
+    ],
+    "header": {
+      "BUNIT": "METR/SEC",
+      "CTYPE1": "RA---SIN",
+      "CTYPE2": "DEC--SIN",
+      "CTYPE3": "STOKES",
+      "CDELT1": -0.0002777777845,
+      "CDELT2": 0.0002777777845,
+      "BMAJ": null,
+      "BMIN": null,
+      "BPA": null,
+      "SPECSYS": null,
+      "VELREF": 2
+    }
+  },
+  {
+    "path": "gqumond_kinematics_check\\data\\NGC_2403_RO_MOM1_THINGS.FITS",
+    "url": "https://things.www3.mpia.de/Data_files/NGC_2403_RO_MOM1_THINGS.FITS",
+    "bytes": 16822080,
+    "sha256": "29e3808e47286b230607a88a51d5174e62baa1b83a981a04aa45c1d4ee6f85a6",
+    "shape": [
+      1,
+      1,
+      2048,
+      2048
+    ],
+    "header": {
+      "BUNIT": "METR/SEC",
+      "CTYPE1": "RA---SIN",
+      "CTYPE2": "DEC--SIN",
+      "CTYPE3": "STOKES",
+      "CDELT1": -0.0002777777845,
+      "CDELT2": 0.0002777777845,
+      "BMAJ": null,
+      "BMIN": null,
+      "BPA": null,
+      "SPECSYS": null,
+      "VELREF": 2
+    }
+  }
+]

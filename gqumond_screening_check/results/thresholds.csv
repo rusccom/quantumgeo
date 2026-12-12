@@ -1,0 +1,4 @@
+sigma_level,ell_pc,target_Q2_s2,g_external_m_s2,meaning
+1,0.15537538912273938,3.4e-27,2.32e-10,Crossing of quoted Cassini upper interval at fixed model and calibration; not a measured length.
+2,0.10006926992245721,5.1999999999999996e-27,2.32e-10,Crossing of quoted Cassini upper interval at fixed model and calibration; not a measured length.
+3,0.0730402930418958,7e-27,2.32e-10,Crossing of quoted Cassini upper interval at fixed model and calibration; not a measured length.

@@ -1,0 +1,179 @@
+{
+  "checked_on": "2026-09-14",
+  "references": {
+    "bekenstein_milgrom_1984": {
+      "title": "Does the missing mass problem signal the breakdown of Newtonian gravity?",
+      "authors": "J. Bekenstein and M. Milgrom",
+      "year": 1984,
+      "url": "https://adsabs.harvard.edu/pdf/1984ApJ...286....7B",
+      "doi_url": "https://doi.org/10.1086/162570",
+      "equations": ["(2b)", "(3)", "(5)", "Section V"],
+      "source_role": "Primary AQUAL action, field equation, curl correction, and external-field effect.",
+      "evidence": [
+        "Page 8: L = -integral[rho Phi + a0^2 F(|grad Phi|^2/a0^2)/(8 pi G)] d^3x.",
+        "Equation (3): div[mu(|grad Phi|/a0) grad Phi] = 4 pi G rho, with mu(x) = F'(x^2).",
+        "Equation (5): mu(g/a0) g_vector = gN_vector + curl(h). Page 9: the curl term vanishes in spherical, planar and cylindrical symmetry.",
+        "Section V: a constant external gravitational field changes internal dynamics even without tidal gradients."
+      ],
+      "scope": "The local one-potential action is an additional completion. The paper does not derive this action from the detector-temperature formula."
+    },
+    "milgrom_2010": {
+      "title": "Quasi-linear formulation of MOND",
+      "authors": "M. Milgrom",
+      "year": 2010,
+      "url": "https://arxiv.org/html/0911.5464",
+      "equations": ["(3)", "(5)", "(6)", "(8)", "Section II.1"],
+      "source_role": "Primary counterexample to uniqueness of field completion from a spherical acceleration relation.",
+      "evidence": [
+        "Equation (3) introduces Phi and auxiliary PhiN in a distinct two-potential action.",
+        "Equations (5)-(6): Laplacian(PhiN) = 4 pi G rho; Laplacian(Phi) = div[nu(|grad PhiN|/a0) grad PhiN].",
+        "Equation (8) projects the algebraic field nu gN onto a potential field by a curl correction.",
+        "For one-dimensional symmetry AQUAL and QUMOND share y = x mu(x) and nu(y) = 1/mu(x), but differ in general."
+      ],
+      "scope": "An algebraic acceleration map is generally not conservative and does not specify a complete gravitational theory."
+    },
+    "blanchet_novak_2011": {
+      "title": "External field effect of modified Newtonian dynamics in the Solar system",
+      "authors": "L. Blanchet and J. Novak",
+      "year": 2011,
+      "url": "https://arxiv.org/html/1010.1349",
+      "equations": ["(32)", "(34b)", "(37a)", "Table 1", "Appendix A"],
+      "source_role": "Primary nonlinear AQUAL calculation of the Solar-system quadrupole.",
+      "evidence": [
+        "Equation (34b): standard mu2(x) = x/sqrt(1+x^2).",
+        "Table 1: with a0 = 1.2e-10 m/s^2, ge = 1.9e-10 m/s^2 and M = one solar mass, AQUAL mu2 gives Q2 = 2.2e-26 s^-2 and dimensionless q2 = 0.19.",
+        "Equation (37a): Q2 = (a0/r0) q2(ge/a0), r0 = sqrt(GM/a0).",
+        "Equation (32) and Appendix A exhibit anisotropy in the external-field-dominated internal potential."
+      ],
+      "scope": "The published AQUAL number is not evaluated at the project's fitted a0. The QUMOND quadrupole integral is not an exact AQUAL solver."
+    },
+    "desmond_hees_famaey_2024": {
+      "title": "On the tension between the Radial Acceleration Relation and Solar System quadrupole in modified gravity MOND",
+      "authors": "H. Desmond, A. Hees and B. Famaey",
+      "year": 2024,
+      "url": "https://arxiv.org/html/2401.04796v2",
+      "equations": ["(10)-(12)", "Section 3.3 and footnote 6"],
+      "source_role": "Clarifies the different accuracy status of QUMOND and AQUAL quadrupole calculations.",
+      "evidence": [
+        "Equation (12) is exact within QUMOND; AQUAL requires solving the nonlinear Poisson equation.",
+        "Compared published n = 1, 2, 5, 20 cases give a larger Q2 in AQUAL; the difference is below 1e-27 s^-2 except n = 1, where it is about 25 percent."
+      ],
+      "scope": "The comparison of those cases is not a universal inequality for all interpolating functions and external fields."
+    },
+    "jacobson_1995": {
+      "title": "Thermodynamics of Spacetime: The Einstein Equation of State",
+      "authors": "T. Jacobson",
+      "year": 1995,
+      "url": "https://arxiv.org/html/gr-qc/9504004",
+      "pdf_url": "https://arxiv.org/pdf/gr-qc/9504004",
+      "archive_path": "field_equation_check/data/jacobson1995.pdf",
+      "sha256": "85ed65e912baf62c27923dbf0e4b420ed444c4a253cb33f0a7763285b1271c4c",
+      "equations": ["(1)-(6)", "paragraph before (1)"],
+      "source_role": "Defines heat, temperature, horizon entropy and boost-normalization cancellation in the local Clausius construction.",
+      "evidence": [
+        "The same accelerated observer measures temperature and heat flux. Both scale together when the boost Killing generator is rescaled.",
+        "Equation (2): deltaQ = -kappa integral lambda T_ab k^a k^b d lambda dA.",
+        "Equation (5): deltaA = -integral lambda R_ab k^a k^b d lambda dA.",
+        "With S = alpha A and T = hbar kappa/(2 pi), equation (6) has coefficient 2 pi/(hbar alpha)."
+      ],
+      "scope": "The audit retains area entropy, the original heat definition, local equilibrium and all local null directions. It is not a no-go result for altered entropy, extra fields or nonequilibrium gravity."
+    },
+    "jacobson_1997": {
+      "title": "Comment on Accelerated Detectors and Temperature in (Anti) de Sitter Spaces",
+      "authors": "T. Jacobson",
+      "year": 1997,
+      "url": "https://arxiv.org/html/gr-qc/9709048",
+      "pdf_url": "https://arxiv.org/pdf/gr-qc/9709048",
+      "archive_path": "field_equation_check/data/jacobson1997.pdf",
+      "sha256": "c47350d0aa250e2d4649468de6c5d38a9ef6091d0661fba0b73c8d8f9e1f21f7",
+      "equations": ["(1)-(4)"],
+      "source_role": "Primary explanation of detector temperature through Killing normalization and Tolman redshift.",
+      "evidence": [
+        "Equation (3): rho = Z^-1 exp(-2 pi H_B) for the chosen boost generator.",
+        "If the Killing norm is N on the observer's orbit, H'_B = H_B/N and T' = T/N = 1/(2 pi N).",
+        "The norm N is inverse to sqrt(a^2+R^-2), yielding the de Sitter detector temperature."
+      ],
+      "scope": "Proper detector acceleration a must not be identified with arbitrary boost normalization kappa while leaving heat flux unchanged."
+    },
+    "deser_levin_1997": {
+      "title": "Accelerated Detectors and Temperature in (Anti) de Sitter Spaces",
+      "authors": "S. Deser and O. Levin",
+      "year": 1997,
+      "url": "https://arxiv.org/html/gr-qc/9706018",
+      "equations": ["(7)-(8)"],
+      "source_role": "Primary detector-temperature calculation in de Sitter spacetime.",
+      "evidence": [
+        "Equation (8): 2 pi T = sqrt(R^-2+a^2), where a is the detector's constant proper four-acceleration.",
+        "The embedding-space acceleration obeys a5^2 = R^-2+a^2."
+      ],
+      "scope": "The temperature result is not an equation of gravitational or inertial response. Replacing the constant de Sitter scale by instantaneous FRW H(z) requires a separate assumption."
+    },
+    "milgrom_1999": {
+      "title": "The modified dynamics as a vacuum effect",
+      "authors": "M. Milgrom",
+      "year": 1999,
+      "url": "https://arxiv.org/html/astro-ph/9805346",
+      "pdf_url": "https://arxiv.org/pdf/astro-ph/9805346",
+      "archive_path": "dm_paper/novelty/milgrom1999.pdf",
+      "sha256": "f8c3f6f014ea88eb331110fa44dcae82b86982087374f4383f3a05ecaf4002b4",
+      "equations": ["(6)", "(8)-(11)", "Section IV"],
+      "source_role": "Prior temperature-excess and standard-mu2 motivations, with explicit unresolved-mechanism caveats.",
+      "evidence": [
+        "Equation (6): T(a) = sqrt(a^2+Lambda/3)/(2 pi). Equations (8)-(9) discuss DeltaT.",
+        "Equations (10)-(11) associate a temperature derivative with mu(x) = x/sqrt(1+x^2).",
+        "From equation (6), the precisely normalized identity is 2 pi dT/da = a/sqrt(a^2+Lambda/3).",
+        "The author does not supply the inertia mechanism or establish the extension from constant linear acceleration to circular motion or general cosmology."
+      ],
+      "scope": "The mu2 shape has prior literature. Its identification with a mechanical response remains a postulate; the equation-(10) derivative normalization must be read consistently with equation (6)."
+    },
+    "milgrom_2023_gqumond": {
+      "title": "Generalizations of quasilinear MOND (QUMOND)",
+      "authors": "M. Milgrom",
+      "year": 2023,
+      "url": "https://arxiv.org/html/2305.01589",
+      "doi_url": "https://doi.org/10.1103/PhysRevD.108.084005",
+      "equations": ["(6)-(9)", "Section II.2"],
+      "source_role": "Example of additional field-theory freedom and possible suppression of Solar-system effects.",
+      "evidence": [
+        "The generalized action can depend on higher derivatives of the auxiliary Newtonian potential.",
+        "Examples can suppress subgalactic and inner-Solar-system MOND effects relative to QUMOND.",
+        "After equation (8), the paper states that even one-dimensional configurations need not obey a universal algebraic acceleration relation."
+      ],
+      "scope": "GQUMOND does not automatically preserve the exact full-T spherical law. It is an example of model freedom, not a completion derived from this project's premises."
+    }
+  },
+  "local_evidence": [
+    {"path": "Этапы/План — тёмная материя.md", "line": 27, "claim": "Original proposed step: substitute the de Sitter detector temperature into the Clausius derivation.", "status": "original_proposal_not_a_completed_derivation"},
+    {"path": "Этапы/План — тёмная материя.md", "line": 47, "claim": "The updated plan recognizes the acceleration-length comparison as dimensional motivation, not failure of Einstein equations.", "status": "explicit_limitation"},
+    {"path": "Этапы/План — тёмная материя.md", "line": 49, "claim": "Temperature ratios and the FRW H(z) substitution are stated to be separate phenomenological assumptions.", "status": "explicit_limitation"},
+    {"path": "Этапы/План — тёмная материя.md", "line": 57, "claim": "A finite wedge of size c^2/a is invoked to retain a correction, without deriving its physical selection.", "status": "unproved_extra_hypothesis"},
+    {"path": "dm_paper/paper/main.tex", "line": 87, "claim": "The article starts from the local Jacobson Clausius construction and area entropy.", "status": "starting_assumption"},
+    {"path": "dm_paper/paper/main.tex", "line": 106, "claim": "The temperature ratio is identified with quasi-static mechanical response as a phenomenological step.", "status": "postulate_not_derived"},
+    {"path": "dm_paper/paper/main.tex", "line": 108, "claim": "The article explicitly says the identification is neither unique nor a covariant field equation.", "status": "explicit_limitation"},
+    {"path": "dm_paper/paper/main.tex", "line": 111, "claim": "Replacing the constant de Sitter scale by FRW H(z) is an adiabatic ansatz.", "status": "explicit_limitation"},
+    {"path": "dm_paper/code/forms.py", "line": 19, "claim": "The implemented full-T algebraic map solves mu(g/a0) g = gbar with standard mu2.", "status": "implemented_algebraic_relation"}
+  ],
+  "assumptions": [
+    {"id": "one_potential", "statement": "There is one physical scalar potential Phi and acceleration is -grad Phi."},
+    {"id": "static", "statement": "Only the static nonrelativistic field sector is being reconstructed; no relativistic or time-dependent theory is inferred."},
+    {"id": "spatial_locality", "statement": "The free field action is the integral of a spatially local density."},
+    {"id": "first_derivatives", "statement": "The density depends only on first spatial derivatives of Phi, excluding higher gradients and nonlocal kernels."},
+    {"id": "rotational_invariance", "statement": "The field sector is rotationally invariant, so its single-gradient dependence is through |grad Phi|^2."},
+    {"id": "homogeneity", "statement": "There is no explicit spatial-coordinate dependence in the free field density."},
+    {"id": "potential_shift_symmetry", "statement": "There is no explicit Phi dependence in the free field density; adding a constant to Phi leaves the field equation unchanged."},
+    {"id": "no_extra_fields", "statement": "No additional dynamical fields enter the field action or matter coupling."},
+    {"id": "no_background_fields", "statement": "No additional preferred vector, tensor, medium or externally prescribed field enters the local free action. An external acceleration may still enter through boundary conditions."},
+    {"id": "fixed_a0", "statement": "a0 is a fixed positive constant in this static reconstruction, not a space-dependent field or a derived cosmological evolution law."},
+    {"id": "minimal_matter_coupling", "statement": "Matter couples through -rho Phi with ordinary kinetic action; no derivative or additional-field matter couplings are added."},
+    {"id": "spherical_matching", "statement": "The prescribed spherical relation mu(g/a0) g = gbar fixes F'(X) = mu(sqrt(X)), up to an additive constant in F."}
+  ],
+  "conclusion_limits": [
+    "Restricted AQUAL uniqueness is conditional on all listed assumptions; it is not uniqueness among all gravitational theories.",
+    "For full-T mu2 the reconstructed density is F(X) = sqrt(X(1+X)) - asinh(sqrt(X)) plus a constant.",
+    "Replacing only T by sqrt(kappa^2+H^2)/(2 pi), while retaining the original Jacobson heat flux, area entropy and equilibrium conditions, introduces kappa-dependent focusing. For alpha = 1/(4G), the coefficient is 8 pi G times kappa/sqrt(kappa^2+H^2), not its inverse.",
+    "That temperature-only substitution fails boost-normalization independence at fixed H. This is a restricted consistency obstruction, not a general no-go theorem for thermodynamic or modified gravity.",
+    "Detector proper acceleration and the normalization of an auxiliary boost generator are different quantities; temperature and heat must be defined using the same generator.",
+    "Changing entropy, heat balance, equilibrium assumptions, field content or inertia can leave this restricted construction, but requires an explicit new model and separate derivation.",
+    "External-field-dominated AQUAL linearization demonstrates environmental dependence; it is not the inner-Solar-system quadrupole calculation."
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "kernel": "kernel_n513_outer12p0_height",
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "run_file": "evolution_n513_outer12p0_height_static_sbp42.npz",
+  "run_sha256": "29595d8d6e4d90a0f6e92a0ea3b7b53ab48f22c899ae39b80c852c6826dfe2b4",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 513,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625,
+    "receiver_order": 64,
+    "background_spacing_kpc": 0.005
+  },
+  "pattern_kms_kpc": 0.0,
+  "state_scale_factor": 1.0,
+  "fluid_scheme": "SBP(4,2)",
+  "saved_fluid_operator_sha256": "27469fca53f8619a85cee8befeef759ef7bc6d05ded8afd0ef481acc51cf4baf",
+  "spatial_validation": {
+    "available": true,
+    "report_file": "height_spatial_summary.json",
+    "report_sha256": "3ebda2cb3a56c2a9638d25fc4fd0d24e0c88a05d808a2a5ca2217757cf412e8d",
+    "whole_domain_prediction_validated": false,
+    "scope": "Passing a full-equation residual screen cannot override failed spatial convergence; selected-region time horizons are reported separately."
+  },
+  "spatial_derivative": "Natural CubicSpline through saved state nodes; original analytic background derivatives. SBP closure is reported separately.",
+  "time_derivative": "right_hand_side/KMS_KPC_TO_MYR minus i*m*Omega_p times each amplitude, at fixed inertial theta.",
+  "ramp_scope": "The applicability times depend on this prescribed 50Myr smooth ramp and zero initial perturbation; they are not measured galaxy ages or pattern lifetimes.",
+  "gravity_scope": "Exact action evaluated on instantaneous m0+m2 sources, projected onto m0,m2,m4. Same prescribed sech\u00b2 height and source interpolation; higher potential harmonics remain unassessed.",
+  "operator_scope": "Checks these saved state directions only, not operator-norm convergence, all-direction kernel accuracy or a global energy identity.",
+  "pattern_scope": "Pattern0 and literature-inspired21.3467/30.9965 are conditional sensitivities, not identified measurements of the observed IRAC m2.",
+  "projection": {
+    "kind": "fixed_gas_height_average_v1",
+    "receiver_height_kpc": 0.19724576426847062,
+    "receiver_order": 64,
+    "background_spacing_kpc": 0.005,
+    "height_quadrature": {
+      "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+      "height_extent": 20.0,
+      "omitted_weight": 8.496708510583178e-18,
+      "quadrature_weight_sum": 1.0000000000000224
+    },
+    "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+    "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+    "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+  },
+  "gravity": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001,
+    "radial_refinement": {
+      "inner_kpc": 0.25,
+      "outer_kpc": 12.5,
+      "step_kpc": 0.0025
+    }
+  },
+  "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+  "kernel_npz_sha256": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+  "input_artifact_sha256": {
+    "kernel_n513_outer12p0_height.json": "2d6fdebaa3e169e76064ec4810911fe327817c62898a253a9ad53960ce132108",
+    "kernel_n513_outer12p0_height.npz": "c3f3c678b509e31028d4843558a6281d3ee063be7a1c00d618423c77dfe03c78",
+    "evolution_n513_outer12p0_height_static_sbp42.npz": "29595d8d6e4d90a0f6e92a0ea3b7b53ab48f22c899ae39b80c852c6826dfe2b4",
+    "evolution_n513_outer12p0_height_static_sbp42.json": "87610db24e3a8846bdcfe7f2d08abcd513b2762fb45ec4a60f498bcf152feada"
+  },
+  "status": "completed_height_static_weak300_full_action_screen",
+  "selection": {
+    "kind": "fixed_final_weak_control",
+    "saved_index": 150,
+    "selected_time_myr": 300.0,
+    "state_scale_factor": 1.0
+  },
+  "time_myr": 300.0,
+  "amplitudes": {
+    "max_density_fraction": 0.01985253952300928,
+    "max_velocity_fraction": 0.012162776703724754,
+    "minimum_density_over_axisymmetric": 0.9801474604769908,
+    "positive_density": true,
+    "passes_amplitude_gate": true,
+    "scope": "Necessary amplitude screen only, evaluated on the continuum interpolation."
+  },
+  "residuals": {
+    "whole_domain": {
+      "full_total": {
+        "max_euler_over_full_monopole_force": 0.0002574220706869176,
+        "peak_euler_radius_kpc": 0.64599609375,
+        "max_interior_euler_over_full_monopole_force": 0.0002574220706869176,
+        "max_log_continuity_over_omega": 0.0017619905007659675,
+        "peak_log_continuity_radius_kpc": 0.5000000000000001,
+        "max_conservative_continuity_over_omega": 0.0017619905007659675,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 2051,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "continuum_linear_truncation": {
+        "max_euler_over_full_monopole_force": 5.483769471134866e-05,
+        "peak_euler_radius_kpc": 0.53369140625,
+        "max_interior_euler_over_full_monopole_force": 5.483769471134866e-05,
+        "max_log_continuity_over_omega": 0.0013340582876911842,
+        "peak_log_continuity_radius_kpc": 0.5000000000000001,
+        "max_conservative_continuity_over_omega": 0.0013340582876911842,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 2051,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "fluid_nonlinear_remainder": {
+        "max_euler_over_full_monopole_force": 0.00022597406979113748,
+        "peak_euler_radius_kpc": 0.64599609375,
+        "max_interior_euler_over_full_monopole_force": 0.00022597406979113748,
+        "max_log_continuity_over_omega": 0.0004931965814854507,
+        "peak_log_continuity_radius_kpc": 0.71337890625,
+        "max_conservative_continuity_over_omega": 0.0004872709373428447,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 2051,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "nonlinear_gravity_remainder": {
+        "max_euler_over_full_monopole_force": 1.6244709691091993e-07,
+        "peak_euler_radius_kpc": 0.5,
+        "max_interior_euler_over_full_monopole_force": 1.6244709691091993e-07,
+        "max_log_continuity_over_omega": 0.0,
+        "peak_log_continuity_radius_kpc": 0.5000000000000001,
+        "max_conservative_continuity_over_omega": 0.0,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 2051,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      }
+    },
+    "selected_region": {
+      "full_total": {
+        "max_euler_over_full_monopole_force": 6.493161478668874e-05,
+        "peak_euler_radius_kpc": 2.01611328125,
+        "max_interior_euler_over_full_monopole_force": 6.493161478668874e-05,
+        "max_log_continuity_over_omega": 0.00034609271269440847,
+        "peak_log_continuity_radius_kpc": 2.57763671875,
+        "max_conservative_continuity_over_omega": 0.0003446611149068707,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 445,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "continuum_linear_truncation": {
+        "max_euler_over_full_monopole_force": 1.457042837357332e-05,
+        "peak_euler_radius_kpc": 2.01611328125,
+        "max_interior_euler_over_full_monopole_force": 1.457042837357332e-05,
+        "max_log_continuity_over_omega": 0.00029038409850549383,
+        "peak_log_continuity_radius_kpc": 2.01611328125,
+        "max_conservative_continuity_over_omega": 0.00029038409850549383,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 445,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "fluid_nonlinear_remainder": {
+        "max_euler_over_full_monopole_force": 5.1444842951142764e-05,
+        "peak_euler_radius_kpc": 2.010498046875,
+        "max_interior_euler_over_full_monopole_force": 5.1444842951142764e-05,
+        "max_log_continuity_over_omega": 0.0002016133684498616,
+        "peak_log_continuity_radius_kpc": 2.583251953125,
+        "max_conservative_continuity_over_omega": 0.00020053437826445512,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 445,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      },
+      "nonlinear_gravity_remainder": {
+        "max_euler_over_full_monopole_force": 8.244537711816741e-08,
+        "peak_euler_radius_kpc": 3.627685546875,
+        "max_interior_euler_over_full_monopole_force": 8.244537711816741e-08,
+        "max_log_continuity_over_omega": 0.0,
+        "peak_log_continuity_radius_kpc": 2.0048828125,
+        "max_conservative_continuity_over_omega": 0.0,
+        "continuity_endpoints_excluded": true,
+        "radial_samples": 445,
+        "angular_samples": 256,
+        "continuity_scope": "Open-annulus residual of the reconstructed fields, including one-sided interior boundary limits. Endpoint continuity equations are not imposed."
+      }
+    }
+  },
+  "sbp_linear_closure": {
+    "max_complex_euler_bound_over_monopole": 1.9778116243918827e-17,
+    "max_continuity_over_omega_interior": 9.932880189412323e-17,
+    "scope": "Algebraic closure of the saved semidiscrete equations; no continuum accuracy claim."
+  },
+  "source_expansion_error": {
+    "max_monopole_change_over_axisymmetric_force": 6.434847852922407e-08,
+    "peak_m2_change_over_peak_linear_m2_force": 9.990523770904632e-08,
+    "peak_m4_over_peak_linear_m2_force": 7.592953469777003e-05,
+    "max_m4_over_full_monopole_force": 1.4038307548361193e-07,
+    "scope": "Full nonlinear action projected onto m0,m2,m4 versus its analytic tangent; m6 and higher are not included."
+  },
+  "gravity_gradient_discretization": {
+    "kernel_potential_superposition_error_over_peak": 1.6301771250885767e-10,
+    "sbp_radial_force_error_over_peak_linear_m2_force": 0.001186566126158357,
+    "cubic_radial_force_error_over_peak_linear_m2_force": 0.005306664706162064,
+    "sbp_radial_force_error_over_axisymmetric_force": 2.1937944437437334e-06,
+    "scope": "Same nodal potential versus the analytic tangent radial force; independent of nonlinear source expansion."
+  },
+  "instantaneous_stellar_strength": 0.005,
+  "gates": {
+    "passes_amplitude_gate": true,
+    "passes_full_equation_residual_screen": true,
+    "passes_both_screens": true,
+    "euler_threshold": 0.1,
+    "log_continuity_threshold": 0.1,
+    "is_nonlinear_solution": false,
+    "scope": "Necessary screens of a linear candidate, not numerical convergence, nonlinear closure or observational validation."
+  },
+  "full_action_azimuth_count": 32,
+  "arrays_sha256": "a0fd18684da1c7ce9adff49fc055dd5714028865c05f433eec7c1d80b28299a9",
+  "code_sha256_at_start": {
+    "ngc2403_evolution_check/kernel.py": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b",
+    "ngc2403_evolution_check/source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check/provenance.py": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3",
+    "ngc2403_evolution_check/config.py": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5",
+    "ngc2403_gravity_response/__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_gravity_response/inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response/solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response/action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response/harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response/newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response/weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response/linear.py": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de",
+    "ngc2403_gravity_response/receiver.py": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+    "ngc2403_evolution_check/height_fields.py": "e288e1c860ceb9cad5a101b467b50c3eb585f3389a26b303f1940c8f26b7718f",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "gqumond_disk_check/density_profile.py": "0cbd0424a7ad0982d1a3fd999197f08e75e765824d11b39cd16976a2d50bb637",
+    "gqumond_disk_check/disk_model.py": "75b3e314b95756241b566f02d14b961a33a127ea6a442803a38e81366fda0cca",
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "gqumond_screening_check/response.py": "8a445f602fa2cd12082c4f95f6d13c7b5bbdb89e68be9c0da2c01b83a48413f1",
+    "qumond_efe_check/quadrupole.py": "34a91ea152d54dccea9b7f8e5dbf09e57a4adfa6384724363c6a1715f0ca0a93",
+    "ngc2403_evolution_check\\run.py": "cc7323946f82a702e6f1e134b184ba4dfce652f64034fdf1734774fe0262a471",
+    "ngc2403_evolution_check\\full_gate_run.py": "eea23fd409d1e96d2436cfb59e12b4c35755743c2c9ff018d1f6925bd85e1594",
+    "ngc2403_evolution_check\\full_equations.py": "a1636e8d5012e29003a55496f0ed92e48af2293d6838d180ee9c0937ee511a22",
+    "ngc2403_evolution_check\\dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2",
+    "ngc2403_evolution_check\\radial_derivative.py": "a58407816e18531bf1e0afdc424cbecb3dc66de1cc0db05e8cfe5a9c896db7ca",
+    "ngc2403_response_check\\background.py": "77f6913c332f8d05e204a93573d52737c57d79e11e7190d5a646891bffcd4b30"
+  },
+  "code_sha256_at_save": {
+    "ngc2403_evolution_check/kernel.py": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b",
+    "ngc2403_evolution_check/source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check/provenance.py": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3",
+    "ngc2403_evolution_check/config.py": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5",
+    "ngc2403_gravity_response/__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_gravity_response/inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response/solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response/action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response/harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response/newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response/weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response/linear.py": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de",
+    "ngc2403_gravity_response/receiver.py": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+    "ngc2403_evolution_check/height_fields.py": "e288e1c860ceb9cad5a101b467b50c3eb585f3389a26b303f1940c8f26b7718f",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "gqumond_disk_check/density_profile.py": "0cbd0424a7ad0982d1a3fd999197f08e75e765824d11b39cd16976a2d50bb637",
+    "gqumond_disk_check/disk_model.py": "75b3e314b95756241b566f02d14b961a33a127ea6a442803a38e81366fda0cca",
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "gqumond_screening_check/response.py": "8a445f602fa2cd12082c4f95f6d13c7b5bbdb89e68be9c0da2c01b83a48413f1",
+    "qumond_efe_check/quadrupole.py": "34a91ea152d54dccea9b7f8e5dbf09e57a4adfa6384724363c6a1715f0ca0a93",
+    "ngc2403_evolution_check\\run.py": "cc7323946f82a702e6f1e134b184ba4dfce652f64034fdf1734774fe0262a471",
+    "ngc2403_evolution_check\\full_gate_run.py": "eea23fd409d1e96d2436cfb59e12b4c35755743c2c9ff018d1f6925bd85e1594",
+    "ngc2403_evolution_check\\full_equations.py": "a1636e8d5012e29003a55496f0ed92e48af2293d6838d180ee9c0937ee511a22",
+    "ngc2403_evolution_check\\dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2",
+    "ngc2403_evolution_check\\radial_derivative.py": "a58407816e18531bf1e0afdc424cbecb3dc66de1cc0db05e8cfe5a9c896db7ca",
+    "ngc2403_response_check\\background.py": "77f6913c332f8d05e204a93573d52737c57d79e11e7190d5a646891bffcd4b30"
+  },
+  "implementation_unchanged_during_run": true,
+  "input_artifacts_unchanged_during_run": true,
+  "saved_arrays_finite": true,
+  "integrity_pass": true,
+  "spatial_validation_captured_utc": "2026-11-11T23:58:44.416963+00:00",
+  "additional_dependency_hashes_captured_after_start": {
+    "captured_utc": "2026-11-11T23:55:21.442351+00:00",
+    "code_sha256": {
+      "ngc2403_evolution_check/quadrature_summary.py": "990b3acdd3a6dcccc4e1b223a0cd7f532f5bdd02fa0ccd43529b07b55f4a2d56",
+      "ngc2403_evolution_check/diagnostics.py": "1f8bbcd4571207d6afb1c14cba9de04fbe1fa9e8b0e585ab683019854f8d9af3",
+      "ngc2403_evolution_check/convergence.py": "6d2457b80311982449e9cbe8585f69e19f2c05fe2449ed1856fe1d3ffd170559"
+    },
+    "scope": "Captured after the full-action screen began. quadrature_summary supplies the executed input validators; diagnostics and convergence are imported helper modules. These are not claimed as start-of-screen hashes.",
+    "code_sha256_at_finalize": {
+      "ngc2403_evolution_check/quadrature_summary.py": "990b3acdd3a6dcccc4e1b223a0cd7f532f5bdd02fa0ccd43529b07b55f4a2d56",
+      "ngc2403_evolution_check/diagnostics.py": "1f8bbcd4571207d6afb1c14cba9de04fbe1fa9e8b0e585ab683019854f8d9af3",
+      "ngc2403_evolution_check/convergence.py": "6d2457b80311982449e9cbe8585f69e19f2c05fe2449ed1856fe1d3ffd170559"
+    },
+    "unchanged_since_capture": true
+  },
+  "code_identity_scope": "Strict start/save equality covers the explicitly listed solver, source, receiver, evolution equations, background and full-action-screen dependencies. Additional validator/import module hashes were captured after start at the separately recorded UTC time; they are not represented as start hashes.",
+  "runtime_seconds": 240.0255474000005,
+  "single_screen_scope": "One actual N513 static-pattern weak-forcing snapshot at 300 Myr, with state_scale_factor=1 and the recorded stellar strength/ramp. No synthetic trajectory, measured-strength rescaling, other pattern, earlier snapshot or old residual conclusion is included. Passing these necessary screens does not override the separately failed whole-domain spatial-convergence gate and does not establish a nonlinear solution."
+}

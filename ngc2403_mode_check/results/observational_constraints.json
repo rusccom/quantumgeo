@@ -1,0 +1,350 @@
+{
+  "status": "completed",
+  "checked_on": "2026-11-09",
+  "purpose": "Independent observational constraints for future NGC2403 pattern/geometry choices; no Omega fitted to the project HI residual.",
+  "sources": [
+    {
+      "id": "Fathi2009",
+      "url": "https://arxiv.org/html/0909.1816",
+      "doi": "10.1088/0004-637X/704/2/1657",
+      "locations": "Tables2-6; Sections IV,V,VI.2",
+      "method": "Halpha Tremaine-Weinberg; attributed to a bar by authors. Continuum column reweights Halpha velocities, not stellar kinematics.",
+      "geometry": {
+        "distance_mpc": 3.2,
+        "inclination_deg_fixed_RC3": 60.0,
+        "slit_PA_deg": 123.0
+      },
+      "omega_kms_kpc": 22.0,
+      "PA_sensitivity_minus_plus": [
+        1.0,
+        9.0
+      ],
+      "uncertainty_type": "Changes under slit PA +/-10deg, not Gaussian1sigma; body gives+6 instead of tables+9. Slit-width sensitivity about10percent.",
+      "continuum_weighted_omega_kms_kpc": 25.0,
+      "corotation_arcsec": 390.0,
+      "corotation_lower_error_arcsec": 32.0,
+      "corotation_upper_error": "unconstrained/question-mark in original table",
+      "bar_radius_ellipse_fourier_kpc": [
+        7.8,
+        6.6
+      ],
+      "limitations": "Flat disk, one pattern and tracer continuity required; Halpha violates strict continuity. Morphological bar radii are method-dependent, not gas boundaries."
+    },
+    {
+      "id": "Tamburro2008",
+      "url": "https://arxiv.org/html/0810.2391",
+      "doi": "10.1088/0004-6256/136/6/2872",
+      "locations": "Tables1-2; Eq1; SectionVI.2",
+      "geometry": {
+        "distance_mpc": 3.22,
+        "inclination_deg": 63.0,
+        "PA_deg": 124.0
+      },
+      "omega_kms_kpc": 30.0,
+      "quoted_MC_error_kms_kpc": 4.0,
+      "delay_myr": 1.4,
+      "delay_error_myr": 0.5,
+      "Rcor_over_Rscale": 2.8,
+      "Rcor_over_Rscale_error": 0.3,
+      "Rscale_arcmin": 1.3,
+      "corotation_arcsec_derived_from_table": 218.4,
+      "corotation_error_arcsec_derived": 23.4,
+      "method": "Fit HI/24micron phase offsets to DeltaPhi=(Omega-Omega_p)*delay, with constant characteristic pattern speed and delay.",
+      "limitations": "Model-conditioned instantaneous pattern estimate; does not establish a single long-lived stellar m2 wave. Shares THINGS/SINGS data with this project."
+    },
+    {
+      "id": "Foyle2011",
+      "url": "https://arxiv.org/html/1105.5141",
+      "doi": "10.1088/0004-637X/735/2/101",
+      "locations": "Table1; SectionsIV.1-IV.3; Figs9-14",
+      "sample_includes_NGC2403": true,
+      "geometry": {
+        "distance_mpc": 3.22,
+        "inclination_deg": 63.0,
+        "PA_deg": 124.0
+      },
+      "finding": "Cross-correlation analysis found no systematic ordering of tracer offsets across the sample; variations of the Tamburro method did not reproduce its trends.",
+      "implication": "Independent analysis of overlapping survey data challenges a universal single steady density-wave interpretation; not evidence for Omega_p=0 and not a proof that no patterns exist."
+    },
+    {
+      "id": "Kostiuk2025",
+      "url": "https://arxiv.org/html/2503.19587",
+      "doi": "10.3390/galaxies13020027",
+      "locations": "Tables1-2; Sections2.3,3.1,4,5; Fig7",
+      "geometry": {
+        "distance_mpc": 3.2,
+        "inclination_deg": 60.0,
+        "inclination_scatter_deg": 2.0,
+        "PA_deg": 125.0,
+        "chosen_model_systemic_kms": 144.0
+      },
+      "new_FB_candidate_arcsec": 140.0,
+      "new_FB_minus_plus_arcsec": [
+        15.0,
+        10.0
+      ],
+      "new_age_gradient_candidates_arcsec": [
+        140.0,
+        275.0
+      ],
+      "new_metallicity_break_candidate_arcsec": 290.0,
+      "combined_possible_corotations_arcsec": [
+        140.0,
+        298.0,
+        385.0
+      ],
+      "combined_minus_plus_arcsec": [
+        [
+          12.0,
+          8.0
+        ],
+        [
+          30.0,
+          13.0
+        ],
+        [
+          25.0,
+          30.0
+        ]
+      ],
+      "method": "Halpha residual zero-crossing peaks, IR/UV spiral-arm decomposition, metallicity breaks and prior literature.",
+      "limitations": "Possible multiple modes, not three direct pattern-speed measurements. Shared archival data and theory-dependent resonance identification; combined asymmetric-Gaussian ranges are not independent likelihoods. Systemic velocity144 was selected for their model, unlike this project132.8."
+    },
+    {
+      "id": "Schmidt2016",
+      "url": "https://arxiv.org/html/1601.01689",
+      "doi": "10.1093/mnras/stw011",
+      "locations": "Section5.1; Figs7-9; Section3.3",
+      "distance_mpc": 3.2,
+      "main_inflow_radius_arcsec": [
+        400.0,
+        900.0
+      ],
+      "peak_inflow_kms": 15.0,
+      "peak_HI_inflow_msun_yr": 3.0,
+      "minor_feature_radius_arcsec": 200.0,
+      "finding": "Joint geometry/Fourier fit finds mean radial inflow in THINGS, with limited sensitivity to the faint extraplanar component. Geometric freedom can absorb radial motion.",
+      "limitations": "Not an m2 radial-velocity amplitude or pattern-speed measurement. Inner200arcsec feature may include inclination artefacts. Gas inflow and SFR do not obey their simplest steady budget; not an independently imposed fluid boundary."
+    },
+    {
+      "id": "Fraternali2002",
+      "url": "https://arxiv.org/html/astro-ph/0203405",
+      "doi": "10.1086/340358",
+      "locations": "Tables3-4; SectionsIII.1,III.2; Fig13",
+      "distance_mpc": 3.18,
+      "inclination_deg": 62.9,
+      "inclination_scatter_deg": 2.1,
+      "PA_deg": 124.5,
+      "PA_scatter_deg": 0.6,
+      "cold_disk_mean_inflow_kms": [
+        0.0,
+        3.0
+      ],
+      "anomalous_layer_mean_inflow_kms": [
+        10.0,
+        20.0
+      ],
+      "HI_radius_kpc": 22.5,
+      "strong_outer_warp_radius_kpc_approx": 20.0,
+      "finding": "Separate cold disk and lagging thick HI component; strong10-20km/s inflow belongs to the anomalous layer. Outer warp is outside the inner disk.",
+      "limitations": "Do not import the halo inflow as a planar cold-gas m2 constraint. Gas extent and warp onset are not S=0 or reflecting wave boundaries."
+    },
+    {
+      "id": "SellwoodSanchez2010",
+      "url": "https://arxiv.org/html/0912.5493",
+      "doi": "10.1111/j.1365-2966.2010.16430.x",
+      "locations": "Table3; Section4.5.2",
+      "distance_mpc": 3.2,
+      "inclination_deg": 64.0,
+      "inclination_error_deg": 1.0,
+      "PA_deg": 123.8,
+      "PA_error_deg": 0.6,
+      "bisymmetric_fit_minimum_radius_arcsec": 450.0,
+      "noncircular_velocity_upper_scale_kms": 10.0,
+      "finding": "Outer THINGS bisymmetric radial component exceeds tangential, inconsistent with their mild nonrotating barlike-distortion model.",
+      "limitations": "Outer-disk conditional halo-shape diagnostic; does not measure stellar m2 Omega_p, nor rule out every static oval or inner mode."
+    }
+  ],
+  "project_reference": {
+    "distance_mpc": 3.1164830754418356,
+    "inclination_deg": 66.41225843492695,
+    "PA_deg": 123.7,
+    "physical_kpc_per_arcsec": 0.015109136319205239,
+    "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+    "potential_file": "ngc2403_response_check\\results\\strength_0p0_potential.npz",
+    "potential_sha256": "7ef081a21324f07a09262f217b3105b82874f5fb4e613fd3d61e5e7907f570c2"
+  },
+  "scaling": {
+    "TW_formula": "Omega_new=Omega_old*(D_old/D_new)*sin(i_old)/sin(i_new), conditional on unchanged projected TW slope and slitPA.",
+    "TW_factor": 0.9703040349084043,
+    "TW_scaled_omega_kms_kpc": 21.346688767984894,
+    "TW_scope": "PA123 versus123.7deg and tracer assumptions have not been reanalysed; not a new measurement.",
+    "offset_formula": "Distance-only Omega_new=Omega_old*D_old/D_new. Inclination changes alter deprojected azimuths and radii, requiring the original offset analysis; no bare sin(i) correction is applied.",
+    "Tamburro_distance_only_omega_kms_kpc": 30.996478293502253,
+    "Tamburro_distance_only_error_kms_kpc": 4.132863772466967
+  },
+  "corotation_model_check": {
+    "scope": "Read-only roots of pressure-supported gas Omega(R), not observed stellar circular frequencies. Saved axisymmetric gravity, physical radii, no rescaling of source radius. Not a new gravity solve or measurement.",
+    "search_domain_kpc": [
+      0.5,
+      16.0
+    ],
+    "sound10_omega_range_kms_kpc": [
+      7.992807779679325,
+      104.73162011371859
+    ],
+    "cases": [
+      {
+        "label": "diagnostic0",
+        "omega_kms_kpc": 0.0,
+        "Rcr_kpc_by_sound": {
+          "8.0": [],
+          "10.0": [],
+          "12.0": []
+        }
+      },
+      {
+        "label": "diagnostic3",
+        "omega_kms_kpc": 3.0,
+        "Rcr_kpc_by_sound": {
+          "8.0": [],
+          "10.0": [],
+          "12.0": []
+        }
+      },
+      {
+        "label": "diagnostic6",
+        "omega_kms_kpc": 6.0,
+        "Rcr_kpc_by_sound": {
+          "8.0": [],
+          "10.0": [],
+          "12.0": []
+        }
+      },
+      {
+        "label": "Fathi_conditional_geometry_scaled",
+        "omega_kms_kpc": 21.346688767984894,
+        "Rcr_kpc_by_sound": {
+          "8.0": [
+            5.624086978032475
+          ],
+          "10.0": [
+            5.61821254520552
+          ],
+          "12.0": [
+            5.610875218485284
+          ]
+        }
+      },
+      {
+        "label": "Tamburro_distance_only_scaled",
+        "omega_kms_kpc": 30.996478293502253,
+        "Rcr_kpc_by_sound": {
+          "8.0": [
+            3.5819320271470145
+          ],
+          "10.0": [
+            3.582247984679329
+          ],
+          "12.0": [
+            3.5826217881653393
+          ]
+        }
+      }
+    ],
+    "conditional_intervals": {
+      "Fathi_PA_sensitivity_scaled": {
+        "omega_interval_kms_kpc": [
+          20.376384733076492,
+          30.079425082160533
+        ],
+        "Rcr_kpc_lowhigh": [
+          3.73511469656912,
+          5.910885208011277
+        ]
+      },
+      "Tamburro_MC_distance_only": {
+        "omega_interval_kms_kpc": [
+          26.863614521035288,
+          35.12934206596922
+        ],
+        "Rcr_kpc_lowhigh": [
+          3.0514117552153457,
+          4.3073528456796515
+        ]
+      }
+    },
+    "Kostiuk_angles_at_saved_distance": [
+      {
+        "angle_arcsec": 140.0,
+        "radius_kpc": 2.1152790846887335,
+        "our_sound10_omega_kms_kpc": 46.79012460245162
+      },
+      {
+        "angle_arcsec": 298.0,
+        "radius_kpc": 4.502522623123161,
+        "our_sound10_omega_kms_kpc": 25.84936603847431
+      },
+      {
+        "angle_arcsec": 385.0,
+        "radius_kpc": 5.817017482894017,
+        "our_sound10_omega_kms_kpc": 20.68151996273292
+      }
+    ]
+  },
+  "source_identity": {
+    "IRAC_m2_phase_NE_at_R2_R4_deg": [
+      84.6699390492442,
+      86.93986190187137
+    ],
+    "inclination63_vs_primary_complex_fraction_R2_R4_rms": 0.10824923321565749,
+    "round_disk_counterfactual": {
+      "assumption": "Intrinsic axisymmetric thin stellar disk at truei63 with the chosen inclination63 radial profile, misdeprojected at66.412deg. This is a demonstration, not an estimate or correction of real galaxy morphology.",
+      "formula": "R_true=R_assumed*sqrt(cos(theta)^2+[cos(i_assumed)/cos(i_true)]^2*sin(theta)^2); m2=2mean(Sigma(R_true)*exp(-2i theta))/mean(Sigma(R_true)).",
+      "axis_ratio_factor": 0.8814126457991323,
+      "cases": [
+        {
+          "radius_kpc": 2.0,
+          "fraction2_real": -0.08846128969623356,
+          "fraction2_imag": 4.138030588541178e-17,
+          "phase_NE_deg": 90.0
+        },
+        {
+          "radius_kpc": 3.0,
+          "fraction2_real": -0.08933340690342255,
+          "fraction2_imag": 0.0,
+          "phase_NE_deg": 90.0
+        },
+        {
+          "radius_kpc": 4.0,
+          "fraction2_real": -0.19886894565840627,
+          "fraction2_imag": 0.0,
+          "phase_NE_deg": 90.0
+        }
+      ]
+    },
+    "interpretation": "Nearly fixed near-minor-axis phase is compatible with oval/deprojection contributions. A winding spiral or distinct bar is not identified merely by this m2. Published bar/spiral speeds cannot automatically be assigned to it; compare spatial phase and geometry independently."
+  },
+  "radial_boundary_conclusions": [
+    "No checked source supplies measured S=0, U=0, reflecting or outgoing wave boundary conditions for this model.",
+    "The selected0.5-12/0.35-16kpc annuli and7-8.5kpc m2 taper are numerical/source regularization choices. They are not measured physical mode edges.",
+    "Morphological bar-radius estimates6.6-7.8kpc and candidate corotations are method-dependent structures, not fluid walls. Corotation is not a measured zero-density-perturbation boundary."
+  ],
+  "decision": {
+    "omega0_3_6": "Retain only as numerical controls. No independent positive measurement supporting these as the observed NGC2403 spiral speed was found in the checked primary sources.",
+    "slow_static_not_globally_excluded": "Spiral estimates do not exclude every static halo oval; an imaging deprojection artefact has no physical pattern speed.",
+    "observational_candidates": "Use heterogeneous published nonzero estimates as prespecified scenarios with their geometry/method caveats, not as one combined Gaussian prior and not optimised on the HI residual.",
+    "corotation": "The published22/30-scale scenarios put corotation inside the present fluid annulus; the current corotation-excluding stationary solver cannot represent them by simply choosing slower Omega.",
+    "next_requirement": "Resolve source identity/geometry and permit corotation with a physically specified temporal or dissipative response and wave-boundary treatment. Do not treat failure of the artificial Omega0 weak-control setup as failure of the observed spiral or gravity law."
+  },
+  "official_data": [
+    {
+      "url": "https://cdsarc.cds.unistra.fr/viz-bin/ReadMe/J/ApJ/704/1657?format=html&tex=true",
+      "description": "CDS publication catalogue for Fathi2009 Halpha rotation curves; these are derived curves, not an independent new stellar-velocity TW measurement."
+    },
+    {
+      "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SINGS/galaxies/ngc2403.html",
+      "description": "Official IRSA SINGS imaging already used by source_check. Imaging alone supplies morphology and projected photometry, not pattern speed."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "status": "completed",
+  "recommendation": {
+    "workers": 4,
+    "blas_threads": 2,
+    "seconds_per_four_columns": 10.045514500001445,
+    "speedup_over_same_blas_serial": 2.166004459004713,
+    "peak_working_set_bytes": 4246200320
+  },
+  "series": {
+    "1": {
+      "report": "thread_columns_blas1.json",
+      "serial_seconds": 27.633035000000746,
+      "workers": {
+        "2": {
+          "seconds": 16.74827820000064,
+          "process_memory": {
+            "rss_bytes": 1237651456,
+            "peak_working_set_bytes": 2762264576,
+            "private_bytes": 1261903872
+          },
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_peak_difference": 0.0,
+          "bitwise_equal": true,
+          "speedup_over_serial": 1.6499030330174291
+        },
+        "4": {
+          "seconds": 11.117681699999594,
+          "process_memory": {
+            "rss_bytes": 1255092224,
+            "peak_working_set_bytes": 4260184064,
+            "private_bytes": 1330814976
+          },
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_peak_difference": 0.0,
+          "bitwise_equal": true,
+          "speedup_over_serial": 2.4855033401434543
+        }
+      },
+      "shared_unchanged": true,
+      "shared_readonly_after": true
+    },
+    "2": {
+      "report": "thread_columns_blas2.json",
+      "serial_seconds": 21.758629199999632,
+      "workers": {
+        "2": {
+          "seconds": 14.01483080000071,
+          "process_memory": {
+            "rss_bytes": 1235361792,
+            "peak_working_set_bytes": 2776928256,
+            "private_bytes": 1332068352
+          },
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_peak_difference": 0.0,
+          "bitwise_equal": true,
+          "speedup_over_serial": 1.5525431245305175
+        },
+        "4": {
+          "seconds": 10.045514500001445,
+          "process_memory": {
+            "rss_bytes": 1245179904,
+            "peak_working_set_bytes": 4246200320,
+            "private_bytes": 1399238656
+          },
+          "maximum_absolute_difference": 0.0,
+          "maximum_relative_peak_difference": 0.0,
+          "bitwise_equal": true,
+          "speedup_over_serial": 2.166004459004713
+        }
+      },
+      "shared_unchanged": true,
+      "shared_readonly_after": true
+    }
+  },
+  "correctness": "All measured parallel phi, analytic radial derivative and sampled columns are bitwise equal to their serial reference. Prepared-array full checksums agree before and after; shared arrays were explicitly write-protected.",
+  "implementation": "One shared prepared object. Construct each source direction and all response arrays per task; workers return their own output. Assign the corresponding matrix column and progress counters only in the coordinator. Set BLAS thread environment before importing NumPy/SciPy.",
+  "cache": "Only source-independent cell weights/decay are shared; arrays are immutable and functools LRU bookkeeping is thread-safe.",
+  "timing_limit": "Four directions, one warm-up and one batch per configuration. Other scientific processes were running; stopping the root serial job overlapped the BLAS1 series. BLAS2 series was run afterwards. No deterministic performance guarantee is claimed.",
+  "physical_reuse": "Benchmark used the prior 0.025 kpc source table and is a computational correctness/performance check only. Do not reuse these numerical columns for the refined source model. Memory estimates refer to 3892 radial nodes, L512 and 768 angular nodes.",
+  "code_review": "normalized_direction creates a new mapping and new normalized arrays; source_coefficients, harmonic_jet, variation_moments and weak_solution allocate per-call work. In-place operations apply to freshly allocated local arrays. Shared source, basis, background jets and action coefficients are only read."
+}

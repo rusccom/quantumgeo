@@ -1,0 +1,1236 @@
+{
+  "fluid_scheme": "SBP(2,1)",
+  "cases": [
+    {
+      "run_prefix": "evolution_n129_outer12p0_quadrature_static",
+      "run_sha256": "42a02148a169b30daeb211e4aa4bfcb091b2d1913a09c6c52675fbe48ace7039",
+      "kernel": "kernel_n129_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.0005377020873242559,
+                -0.0004119160735776333
+              ],
+              [
+                -5.592259255034667e-06,
+                5.050794318151878e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -5.140666971353129e-05,
+                3.479806486526073e-05
+              ],
+              [
+                1.617612799533219e-06,
+                -2.2525962816696432e-07
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.0004862954176107246,
+                -0.00037711800871237264
+              ],
+              [
+                -3.974646455501447e-06,
+                4.825534689984914e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 3.312702453799158e-20,
+            "SBP_interior_closure_over_omega": 5.690579343511928e-19,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0006153870535560287,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.364612158110455e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.364612158110455e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.952669840520273e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0006153870535560287,
+                6.251687731363458e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0005332785850011888,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.219013621802802e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.219013621802802e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.95266984620754e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0005332785850011888,
+                4.336595600773192e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 5.594315114139762e-17,
+            "effective_minus_point_edge_flux_absolute": 0.011960446294947828,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.027149608314557653,
+                0.001185615343102386
+              ],
+              [
+                2.9355207242139715e-05,
+                -2.6164836100928867e-05
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.007492625018648292,
+                0.0067895952167255575
+              ],
+              [
+                1.4463890412619457e-05,
+                -1.1979170755072703e-05
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.019656983295909362,
+                0.007975210559827943
+              ],
+              [
+                4.3819097654759166e-05,
+                -3.814400685600157e-05
+              ]
+            ],
+            "decomposition_max_absolute_error": 1.0317687878731819e-20,
+            "SBP_interior_closure_over_omega": 1.482174723534424e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.025505979583573816,
+                  "peak_radius_kpc": 1.083984375
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.025505979583573816,
+                  "peak_radius_kpc": 1.083984375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.025505979583573816,
+                  "peak_radius_kpc": 1.083984375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0017758229905000065,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.021213226434685654,
+                5.809542648357286e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.028455248147696743,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.025506687399600235,
+                  "peak_radius_kpc": 1.083984375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.025506687399600235,
+                  "peak_radius_kpc": 1.083984375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0017758229894598754,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.028455248147696743,
+                0.0001325538367483829
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 6.280369834735101e-16,
+            "effective_minus_point_edge_flux_absolute": 0.1675293542112307,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    },
+    {
+      "run_prefix": "evolution_n129_outer12p0_quadrature_tw_sensitivity",
+      "run_sha256": "5a9dc7cce1a053e96e94e659042061d726a4825f55e40fd8f38a06893f721cfb",
+      "kernel": "kernel_n129_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.00045376475561533555,
+                -0.0002812435600460428
+              ],
+              [
+                -7.5854065137040644e-06,
+                3.6516365550578503e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -4.4921485645851014e-05,
+                2.3444530265083675e-05
+              ],
+              [
+                1.590487830196347e-06,
+                1.8016942209765596e-07
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.00040884326996948453,
+                -0.0002577990297809591
+              ],
+              [
+                -5.994918683507717e-06,
+                3.831805977155506e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 1.656351226899579e-20,
+            "SBP_interior_closure_over_omega": 9.255078783696748e-19,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.000483335451995136,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.55865018847231e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.55865018847231e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.686499126279249e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.000483335451995136,
+                7.11489894998078e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.00042810309211129894,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.466030205280741e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.466030205280741e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.6864991249305575e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.00042810309211129894,
+                4.618640801422682e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 8.355534721610419e-17,
+            "effective_minus_point_edge_flux_absolute": 0.013560444210896427,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.009854116962267005,
+                -0.03686289030040275
+              ],
+              [
+                -0.0001748611801142765,
+                0.0002463071086359537
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.0018081380642684308,
+                -0.009170424838036872
+              ],
+              [
+                -6.314953717502468e-05,
+                5.8166118793306164e-05
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.008045978897998574,
+                -0.046033315138439626
+              ],
+              [
+                -0.0002380107172893012,
+                0.00030447322742925987
+              ]
+            ],
+            "decomposition_max_absolute_error": 4.2402591408629226e-18,
+            "SBP_interior_closure_over_omega": 1.2173442818557763e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.046731187434751874,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.025620926953590077,
+                  "peak_radius_kpc": 0.634765625
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.019183352041277718,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0006389523430090407,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.046731187434751874,
+                0.00038646222036023967
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0917197569161561,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.023240593340393936,
+                  "peak_radius_kpc": 0.62353515625
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.018801512653569375,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0006389523440677013,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0917197569161561,
+                0.0008021696493776376
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 2.7012892057857038e-15,
+            "effective_minus_point_edge_flux_absolute": 0.7558539988876498,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    },
+    {
+      "run_prefix": "evolution_n129_outer12p0_quadrature_offset_sensitivity",
+      "run_sha256": "ee938a4a64165015a5c116e3ba689beb2acf82df53cc2f0d2993246c9a42301e",
+      "kernel": "kernel_n129_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.00038859624471587203,
+                -0.0002586274095528837
+              ],
+              [
+                -8.270343006037392e-06,
+                2.6644022200610053e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -4.041447091086945e-05,
+                2.230063625055382e-05
+              ],
+              [
+                1.5295606153551341e-06,
+                3.4658017638539674e-07
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.0003481817738050026,
+                -0.00023632677330232983
+              ],
+              [
+                -6.740782390682256e-06,
+                3.0109823964464018e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 1.2897109848414774e-21,
+            "SBP_interior_closure_over_omega": 1.2218192008261673e-18,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.00042080980429344447,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.429025369849245e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.429025369849245e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.379400902408816e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.00042080980429344447,
+                7.382693426537866e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.00038321378308948007,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.385072822868499e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 9.385072822868499e-05,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 5.379400897731605e-06,
+                  "peak_radius_kpc": 2.072265625
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.00038321378308948007,
+                4.65468399224681e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 1.303699802838727e-16,
+            "effective_minus_point_edge_flux_absolute": 0.014112494060099129,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                -0.006965034645845086,
+                -0.012069172737635067
+              ],
+              [
+                -8.74495341868627e-06,
+                1.9728905319198434e-05
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.0038039908221797376,
+                -0.0017526750050940129
+              ],
+              [
+                2.0100017933206092e-05,
+                8.107895072034115e-06
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                -0.010769025468024824,
+                -0.01382184774272908
+              ],
+              [
+                1.1355064514519824e-05,
+                2.783680039123255e-05
+              ]
+            ],
+            "decomposition_max_absolute_error": 0.0,
+            "SBP_interior_closure_over_omega": 2.070699940261707e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.017521854483876675,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.01064330062846119,
+                  "peak_radius_kpc": 0.634765625
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009370885505670352,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0005461824582760644,
+                  "peak_radius_kpc": 3.958984375
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.017521854483876675,
+                3.0063681513585234e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.035384593127928854,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.009904958063515266,
+                  "peak_radius_kpc": 0.62353515625
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009298395137363729,
+                  "peak_radius_kpc": 0.724609375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0005461824582760644,
+                  "peak_radius_kpc": 3.958984375
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.035384593127928854,
+                8.79966210250983e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 1.7798229048217483e-15,
+            "effective_minus_point_edge_flux_absolute": 0.33866109933074484,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    },
+    {
+      "run_prefix": "evolution_n257_outer12p0_quadrature_static",
+      "run_sha256": "5dc7b11475544340142760bb7cd6a60b232ac0d25237e19f59770e0f1f3a0a63",
+      "kernel": "kernel_n257_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.0005574371301616229,
+                -0.00020191633904072376
+              ],
+              [
+                -3.0475374265823903e-06,
+                2.866596864588674e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -4.222235043232898e-05,
+                -2.6289101612039704e-05
+              ],
+              [
+                1.1474524871546387e-06,
+                1.809949390467641e-08
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.0005152147797292939,
+                -0.00022820544065276348
+              ],
+              [
+                -1.900084939427749e-06,
+                2.884696358493351e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 2.599495595150988e-21,
+            "SBP_interior_closure_over_omega": 1.8847161199626525e-18,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0005634926728849486,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.00010782002700600772,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 7.483162864430563e-05,
+                  "peak_radius_kpc": 0.617919921875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.3929139977577462e-06,
+                  "peak_radius_kpc": 2.055419921875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0005634926728849486,
+                3.45424316714178e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.000540001781502134,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.00010648978718016414,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 7.234674004529817e-05,
+                  "peak_radius_kpc": 0.617919921875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.3929139977577462e-06,
+                  "peak_radius_kpc": 2.055419921875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.000540001781502134,
+                3.5398002930944222e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 2.0816681711721685e-16,
+            "effective_minus_point_edge_flux_absolute": 0.006303320260859827,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.0031924318007839968,
+                0.010023789476570347
+              ],
+              [
+                1.4843360756264988e-05,
+                -1.299974322217766e-05
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.0019177610934070013,
+                0.006142778284780533
+              ],
+              [
+                7.2532304083299325e-06,
+                -5.86435417282919e-06
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.0012746707073769954,
+                0.01616656776135088
+              ],
+              [
+                2.209659116459492e-05,
+                -1.886409739500685e-05
+              ]
+            ],
+            "decomposition_max_absolute_error": 1.2897109848414774e-21,
+            "SBP_interior_closure_over_omega": 3.0862233607383503e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.01641103294124819,
+                  "peak_radius_kpc": 0.505615234375
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.010856147271817497,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009740165373736667,
+                  "peak_radius_kpc": 1.0615234375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0018303584901355212,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.01621674130627334,
+                2.9053631642595207e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.03735895945090148,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.010188769996623524,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009740164889024705,
+                  "peak_radius_kpc": 1.0615234375
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0018303584901355212,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.03735895945090148,
+                6.574888566415045e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 3.3399081181809284e-15,
+            "effective_minus_point_edge_flux_absolute": 0.19095923444081347,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    },
+    {
+      "run_prefix": "evolution_n257_outer12p0_quadrature_tw_sensitivity",
+      "run_sha256": "ab78e0541f999c982c97ffe7d3489abb8d3d0651f3495c8921b4e97eb343e175",
+      "kernel": "kernel_n257_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.00041355230664062785,
+                -9.93988729747228e-05
+              ],
+              [
+                -4.108736491766268e-06,
+                2.885534342998272e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -2.173606480075641e-05,
+                -3.0777155800403686e-05
+              ],
+              [
+                1.0604144848759668e-06,
+                1.3831670639651875e-07
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.00039181624183987144,
+                -0.00013017602877512648
+              ],
+              [
+                -3.0483220068902995e-06,
+                3.023851049394791e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 8.281756134497896e-21,
+            "SBP_interior_closure_over_omega": 1.7453763010811426e-18,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.00041287500025695607,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.00010298674601948648,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 6.992205377996574e-05,
+                  "peak_radius_kpc": 0.617919921875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.3632558213146898e-06,
+                  "peak_radius_kpc": 2.0498046875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.00041287500025695607,
+                4.293709611352262e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0004299013864380983,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.00010083671818070174,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 6.722118899547527e-05,
+                  "peak_radius_kpc": 0.617919921875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.3632558213146898e-06,
+                  "peak_radius_kpc": 2.0498046875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0004299013864380983,
+                3.796351206939572e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 3.4612841490267523e-16,
+            "effective_minus_point_edge_flux_absolute": 0.0069375052173714456,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.004025643471528615,
+                -0.027291921876936177
+              ],
+              [
+                -8.453577903135606e-05,
+                0.00012020974847916762
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.0001287806733770079,
+                -0.011997556288148746
+              ],
+              [
+                -3.2179602322310393e-05,
+                3.3321672568186706e-05
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.003896862798151608,
+                -0.03928947816508492
+              ],
+              [
+                -0.00011671538135366644,
+                0.0001535314210473543
+              ]
+            ],
+            "decomposition_max_absolute_error": 2.0635375757463638e-20,
+            "SBP_interior_closure_over_omega": 3.608033543366283e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.03948225720690609,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.027243249807582134,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.02446299491553393,
+                  "peak_radius_kpc": 0.6123046875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0006624978978070012,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.03948225720690609,
+                0.00019285843899957816
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0877202373618927,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.02607141389204257,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.02372919809608434,
+                  "peak_radius_kpc": 0.6123046875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.0006624978978070012,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0877202373618927,
+                0.00041380065410716066
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 9.155133597044475e-16,
+            "effective_minus_point_edge_flux_absolute": 0.327614442328203,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    },
+    {
+      "run_prefix": "evolution_n257_outer12p0_quadrature_offset_sensitivity",
+      "run_sha256": "f4b31de5b183b6d8b9491df0b9f78b26cdfe2a8912d7d311a08788826c2b0fae",
+      "kernel": "kernel_n257_outer12p0_quadrature",
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "snapshots": [
+        {
+          "time_myr": 28.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                0.00033555488402004283,
+                -9.378433024775535e-05
+              ],
+              [
+                -4.6604572555354495e-06,
+                2.697499351370055e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -1.3446472395930116e-05,
+                -2.930364119337897e-05
+              ],
+              [
+                1.0283370957282118e-06,
+                1.7461703886712305e-07
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                0.0003221084116241127,
+                -0.00012308797144113432
+              ],
+              [
+                -3.6321201598072375e-06,
+                2.8721163902371776e-06
+              ]
+            ],
+            "decomposition_max_absolute_error": 3.2242774621036935e-22,
+            "SBP_interior_closure_over_omega": 1.994703015603159e-18,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0003448252855469,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.00010088386257801176,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 6.825731032186607e-05,
+                  "peak_radius_kpc": 0.617919921875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.315538151301689e-06,
+                  "peak_radius_kpc": 2.0498046875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0003448252855469,
+                4.630480473379462e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.0003875506128115258,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 9.829689866288194e-05,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 6.564835725476568e-05,
+                  "peak_radius_kpc": 0.6123046875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 1.315538151301689e-06,
+                  "peak_radius_kpc": 2.0498046875
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.0003875506128115258,
+                3.843529277060565e-06
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 4.2554149388868045e-16,
+            "effective_minus_point_edge_flux_absolute": 0.007084916411809152,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        },
+        {
+          "time_myr": 300.0,
+          "endpoint_attribution": {
+            "omitted_continuity_rhs_over_omega_real_imag": [
+              [
+                -0.006190698779942637,
+                -0.007849312671365717
+              ],
+              [
+                -4.431478812618784e-06,
+                8.258264221065825e-06
+              ]
+            ],
+            "natural_gradient_correction_over_omega_real_imag": [
+              [
+                -0.0038254087748825086,
+                -0.002930209452678472
+              ],
+              [
+                1.0105180725452357e-05,
+                5.392739774753397e-06
+              ]
+            ],
+            "natural_continuity_limit_over_omega_real_imag": [
+              [
+                -0.010016107554825146,
+                -0.010779522124044188
+              ],
+              [
+                5.673701912833574e-06,
+                1.3651003995819224e-05
+              ]
+            ],
+            "decomposition_max_absolute_error": 3.647853532608757e-21,
+            "SBP_interior_closure_over_omega": 5.374313877669006e-17,
+            "endpoint_S_and_Sdot_are_zero": true,
+            "identity": "Cnatural(edge)=B(edge)+[Uprime_natural+(1/R+lnSigma0prime)U-D(Gamma U)/Gamma]; B=D(Gamma U)/Gamma+imV/R. Smooth compatibility would require C(edge)=0."
+          },
+          "reconstructions": [
+            {
+              "reconstruction": "natural",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.014714635835540795,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.010472127261116468,
+                  "peak_radius_kpc": 0.5673828125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009396103720346202,
+                  "peak_radius_kpc": 0.6123046875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.00044062012022549326,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.014714635835540795,
+                1.478312563328801e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            },
+            {
+              "reconstruction": "not-a-knot",
+              "regions": {
+                "closed_interval_and_one_sided_limits": {
+                  "max_complex_continuity_over_omega": 0.03338096753900563,
+                  "peak_radius_kpc": 0.5
+                },
+                "exclude_one_cell": {
+                  "max_complex_continuity_over_omega": 0.010029793353155085,
+                  "peak_radius_kpc": 0.561767578125
+                },
+                "exclude_two_cells": {
+                  "max_complex_continuity_over_omega": 0.009117390623221347,
+                  "peak_radius_kpc": 0.6123046875
+                },
+                "selected_2_to_4p5": {
+                  "max_complex_continuity_over_omega": 0.00044062012022549326,
+                  "peak_radius_kpc": 2.0048828125
+                }
+              },
+              "boundary_limits_over_omega": [
+                0.03338096753900563,
+                4.723748056936023e-05
+              ],
+              "scope": "Exact phase-amplitude bound of the linear continuity residual. Excluding cells diagnoses localization; it is not a relaxed validation gate."
+            }
+          ],
+          "harmonic_flux_balance": {
+            "interior_harmonic_balance_absolute_error": 2.445012586343469e-15,
+            "effective_minus_point_edge_flux_absolute": 0.15141775674169278,
+            "scope": "Complex m2 radial harmonic moment, not the azimuth-integrated mass. Interior SBP(2,1) sum balances arithmetic half-cell fluxes; it need not equal the two pointwise edge fluxes."
+          }
+        }
+      ],
+      "background_reconstruction": "Same stored kernel monopole values and original source log-density spline. Dense Omega uses cubic interpolation of stored force0; endpoint values match the runtime equilibrium."
+    }
+  ],
+  "scope": "Corrected gravity and source representation, unchanged SBP21 pressure boundary. Read-only natural and not-a-knot reconstruction diagnostic."
+}

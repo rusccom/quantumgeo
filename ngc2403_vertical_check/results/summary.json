@@ -1,0 +1,1568 @@
+{
+  "samples": 783,
+  "selected_scenarios": [
+    "cold_midplane",
+    "cold_finite",
+    "nominal_layers",
+    "halo_sigma_kms_20",
+    "thin_fwhm_kpc_0.4"
+  ],
+  "best_shape_empirical": {
+    "scenario": "halo_sigma_kms_20",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 20.0
+    },
+    "numerics": {
+      "order": 65,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.3026368432086457,
+    "max_abs_sample_los_bias_kms": 1.3196190774292518,
+    "los_residual_rms_kms": 6.828619925116151,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 95.84173241485537,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.7777351332207161,
+        "model_minus_observed_c1_kms": -0.3366842503817651
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 97.7499806366311,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.6339828331897479,
+        "model_minus_observed_c1_kms": -0.417816949907575
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 99.94811244877417,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.38324949655819296,
+        "model_minus_observed_c1_kms": -1.3347178229321344
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.71248847436974,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.35966057078766767,
+        "model_minus_observed_c1_kms": -0.9724006878362133
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 108.88328427134509,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.19379932861382088,
+        "model_minus_observed_c1_kms": -1.0556457900027425
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.74014543182899,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.11391982288947133,
+        "model_minus_observed_c1_kms": 0.5054786231511059
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.7777351332207161,
+    "ring_bias_range_kms": [
+      -0.7777351332207161,
+      -0.11391982288947133
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9933432592042829,
+      1.3622058283224419,
+      1.9511454530291164
+    ],
+    "aligned_profile_rms_noise_median": 1.3622058283224419,
+    "profile_background_delta_quantiles_noise": [
+      -1.7370168451306545,
+      -0.6472440243933043,
+      0.7775197685328847
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.15165561953359,
+      10.384455415241506,
+      10.690710993598676
+    ],
+    "width_difference_quantiles_kms": [
+      -3.7022683042912665,
+      0.5463806287582962,
+      3.2932090934104
+    ],
+    "width_absolute_difference_median_kms": 1.9345744084393832,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.049314884364576254,
+    "wing_asymmetry_absolute_difference_median": 0.08847243833368626,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.08386439209586793,
+      "away": 0.034769362292526924
+    },
+    "curve": "empirical_control"
+  },
+  "largest_fixed_gravity_bias": {
+    "scenario": "thin_fwhm_kpc_0.4",
+    "parameters": {
+      "thin_fwhm_kpc": 0.4,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 65,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.4626978643777804,
+    "max_abs_sample_los_bias_kms": 1.7732119831342459,
+    "los_residual_rms_kms": 7.221302917867167,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 100.25463963491455,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -1.3578624621023323,
+        "model_minus_observed_c1_kms": 4.076222969677417
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 102.96946345489556,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.8984102971957526,
+        "model_minus_observed_c1_kms": 4.801665868356892
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 104.7727142208582,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.6234774720112171,
+        "model_minus_observed_c1_kms": 3.4898839491519027
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.33573207556346,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.4009469627226707,
+        "model_minus_observed_c1_kms": 2.6508429133575078
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.24973806600664,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.3410452013762324,
+        "model_minus_observed_c1_kms": 0.31080800465881
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.831916353498,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.2961001592827017,
+        "model_minus_observed_c1_kms": -2.402750455179884
+      }
+    ],
+    "max_abs_ring_bias_kms": 1.3578624621023323,
+    "ring_bias_range_kms": [
+      -1.3578624621023323,
+      -0.2961001592827017
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0036934203897692,
+      1.379886166709537,
+      2.0333139352456366
+    ],
+    "aligned_profile_rms_noise_median": 1.379886166709537,
+    "profile_background_delta_quantiles_noise": [
+      -1.8707742711671775,
+      -0.7326872272549497,
+      0.7011423533131629
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.270541447891924,
+      10.717743679339105,
+      11.50407465552008
+    ],
+    "width_difference_quantiles_kms": [
+      -3.324623642134313,
+      1.007790538100311,
+      3.768700076413573
+    ],
+    "width_absolute_difference_median_kms": 2.0770166010827804,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.028952968560065497,
+    "wing_asymmetry_absolute_difference_median": 0.09054268796514336,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07861584776658995,
+      "away": 0.05011956095580521
+    },
+    "curve": "fixed_gravity"
+  },
+  "exact_thin_check": [
+    {
+      "curve": "fixed_gravity",
+      "max_peak_difference_kms": 0.0001227228506195388,
+      "median_peak_difference_kms": 1.0961539942400123e-07,
+      "max_fitted_width_difference_kms": 0.0024753630226435064,
+      "within_target": true
+    },
+    {
+      "curve": "empirical_control",
+      "max_peak_difference_kms": 0.00010069320103411883,
+      "median_peak_difference_kms": 3.4686252092797076e-08,
+      "max_fitted_width_difference_kms": 0.0024383846348197125,
+      "within_target": true
+    }
+  ],
+  "convergence": [
+    {
+      "curve": "fixed_gravity",
+      "scenario": "thin_fwhm_kpc_0.4",
+      "comparison": "65z to129z at0.5km/s; separately0.5 to0.25km/s at129z",
+      "max_peak_difference_kms": 0.0006223154916540352,
+      "median_peak_difference_kms": 9.575299770858692e-07,
+      "max_fitted_width_difference_kms": 0.00028539327493604105,
+      "max_ring_difference_kms": 3.576958221174209e-05,
+      "velocity_grid_check": {
+        "max_peak_difference_kms": 0.00010773893677651358,
+        "median_peak_difference_kms": 1.2176455356893712e-05,
+        "max_fitted_width_difference_kms": 0.0015821350557629899
+      },
+      "within_target": true
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "thin_fwhm_kpc_0.4",
+      "comparison": "65z to129z at0.5km/s; separately0.5 to0.25km/s at129z",
+      "max_peak_difference_kms": 0.0009013228337551027,
+      "median_peak_difference_kms": 2.689588221471695e-06,
+      "max_fitted_width_difference_kms": 0.0008761708261584289,
+      "max_ring_difference_kms": 4.4993218850208905e-05,
+      "velocity_grid_check": {
+        "max_peak_difference_kms": 0.00013517091051085117,
+        "median_peak_difference_kms": 9.171392989060223e-06,
+        "max_fitted_width_difference_kms": 0.0016175284560162595
+      },
+      "within_target": true
+    }
+  ],
+  "emission_support": {
+    "point": [
+      {
+        "scenario": "cold_midplane",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        },
+        "halo_phase": {
+          "below_mean": 0.00029509742876583016,
+          "below_max": 0.052308995648777286,
+          "above_mean": 1.0085533827231512e-19,
+          "above_max": 1.088364440353707e-18,
+          "outside_quantiles": [
+            1.0423944233271489e-26,
+            1.997636456588337e-22,
+            9.640812819077236e-19
+          ],
+          "outside_max": 0.052308995648777286
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        }
+      },
+      {
+        "scenario": "cold_midplane",
+        "curve": "empirical_control",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        },
+        "halo_phase": {
+          "below_mean": 0.09246009520366372,
+          "below_max": 0.3906251846135784,
+          "above_mean": 0.2117677718149408,
+          "above_max": 0.39732563994612163,
+          "outside_quantiles": [
+            0.08759071023343391,
+            0.335980932396823,
+            0.5182199458019653
+          ],
+          "outside_max": 0.5476584575959549
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        }
+      },
+      {
+        "scenario": "cold_finite",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 8.336722708068855e-31,
+          "below_max": 6.527635201439926e-28,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.527635201439926e-28
+        },
+        "halo_phase": {
+          "below_mean": 0.00029509742876583016,
+          "below_max": 0.052308995648777286,
+          "above_mean": 1.0085533827231512e-19,
+          "above_max": 1.088364440353707e-18,
+          "outside_quantiles": [
+            1.0423944233271489e-26,
+            1.997636456588337e-22,
+            9.640812819077236e-19
+          ],
+          "outside_max": 0.052308995648777286
+        },
+        "total_projected_emission": {
+          "below_mean": 8.336722708068855e-31,
+          "below_max": 6.527635201439926e-28,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.527635201439926e-28
+        }
+      },
+      {
+        "scenario": "cold_finite",
+        "curve": "empirical_control",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.004355719605096142,
+          "below_max": 0.4247832182104978,
+          "above_mean": 0.013247378337440103,
+          "above_max": 0.39860378381151984,
+          "outside_quantiles": [
+            2.8940819706194225e-40,
+            3.140666500800909e-09,
+            0.03843980951353822
+          ],
+          "outside_max": 0.4247832182104978
+        },
+        "halo_phase": {
+          "below_mean": 0.09246009520366372,
+          "below_max": 0.3906251846135784,
+          "above_mean": 0.2117677718149408,
+          "above_max": 0.39732563994612163,
+          "outside_quantiles": [
+            0.08759071023343391,
+            0.335980932396823,
+            0.5182199458019653
+          ],
+          "outside_max": 0.5476584575959549
+        },
+        "total_projected_emission": {
+          "below_mean": 0.004355719605096142,
+          "below_max": 0.4247832182104978,
+          "above_mean": 0.013247378337440103,
+          "above_max": 0.39860378381151984,
+          "outside_quantiles": [
+            2.8940819706194225e-40,
+            3.140666500800909e-09,
+            0.03843980951353822
+          ],
+          "outside_max": 0.4247832182104978
+        }
+      },
+      {
+        "scenario": "nominal_layers",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 8.336722708068855e-31,
+          "below_max": 6.527635201439926e-28,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.527635201439926e-28
+        },
+        "halo_phase": {
+          "below_mean": 0.00029509742876583016,
+          "below_max": 0.052308995648777286,
+          "above_mean": 1.0085533827231512e-19,
+          "above_max": 1.088364440353707e-18,
+          "outside_quantiles": [
+            1.0423944233271489e-26,
+            1.997636456588337e-22,
+            9.640812819077236e-19
+          ],
+          "outside_max": 0.052308995648777286
+        },
+        "total_projected_emission": {
+          "below_mean": 2.9509742876583014e-05,
+          "below_max": 0.005230899564877729,
+          "above_mean": 1.0085533827231513e-20,
+          "above_max": 1.088364440353707e-19,
+          "outside_quantiles": [
+            1.0423944233271488e-27,
+            1.997636456588337e-23,
+            9.640812819077238e-20
+          ],
+          "outside_max": 0.005230899564877729
+        }
+      },
+      {
+        "scenario": "nominal_layers",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.004355719605096142,
+          "below_max": 0.4247832182104978,
+          "above_mean": 0.013247378337440103,
+          "above_max": 0.39860378381151984,
+          "outside_quantiles": [
+            2.8940819706194225e-40,
+            3.140666500800909e-09,
+            0.03843980951353822
+          ],
+          "outside_max": 0.4247832182104978
+        },
+        "halo_phase": {
+          "below_mean": 0.09246009520366372,
+          "below_max": 0.3906251846135784,
+          "above_mean": 0.2117677718149408,
+          "above_max": 0.39732563994612163,
+          "outside_quantiles": [
+            0.08759071023343391,
+            0.335980932396823,
+            0.5182199458019653
+          ],
+          "outside_max": 0.5476584575959549
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0131661571649529,
+          "below_max": 0.3958885044235954,
+          "above_mean": 0.033099417685190174,
+          "above_max": 0.3952111968187144,
+          "outside_quantiles": [
+            0.008892331758059358,
+            0.03609991822291589,
+            0.08268795142506975
+          ],
+          "outside_max": 0.4030947951583643
+        }
+      },
+      {
+        "scenario": "halo_sigma_kms_20",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 8.336722708068855e-31,
+          "below_max": 6.527635201439926e-28,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.527635201439926e-28
+        },
+        "halo_phase": {
+          "below_mean": 0.00029509742876583016,
+          "below_max": 0.052308995648777286,
+          "above_mean": 1.0085533827231512e-19,
+          "above_max": 1.088364440353707e-18,
+          "outside_quantiles": [
+            1.0423944233271489e-26,
+            1.997636456588337e-22,
+            9.640812819077236e-19
+          ],
+          "outside_max": 0.052308995648777286
+        },
+        "total_projected_emission": {
+          "below_mean": 2.9509742876583014e-05,
+          "below_max": 0.005230899564877729,
+          "above_mean": 1.0085533827231513e-20,
+          "above_max": 1.088364440353707e-19,
+          "outside_quantiles": [
+            1.0423944233271488e-27,
+            1.997636456588337e-23,
+            9.640812819077238e-20
+          ],
+          "outside_max": 0.005230899564877729
+        }
+      },
+      {
+        "scenario": "halo_sigma_kms_20",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.004355719605096142,
+          "below_max": 0.4247832182104978,
+          "above_mean": 0.013247378337440103,
+          "above_max": 0.39860378381151984,
+          "outside_quantiles": [
+            2.8940819706194225e-40,
+            3.140666500800909e-09,
+            0.03843980951353822
+          ],
+          "outside_max": 0.4247832182104978
+        },
+        "halo_phase": {
+          "below_mean": 0.09246009520366372,
+          "below_max": 0.3906251846135784,
+          "above_mean": 0.2117677718149408,
+          "above_max": 0.39732563994612163,
+          "outside_quantiles": [
+            0.08759071023343391,
+            0.335980932396823,
+            0.5182199458019653
+          ],
+          "outside_max": 0.5476584575959549
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0131661571649529,
+          "below_max": 0.3958885044235954,
+          "above_mean": 0.033099417685190174,
+          "above_max": 0.3952111968187144,
+          "outside_quantiles": [
+            0.008892331758059358,
+            0.03609991822291589,
+            0.08268795142506975
+          ],
+          "outside_max": 0.4030947951583643
+        }
+      },
+      {
+        "scenario": "thin_fwhm_kpc_0.4",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 3.537511483271845e-11,
+          "below_max": 2.5263864477454155e-08,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 2.5263864477454155e-08
+        },
+        "halo_phase": {
+          "below_mean": 0.00029509742876583016,
+          "below_max": 0.052308995648777286,
+          "above_mean": 1.0085533827231512e-19,
+          "above_max": 1.088364440353707e-18,
+          "outside_quantiles": [
+            1.0423944233271489e-26,
+            1.997636456588337e-22,
+            9.640812819077236e-19
+          ],
+          "outside_max": 0.052308995648777286
+        },
+        "total_projected_emission": {
+          "below_mean": 2.9509774714186365e-05,
+          "below_max": 0.005230899564877729,
+          "above_mean": 1.0085533827231513e-20,
+          "above_max": 1.088364440353707e-19,
+          "outside_quantiles": [
+            1.0423944233271488e-27,
+            2.0017498712961575e-23,
+            9.884419876074091e-20
+          ],
+          "outside_max": 0.005230899564877729
+        }
+      },
+      {
+        "scenario": "thin_fwhm_kpc_0.4",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.013425412702040316,
+          "below_max": 0.426129728741887,
+          "above_mean": 0.03302597571746824,
+          "above_max": 0.38546622296762034,
+          "outside_quantiles": [
+            1.4712400012757955e-11,
+            0.0017191333975510993,
+            0.1596068614055152
+          ],
+          "outside_max": 0.426129728741887
+        },
+        "halo_phase": {
+          "below_mean": 0.09246009520366372,
+          "below_max": 0.3906251846135784,
+          "above_mean": 0.2117677718149408,
+          "above_max": 0.39732563994612163,
+          "outside_quantiles": [
+            0.08759071023343391,
+            0.335980932396823,
+            0.5182199458019653
+          ],
+          "outside_max": 0.5476584575959549
+        },
+        "total_projected_emission": {
+          "below_mean": 0.021328880952202655,
+          "below_max": 0.4054499296671234,
+          "above_mean": 0.0509001553272155,
+          "above_max": 0.38322387489607407,
+          "outside_quantiles": [
+            0.008892331758790398,
+            0.03834567096395432,
+            0.18886487206872776
+          ],
+          "outside_max": 0.40943353782978764
+        }
+      }
+    ],
+    "full_beam": [
+      {
+        "scenario": "cold_midplane",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        },
+        "halo_phase": {
+          "below_mean": 0.0002646295660800874,
+          "below_max": 0.02866384592440078,
+          "above_mean": 1.0394236407122459e-19,
+          "above_max": 1.3374857975288574e-18,
+          "outside_quantiles": [
+            2.989063461481479e-26,
+            2.1167503379374436e-22,
+            1.9483500562475393e-10
+          ],
+          "outside_max": 0.02866384592440078
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0,
+          "below_max": 0.0,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 0.0
+        }
+      },
+      {
+        "scenario": "cold_midplane",
+        "curve": "empirical_control",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.004116031436282391,
+          "below_max": 0.5188469801279078,
+          "above_mean": 0.008440287859324203,
+          "above_max": 0.5404965138573297,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.010101223092115834
+          ],
+          "outside_max": 0.5404965138573297
+        },
+        "halo_phase": {
+          "below_mean": 0.09282524135684966,
+          "below_max": 0.38607829512384834,
+          "above_mean": 0.21281070617233264,
+          "above_max": 0.4536309748536057,
+          "outside_quantiles": [
+            0.09689251913313296,
+            0.3117111246908178,
+            0.49678623372158015
+          ],
+          "outside_max": 0.5392794440822026
+        },
+        "total_projected_emission": {
+          "below_mean": 0.004116031436282391,
+          "below_max": 0.5188469801279078,
+          "above_mean": 0.008440287859324203,
+          "above_max": 0.5404965138573297,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.010101223092115834
+          ],
+          "outside_max": 0.5404965138573297
+        }
+      },
+      {
+        "scenario": "cold_finite",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 8.713025074630106e-22,
+          "below_max": 6.536069111961714e-19,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.536069111961714e-19
+        },
+        "halo_phase": {
+          "below_mean": 0.0002646295660800874,
+          "below_max": 0.02866384592440078,
+          "above_mean": 1.0394236407122459e-19,
+          "above_max": 1.3374857975288574e-18,
+          "outside_quantiles": [
+            2.989063461481479e-26,
+            2.1167503379374436e-22,
+            1.9483500562475393e-10
+          ],
+          "outside_max": 0.02866384592440078
+        },
+        "total_projected_emission": {
+          "below_mean": 8.713025074630106e-22,
+          "below_max": 6.536069111961714e-19,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.536069111961714e-19
+        }
+      },
+      {
+        "scenario": "cold_finite",
+        "curve": "empirical_control",
+        "halo_fraction": 0.0,
+        "thin_phase": {
+          "below_mean": 0.0075112391672689655,
+          "below_max": 0.46370536517161487,
+          "above_mean": 0.017782341315087383,
+          "above_max": 0.4999882347747005,
+          "outside_quantiles": [
+            4.801748733021609e-21,
+            5.821757017838224e-06,
+            0.08362695995996064
+          ],
+          "outside_max": 0.4999882347747005
+        },
+        "halo_phase": {
+          "below_mean": 0.09282524135684966,
+          "below_max": 0.38607829512384834,
+          "above_mean": 0.21281070617233264,
+          "above_max": 0.4536309748536057,
+          "outside_quantiles": [
+            0.09689251913313296,
+            0.3117111246908178,
+            0.49678623372158015
+          ],
+          "outside_max": 0.5392794440822026
+        },
+        "total_projected_emission": {
+          "below_mean": 0.0075112391672689655,
+          "below_max": 0.46370536517161487,
+          "above_mean": 0.017782341315087383,
+          "above_max": 0.4999882347747005,
+          "outside_quantiles": [
+            4.801748733021609e-21,
+            5.821757017838224e-06,
+            0.08362695995996064
+          ],
+          "outside_max": 0.4999882347747005
+        }
+      },
+      {
+        "scenario": "nominal_layers",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 8.713025074630106e-22,
+          "below_max": 6.536069111961714e-19,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.536069111961714e-19
+        },
+        "halo_phase": {
+          "below_mean": 0.0002646295660800874,
+          "below_max": 0.02866384592440078,
+          "above_mean": 1.0394236407122459e-19,
+          "above_max": 1.3374857975288574e-18,
+          "outside_quantiles": [
+            2.989063461481479e-26,
+            2.1167503379374436e-22,
+            1.9483500562475393e-10
+          ],
+          "outside_max": 0.02866384592440078
+        },
+        "total_projected_emission": {
+          "below_mean": 2.6462956608008737e-05,
+          "below_max": 0.0028663845924400784,
+          "above_mean": 1.039423640712246e-20,
+          "above_max": 1.3374857975288574e-19,
+          "outside_quantiles": [
+            2.9890634614814793e-27,
+            2.1167503379374437e-23,
+            1.9483500562475396e-11
+          ],
+          "outside_max": 0.0028663845924400784
+        }
+      },
+      {
+        "scenario": "nominal_layers",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.0075112391672689655,
+          "below_max": 0.46370536517161487,
+          "above_mean": 0.017782341315087383,
+          "above_max": 0.4999882347747005,
+          "outside_quantiles": [
+            4.801748733021609e-21,
+            5.821757017838224e-06,
+            0.08362695995996064
+          ],
+          "outside_max": 0.4999882347747005
+        },
+        "halo_phase": {
+          "below_mean": 0.09282524135684966,
+          "below_max": 0.38607829512384834,
+          "above_mean": 0.21281070617233264,
+          "above_max": 0.4536309748536057,
+          "outside_quantiles": [
+            0.09689251913313296,
+            0.3117111246908178,
+            0.49678623372158015
+          ],
+          "outside_max": 0.5392794440822026
+        },
+        "total_projected_emission": {
+          "below_mean": 0.016042639386227037,
+          "below_max": 0.4390067002181695,
+          "above_mean": 0.03728517780081191,
+          "above_max": 0.49535250878259107,
+          "outside_quantiles": [
+            0.009835475970534307,
+            0.034036821117906596,
+            0.11997731851790487
+          ],
+          "outside_max": 0.5039173557054508
+        }
+      },
+      {
+        "scenario": "halo_sigma_kms_20",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 8.713025074630106e-22,
+          "below_max": 6.536069111961714e-19,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "outside_max": 6.536069111961714e-19
+        },
+        "halo_phase": {
+          "below_mean": 0.0002646295660800874,
+          "below_max": 0.02866384592440078,
+          "above_mean": 1.0394236407122459e-19,
+          "above_max": 1.3374857975288574e-18,
+          "outside_quantiles": [
+            2.989063461481479e-26,
+            2.1167503379374436e-22,
+            1.9483500562475393e-10
+          ],
+          "outside_max": 0.02866384592440078
+        },
+        "total_projected_emission": {
+          "below_mean": 2.6462956608008737e-05,
+          "below_max": 0.0028663845924400784,
+          "above_mean": 1.039423640712246e-20,
+          "above_max": 1.3374857975288574e-19,
+          "outside_quantiles": [
+            2.9890634614814793e-27,
+            2.1167503379374437e-23,
+            1.9483500562475396e-11
+          ],
+          "outside_max": 0.0028663845924400784
+        }
+      },
+      {
+        "scenario": "halo_sigma_kms_20",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.0075112391672689655,
+          "below_max": 0.46370536517161487,
+          "above_mean": 0.017782341315087383,
+          "above_max": 0.4999882347747005,
+          "outside_quantiles": [
+            4.801748733021609e-21,
+            5.821757017838224e-06,
+            0.08362695995996064
+          ],
+          "outside_max": 0.4999882347747005
+        },
+        "halo_phase": {
+          "below_mean": 0.09282524135684966,
+          "below_max": 0.38607829512384834,
+          "above_mean": 0.21281070617233264,
+          "above_max": 0.4536309748536057,
+          "outside_quantiles": [
+            0.09689251913313296,
+            0.3117111246908178,
+            0.49678623372158015
+          ],
+          "outside_max": 0.5392794440822026
+        },
+        "total_projected_emission": {
+          "below_mean": 0.016042639386227037,
+          "below_max": 0.4390067002181695,
+          "above_mean": 0.03728517780081191,
+          "above_max": 0.49535250878259107,
+          "outside_quantiles": [
+            0.009835475970534307,
+            0.034036821117906596,
+            0.11997731851790487
+          ],
+          "outside_max": 0.5039173557054508
+        }
+      },
+      {
+        "scenario": "thin_fwhm_kpc_0.4",
+        "curve": "fixed_gravity",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 3.0917901280189027e-10,
+          "below_max": 1.992117268090638e-07,
+          "above_mean": 0.0,
+          "above_max": 0.0,
+          "outside_quantiles": [
+            0.0,
+            0.0,
+            3.286819429524292e-26
+          ],
+          "outside_max": 1.992117268090638e-07
+        },
+        "halo_phase": {
+          "below_mean": 0.0002646295660800874,
+          "below_max": 0.02866384592440078,
+          "above_mean": 1.0394236407122459e-19,
+          "above_max": 1.3374857975288574e-18,
+          "outside_quantiles": [
+            2.989063461481479e-26,
+            2.1167503379374436e-22,
+            1.9483500562475393e-10
+          ],
+          "outside_max": 0.02866384592440078
+        },
+        "total_projected_emission": {
+          "below_mean": 2.646323486912026e-05,
+          "below_max": 0.002866563882994206,
+          "above_mean": 1.039423640712246e-20,
+          "above_max": 1.3374857975288574e-19,
+          "outside_quantiles": [
+            2.9890634614814793e-27,
+            2.1167503379374437e-23,
+            1.9483504991029928e-11
+          ],
+          "outside_max": 0.002866563882994206
+        }
+      },
+      {
+        "scenario": "thin_fwhm_kpc_0.4",
+        "curve": "empirical_control",
+        "halo_fraction": 0.1,
+        "thin_phase": {
+          "below_mean": 0.01546532636688757,
+          "below_max": 0.47056095280847543,
+          "above_mean": 0.03640324458724796,
+          "above_max": 0.472339208145829,
+          "outside_quantiles": [
+            5.006745637036278e-09,
+            0.004226911067083717,
+            0.19745800766552346
+          ],
+          "outside_max": 0.47233920899860127
+        },
+        "halo_phase": {
+          "below_mean": 0.09282524135684966,
+          "below_max": 0.38607829512384834,
+          "above_mean": 0.21281070617233264,
+          "above_max": 0.4536309748536057,
+          "outside_quantiles": [
+            0.09689251913313296,
+            0.3117111246908178,
+            0.49678623372158015
+          ],
+          "outside_max": 0.5392794440822026
+        },
+        "total_projected_emission": {
+          "below_mean": 0.023201317865883777,
+          "below_max": 0.45357867478771746,
+          "above_mean": 0.05404399074575643,
+          "above_max": 0.4704683848166067,
+          "outside_quantiles": [
+            0.009853155638206577,
+            0.04206804560218956,
+            0.22265009950277545
+          ],
+          "outside_max": 0.4790332325069614
+        }
+      }
+    ],
+    "curve_radius_bounds_nominal_kpc": {
+      "fixed_gravity": [
+        0.16,
+        20.87
+      ],
+      "empirical_control": [
+        2.0314152041818936,
+        4.533922406297399
+      ]
+    },
+    "interpretation": "Fractions of conditional emitted flux, not independent observations; outside means inherited constant-speed continuation. Empirical halo shapes depend materially on unmeasured inner/outer continuation.",
+    "quadrature": {
+      "order": 65,
+      "status": "Approximate diagnostic fractions from indicator-weighted Gaussian quadrature; discontinuous support indicators are not separately convergence-certified. Interpret at percentage-scale precision."
+    }
+  },
+  "additional_vertical_relative_to_same_thin_beam": [
+    {
+      "curve": "fixed_gravity",
+      "scenario": "cold_midplane",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        }
+      ],
+      "additional_vertical_range_kms": [
+        0.0,
+        0.0
+      ],
+      "max_abs_additional_vertical_kms": 0.0
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "cold_midplane",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": 0.0
+        }
+      ],
+      "additional_vertical_range_kms": [
+        0.0,
+        0.0
+      ],
+      "max_abs_additional_vertical_kms": 0.0
+    },
+    {
+      "curve": "fixed_gravity",
+      "scenario": "cold_finite",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.23971150316943124
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.12333636300544981
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.09910290112343034
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.05438077335440994
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.03797226711074586
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.027209224728593995
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.23971150316943124,
+        -0.027209224728593995
+      ],
+      "max_abs_additional_vertical_kms": 0.23971150316943124
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "cold_finite",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.13558856232286587
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.0859057387216211
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.0010975238951544952
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.0067294576108025694
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": 0.1223241871364138
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": 0.16755319087864962
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.13558856232286587,
+        0.16755319087864962
+      ],
+      "max_abs_additional_vertical_kms": 0.16755319087864962
+    },
+    {
+      "curve": "fixed_gravity",
+      "scenario": "nominal_layers",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.4369097147901897
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.3173759017693385
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.2799658388509272
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.22883615751528907
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.21040536819431566
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.19933814655122717
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.4369097147901897,
+        -0.19933814655122717
+      ],
+      "max_abs_additional_vertical_kms": 0.4369097147901897
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "nominal_layers",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.3211232645695219
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.2641685048324689
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.17008531270616345
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.17280368204720276
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.04408341737560306
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.004974999920094092
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.3211232645695219,
+        -0.004974999920094092
+      ],
+      "max_abs_additional_vertical_kms": 0.3211232645695219
+    },
+    {
+      "curve": "fixed_gravity",
+      "scenario": "halo_sigma_kms_20",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.6662047660102672
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.5738705116497442
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.5152812238204945
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.45102552843486876
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.4316166357269111
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.423388920214407
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.6662047660102672,
+        -0.423388920214407
+      ],
+      "max_abs_additional_vertical_kms": 0.6662047660102672
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "halo_sigma_kms_20",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.5486659511849297
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.5138260884252048
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.4121127815866572
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.414695284854119
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.29122246925169293
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.2643514286372124
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.5486659511849297,
+        -0.2643514286372124
+      ],
+      "max_abs_additional_vertical_kms": 0.5486659511849297
+    },
+    {
+      "curve": "fixed_gravity",
+      "scenario": "thin_fwhm_kpc_0.4",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -1.0468083302774858
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.7573249025545579
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.5720461499297613
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.4225839724358593
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": -0.33652440165536746
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": -0.2681970648948777
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -1.0468083302774858,
+        -0.2681970648948777
+      ],
+      "max_abs_additional_vertical_kms": 1.0468083302774858
+    },
+    {
+      "curve": "empirical_control",
+      "scenario": "thin_fwhm_kpc_0.4",
+      "rings": [
+        {
+          "ring_index": 6,
+          "radius_nominal_kpc": 2.2980168484592007,
+          "vertical_minus_cold_beam_c1_kms": -0.7215826237808614
+        },
+        {
+          "ring_index": 7,
+          "radius_nominal_kpc": 2.604419094920427,
+          "vertical_minus_cold_beam_c1_kms": -0.557324192283204
+        },
+        {
+          "ring_index": 8,
+          "radius_nominal_kpc": 2.910821341381654,
+          "vertical_minus_cold_beam_c1_kms": -0.2309401747106392
+        },
+        {
+          "ring_index": 9,
+          "radius_nominal_kpc": 3.2172235878428808,
+          "vertical_minus_cold_beam_c1_kms": -0.14006154460770404
+        },
+        {
+          "ring_index": 10,
+          "radius_nominal_kpc": 3.5236258343041076,
+          "vertical_minus_cold_beam_c1_kms": 0.23676770188916407
+        },
+        {
+          "ring_index": 11,
+          "radius_nominal_kpc": 3.8300280807653344,
+          "vertical_minus_cold_beam_c1_kms": 0.3205266963443876
+        }
+      ],
+      "additional_vertical_range_kms": [
+        -0.7215826237808614,
+        0.3205266963443876
+      ],
+      "max_abs_additional_vertical_kms": 0.7215826237808614
+    }
+  ],
+  "interpretation": "Conditional emission sensitivity, not a thickness/inflow posterior, hydrodynamical solution, independent-pixel likelihood or theory exclusion. The earlier control_pass field records a historical ring threshold; smooth-curve and ring normal equations differ, so that threshold is not a universal validity or theory-exclusion gate."
+}

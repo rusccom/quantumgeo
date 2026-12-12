@@ -1,0 +1,191 @@
+{
+  "0.0": {
+    "stellar_m2_strength": 0.0,
+    "scope": "Artificial controlled source; gas gravity perturbation frozen. This is not the measured-strength self-consistent NGC2403 hypothesis.",
+    "forward": {
+      "sample_count": 783,
+      "vertical_nodes": 24,
+      "beam_quadrature": "hermite",
+      "beam_order": 17,
+      "beam_sampling_per_pixel": 1,
+      "gas_height_kpc": 0.19724576426847062,
+      "kelvin_per_jy_beam": 9049.299375982464,
+      "line_dispersion_kms": 10.0,
+      "radius_range_kpc": [
+        0.01616423784038278,
+        6.85340723841861
+      ],
+      "total_exterior_flux_fraction": 2.2484564456367627e-08,
+      "max_per_ray_exterior_flux_fraction": 1.5788530542770254e-05,
+      "boundary_sensitive": false,
+      "exterior": "Outside the solved annulus S=U=V=0; same atomic density and pressure-supported monopole. The velocity can jump at the boundary and Euler is not solved across it. No BVP extrapolation.",
+      "closure": "Height-independent 2D velocities; sech^2(z/h)/(2h) density integrated with u=tanh(z/h), weights du/2. Same source height; no vertical hydrostatic solution.",
+      "normalization": "HI+He surface / (cos(i)*0.020*K_per_Jy), normalized restoring beam and exact channel average. No per-ray flux adjustment; returned spectra divided by measured noise.",
+      "runtime_seconds": 54.42423909999343
+    },
+    "comparison": {
+      "samples": 783,
+      "channels": 61,
+      "matched_gaussian_velocity_rms_kms": 7.032978180608276,
+      "matched_gaussian_velocity_mean_residual_kms": -0.9508591886607674,
+      "matched_gaussian_width_median_kms": 10.715274057537009,
+      "brightness": {
+        "prediction_over_MOM0_quantiles": [
+          0.5720970373905729,
+          0.8711050327907905,
+          1.3771200309341969
+        ],
+        "relative_spatial_brightness_rms": 0.35744177916449626,
+        "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+      },
+      "cube": {
+        "raw_rms_original_noise_units": 2.275847109332323,
+        "whitened_rms_conditional_noise_model": 1.7546183831427669,
+        "single_global_flux_factor_diagnostic": 1.098733757974651,
+        "whitened_rms_after_diagnostic_global_factor": 1.746872001047092,
+        "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+      }
+    }
+  },
+  "0.05": {
+    "stellar_m2_strength": 0.05,
+    "scope": "Artificial controlled source; gas gravity perturbation frozen. This is not the measured-strength self-consistent NGC2403 hypothesis.",
+    "forward": {
+      "sample_count": 783,
+      "vertical_nodes": 24,
+      "beam_quadrature": "hermite",
+      "beam_order": 17,
+      "beam_sampling_per_pixel": 1,
+      "gas_height_kpc": 0.19724576426847062,
+      "kelvin_per_jy_beam": 9049.299375982464,
+      "line_dispersion_kms": 10.0,
+      "radius_range_kpc": [
+        0.01616423784038278,
+        6.85340723841861
+      ],
+      "total_exterior_flux_fraction": 2.2559968225827727e-08,
+      "max_per_ray_exterior_flux_fraction": 1.6206477417196976e-05,
+      "boundary_sensitive": false,
+      "exterior": "Outside the solved annulus S=U=V=0; same atomic density and pressure-supported monopole. The velocity can jump at the boundary and Euler is not solved across it. No BVP extrapolation.",
+      "closure": "Height-independent 2D velocities; sech^2(z/h)/(2h) density integrated with u=tanh(z/h), weights du/2. Same source height; no vertical hydrostatic solution.",
+      "normalization": "HI+He surface / (cos(i)*0.020*K_per_Jy), normalized restoring beam and exact channel average. No per-ray flux adjustment; returned spectra divided by measured noise.",
+      "runtime_seconds": 46.45715259999997
+    },
+    "comparison": {
+      "samples": 783,
+      "channels": 61,
+      "matched_gaussian_velocity_rms_kms": 6.9743068010492895,
+      "matched_gaussian_velocity_mean_residual_kms": -1.047802886015146,
+      "matched_gaussian_width_median_kms": 10.665241827139475,
+      "brightness": {
+        "prediction_over_MOM0_quantiles": [
+          0.5686008644230257,
+          0.8681652989260847,
+          1.362895640969105
+        ],
+        "relative_spatial_brightness_rms": 0.3584439717230546,
+        "scope": "MOM0 uses the published emission mask, whereas predicted flux integrates all channels of this cube; differences include mask/finite-bandpass effects."
+      },
+      "cube": {
+        "raw_rms_original_noise_units": 2.275649935327591,
+        "whitened_rms_conditional_noise_model": 1.755691478336719,
+        "single_global_flux_factor_diagnostic": 1.1015385214341926,
+        "whitened_rms_after_diagnostic_global_factor": 1.747550228038062,
+        "scope": "All61 channels, original off-line baseline subtraction; no fitted per-ray background/amplitude, no probability or degrees-of-freedom interpretation. Global factor is descriptive only."
+      }
+    },
+    "quadrature": {
+      "indices_of_selected783": [
+        0,
+        25,
+        50,
+        76,
+        101,
+        126,
+        151,
+        177,
+        202,
+        227,
+        252,
+        277,
+        303,
+        328,
+        353,
+        378,
+        404,
+        429,
+        454,
+        479,
+        505,
+        530,
+        555,
+        580,
+        605,
+        631,
+        656,
+        681,
+        706,
+        732,
+        757,
+        782
+      ],
+      "checks": {
+        "vertical24_to48": {
+          "samples": 32,
+          "max_gaussian_velocity_change_kms": 0.0016426819600710019,
+          "rms_gaussian_velocity_change_kms": 0.0006478704637960084,
+          "max_profile_change_original_noise_units": 0.0024361208191052697,
+          "relative_profile_l2_change": 0.00012880358122532983,
+          "forward": {
+            "sample_count": 32,
+            "vertical_nodes": 48,
+            "beam_quadrature": "hermite",
+            "beam_order": 17,
+            "beam_sampling_per_pixel": 1,
+            "gas_height_kpc": 0.19724576426847062,
+            "kelvin_per_jy_beam": 9049.299375982464,
+            "line_dispersion_kms": 10.0,
+            "radius_range_kpc": [
+              0.2973258330459768,
+              6.903313609060985
+            ],
+            "total_exterior_flux_fraction": 2.7874465626757657e-17,
+            "max_per_ray_exterior_flux_fraction": 9.648456610068193e-16,
+            "boundary_sensitive": false,
+            "exterior": "Outside the solved annulus S=U=V=0; same atomic density and pressure-supported monopole. The velocity can jump at the boundary and Euler is not solved across it. No BVP extrapolation.",
+            "closure": "Height-independent 2D velocities; sech^2(z/h)/(2h) density integrated with u=tanh(z/h), weights du/2. Same source height; no vertical hydrostatic solution.",
+            "normalization": "HI+He surface / (cos(i)*0.020*K_per_Jy), normalized restoring beam and exact channel average. No per-ray flux adjustment; returned spectra divided by measured noise."
+          }
+        },
+        "hermite17_to_halfpixel": {
+          "samples": 32,
+          "max_gaussian_velocity_change_kms": 3.0037183407216617e-07,
+          "rms_gaussian_velocity_change_kms": 9.243239250259236e-08,
+          "max_profile_change_original_noise_units": 5.698663674280624e-07,
+          "relative_profile_l2_change": 1.9066136462998526e-08,
+          "forward": {
+            "sample_count": 32,
+            "vertical_nodes": 24,
+            "beam_quadrature": "pixels",
+            "beam_order": 17,
+            "beam_sampling_per_pixel": 2,
+            "gas_height_kpc": 0.19724576426847062,
+            "kelvin_per_jy_beam": 9049.299375982464,
+            "line_dispersion_kms": 10.0,
+            "radius_range_kpc": [
+              0.6479059680165307,
+              6.565387817855206
+            ],
+            "total_exterior_flux_fraction": 0.0,
+            "max_per_ray_exterior_flux_fraction": 0.0,
+            "boundary_sensitive": false,
+            "exterior": "Outside the solved annulus S=U=V=0; same atomic density and pressure-supported monopole. The velocity can jump at the boundary and Euler is not solved across it. No BVP extrapolation.",
+            "closure": "Height-independent 2D velocities; sech^2(z/h)/(2h) density integrated with u=tanh(z/h), weights du/2. Same source height; no vertical hydrostatic solution.",
+            "normalization": "HI+He surface / (cos(i)*0.020*K_per_Jy), normalized restoring beam and exact channel average. No per-ray flux adjustment; returned spectra divided by measured noise."
+          }
+        }
+      },
+      "scope": "Deterministic32-sightline quadrature sensitivity, not a guaranteed maximum over all783."
+    }
+  }
+}

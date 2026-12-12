@@ -1,0 +1,296 @@
+{
+  "scope": {
+    "purpose": "Check local descent and original stopping interpretation; not a replacement global fit.",
+    "active": {
+      "0": "a0_in_1e10",
+      "5": "NGC2403_log_ml_pull",
+      "6": "NGC2403_distance_pull",
+      "7": "NGC2403_inclination_pull",
+      "8": "NGC2403_hi_pull"
+    },
+    "fixed": "DDO154 and NGC3198 nuisance values, ell=0.1pc, original baryon profiles, all observation errors.",
+    "bounds": "a0 +/-0.15e-10 m/s2; NGC2403 M/L,D,HI standardized coordinates +/-0.5; inclination +/-0.2 sigma=0.6deg.",
+    "interpolation": "Direct Newtonian potential bank at saved inclination and +/-0.3,+/-0.6 degrees; original nonlinear action/objective reused.",
+    "optimizer": "Bounded least squares; coarse budget15 and nominal budget8 objective iterations, finite steps recorded separately.",
+    "verification": "Direct screened GQUMOND evaluation of original, coarse and nominal candidates on the nominal spatial grid.",
+    "limits": "No covariance, posterior, confidence level, proof of local/global minimum, full 13-coordinate refit, or theory exclusion.",
+    "context7": "Unavailable in this session; official SciPy least_squares documentation consulted."
+  },
+  "source_sha256": "b7385e727a7aed6894f774027d99aae027003df193147dd10fb66834a29b29e9",
+  "settings": {
+    "coarse": {
+      "r_min": 1e-07,
+      "r_max": 1000.0,
+      "radial_count": 801,
+      "max_degree": 256,
+      "angular_count": 512,
+      "height_factor": 1.0
+    },
+    "nominal": {
+      "r_min": 1e-07,
+      "r_max": 1000.0,
+      "radial_count": 1601,
+      "max_degree": 512,
+      "angular_count": 1024,
+      "height_factor": 1.0
+    }
+  },
+  "original_stopping": {
+    "success": true,
+    "message": "`xtol` termination condition is satisfied.",
+    "optimality": 3.4770436455647182,
+    "objective": 956.8334286186213,
+    "data_chi2": 841.8666529011591,
+    "prior_chi2": 115.08402998013553,
+    "nfev": 16,
+    "requested_gtol": 0.0001,
+    "meaning": "xtol success indicates a sufficiently small trust-region step; the gradient stopping criterion was not met. Objective stored by the old optimizer used interpolated QUMOND, while saved data_chi2 used direct GQUMOND."
+  },
+  "slices": {
+    "coarse": {
+      "baseline": {
+        "objective": 957.2068260236921,
+        "data_chi2": 842.1227960435565,
+        "prior_chi2": 115.08402998013553
+      },
+      "rows": [
+        {
+          "coordinate": "a0_in_1e10",
+          "index": 0,
+          "step": -0.0001,
+          "objective": 957.2075154252533,
+          "data_chi2": 842.1234854451177,
+          "prior_chi2": 115.08402998013553,
+          "objective_change": 0.00068940156120334,
+          "central_difference_derivative": -3.6403826362629843
+        },
+        {
+          "coordinate": "a0_in_1e10",
+          "index": 0,
+          "step": 0.0001,
+          "objective": 957.206787348726,
+          "data_chi2": 842.1227573685904,
+          "prior_chi2": 115.08402998013553,
+          "objective_change": -3.867496604925691e-05,
+          "central_difference_derivative": -3.6403826362629843
+        },
+        {
+          "coordinate": "a0_in_1e10",
+          "index": 0,
+          "step": -0.01,
+          "objective": 960.5097576310587,
+          "data_chi2": 845.4257276509231,
+          "prior_chi2": 115.08402998013553,
+          "objective_change": 3.302931607366645,
+          "central_difference_derivative": -4.924631048959327
+        },
+        {
+          "coordinate": "a0_in_1e10",
+          "index": 0,
+          "step": 0.01,
+          "objective": 960.4112650100795,
+          "data_chi2": 845.327235029944,
+          "prior_chi2": 115.08402998013553,
+          "objective_change": 3.2044389863874585,
+          "central_difference_derivative": -4.924631048959327
+        },
+        {
+          "coordinate": "NGC2403_log_ml_pull",
+          "index": 5,
+          "step": -0.0001,
+          "objective": 957.2070006862398,
+          "data_chi2": 842.1233333538345,
+          "prior_chi2": 115.08366733240523,
+          "objective_change": 0.00017466254769260559,
+          "central_difference_derivative": -1.2349194082617032
+        },
+        {
+          "coordinate": "NGC2403_log_ml_pull",
+          "index": 5,
+          "step": 0.0001,
+          "objective": 957.2067537023581,
+          "data_chi2": 842.1223610544922,
+          "prior_chi2": 115.08439264786583,
+          "objective_change": -7.232133395973506e-05,
+          "central_difference_derivative": -1.2349194082617032
+        },
+        {
+          "coordinate": "NGC2403_log_ml_pull",
+          "index": 5,
+          "step": -0.01,
+          "objective": 957.7303909482933,
+          "data_chi2": 842.6825267411883,
+          "prior_chi2": 115.047864207105,
+          "objective_change": 0.5235649246012599,
+          "central_difference_derivative": -1.1858533120118864
+        },
+        {
+          "coordinate": "NGC2403_log_ml_pull",
+          "index": 5,
+          "step": 0.01,
+          "objective": 957.7066738820531,
+          "data_chi2": 842.586278128887,
+          "prior_chi2": 115.12039575316606,
+          "objective_change": 0.4998478583610222,
+          "central_difference_derivative": -1.1858533120118864
+        },
+        {
+          "coordinate": "NGC2403_distance_pull",
+          "index": 6,
+          "step": -0.0001,
+          "objective": 957.206904614677,
+          "data_chi2": 842.1228202283858,
+          "prior_chi2": 115.08408438629122,
+          "objective_change": 7.859098491280747e-05,
+          "central_difference_derivative": -0.6864066727985119
+        },
+        {
+          "coordinate": "NGC2403_distance_pull",
+          "index": 6,
+          "step": 0.0001,
+          "objective": 957.2067673333424,
+          "data_chi2": 842.1227917393626,
+          "prior_chi2": 115.08397559397983,
+          "objective_change": -5.86903496468949e-05,
+          "central_difference_derivative": -0.6864066727985119
+        },
+        {
+          "coordinate": "NGC2403_distance_pull",
+          "index": 6,
+          "step": -0.01,
+          "objective": 957.3132187914273,
+          "data_chi2": 842.223649195722,
+          "prior_chi2": 115.0895695957053,
+          "objective_change": 0.10639276773520123,
+          "central_difference_derivative": -0.688958097913428
+        },
+        {
+          "coordinate": "NGC2403_distance_pull",
+          "index": 6,
+          "step": 0.01,
+          "objective": 957.299439629469,
+          "data_chi2": 842.2207492649032,
+          "prior_chi2": 115.07869036456576,
+          "objective_change": 0.09261360577693267,
+          "central_difference_derivative": -0.688958097913428
+        },
+        {
+          "coordinate": "NGC2403_inclination_pull",
+          "index": 7,
+          "step": -0.0001,
+          "objective": 957.2064931448076,
+          "data_chi2": 842.1226906385677,
+          "prior_chi2": 115.08380250623988,
+          "objective_change": -0.0003328788844783048,
+          "central_difference_derivative": 1.6792922218655804
+        },
+        {
+          "coordinate": "NGC2403_inclination_pull",
+          "index": 7,
+          "step": 0.0001,
+          "objective": 957.206829003252,
+          "data_chi2": 842.1225715292207,
+          "prior_chi2": 115.08425747403119,
+          "objective_change": 2.9795598948112456e-06,
+          "central_difference_derivative": 1.6792922218655804
+        },
+        {
+          "coordinate": "NGC2403_inclination_pull",
+          "index": 7,
+          "step": -0.01,
+          "objective": 957.2249640750621,
+          "data_chi2": 842.1635824844927,
+          "prior_chi2": 115.06138159056935,
+          "objective_change": 0.018138051369987807,
+          "central_difference_derivative": 0.9647944991172608
+        },
+        {
+          "coordinate": "NGC2403_inclination_pull",
+          "index": 7,
+          "step": 0.01,
+          "objective": 957.2442599650444,
+          "data_chi2": 842.1373815953426,
+          "prior_chi2": 115.10687836970172,
+          "objective_change": 0.03743394135233302,
+          "central_difference_derivative": 0.9647944991172608
+        },
+        {
+          "coordinate": "NGC2403_hi_pull",
+          "index": 8,
+          "step": -0.0001,
+          "objective": 957.2068354317066,
+          "data_chi2": 842.1226707856069,
+          "prior_chi2": 115.0841646460996,
+          "objective_change": 9.408014534528775e-06,
+          "central_difference_derivative": -0.09339241614725324
+        },
+        {
+          "coordinate": "NGC2403_hi_pull",
+          "index": 8,
+          "step": 0.0001,
+          "objective": 957.2068167532234,
+          "data_chi2": 842.1229214190519,
+          "prior_chi2": 115.08389533417147,
+          "objective_change": -9.270468694921874e-06,
+          "central_difference_derivative": -0.09339241614725324
+        },
+        {
+          "coordinate": "NGC2403_hi_pull",
+          "index": 8,
+          "step": -0.01,
+          "objective": 957.2084477219934,
+          "data_chi2": 842.1108521454514,
+          "prior_chi2": 115.09759557654183,
+          "objective_change": 0.0016216983012782293,
+          "central_difference_derivative": -0.09339695718040275
+        },
+        {
+          "coordinate": "NGC2403_hi_pull",
+          "index": 8,
+          "step": 0.01,
+          "objective": 957.2065797828498,
+          "data_chi2": 842.1359153991204,
+          "prior_chi2": 115.07066438372924,
+          "objective_change": -0.0002462408423298257,
+          "central_difference_derivative": -0.09339695718040275
+        }
+      ]
+    }
+  },
+  "coarse_refinement": {
+    "values": [
+      1.7201409197481514,
+      0.5171512319972367,
+      2.4896214553207803,
+      -5.60625189828652,
+      1.318388219663945,
+      1.7853099506838306,
+      -0.18461796359313423,
+      1.1005199969231765,
+      -0.7199698050215156,
+      6.2089053073454386,
+      -5.420616813203974,
+      0.746728070214942,
+      -1.3601283476474069
+    ],
+    "objective": 957.133599424996,
+    "data_chi2": 842.2076713123008,
+    "prior_chi2": 114.92592811269513,
+    "success": true,
+    "status": 2,
+    "message": "`ftol` termination condition is satisfied.",
+    "optimality": 4.2745882178840176e-05,
+    "active_bounds": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nfev": 6,
+    "njev": 6,
+    "budget_nfev": 15,
+    "elapsed_seconds": 17.849988399997528,
+    "bank_build_seconds": 7.530529900002875
+  }
+}

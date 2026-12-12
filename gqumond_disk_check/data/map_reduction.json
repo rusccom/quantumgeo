@@ -1,0 +1,89 @@
+[
+  {
+    "name": "DDO154",
+    "distance_mpc": 4.04,
+    "inclination_deg": 64.0,
+    "disk_scale_kpc": 0.37,
+    "sparc_hi_mass_msun": 275000000.0,
+    "leroy_distance_mpc": 4.3,
+    "leroy_inclination_deg": 66.0,
+    "ra_deg": 193.52375,
+    "dec_deg": 27.15275,
+    "pa_deg": 229.7,
+    "star_height_kpc": 0.10445464626926053,
+    "beam_arcsec": [
+      14.091119999999998,
+      12.624120000000001
+    ],
+    "bin_width_kpc": 0.3917290863694762,
+    "outer_radius_kpc": 12.731195307007976,
+    "annuli": 33,
+    "flux_jy_kms": 82.15389919471116,
+    "total_hi_mass_msun": 315912053.9063113,
+    "profile_hi_mass_msun": 315479014.0309315,
+    "last_hi_with_helium_msun_pc2": 0.03149533116104638,
+    "median_inner_hi_ratio_to_leroy": 1.0166560832363074,
+    "inner_hi_ratio_range": [
+      0.9386449951829196,
+      1.0366490893572518
+    ]
+  },
+  {
+    "name": "NGC2403",
+    "distance_mpc": 3.16,
+    "inclination_deg": 63.0,
+    "disk_scale_kpc": 1.39,
+    "sparc_hi_mass_msun": 3199000000.0,
+    "leroy_distance_mpc": 3.2,
+    "leroy_inclination_deg": 63.0,
+    "ra_deg": 114.212916667,
+    "dec_deg": 65.600805556,
+    "pa_deg": 123.7,
+    "star_height_kpc": 0.2414262228976889,
+    "beam_arcsec": [
+      8.75088,
+      7.64856
+    ],
+    "bin_width_kpc": 0.3064019586454319,
+    "outer_radius_kpc": 17.618112622112335,
+    "annuli": 58,
+    "flux_jy_kms": 1063.2885975002705,
+    "total_hi_mass_msun": 2501500580.2832146,
+    "profile_hi_mass_msun": 2422631944.3205476,
+    "last_hi_with_helium_msun_pc2": 0.6165673956148102,
+    "median_inner_hi_ratio_to_leroy": 1.027813046373492,
+    "inner_hi_ratio_range": [
+      0.7590542923039623,
+      1.150813650151034
+    ]
+  },
+  {
+    "name": "NGC3198",
+    "distance_mpc": 13.8,
+    "inclination_deg": 73.0,
+    "disk_scale_kpc": 3.14,
+    "sparc_hi_mass_msun": 10869000000.0,
+    "leroy_distance_mpc": 13.8,
+    "leroy_inclination_deg": 72.0,
+    "ra_deg": 154.979166667,
+    "dec_deg": 45.549694444,
+    "pa_deg": 215.0,
+    "star_height_kpc": 0.4044012958750498,
+    "beam_arcsec": [
+      11.43108,
+      9.36252
+    ],
+    "bin_width_kpc": 1.3380845029452406,
+    "outer_radius_kpc": 48.84008435750128,
+    "annuli": 37,
+    "flux_jy_kms": 218.76938340855034,
+    "total_hi_mass_msun": 9815671188.262012,
+    "profile_hi_mass_msun": 9871523839.423555,
+    "last_hi_with_helium_msun_pc2": 0.018121531685095022,
+    "median_inner_hi_ratio_to_leroy": 1.010629206101023,
+    "inner_hi_ratio_range": [
+      0.9150636410441826,
+      1.162304484017892
+    ]
+  }
+]

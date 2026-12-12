@@ -1,0 +1,20 @@
+[
+  {
+    "file": "ngc2403_v7.phot.1.fits",
+    "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SINGS/galaxies/ngc2403/IRAC/ngc2403_v7.phot.1.fits",
+    "bytes": 24909120,
+    "sha256": "45eab7754db29618fd41b3a95ed070b39b1f4534cd474755e53fa3d852b366b0"
+  },
+  {
+    "file": "ngc2403_v7.phot.1_wt.fits",
+    "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SINGS/galaxies/ngc2403/IRAC/ngc2403_v7.phot.1_wt.fits",
+    "bytes": 24909120,
+    "sha256": "0d9362c4a6cc35f03e8fa7095001597b2d8327acdbe8b19067fcbfbc14f189b3"
+  },
+  {
+    "file": "ngc2403_v7.phot.4.fits",
+    "url": "https://irsa.ipac.caltech.edu/data/SPITZER/SINGS/galaxies/ngc2403/IRAC/ngc2403_v7.phot.4.fits",
+    "bytes": 24831360,
+    "sha256": "d6d0c9cd93ccdad81f8fde7bfd73eefeaa0019b86a17ecc2ba33d03d92d14953"
+  }
+]

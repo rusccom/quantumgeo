@@ -1,0 +1,93 @@
+{
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+  "kernel": "kernel_n129_outer12p0_height",
+  "projection": {
+    "kind": "fixed_gas_height_average_v1",
+    "receiver_height_kpc": 0.19724576426847062,
+    "receiver_order": 64,
+    "background_spacing_kpc": 0.005,
+    "height_quadrature": {
+      "quadrature": "Gauss-Legendre in z/h on [0,20], weighted by sech^2(z/h), without renormalization",
+      "height_extent": 20.0,
+      "omitted_weight": 8.496708510583178e-18,
+      "quadrature_weight_sum": 1.0000000000000224
+    },
+    "source_shape": "sech^2(z/h_g)/(2*h_g), fixed h_g and z-independent horizontal velocity",
+    "receiver": "Integral of the same gas vertical shape times the 3D potential; cylindrical force includes radial and angular derivatives.",
+    "discrete_scope": "Continuous conjugate height projection with natural-cubic density lift and radial collocation. A discrete gravity-energy identity is not established by this projection alone."
+  },
+  "kernel_npz_sha256": "81eced2b3aa48f78933b29b83dc8e48395b7a0a2e65892f2f24319874b6bc556",
+  "operator_resolution_established": false,
+  "step_myr": 0.25,
+  "arrays_sha256": "95cf2f78a8f67c23b8209f6221ad81864989581896df02658e8b1b857eae18d6",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 129,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625,
+    "receiver_order": 64,
+    "background_spacing_kpc": 0.005
+  },
+  "pattern_kms_kpc": 0.0,
+  "fluid_scheme": "SBP(4,2)",
+  "fluid_operator_sha256": "cd294af0600452b198392813c0d0ad612c55545ae0261b540271e4f2028a944e",
+  "assembled_fluid_operator_sha256": "7c3752893f950de684baa0e7a598af284a9ef3f5ffd01a943cb4cf235e1a018a",
+  "fluid_operator_identity": "Exact equation sources, units, settings, D, H, radius and kernel inputs; assembled BLAS result is diagnostic only.",
+  "corotation_brackets_kpc": [],
+  "diagnostics": {
+    "time_samples": 151,
+    "duration_myr": 300.0,
+    "density_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "velocity_smallness": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "density_positivity": {
+      "crossed": false,
+      "through_myr": 300.0
+    },
+    "peak_density_fraction": 0.0196899950020957,
+    "peak_selected_density_fraction": 0.011028027908742202,
+    "last_sample_remainder": {
+      "available": true,
+      "max_quadratic_euler_over_centripetal": 0.00021281237057784377,
+      "max_quadratic_continuity_over_omega": 0.00047683871375531683,
+      "scope": "Fluid nonlinear terms only, with the SBP radial derivative; full nonlinear gravity and truncation residual are separate."
+    },
+    "interpretation": "Formal linear evolution after a failed gate is saved for diagnostics only. Passing amplitude gates alone does not establish nonlinear validity."
+  },
+  "scope": {
+    "equations": "dU/dt=-im(Omega-Omega_p)U+2Omega V-dW/dR; dV/dt=-im(Omega-Omega_p)V-kappa\u00b2U/(2Omega)-imW/R; dS/dt=-im(Omega-Omega_p)S-div(R Sigma0 U)/(R Sigma0)-imV/R; W=Phi_star(t)+J[S]+cs\u00b2S.",
+    "initial": "U=V=S=0, with smooth cubic stellar amplitude ramp from zero to the declared control strength. No fitted damping or division by Omega-Omega_p.",
+    "boundary": "S=0 on both finite annulus edges, unconstrained U and V. A reflecting pressure boundary control, not a measured galaxy boundary or an outgoing-wave condition.",
+    "discretization": "One diagonal-norm SBP(4,2) derivative: fourth-order interior and second-order four-row boundary closures. Pressure gradient and Gamma-weighted divergence use the same D; HD+D^T H=B. Endpoint continuity equations are replaced by S=0. The weighted interior harmonic balance includes H0*(D F)0+HN*(D F)N in addition to F0-FN; it is not an exact pointwise-edge flux balance. Potential uses the same analytic GQUMOND variation. Temporal, fluid spatial and source/gravity refinement are separate checks.",
+    "source_edges": "Tabulated perturbation is zero outside the annulus. The common source cubic interpolation can ring slightly across an edge between samples; leakage is measured separately rather than claimed exactly absent.",
+    "gravity": "Fixed gas-height averaged equilibrium, stellar forcing and m2 gas response from the same 3D action. The fixed sech\u00b2 vertical profile is the source lift and receiving weight. Natural-cubic collocation does not yet establish a discrete gravity-energy theorem; vertical balance and nonlinear monopole/higher-mode evolution remain unverified.",
+    "interpretation": "A conditional linear initial-value experiment through corotation. No exact nonlinear gas solution, global stability theorem or observed-galaxy fit is claimed.",
+    "pattern": "Literature pattern speeds are method-dependent sensitivities, not assumed exact measurements of this IRAC m2 pattern.",
+    "context7": "Unavailable in tool inventory; official SciPy documentation consulted."
+  },
+  "time_step_refinement": {
+    "whole_domain": {
+      "max_U_difference": 1.2686547621653963e-08,
+      "max_V_difference": 9.33981027772312e-09,
+      "max_S_difference": 7.647162647799973e-10
+    },
+    "selected_region": {
+      "max_U_difference": 4.423778254177762e-09,
+      "max_V_difference": 1.911003650496241e-09,
+      "max_S_difference": 4.168724919141015e-10
+    }
+  },
+  "runtime_seconds": 0.9694920999991155
+}

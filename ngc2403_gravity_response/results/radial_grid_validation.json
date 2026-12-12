@@ -1,0 +1,320 @@
+{
+  "status": "completed",
+  "method": "Each causal ODE step uses its actual delta(log r). Hermite cubic cell convolution is exact for the interpolant; interpolation and finite radial boundaries remain separate errors.",
+  "identity": "I_(i+1)=exp(-lambda*h_i)*I_i+integral_0^h_i exp(-lambda*(h_i-u))*f_cubic(u)du. j_k=h_i/(k+1)*hyp1f1(1,k+2,-lambda*h_i).",
+  "nonuniform_cubic": {
+    "new": {
+      "maximum_absolute": 2.094764613337708e-15,
+      "over_reference_peak": 1.7104000724046423e-16
+    },
+    "previous_uniform_step_formula": {
+      "maximum_absolute": 9.755384054680208,
+      "over_reference_peak": 0.7965386414884099
+    },
+    "per_rate": [
+      {
+        "rate": 0.0,
+        "maximum_absolute": 1.8610729195778454e-15,
+        "over_reference_peak": 1.519588041600686e-16
+      },
+      {
+        "rate": 1.0,
+        "maximum_absolute": 2.094764613337708e-15,
+        "over_reference_peak": 7.278162014643231e-16
+      },
+      {
+        "rate": 3.0,
+        "maximum_absolute": 4.494775313252277e-16,
+        "over_reference_peak": 3.7147122591050634e-16
+      },
+      {
+        "rate": 32.0,
+        "maximum_absolute": 5.668422782022069e-17,
+        "over_reference_peak": 1.4171056955055174e-16
+      },
+      {
+        "rate": 513.0,
+        "maximum_absolute": 2.8543745438774784e-17,
+        "over_reference_peak": 1.4271872719387388e-16
+      }
+    ]
+  },
+  "geometric_grid_regression": {
+    "inner": {
+      "maximum_absolute": 1.2623543367817552e-13,
+      "over_reference_peak": 2.5516591687285502e-14
+    },
+    "outer": {
+      "maximum_absolute": 1.7585035537258281e-12,
+      "over_reference_peak": 1.0627720935712165e-13
+    }
+  },
+  "grids": {
+    "0.01": {
+      "nodes": 2667,
+      "strictly_increasing": true,
+      "bounds_kpc": [
+        1e-06,
+        300.0
+      ],
+      "refined_maximum_step_kpc": 0.010000000000001563,
+      "tail_maximum_log_step": 0.010836282647643358,
+      "largest_neighbor_spacing_ratio": 13.585428595501382,
+      "constant_source_control": {
+        "inner": {
+          "maximum_absolute": 1.457101633618084e-15,
+          "over_reference_peak": 1.42880570920625e-15
+        },
+        "outer": {
+          "maximum_absolute": 2.203327032178861e-13,
+          "over_reference_peak": 1.1068740585897969e-14
+        }
+      }
+    },
+    "0.005": {
+      "nodes": 3892,
+      "strictly_increasing": true,
+      "bounds_kpc": [
+        1e-06,
+        300.0
+      ],
+      "refined_maximum_step_kpc": 0.005000000000002558,
+      "tail_maximum_log_step": 0.010836282647643358,
+      "largest_neighbor_spacing_ratio": 27.170857191007592,
+      "constant_source_control": {
+        "inner": {
+          "maximum_absolute": 1.8881953058541512e-15,
+          "over_reference_peak": 1.8515278350226465e-15
+        },
+        "outer": {
+          "maximum_absolute": 2.1320907500235727e-13,
+          "over_reference_peak": 1.0710874542425985e-14
+        }
+      }
+    },
+    "0.0025": {
+      "nodes": 6342,
+      "strictly_increasing": true,
+      "bounds_kpc": [
+        1e-06,
+        300.0
+      ],
+      "refined_maximum_step_kpc": 0.002500000000001279,
+      "tail_maximum_log_step": 0.010836282647643358,
+      "largest_neighbor_spacing_ratio": 54.341714382015184,
+      "constant_source_control": {
+        "inner": {
+          "maximum_absolute": 2.3618347721471097e-15,
+          "over_reference_peak": 2.315969544462222e-15
+        },
+        "outer": {
+          "maximum_absolute": 2.34529982502593e-13,
+          "over_reference_peak": 1.1781961996668583e-14
+        }
+      }
+    }
+  },
+  "sources": [
+    "https://dlmf.nist.gov/13.4.E1",
+    "https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.CubicSpline.html"
+  ],
+  "manufactured_weak": {
+    "potential": {
+      "maximum_absolute": 2.237726045655905e-16,
+      "over_reference_peak": 6.458689068374382e-16
+    },
+    "radial_derivative": {
+      "maximum_absolute": 2.2729511820139823e-16,
+      "over_reference_peak": 1.8598316662530066e-16
+    }
+  },
+  "one_dimensional_complex_zero_rate": {
+    "maximum_absolute": 1.1102230246251565e-16,
+    "over_reference_peak": 1.772334659072841e-17
+  },
+  "code_sha256": {
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737"
+  },
+  "scope": "Analytic integration and grid construction only; no new kernel or basis convergence result. Fine steps .01/.005/.0025 kpc are candidates, not accepted resolutions. Sources, vertical projection and boundary closure are unchanged.",
+  "cache_validation": {
+    "bitwise_equal_cached_uncached": true,
+    "warm_returns_same_arrays": true,
+    "all_arrays_readonly": true,
+    "maximum_absolute_difference": 0.0,
+    "cache_info": {
+      "hits": 1,
+      "misses": 1,
+      "maxsize": 8,
+      "currsize": 1
+    },
+    "cold_seconds": 0.3494222000008449,
+    "warm_seconds": 4.810000064026099e-05,
+    "entry_bytes": 39843840,
+    "scope": "Only source-independent cell weights and decay are cached. Radius and rate bytes, rate shape and value dimension form the key; maximum eight entries."
+  },
+  "structure_checks": {
+    "gqumond_disk_check/multipoles.py": {
+      "file_lines": 95,
+      "maximum_function_lines": 12,
+      "maximum_parameters": 4,
+      "maximum_nesting": 1
+    },
+    "ngc2403_gravity_response/radial_grid.py": {
+      "file_lines": 29,
+      "maximum_function_lines": 9,
+      "maximum_parameters": 4,
+      "maximum_nesting": 1
+    }
+  },
+  "control_definitions": {
+    "nonuniform_log_radius": [
+      -3.0,
+      -2.9,
+      -2.4,
+      -1.7,
+      -0.1,
+      0.0,
+      0.03,
+      0.4,
+      1.8,
+      3.0
+    ],
+    "cubic_ascending_coefficients": [
+      1.0,
+      0.2,
+      0.3,
+      -0.1
+    ],
+    "decay_rates": [
+      0,
+      1,
+      3,
+      32,
+      513
+    ],
+    "cubic_complex_phases_real_imag": [
+      [
+        1,
+        0.3
+      ],
+      [
+        -0.7,
+        1.1
+      ],
+      [
+        1,
+        -0.2
+      ],
+      [
+        0.3,
+        0.6
+      ],
+      [
+        -0.2,
+        0.1
+      ]
+    ],
+    "initial_values_real_imag": [
+      [
+        0.3,
+        0.2
+      ],
+      [
+        0.7,
+        -0.4
+      ],
+      [
+        -0.1,
+        0.2
+      ],
+      [
+        0,
+        0.4
+      ],
+      [
+        0,
+        -0.2
+      ]
+    ],
+    "geometric_regression": "r=geomspace(1e-6,300,1801), f=(exp(-r/3)*r^2+0.01*cos(3*lnr))*([1,2,3,4,5]+0.2i*[5,4,3,2,1]); outer source=1.3i*f; degrees=[0,1,3,32,513].",
+    "constant_radial_modes": [
+      0,
+      2,
+      8,
+      128,
+      512
+    ],
+    "manufactured_moment_polynomial_coefficients": [
+      [
+        0.1,
+        0.03,
+        0.01
+      ],
+      [
+        0.04,
+        -0.02,
+        0.01
+      ],
+      [
+        0.02,
+        0.01,
+        0.003,
+        0.001
+      ],
+      [
+        0.03,
+        0.01
+      ],
+      [
+        0.01,
+        0.002
+      ],
+      [
+        0.02,
+        0.002,
+        0.001
+      ]
+    ],
+    "manufactured_moment_order": [
+      "r*A0",
+      "r*A1",
+      "T0",
+      "T1",
+      "T2",
+      "T3"
+    ],
+    "manufactured_complex_factor_real_imag": [
+      1,
+      0.4
+    ],
+    "manufactured_modes": [
+      0,
+      2,
+      8,
+      512
+    ],
+    "manufactured_normalization": [
+      0.5,
+      0.3,
+      1.1,
+      0.01
+    ],
+    "manufactured_midplane": [
+      1.0,
+      -0.2,
+      0.3,
+      -0.05
+    ]
+  },
+  "grid_api": "build_radial_grid(bounds, interval, step_kpc, tail_count=1801) -> strictly increasing physical radius array",
+  "reference_bounds_kpc": [
+    1e-06,
+    300.0
+  ],
+  "refined_interval_kpc": [
+    0.25,
+    12.5
+  ],
+  "mathematical_limitations": "Exact integration is for each cubic interpolant in log radius; it does not establish spatial resolution of the source or full gravity operator. CubicSpline uses strictly increasing nonuniform abscissae. The finite radial boundaries and source-height closure are unchanged. Abrupt spacing joins are quantified and separately probed by mesh-tail sensitivity."
+}

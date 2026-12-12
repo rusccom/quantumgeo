@@ -1,0 +1,300 @@
+% DRAFT v0.2 — audited exploratory version
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,natbib,hyperref}
+\usepackage[margin=2.6cm]{geometry}
+\newcommand{\gbar}{g_{\rm bar}}
+\newcommand{\gobs}{g_{\rm obs}}
+\newcommand{\azero}{a_0}
+\newcommand{\ms}{\,{\rm m\,s^{-2}}}
+
+\title{A two-horizon thermodynamic interpolation for the radial acceleration
+relation: an exploratory confrontation with SPARC and intermediate-redshift
+galaxy data}
+\author{[Author]\thanks{Draft prepared with substantial AI assistance;
+all derivations and numerical results independently
+reproducible from the accompanying code. The author assumes full
+responsibility for the content.}}
+\date{Initial draft --- June 2026; audited revision --- November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study a phenomenological interpolation motivated by the
+de~Sitter--Unruh temperature of Deser--Levin/Narnhofer--Thirring. The
+comparison of an acceleration length $c^2/a$ with the cosmological horizon is
+used only as a dimensional heuristic: it is not a derivation of a breakdown
+of Jacobson's local construction or of modified field equations. Three
+illustrative temperature accountings have deep-regime powers $1/2$, $1/2$,
+and $1/3$; the last is incompatible with asymptotically flat rotation curves.
+On 2681 points from 144 SPARC galaxies, the closed-form working ansatz
+$\gobs=\sqrt{\gbar^2+2A\gbar}$ gives $A=7.43\times10^{-11}\ms$ and raw
+log-RMS $0.1344$~dex, compared with $0.1324$~dex for the empirical M16 form
+and $0.1385$~dex for the other square-root accounting. These small RMS
+differences do not select a unique thermodynamic origin. A post-hoc
+$H(z)$ scaling gives $a_0(z=1)=2.05\times10^{-10}\ms$ when anchored to the
+local M16 parameter, or $2.62\times10^{-10}\ms$ for the deep-limit scale
+$2A$ of the working ansatz; the MUSE-DARK~III value
+$2.38^{+0.12}_{-0.10}\times10^{-10}\ms$ lies between them, but was obtained
+with a different interpolation and predates this draft. Applied to the 95
+MUSE-DARK~II galaxies using the measured velocity at $2R_e$, the ansatz
+gives a median bTFR mass-axis shift of $-0.183$~dex, not the reported
+$0.00\pm0.06$~dex; profile modelling and local-calibration systematics are
+therefore decisive. Finally, an illustrative cluster construction reproduces
+pointwise baryon multipliers, but its inferred cumulative missing mass falls
+beyond $\simeq0.56r_{500}$ and hence gives negative density. It cannot be
+used to infer a fermion or wave-particle mass. Direct use of the unscreened $\Delta T$
+law also produces Solar System perihelion shifts far above ephemeris sensitivities.
+The galaxy fit does not establish a viable universal force law or replace dark matter.
+\end{abstract}
+
+\section{Introduction}
+The radial acceleration relation
+\citep[RAR;][]{McGaugh2016,Lelli2016,Lelli2017} ties the observed
+gravitational acceleration in galaxies to the acceleration sourced by baryons
+alone, with remarkably small scatter and a single characteristic scale
+$\azero\approx1.2\times10^{-10}\ms$ close to $cH_0/2\pi$. The idea that this
+scale betrays a connection between galactic dynamics and the cosmological
+horizon has a long history: \citet{Milgrom1983} noted the numerical
+coincidence at the inception of MOND, \citet{Milgrom1999} proposed that MOND
+inertia may arise from the vacuum, with the acceleration scale set by the
+excess of the de~Sitter--Unruh temperature over the Gibbons--Hawking
+temperature; entropic and quantum-gravity implementations were developed by
+\citet{HoMinicNg2010,HoMinicNg2012}, \citet{KlinkhamerKopp2011},
+\citet{Pazy2013}, \citet{Verlinde2016}, and \citet{Smolin2017}, and the
+approach remains active \citep{Sheykhi2025,Luo2026}.
+
+This paper examines four data-facing elements of that program.
+(i)~A dimensional comparison between $c^2/a$ and $c/H$, treated as a
+motivation rather than a validity theorem for the local construction of
+\citet{Jacobson1995,Jacobson2015}.
+(ii)~A deep-limit classification: three illustrative Clausius accountings
+(full temperature, temperature excess, Carnot-efficiency) yield deep-regime
+laws $\gobs\propto\gbar^{1/2}$, $\gbar^{1/2}$, and $\gbar^{1/3}$
+respectively. Flat rotation curves and the measured deep RAR slope
+\citep{Brouwer2021,Mistele2024} reject the Carnot accounting but do not
+distinguish the two square-root forms; raw SPARC log-RMS mildly favours the
+excess accounting, whose interpolation has a closed form with no shape
+freedom.
+(iii)~A fit to the raw SPARC RAR and a post-hoc proxy comparison with the
+first measured redshift evolution of $\azero$ \citep{Ciocan2026}.
+(iv)~A sample-level diagnostic against the non-evolving baryonic
+Tully--Fisher relation \citep{Jeanneau2026}, and a consistency check that
+exposes the failure of the adopted cluster profile.
+
+\section{Validity domain and temperature accounting}
+\label{sec:framework}
+Jacobson's derivation imposes the Clausius relation $\delta Q=T\delta S$ on
+local Rindler horizons, with the Unruh temperature $T=\hbar a/2\pi c k_B$
+and entropy $S=A c^3/4G\hbar$; the Einstein equations follow as an equation
+of state \citep{Jacobson1995}. Because this construction is local and the
+normalization of the boost generator is auxiliary, it does not supply a
+physical wedge boundary at $c^2/a$. We nevertheless compare that
+acceleration length with $c/H$ as the heuristic condition
+\begin{equation}
+a \gg cH .
+\label{eq:validity}
+\end{equation}
+The coincidence of this scale with the low-acceleration galactic regime is
+suggestive, but Eq.~(\ref{eq:validity}) neither proves failure of general
+relativity nor derives a new response law.
+
+The motivation is the exact temperature of a uniformly accelerated detector
+in de~Sitter space
+\citep{NarnhoferPeterThirring1996,DeserLevin1997},
+$T=\sqrt{a^2+(cH)^2}/2\pi$ (units $\hbar=c=k_B=1$ hereafter). As a
+phenomenological step, we ask what happens if ratios built from this
+temperature are identified with a quasi-static response
+$\mu(\gobs)\,\gobs=\gbar$. This identification is neither unique nor a
+covariant field equation. Moreover, the displayed temperature is exact for
+de~Sitter space; replacing its constant curvature scale by an instantaneous
+FRW $H(z)$ is a separate adiabatic ansatz. Three illustrative accountings are
+\begin{align}
+\text{(T)}\quad & \mu = a/\sqrt{a^2+A^2}, \\
+\text{($\Delta$T)}\quad & \mu = \big(\sqrt{a^2+A^2}-A\big)/a
+\;\;\Rightarrow\;\; \gobs=\sqrt{\gbar^2+2A\gbar},
+\label{eq:dtform}\\
+\text{(Carnot)}\quad & \mu = 1 - A/\sqrt{a^2+A^2},
+\end{align}
+with $A=\mathcal{O}(1)\times cH$. The $\Delta$T accounting implements
+\citet{Milgrom1999}: only the excess over the Gibbons--Hawking bath does
+thermodynamic work.
+
+\section{Deep-regime asymptotics and the RAR}
+\label{sec:rar}
+In the deep regime the three accountings give
+$\gobs=\sqrt{A\gbar}$, $\sqrt{2A\gbar}$, and $(2A^2\gbar)^{1/3}$. The
+Carnot (cube-root) law gives $v^6(r)=2A^2GM_b r$ outside an isolated finite spherical mass,
+hence $v\propto r^{1/6}$. It has no asymptotically flat rotation speed and no universal
+bTFR slope without an additional radius--mass relation; the power of six alone is not a bTFR prediction.
+This asymptote is excluded qualitatively; on the SPARC RAR it fits worse by
+$0.011$~dex and has the wrong extrapolated slope at the weak-lensing depths
+of \citet{Brouwer2021,Mistele2024} ($\gbar\sim10^{-15}\ms$). The
+square-root accountings both pass this deep-regime test. A global fit of the full-$T$ form gives
+$A=1.63\times10^{-10}\ms$ and $0.139$~dex scatter. The $\Delta T$ form gives
+$0.134$~dex, only $0.004$~dex better on this chosen raw log-RMS metric; we
+therefore adopt Eq.~(\ref{eq:dtform}) as the working form, not as a unique
+consequence of the deep-regime exponent.
+
+We rebuilt the RAR from the public SPARC tables \citep{Lelli2016} with the
+standard cuts (inclination $>30^\circ$, quality $\leq2$,
+$e_V/V<0.1$, $\Upsilon_\star^{\rm disk}=0.5$,
+$\Upsilon_\star^{\rm bul}=0.7$), obtaining 2681 points from 144 galaxies.
+Our pipeline reproduces the published empirical fit
+\citep{McGaugh2016}: $\azero=1.17\times10^{-10}\ms$, scatter $0.132$~dex
+(published: $1.20\times10^{-10}$, $0.13$). The $\Delta$T form
+(\ref{eq:dtform}) then gives
+\begin{equation}
+A = 7.43\times10^{-11}\ms = cH_0/9.6,\qquad
+\text{scatter}=0.134\ \text{dex},
+\end{equation}
+only $0.0020$~dex above the empirical function on this raw log-RMS summary
+(Fig.~\ref{fig:rar}). This is not a likelihood-ratio test and does not include
+correlated observational uncertainties. Per-galaxy fits give a median
+$A=cH_0/10.1$ with a $0.27$~dex spread; we have not modelled whether distance
+and inclination systematics account for it. The numerical proximity to
+$A=cH_\Lambda/8$ is a post-hoc coincidence, not a derived relation.
+
+\begin{figure}\centering
+\includegraphics[width=.72\linewidth]{figures/fig1_rar.pdf}
+\caption{The raw SPARC RAR (2681 points), the working $\Delta$T form
+(solid), the full-$T$ form (dash-dotted), and the M16 empirical function
+(dashed). Shaded: the acceleration range probed by galaxy--galaxy lensing
+\citep{Brouwer2021,Mistele2024}. The curves in that band are extrapolations;
+no lensing likelihood is fitted here. Bottom: residuals with respect to the
+$\Delta$T form.}
+\label{fig:rar}
+\end{figure}
+
+\section{Redshift evolution: a post-hoc proxy test}
+\label{sec:a0z}
+If the phenomenological temperature scale tracks the expansion rate, its
+corresponding low-acceleration scale should track $H(z)$, a factor $1.761$ at
+$z=1$ for the fiducial cosmology. The comparison is not parameter-free:
+MUSE-DARK~III fits the empirical M16 interpolation, whereas the working
+$\Delta T$ ansatz has deep-limit scale $a_{0,\rm deep}=2A$. Scaling the local
+M16 fit gives $2.05\times10^{-10}\ms$ at $z=1$; scaling $2A$ gives
+$2.62\times10^{-10}\ms$. The measured M16 parameter,
+$2.38^{+0.12}_{-0.10}\times10^{-10}\ms$ \citep{Ciocan2026}, lies between
+these proxies. A direct test requires refitting the galaxy-level likelihood
+with the $\Delta T$ form. Moreover, MUSE-DARK~III was submitted in April
+2026, before this June 2026 draft, so the comparison is a postdiction rather
+than a blind prediction. The reported rise disfavors a constant M16 scale
+within that analysis, subject to independent replication and modelling
+systematics.
+
+\begin{figure}\centering
+\includegraphics[width=.6\linewidth]{figures/fig2_a0z.pdf}
+\caption{Proxy comparisons, not a common-form fit: $H(z)$ scaling of the
+local M16 parameter (solid), $H(z)$ scaling of the $\Delta T$ deep-limit
+scale $2A$ (dash-dotted), a constant local M16 scale (dotted), and the
+MUSE-DARK~III linear M16 fit (dashed). The open squares use approximate bin
+centres.}
+\label{fig:a0z}
+\end{figure}
+
+\section{The baryonic Tully--Fisher relation at finite radii}
+\label{sec:btfr}
+Eq.~(\ref{eq:dtform}) gives
+$v^4(r)=(GM_b/r)^2+2A\,GM_b$ only for a spherical point-mass relation. To
+make a less artificial sample-level check, we use the published redshift,
+effective radius, baryonic mass, and circular velocity at the reported bTFR
+aperture $2R_e$ for all 95 MUSE-DARK~II galaxies. We calculate
+$g_{\rm obs}=V^2(2R_e)/(2R_e)$ and invert Eq.~(\ref{eq:dtform}) first with
+the local $A$ and then with $A H(z)/H_0$. At fixed profile geometry, the ratio
+of inferred $g_{\rm bar}$ values is the implied baryonic-mass-axis shift. Its
+mean is $-0.187$~dex, median $-0.183$~dex, and 16th--84th percentile range
+$[-0.280,-0.093]$~dex (Fig.~\ref{fig:btfr}). This is not equal to the
+reported $0.00\pm0.06$~dex \citep{Jeanneau2026}; ignoring common
+calibration and profile systematics would therefore overstate agreement.
+Conversely, this calculation is not a matched forward likelihood: it does not
+propagate the joint per-object posteriors, profile-geometry systematics,
+selection effects, or uncertainty in the local bTFR calibration. It is a
+diagnostic tension, not either a reconciliation or an exclusion.
+
+\begin{figure}\centering
+\includegraphics[width=.6\linewidth]{figures/fig3_btfr.pdf}
+\caption{Sample-level $\Delta T$ mass-axis shifts for the 95 MUSE-DARK~II
+galaxies inferred from their measured circular velocities at $2R_e$. Colour indicates
+redshift; the grey band is the reported bTFR zero-point shift.}
+\label{fig:btfr}
+\end{figure}
+
+\section{Clusters}
+\label{sec:clusters}
+Using illustrative gas and stellar fractions, the pointwise acceleration
+budget gives baryon multipliers $1.7$--$2.7$ at $r_{500}$ and $4.5$--$6.0$
+at $r_{2500}$ across $M_{500}=10^{14}$--$10^{15}M_\odot$. These numbers show
+that the galaxy interpolation does not remove the classical cluster
+missing-mass problem. The stronger profile reconstruction is inconsistent:
+for an NFW total mass and the adopted baryon scalings, the inferred
+$M_{\rm miss}(<r)$ peaks near $0.55r_{500}$ and falls by about 29\% by
+$r_{500}$, producing $\rho_{\rm miss}<0$ from about $0.58r_{500}$ in the
+sampled grid (Fig.~\ref{fig:clusters}). A cumulative mass of a positive
+component cannot decrease. The displayed inner Tremaine--Gunn value
+($\sim4$~eV) and the de Broglie interval ($\sim10^{-25}$~eV) are therefore
+conditional dimensional estimates, not surviving particle constraints.
+A physical inference requires a joint lensing, gas, stellar, and
+non-thermal-pressure fit with a monotone positive component.
+
+\begin{figure}\centering
+\includegraphics[width=.9\linewidth]{figures/fig4_clusters.pdf}
+\caption{Consistency failure of the illustrative cluster construction for
+$M_{500}=3\times10^{14}M_\odot$. Left: the inferred density crosses zero;
+the negative branch is shown rather than clipped. Right: a conditional
+Tremaine--Gunn estimate is plotted only where the inferred density is
+positive.}
+\label{fig:clusters}
+\end{figure}
+
+\section{Distinct Solar System constraints}\label{sec:solar}
+For $\gbar\gg A$, Eq.~(\ref{eq:dtform}) gives $\gobs-\gbar=A+O(A^2/\gbar)$: an almost constant extra inward acceleration.
+The orbit calculation gives supplementary perihelion rates of $-989$ and $-5009$~mas/century for Mercury and Saturn,
+far above historical INPOP10a/EPM2011 sensitivities \citep{Fienga2011,PitjevaPitjev2013}. This is a severe conflict
+for the unscreened $\Delta T$ law, not a Gaussian exclusion significance or a refit of raw tracking data.
+
+The full-$T$ form has $\gobs-\gbar=A^2/(2\gbar)+O(A^4/\gbar^3)$, a much smaller isolated radial correction.
+Its ordinary QUMOND embedding gives $Q_2\simeq2.99\times10^{-26}\,{\rm s}^{-2}$ for a point Sun at $a_0=A$
+and physical external field $2.32\times10^{-10}\ms$ (spherical Galactic mapping), versus Cassini's $(1.6\pm1.8)\times10^{-27}\,{\rm s}^{-2}$
+\citep[quoted fitted $1\sigma$ uncertainty;][]{Park2026}.
+
+The separate screened GQUMOND action \citep{Milgrom2023} adds a length $\ell_0$ and Hessian dependence:
+$\mathcal P=(|\nabla\psi|^2/D)\mathcal Q(D/a_0^2)$, $D=|\nabla\psi|^2+\ell_0^2\sum_{ij}(\partial_i\partial_j\psi)^2$.
+Here $\mathcal Q'(Y)=\nu_2(\sqrt Y)$ uses the full-$T$ interpolation and $\mathcal Q(0)=0$.
+Quadrupole suppression in this separate model does not validate the original $\Delta T$ law or follow from its
+temperature argument; a joint observational fit, relativistic completion and dynamical stability remain unestablished.
+
+\section{Discussion}
+The robust result is limited: a one-parameter square-root interpolation fits
+the raw SPARC RAR nearly as well as M16, while a cube-root asymptote does not.
+The thermodynamic interpretation is not thereby established. The response
+law is posited rather than derived from a covariant action; its coefficient
+is fitted; the alternative full-$T$ square-root form is only $0.0041$~dex
+worse; no likelihood with observational covariances is evaluated; and the
+model has not been tested consistently against lensing, CMB anisotropies,
+structure growth, merging clusters, or relativistic constraints. The direct
+$\Delta T$ Solar System conflict in Section~\ref{sec:solar} additionally rules out
+treating the unmodified interpolation as an established universal force law. The
+redshift comparison is post-hoc and parametrization-dependent, the bTFR
+diagnostic shows tension rather than resolution, and the illustrative
+cluster profile fails positivity. Consequently no claim about a specific
+Aether--Scalar--Tensor completion \citep{SkordisZlosnik2021},
+gravitational-wave propagation, or a particle mass follows from this work.
+Useful future tests are a preregistered galaxy-level refit at several
+redshifts with one fixed interpolation; a matched bTFR forward model; and a
+joint, positive-density cluster analysis.
+
+\section*{Data and code availability}
+The RAR, redshift, bTFR and cluster figures are reproduced by
+\texttt{code/reproduce\_all.py} (existing validation suite in \texttt{tests/}).
+The Solar System diagnostics use the sibling workspace packages
+\texttt{solar\_system\_check}, \texttt{qumond\_efe\_check} and \texttt{gqumond\_screening\_check}.
+SPARC tables are public \citep{Lelli2016}; a checksummed download script is
+provided. The 95-row bTFR subset is derived from the public MUSE-DARK~II
+VizieR catalogue \citep{Jeanneau2026} and records the columns used by the
+diagnostic.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}

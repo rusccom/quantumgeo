@@ -1,0 +1,1369 @@
+{
+  "calibration": {
+    "n_galaxies": 144,
+    "n_points": 2681,
+    "dt": {
+      "scale_m_s2": 7.43280470853027e-11,
+      "rar_rms_dex": 0.13439998314069065
+    },
+    "full_t": {
+      "scale_m_s2": 1.628406388757005e-10,
+      "rar_rms_dex": 0.1385461201288837
+    }
+  },
+  "orbits": {
+    "retrieved": "2026-09-14",
+    "orbit_source": "https://ssd.jpl.nasa.gov/planets/approx_pos.html",
+    "orbit_table": "Table 1, J2000 elements, fitted interval 1800-2050; scale estimates, not an ephemeris integration",
+    "constant_source": "https://ssd.jpl.nasa.gov/astro_par.html",
+    "au_m": 149597870700.0,
+    "solar_gm_m3_s2": 1.3271244004127942e+20,
+    "century_s": 3155760000.0,
+    "planets": [
+      {
+        "name": "Mercury",
+        "a_au": 0.38709927,
+        "e": 0.20563593,
+        "a_m": 57909226541.52439,
+        "gm": 1.3271244004127942e+20
+      },
+      {
+        "name": "Venus",
+        "a_au": 0.72333566,
+        "e": 0.00677672,
+        "a_m": 108209474537.37917,
+        "gm": 1.3271244004127942e+20
+      },
+      {
+        "name": "Earth",
+        "a_au": 1.00000261,
+        "e": 0.01671123,
+        "a_m": 149598261150.4425,
+        "gm": 1.3271244004127942e+20
+      },
+      {
+        "name": "Mars",
+        "a_au": 1.52371034,
+        "e": 0.0933941,
+        "a_m": 227943822427.57306,
+        "gm": 1.3271244004127942e+20
+      },
+      {
+        "name": "Jupiter",
+        "a_au": 5.202887,
+        "e": 0.04838624,
+        "a_m": 778340816692.7108,
+        "gm": 1.3271244004127942e+20
+      },
+      {
+        "name": "Saturn",
+        "a_au": 9.53667594,
+        "e": 0.05386179,
+        "a_m": 1426666414179.921,
+        "gm": 1.3271244004127942e+20
+      }
+    ],
+    "notes": [
+      "Earth uses the Earth-Moon barycentre elements.",
+      "A test-particle spherical solar field is assumed; planet masses, mutual perturbations and external-field effects are not modelled.",
+      "All reported precessions are additional to standard Newtonian/relativistic dynamics."
+    ]
+  },
+  "observations": {
+    "quantity": "supplementary secular perihelion precession",
+    "units": "milliarcseconds per Julian century (mas/cy)",
+    "purpose": "Historical ephemeris sensitivity screening; not a likelihood, independent observational measurement, or statistically calibrated exclusion.",
+    "screening_envelope": "abs(center_mas_cy) + halfwidth_mas_cy; a conservative magnitude envelope, not a confidence limit",
+    "sources": {
+      "INPOP10a": {
+        "citation": "Fienga et al. (2011), The INPOP10a planetary ephemeris and its applications in fundamental physics",
+        "url": "https://arxiv.org/abs/1108.5546",
+        "pdf_url": "https://arxiv.org/pdf/1108.5546",
+        "local_pdf": "fienga_2011_inpop10a.pdf",
+        "table": 5,
+        "pdf_page": 7,
+        "method_pages": [
+          10,
+          11
+        ],
+        "original_units": "mas/cy",
+        "conversion_to_mas_cy": 1,
+        "interpretation": "Intervals of fixed supplementary perihelion advances producing changes in postfit residuals below 5 percent relative to INPOP10a, with simultaneous refits of planetary initial conditions, solar mass and asteroid densities; these are not Gaussian standard deviations.",
+        "halfwidth_is_gaussian_sigma": false,
+        "earth_note": "The source row is EMB (Earth-Moon barycenter), retained under planet=Earth for comparison with an approximate heliocentric Earth orbit."
+      },
+      "EPM2011": {
+        "citation": "Pitjeva and Pitjev (2013), Relativistic effects and dark matter in the Solar system from observations of planets and spacecraft, MNRAS 432, 3431-3437",
+        "url": "https://academic.oup.com/mnras/article/432/4/3431/1008592",
+        "doi": "10.1093/mnras/stt695",
+        "pdf_url": "https://arxiv.org/pdf/1306.3043",
+        "local_pdf": "pitjeva_pitjev_2013_epm2011.pdf",
+        "table": 4,
+        "pdf_page": 16,
+        "method_pages": [
+          12,
+          15,
+          16
+        ],
+        "original_units": "mas/yr",
+        "conversion_to_mas_cy": 100,
+        "interpretation": "Published sigma uncertainties from weighted least-squares ephemeris adjustment, with solutions using different fitted parameter sets checked for reliability. They are model-dependent fitted-parameter errors, not independent Gaussian measurements or a likelihood for a new force law. The primary article does not label Table 4 errors simply as formal covariance errors; do not conflate them with the explicitly 2-sigma or 3-sigma errors quoted for other parameters.",
+        "published_error_label": "sigma",
+        "use_as_gaussian_likelihood": false
+      }
+    },
+    "methodological_caveat": {
+      "citation": "Fienga and Minazzoli (2024), Testing theories of gravity with planetary ephemerides, Living Reviews in Relativity 27, 1, sections 5.1-5.4",
+      "url": "https://link.springer.com/article/10.1007/s41114-023-00047-0",
+      "explanation": "Supplementary perihelion rates are derived quantities within an assumed ephemeris model. Correlations with masses, initial conditions, solar oblateness, asteroid perturbations and relativistic parameters can bias indirect constraints. A formal model test must incorporate the proposed acceleration in the equations of motion, refit to the underlying observations and compare postfit residuals. INPOP10a and EPM2011 are historical benchmarks, not the latest ephemerides; their observational datasets overlap, so the two tables must not be combined as independent likelihoods."
+    },
+    "observations": [
+      {
+        "source": "INPOP10a",
+        "planet": "Mercury",
+        "center_mas_cy": 0.4,
+        "halfwidth_mas_cy": 0.6,
+        "interpretation": "postfit residual change below 5 percent; not sigma",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "INPOP10a",
+        "planet": "Venus",
+        "center_mas_cy": 0.2,
+        "halfwidth_mas_cy": 1.5,
+        "interpretation": "postfit residual change below 5 percent; not sigma",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "INPOP10a",
+        "planet": "Earth",
+        "source_planet_label": "EMB",
+        "center_mas_cy": -0.2,
+        "halfwidth_mas_cy": 0.9,
+        "interpretation": "postfit residual change below 5 percent; not sigma; Earth-Moon barycenter",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "INPOP10a",
+        "planet": "Mars",
+        "center_mas_cy": -0.04,
+        "halfwidth_mas_cy": 0.15,
+        "interpretation": "postfit residual change below 5 percent; not sigma",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "INPOP10a",
+        "planet": "Jupiter",
+        "center_mas_cy": -41.0,
+        "halfwidth_mas_cy": 42.0,
+        "interpretation": "postfit residual change below 5 percent; not sigma",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "INPOP10a",
+        "planet": "Saturn",
+        "center_mas_cy": 0.15,
+        "halfwidth_mas_cy": 0.65,
+        "interpretation": "postfit residual change below 5 percent; not sigma",
+        "page": 7,
+        "table": 5
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Mercury",
+        "center_mas_cy": -2.0,
+        "halfwidth_mas_cy": 3.0,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Venus",
+        "center_mas_cy": 2.6,
+        "halfwidth_mas_cy": 1.6,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Earth",
+        "center_mas_cy": 0.19,
+        "halfwidth_mas_cy": 0.19,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Mars",
+        "center_mas_cy": -0.02,
+        "halfwidth_mas_cy": 0.037,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Jupiter",
+        "center_mas_cy": 58.7,
+        "halfwidth_mas_cy": 28.3,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      },
+      {
+        "source": "EPM2011",
+        "planet": "Saturn",
+        "center_mas_cy": -0.32,
+        "halfwidth_mas_cy": 0.47,
+        "interpretation": "published fitted-parameter sigma; model-dependent",
+        "page": 16,
+        "table": 4
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -1.1548733816892768e-08,
+      "precession_mas_cy": -989.0489221108447,
+      "analytic_mas_cy": -989.0489239880916,
+      "quadrature_error_mas_cy": 3.4715846773443894e-11,
+      "asymptotic_relative_difference": 1.8980323979178593e-09
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -1.0521028587854843e-16,
+      "precession_mas_cy": -9.010348796068225e-06,
+      "analytic_mas_cy": -9.010348796068225e-06,
+      "quadrature_error_mas_cy": 1.7367798499967668e-19,
+      "asymptotic_relative_difference": 0.0
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -4.120420671543481e-08,
+      "precession_mas_cy": -1381.4929535616468,
+      "analytic_mas_cy": -1381.4929626215878,
+      "quadrature_error_mas_cy": 1.4342527733784064e-09,
+      "asymptotic_relative_difference": 6.55807974592193e-09
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -1.2969951775814176e-15,
+      "precession_mas_cy": -4.3485601142782676e-05,
+      "analytic_mas_cy": -4.348560114278285e-05,
+      "quadrature_error_mas_cy": 2.257569524225447e-17,
+      "asymptotic_relative_difference": 3.9968028886505635e-15
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -7.874326020575801e-08,
+      "precession_mas_cy": -1624.1592974208397,
+      "analytic_mas_cy": -1624.1593177796792,
+      "quadrature_error_mas_cy": 6.83861863196669e-10,
+      "asymptotic_relative_difference": 1.253500148123976e-08
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -4.7375962586070746e-15,
+      "precession_mas_cy": -9.771770930917342e-05,
+      "analytic_mas_cy": -9.771770930917369e-05,
+      "quadrature_error_mas_cy": 2.058631451315033e-17,
+      "asymptotic_relative_difference": 2.7755575615628914e-15
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -1.8204310348954228e-07,
+      "precession_mas_cy": -1996.3539326497998,
+      "analytic_mas_cy": -1996.3539908708817,
+      "quadrature_error_mas_cy": 6.334519828030937e-10,
+      "asymptotic_relative_difference": 2.9163706560808578e-08
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -2.5482212532247828e-14,
+      "precession_mas_cy": -0.0002794476375442223,
+      "analytic_mas_cy": -0.00027944763754422515,
+      "quadrature_error_mas_cy": 7.719841204531153e-16,
+      "asymptotic_relative_difference": 1.0103029524088925e-14
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -2.1293714804972064e-06,
+      "precession_mas_cy": -3700.852475681454,
+      "analytic_mas_cy": -3700.853732106305,
+      "quadrature_error_mas_cy": 5.387459769969149e-10,
+      "asymptotic_relative_difference": 3.394959492419858e-07
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -3.4698168531102702e-12,
+      "precession_mas_cy": -0.00603054958169908,
+      "analytic_mas_cy": -0.006030549581707476,
+      "quadrature_error_mas_cy": 4.414442679400242e-16,
+      "asymptotic_relative_difference": 1.3922196728799463e-12
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "scale_m_s2": 7.43280470853027e-11,
+      "shift_rad_orbit": -7.152114458374967e-06,
+      "precession_mas_cy": -5009.055560040485,
+      "analytic_mas_cy": -5009.0612742535395,
+      "quadrature_error_mas_cy": 6.552440831524982e-10,
+      "asymptotic_relative_difference": 1.1407752354974932e-06
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "scale_m_s2": 1.628406388757005e-10,
+      "shift_rad_orbit": -3.9161194758744815e-11,
+      "precession_mas_cy": -0.027426938073455934,
+      "analytic_mas_cy": -0.027426938073887904,
+      "quadrature_error_mas_cy": 4.129900182997199e-15,
+      "asymptotic_relative_difference": 1.5749845871937396e-11
+    }
+  ],
+  "integrations": [
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "boost": 5324.3106125213535,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.1548142917681031e-08,
+      "gauss_shift_rad": -1.1548733816892768e-08,
+      "relative_difference": 5.116571401719838e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "boost": 2662.1553062606768,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.154843835689956e-08,
+      "gauss_shift_rad": -1.1548733816892768e-08,
+      "relative_difference": 2.5583756444014227e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "boost": 1331.0776531303384,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.154858608551687e-08,
+      "gauss_shift_rad": -1.1548733816892768e-08,
+      "relative_difference": 1.2791997654471032e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "boost": 1331.0776531303384,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.1548586081513294e-08,
+      "gauss_shift_rad": -1.1548733816892768e-08,
+      "relative_difference": 1.2792344322387628e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.1548731748689534e-08,
+      "gauss_shift_rad": -1.1548733816892768e-08,
+      "relative_difference": 1.7908484750694953e-07
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "boost": 1181235828784.5576,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.0519989299276497e-16,
+      "gauss_shift_rad": -1.0521028587854843e-16,
+      "relative_difference": 9.878203159208176e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "boost": 590617914392.2788,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.0520508910299695e-16,
+      "gauss_shift_rad": -1.0521028587854843e-16,
+      "relative_difference": 4.939417765181808e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "boost": 295308957196.1394,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.0520768740924957e-16,
+      "gauss_shift_rad": -1.0521028587854843e-16,
+      "relative_difference": 2.4697863684752797e-05
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "boost": 295308957196.1394,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.0520768739721908e-16,
+      "gauss_shift_rad": -1.0521028587854843e-16,
+      "relative_difference": 2.4697978031951173e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "boost": 1524.854259182577,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -4.120234427043663e-08,
+      "gauss_shift_rad": -4.120420671543481e-08,
+      "relative_difference": 4.520036051280929e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "boost": 762.4271295912885,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -4.120327557228723e-08,
+      "gauss_shift_rad": -4.120420671543481e-08,
+      "relative_difference": 2.2598254445393984e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "boost": 381.21356479564423,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -4.120374105021961e-08,
+      "gauss_shift_rad": -4.120420671543481e-08,
+      "relative_difference": 1.1301399840513149e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "boost": 381.21356479564423,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -2.6645352591003757e-15,
+      "inferred_shift_rad": -4.120374099663258e-08,
+      "gauss_shift_rad": -4.120420671543481e-08,
+      "relative_difference": 1.13027003637578e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -2.6645352591003757e-15,
+      "inferred_shift_rad": -4.12041698538701e-08,
+      "gauss_shift_rad": -4.120420671543481e-08,
+      "relative_difference": 8.946068289494846e-07
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "boost": 96887224799.65416,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -1.2968907648877008e-15,
+      "gauss_shift_rad": -1.2969951775814176e-15,
+      "relative_difference": 8.050353272048838e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "boost": 48443612399.82708,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -1.2969429702452777e-15,
+      "gauss_shift_rad": -1.2969951775814176e-15,
+      "relative_difference": 4.025252910899724e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "boost": 24221806199.91354,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 3.552713678800501e-14,
+      "inferred_shift_rad": -1.2969690744366437e-15,
+      "gauss_shift_rad": -1.2969951775814176e-15,
+      "relative_difference": 2.0125861086572883e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "boost": 24221806199.91354,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -2.6645352591003757e-15,
+      "inferred_shift_rad": -1.2969690742533008e-15,
+      "gauss_shift_rad": -1.2969951775814176e-15,
+      "relative_difference": 2.0126002446274605e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "boost": 797.8216615110205,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -7.873967746297492e-08,
+      "gauss_shift_rad": -7.874326020575801e-08,
+      "relative_difference": 4.549904047324027e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "boost": 398.91083075551023,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -7.874146884504841e-08,
+      "gauss_shift_rad": -7.874326020575801e-08,
+      "relative_difference": 2.2749384581244314e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "boost": 199.45541537775512,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -7.874236461846598e-08,
+      "gauss_shift_rad": -7.874326020575801e-08,
+      "relative_difference": 1.1373510440004786e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "boost": 199.45541537775512,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 5.329070518200751e-15,
+      "inferred_shift_rad": -7.874236451159357e-08,
+      "gauss_shift_rad": -7.874326020575801e-08,
+      "relative_difference": 1.1374867666114064e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 5.329070518200751e-15,
+      "inferred_shift_rad": -7.874325902434975e-08,
+      "gauss_shift_rad": -7.874326020575801e-08,
+      "relative_difference": 1.500329360748509e-08
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "boost": 26522929236.464474,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -4.737211251294999e-15,
+      "gauss_shift_rad": -4.7375962586070746e-15,
+      "relative_difference": 8.126638300509637e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "boost": 13261464618.232237,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -4.737403747662153e-15,
+      "gauss_shift_rad": -4.7375962586070746e-15,
+      "relative_difference": 4.0634730021915644e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "boost": 6630732309.116118,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 2.6645352591003757e-14,
+      "inferred_shift_rad": -4.737500006662094e-15,
+      "gauss_shift_rad": -4.7375962586070746e-15,
+      "relative_difference": 2.0316620439331246e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "boost": 6630732309.116118,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 5.329070518200751e-15,
+      "inferred_shift_rad": -4.737500004117067e-15,
+      "gauss_shift_rad": -4.7375962586070746e-15,
+      "relative_difference": 2.0317157637284033e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "boost": 343.6396474251488,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.8203440200412143e-07,
+      "gauss_shift_rad": -1.8204310348954228e-07,
+      "relative_difference": 4.7799039096019236e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "boost": 171.8198237125744,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.820387526147782e-07,
+      "gauss_shift_rad": -1.8204310348954228e-07,
+      "relative_difference": 2.3900244945807003e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "boost": 85.9099118562872,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -1.8204092806484536e-07,
+      "gauss_shift_rad": -1.8204310348954228e-07,
+      "relative_difference": 1.1950052790865584e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "boost": 85.9099118562872,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.8204092800281444e-07,
+      "gauss_shift_rad": -1.8204310348954228e-07,
+      "relative_difference": 1.1950393539406079e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -1.8204308460667562e-07,
+      "gauss_shift_rad": -1.8204310348954228e-07,
+      "relative_difference": 1.037274486304085e-07
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "boost": 4920580733.173795,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -2.5479978462759763e-14,
+      "gauss_shift_rad": -2.5482212532247828e-14,
+      "relative_difference": 8.767172337320606e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "boost": 2460290366.5868974,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -2.5481095435158796e-14,
+      "gauss_shift_rad": -2.5482212532247828e-14,
+      "relative_difference": 4.383830829512991e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "boost": 1230145183.2934487,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -1.7763568394002505e-15,
+      "inferred_shift_rad": -2.5481653959444394e-14,
+      "gauss_shift_rad": -2.5482212532247828e-14,
+      "relative_difference": 2.1920106141770646e-05
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "boost": 1230145183.2934487,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": 1.7763568394002505e-15,
+      "inferred_shift_rad": -2.5481653966664503e-14,
+      "gauss_shift_rad": -2.5482212532247828e-14,
+      "relative_difference": 2.1919822802529687e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "boost": 29.47266272352324,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -2.1292725734123602e-06,
+      "gauss_shift_rad": -2.1293714804972064e-06,
+      "relative_difference": 4.6448957240263766e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "boost": 14.73633136176162,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -2.1293220252020206e-06,
+      "gauss_shift_rad": -2.1293714804972064e-06,
+      "relative_difference": 2.322530175635773e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "boost": 7.36816568088081,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -2.1293467519406495e-06,
+      "gauss_shift_rad": -2.1293714804972064e-06,
+      "relative_difference": 1.1613077747774092e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "boost": 7.36816568088081,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -2.1293467515790215e-06,
+      "gauss_shift_rad": -2.1293714804972064e-06,
+      "relative_difference": 1.16132475762587e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -2.1293681138345733e-06,
+      "gauss_shift_rad": -2.1293714804972064e-06,
+      "relative_difference": 1.5810593237963744e-06
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "boost": 36194988.74243265,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -3.469526082893427e-12,
+      "gauss_shift_rad": -3.4698168531102702e-12,
+      "relative_difference": 8.379987450424231e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "boost": 18097494.371216323,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -3.469671460482969e-12,
+      "gauss_shift_rad": -3.4698168531102702e-12,
+      "relative_difference": 4.1902104190527645e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "boost": 9048747.185608162,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": 0.0,
+      "inferred_shift_rad": -3.469744155633267e-12,
+      "gauss_shift_rad": -3.4698168531102702e-12,
+      "relative_difference": 2.0951387373124852e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "boost": 9048747.185608162,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -3.469744154160944e-12,
+      "gauss_shift_rad": -3.4698168531102702e-12,
+      "relative_difference": 2.0951811696146017e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "boost": 8.77231634369117,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -7.151781076114171e-06,
+      "gauss_shift_rad": -7.152114458374967e-06,
+      "relative_difference": 4.661310480091885e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "boost": 4.386158171845585,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -7.151947761104102e-06,
+      "gauss_shift_rad": -7.152114458374967e-06,
+      "relative_difference": 2.3307410953132823e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "boost": 2.1930790859227924,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -7.152031107952726e-06,
+      "gauss_shift_rad": -7.152114458374967e-06,
+      "relative_difference": 1.1653955306001329e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "boost": 2.1930790859227924,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -7.152031105117786e-06,
+      "gauss_shift_rad": -7.152114458374967e-06,
+      "relative_difference": 1.1654351683931807e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "boost": 1,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -7.152076454630674e-06,
+      "gauss_shift_rad": -7.152114458374967e-06,
+      "relative_difference": 5.31363759836978e-06
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "boost": 3206549.2821303066,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -3.9157895283685524e-11,
+      "gauss_shift_rad": -3.9161194758744815e-11,
+      "relative_difference": 8.425368734576999e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "boost": 1603274.6410651533,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -3.91595449323701e-11,
+      "gauss_shift_rad": -3.9161194758744815e-11,
+      "relative_difference": 4.2129112374555966e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "boost": 801637.3205325766,
+      "rtol": 2e-12,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -3.9160369827344546e-11,
+      "gauss_shift_rad": -3.9161194758744815e-11,
+      "relative_difference": 2.1065021262756112e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "boost": 801637.3205325766,
+      "rtol": 2e-13,
+      "newtonian_shift_rad": -5.329070518200751e-15,
+      "inferred_shift_rad": -3.916036980961726e-11,
+      "gauss_shift_rad": -3.9161194758744815e-11,
+      "relative_difference": 2.1065473937653678e-05
+    }
+  ],
+  "convergence": [
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -1.154873381413418e-08,
+      "relative_error": 2.388649278373123e-10,
+      "extrapolation_change": 1.560005766377991e-09,
+      "tolerance_change": 3.466679321672822e-10
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -1.052102857155022e-16,
+      "relative_error": 1.549717576487808e-09,
+      "extrapolation_change": 4.773993992244403e-09,
+      "tolerance_change": 1.1434717131229351e-10
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -4.1204206528151985e-08,
+      "relative_error": 4.545235521291602e-09,
+      "extrapolation_change": 8.396857380875647e-09,
+      "tolerance_change": 1.3005232750837708e-09
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -1.2969951786280096e-15,
+      "relative_error": 8.069358514717351e-10,
+      "extrapolation_change": 2.3324334674770916e-09,
+      "tolerance_change": 1.4135974692951853e-10
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -7.874326039188355e-08,
+      "relative_error": 2.363701234742166e-09,
+      "extrapolation_change": 2.092390455082106e-09,
+      "tolerance_change": 1.3572261275691515e-09
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -4.737596265662034e-15,
+      "relative_error": 1.489143253152747e-09,
+      "extrapolation_change": 4.56618198983885e-09,
+      "tolerance_change": 5.371979497207791e-10
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -1.8204310351491253e-07,
+      "relative_error": 1.3936407583514665e-10,
+      "extrapolation_change": 1.5901595859512758e-09,
+      "tolerance_change": 3.407485450198076e-10
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -2.548221248372999e-14,
+      "relative_error": 1.903988411378066e-09,
+      "extrapolation_change": 2.989228772310973e-09,
+      "tolerance_change": 2.833391872596241e-10
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -2.1293714786792785e-06,
+      "relative_error": 8.537391904539504e-10,
+      "extrapolation_change": 7.925331689954074e-10,
+      "tolerance_change": 1.6982852200667913e-10
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -3.4698168507835647e-12,
+      "relative_error": 6.705557220598735e-10,
+      "extrapolation_change": 3.6633211440967876e-09,
+      "tolerance_change": 4.2432295064537097e-10
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -7.1521144548013506e-06,
+      "relative_error": 4.996587588124157e-10,
+      "extrapolation_change": 1.2174466003585023e-09,
+      "tolerance_change": 3.9637795464478287e-10
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "method": "Richardson limit of amplified anomaly; first-order response",
+      "shift_rad": -3.916119472231899e-11,
+      "relative_error": 9.301509562575916e-10,
+      "extrapolation_change": 3.6072524381427757e-09,
+      "tolerance_change": 4.526748591249191e-10
+    }
+  ],
+  "comparisons": [
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -989.0489221108447,
+      "center_mas_cy": 0.4,
+      "halfwidth_mas_cy": 0.6,
+      "magnitude_envelope_mas_cy": 1.0,
+      "magnitude_ratio_not_sigma": 989.0489221108447
+    },
+    {
+      "planet": "Mercury",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -989.0489221108447,
+      "center_mas_cy": -2.0,
+      "halfwidth_mas_cy": 3.0,
+      "magnitude_envelope_mas_cy": 5.0,
+      "magnitude_ratio_not_sigma": 197.80978442216895
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -9.010348796068225e-06,
+      "center_mas_cy": 0.4,
+      "halfwidth_mas_cy": 0.6,
+      "magnitude_envelope_mas_cy": 1.0,
+      "magnitude_ratio_not_sigma": 9.010348796068225e-06
+    },
+    {
+      "planet": "Mercury",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -9.010348796068225e-06,
+      "center_mas_cy": -2.0,
+      "halfwidth_mas_cy": 3.0,
+      "magnitude_envelope_mas_cy": 5.0,
+      "magnitude_ratio_not_sigma": 1.8020697592136452e-06
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -1381.4929535616468,
+      "center_mas_cy": 0.2,
+      "halfwidth_mas_cy": 1.5,
+      "magnitude_envelope_mas_cy": 1.7,
+      "magnitude_ratio_not_sigma": 812.6429138597922
+    },
+    {
+      "planet": "Venus",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -1381.4929535616468,
+      "center_mas_cy": 2.6,
+      "halfwidth_mas_cy": 1.6,
+      "magnitude_envelope_mas_cy": 4.2,
+      "magnitude_ratio_not_sigma": 328.926893705154
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -4.3485601142782676e-05,
+      "center_mas_cy": 0.2,
+      "halfwidth_mas_cy": 1.5,
+      "magnitude_envelope_mas_cy": 1.7,
+      "magnitude_ratio_not_sigma": 2.5579765378107457e-05
+    },
+    {
+      "planet": "Venus",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -4.3485601142782676e-05,
+      "center_mas_cy": 2.6,
+      "halfwidth_mas_cy": 1.6,
+      "magnitude_envelope_mas_cy": 4.2,
+      "magnitude_ratio_not_sigma": 1.0353714557805398e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -1624.1592974208397,
+      "center_mas_cy": -0.2,
+      "halfwidth_mas_cy": 0.9,
+      "magnitude_envelope_mas_cy": 1.1,
+      "magnitude_ratio_not_sigma": 1476.5084522007633
+    },
+    {
+      "planet": "Earth",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -1624.1592974208397,
+      "center_mas_cy": 0.19,
+      "halfwidth_mas_cy": 0.19,
+      "magnitude_envelope_mas_cy": 0.38,
+      "magnitude_ratio_not_sigma": 4274.103414265368
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -9.771770930917342e-05,
+      "center_mas_cy": -0.2,
+      "halfwidth_mas_cy": 0.9,
+      "magnitude_envelope_mas_cy": 1.1,
+      "magnitude_ratio_not_sigma": 8.883428119015765e-05
+    },
+    {
+      "planet": "Earth",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -9.771770930917342e-05,
+      "center_mas_cy": 0.19,
+      "halfwidth_mas_cy": 0.19,
+      "magnitude_envelope_mas_cy": 0.38,
+      "magnitude_ratio_not_sigma": 0.00025715186660308796
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -1996.3539326497998,
+      "center_mas_cy": -0.04,
+      "halfwidth_mas_cy": 0.15,
+      "magnitude_envelope_mas_cy": 0.19,
+      "magnitude_ratio_not_sigma": 10507.125961314736
+    },
+    {
+      "planet": "Mars",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -1996.3539326497998,
+      "center_mas_cy": -0.02,
+      "halfwidth_mas_cy": 0.037,
+      "magnitude_envelope_mas_cy": 0.056999999999999995,
+      "magnitude_ratio_not_sigma": 35023.753204382454
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -0.0002794476375442223,
+      "center_mas_cy": -0.04,
+      "halfwidth_mas_cy": 0.15,
+      "magnitude_envelope_mas_cy": 0.19,
+      "magnitude_ratio_not_sigma": 0.0014707770397064332
+    },
+    {
+      "planet": "Mars",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -0.0002794476375442223,
+      "center_mas_cy": -0.02,
+      "halfwidth_mas_cy": 0.037,
+      "magnitude_envelope_mas_cy": 0.056999999999999995,
+      "magnitude_ratio_not_sigma": 0.004902590132354778
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -3700.852475681454,
+      "center_mas_cy": -41.0,
+      "halfwidth_mas_cy": 42.0,
+      "magnitude_envelope_mas_cy": 83.0,
+      "magnitude_ratio_not_sigma": 44.58858404435487
+    },
+    {
+      "planet": "Jupiter",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -3700.852475681454,
+      "center_mas_cy": 58.7,
+      "halfwidth_mas_cy": 28.3,
+      "magnitude_envelope_mas_cy": 87.0,
+      "magnitude_ratio_not_sigma": 42.5385342032351
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -0.00603054958169908,
+      "center_mas_cy": -41.0,
+      "halfwidth_mas_cy": 42.0,
+      "magnitude_envelope_mas_cy": 83.0,
+      "magnitude_ratio_not_sigma": 7.265722387589253e-05
+    },
+    {
+      "planet": "Jupiter",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -0.00603054958169908,
+      "center_mas_cy": 58.7,
+      "halfwidth_mas_cy": 28.3,
+      "magnitude_envelope_mas_cy": 87.0,
+      "magnitude_ratio_not_sigma": 6.931666185861011e-05
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -5009.055560040485,
+      "center_mas_cy": 0.15,
+      "halfwidth_mas_cy": 0.65,
+      "magnitude_envelope_mas_cy": 0.8,
+      "magnitude_ratio_not_sigma": 6261.319450050606
+    },
+    {
+      "planet": "Saturn",
+      "model": "dt",
+      "source": "EPM2011",
+      "prediction_mas_cy": -5009.055560040485,
+      "center_mas_cy": -0.32,
+      "halfwidth_mas_cy": 0.47,
+      "magnitude_envelope_mas_cy": 0.79,
+      "magnitude_ratio_not_sigma": 6340.576658279095
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "source": "INPOP10a",
+      "prediction_mas_cy": -0.027426938073455934,
+      "center_mas_cy": 0.15,
+      "halfwidth_mas_cy": 0.65,
+      "magnitude_envelope_mas_cy": 0.8,
+      "magnitude_ratio_not_sigma": 0.034283672591819914
+    },
+    {
+      "planet": "Saturn",
+      "model": "full_t",
+      "source": "EPM2011",
+      "prediction_mas_cy": -0.027426938073455934,
+      "center_mas_cy": -0.32,
+      "halfwidth_mas_cy": 0.47,
+      "magnitude_envelope_mas_cy": 0.79,
+      "magnitude_ratio_not_sigma": 0.03471764313095688
+    }
+  ],
+  "dt_scale_screening": [
+    {
+      "planet": "Mercury",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 7.51510318889692e-14,
+      "required_suppression_factor": 989.0489221108447,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Mercury",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 3.7575515944484596e-13,
+      "required_suppression_factor": 197.80978442216895,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Venus",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 9.14645852657084e-14,
+      "required_suppression_factor": 812.6429138597922,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Venus",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 2.2597132830351489e-13,
+      "required_suppression_factor": 328.926893705154,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Earth",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 5.034041422147998e-14,
+      "required_suppression_factor": 1476.5084522007633,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Earth",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 1.7390324912874898e-14,
+      "required_suppression_factor": 4274.103414265368,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Mars",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 7.0740607240233534e-15,
+      "required_suppression_factor": 10507.125961314736,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Mars",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 2.122218217207006e-15,
+      "required_suppression_factor": 35023.753204382454,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Jupiter",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 1.6669748250216748e-12,
+      "required_suppression_factor": 44.58858404435487,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Jupiter",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 1.7473109611672978e-12,
+      "required_suppression_factor": 42.5385342032351,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Saturn",
+      "source": "INPOP10a",
+      "scale_envelope_m_s2": 1.1870987845014353e-14,
+      "required_suppression_factor": 6261.319450050606,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    },
+    {
+      "planet": "Saturn",
+      "source": "EPM2011",
+      "scale_envelope_m_s2": 1.1722600496951674e-14,
+      "required_suppression_factor": 6340.576658279095,
+      "interpretation": "High-acceleration sensitivity estimate; not a confidence limit"
+    }
+  ],
+  "caveats": [
+    "Assumes a universal instantaneous central force with no screening.",
+    "Exact force-shape averaging is first order on a Keplerian orbit, not a full N-body ephemeris.",
+    "No refit of initial conditions, solar GM, oblateness, asteroid masses or relativistic parameters.",
+    "INPOP intervals are not Gaussian sigmas; EPM errors also depend on the ephemeris model.",
+    "INPOP and EPM observations overlap and are not combined as independent likelihoods.",
+    "Ratios to |center|+half-width are sensitivity comparisons, not significance or confidence bounds.",
+    "Full T being small in this radial test does not establish Solar-system or full-theory viability.",
+    "Modified inertia, external-field effects and any relativistic completion require separate predictions.",
+    "SPARC scales are fitted values with no new planetary recalibration or uncertainty posterior."
+  ],
+  "method": {
+    "radial_anomaly": "delta_g > 0 is an additional inward solar acceleration",
+    "gauss": "Delta_varpi = integral(delta_g(r)*r^2*cos(f), f=0..2pi)/(GM*e)",
+    "orbit": "r = a*(1-e^2)/(1+e*cos(f)); n = sqrt(GM/a^3)",
+    "rate": "dot_varpi = n*Delta_varpi/(2*pi)",
+    "dt_asymptote": "dot_varpi = -A_D*sqrt(1-e^2)/(n*a)",
+    "full_t_asymptote": "dot_varpi = -A_T^2*a*(4+e^2)*sqrt(1-e^2)/(4*GM*n)",
+    "binet": "x=p/r; x''+x=1+boost*delta_g/g_N; next maximum of x is pericentre",
+    "amplification": "boost*delta_g/g_N at r=a is 1e-5, 5e-6, 2.5e-6; not the orbital maximum",
+    "extrapolation": "Divide Binet shift by boost; Richardson extrapolate linear-response limit",
+    "dt_outcome": "Direct universal central-force interpretation far exceeds historical sensitivity envelopes",
+    "full_t_outcome": "The isolated radial anomaly is below those envelopes; no claim of full-theory viability"
+  },
+  "input_sha256": {
+    "solar_system_check\\data\\observations.json": "69243febf931ae666f92d71ceb5b46d1958eb2d2b5ba4111d198df7a70f7e8cf",
+    "solar_system_check\\data\\orbits.json": "3a1779a516c66741239a298a0a18f00baf5a57c167704b519565311079002bee",
+    "dm_paper\\data\\MassModels_Lelli2016c.mrt": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+    "dm_paper\\data\\SPARC_Lelli2016c.mrt": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243"
+  },
+  "runtime": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  }
+}

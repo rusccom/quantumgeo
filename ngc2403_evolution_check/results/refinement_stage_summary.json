@@ -1,0 +1,2649 @@
+{
+  "status": "completed_513_node_boundary_refinement",
+  "created_utc": "2026-11-09T23:23:56.826115+00:00",
+  "primary_scheme": "SBP(4,2)",
+  "physical_hypothesis_validated": false,
+  "source_and_gravity_controls": {
+    "passes_requested_controls": true,
+    "candidate": {
+      "source_spacing_kpc": 0.0015625,
+      "gravity": {
+        "r_min_kpc": 1e-06,
+        "r_max_kpc": 300.0,
+        "radial_count": 1801,
+        "max_degree": 512,
+        "angular_count": 768,
+        "azimuth_count": 16,
+        "a0_kms2_kpc": 5307.022501902667,
+        "ell_kpc": 0.0001,
+        "radial_refinement": {
+          "inner_kpc": 0.25,
+          "outer_kpc": 12.5,
+          "step_kpc": 0.0025
+        }
+      }
+    },
+    "targets": {
+      "phi": 0.001,
+      "dphi": 0.005
+    },
+    "comparisons": {
+      "source_refinement": {
+        "phi": 0.000330823315036395,
+        "dphi": 0.0004460083165067532
+      },
+      "radial_refinement": {
+        "phi": 0.0002918470676084972,
+        "dphi": 0.0012174180304629855
+      },
+      "angular_quadrature": {
+        "phi": 6.848804465306876e-07,
+        "dphi": 1.1822080461755315e-07
+      },
+      "angular_truncation": {
+        "phi": 4.988260967931563e-06,
+        "dphi": 2.876193968248145e-05
+      }
+    },
+    "all_direction_operator_convergence_established": false,
+    "artifact": {
+      "file": "resolution513_controls.json",
+      "sha256": "81d93bbe00539983647bef3b69adc665ad490097f5aa7a7ac06aebd659f773bb"
+    }
+  },
+  "fluid_refinement": {
+    "129_to257": {
+      "node_pair": [
+        129,
+        257
+      ],
+      "all_whole_domain_targets_pass": false,
+      "cases": {
+        "static": {
+          "whole_density_relative_difference_through300Myr": 0.15002079739682286,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.10056219215893153,
+          "selected_density_relative_difference_through300Myr": 0.06645070925265487,
+          "passing_horizons_myr": {
+            "whole_domain": [],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.6796875,
+            "time_myr": 166.0,
+            "absolute_difference": 0.002673934599303116
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 1.525816254817968e-08,
+                "max_V_difference": 1.0991037560204072e-08,
+                "max_S_difference": 1.0526725931287641e-09
+              },
+              "selected_region": {
+                "max_U_difference": 4.8033388442556655e-09,
+                "max_V_difference": 2.0984625169216865e-09,
+                "max_S_difference": 4.546327013541932e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              },
+              "selected_region": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              }
+            }
+          }
+        },
+        "tw_sensitivity": {
+          "whole_density_relative_difference_through300Myr": 0.14776554941277562,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.07200453298310716,
+          "selected_density_relative_difference_through300Myr": 0.035157309263535816,
+          "passing_horizons_myr": {
+            "whole_domain": [],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.6796875,
+            "time_myr": 298.0,
+            "absolute_difference": 0.0027905276143562665
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 8.07604740465115e-09,
+                "max_V_difference": 7.804514729261261e-09,
+                "max_S_difference": 5.197481112253856e-10
+              },
+              "selected_region": {
+                "max_U_difference": 2.828785003921642e-09,
+                "max_V_difference": 1.2097515191496956e-09,
+                "max_S_difference": 2.538166256897077e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 2.191659032257394e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 1.5146437581759818e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              }
+            }
+          }
+        },
+        "offset_sensitivity": {
+          "whole_density_relative_difference_through300Myr": 0.07162131488096993,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.0284767681335179,
+          "selected_density_relative_difference_through300Myr": 0.017848513526370468,
+          "passing_horizons_myr": {
+            "whole_domain": [],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0,
+              200.0,
+              300.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.6796875,
+            "time_myr": 298.0,
+            "absolute_difference": 0.0014132979102625756
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 8.922365974964794e-09,
+                "max_V_difference": 5.335734205154787e-09,
+                "max_S_difference": 5.582874150002835e-10
+              },
+              "selected_region": {
+                "max_U_difference": 1.8020725123022907e-09,
+                "max_V_difference": 7.802434149049486e-10,
+                "max_S_difference": 1.5999303413298015e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.6725662286425332e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.3145835556986846e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              }
+            }
+          }
+        }
+      },
+      "artifact": {
+        "file": "refined129_257_summary.json",
+        "sha256": "6bcb585717aad15bf9627fbae5897d80733eb6c2c9ee265c4e300fbdcff25033"
+      }
+    },
+    "257_to513": {
+      "node_pair": [
+        257,
+        513
+      ],
+      "all_whole_domain_targets_pass": false,
+      "cases": {
+        "static": {
+          "whole_density_relative_difference_through300Myr": 0.01655664090155071,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.011782526357199447,
+          "selected_density_relative_difference_through300Myr": 0.005897933408369884,
+          "passing_horizons_myr": {
+            "whole_domain": [
+              200.0,
+              300.0
+            ],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0,
+              200.0,
+              300.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.58984375,
+            "time_myr": 300.0,
+            "absolute_difference": 0.00036688405138167994
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              },
+              "selected_region": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 7.534283574334405e-09,
+                "max_V_difference": 2.422122187595808e-09,
+                "max_S_difference": 7.338523061224201e-10
+              },
+              "selected_region": {
+                "max_U_difference": 7.534283574334405e-09,
+                "max_V_difference": 2.4095249042488617e-09,
+                "max_S_difference": 7.338523061224201e-10
+              }
+            }
+          }
+        },
+        "tw_sensitivity": {
+          "whole_density_relative_difference_through300Myr": 0.010625523793568872,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.016273623602338753,
+          "selected_density_relative_difference_through300Myr": 0.005309494981373265,
+          "passing_horizons_myr": {
+            "whole_domain": [
+              100.0,
+              200.0,
+              300.0
+            ],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0,
+              200.0,
+              300.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.58984375,
+            "time_myr": 300.0,
+            "absolute_difference": 0.00017385940940070174
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 2.191659032257394e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 1.5146437581759818e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 3.96052001768887e-09,
+                "max_V_difference": 1.4091353382569618e-09,
+                "max_S_difference": 3.8946143462192387e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.96052001768887e-09,
+                "max_V_difference": 1.316467400833309e-09,
+                "max_S_difference": 3.8946143462192387e-10
+              }
+            }
+          }
+        },
+        "offset_sensitivity": {
+          "whole_density_relative_difference_through300Myr": 0.006657267378855485,
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.005973334631010395,
+          "selected_density_relative_difference_through300Myr": 0.004363203089274479,
+          "passing_horizons_myr": {
+            "whole_domain": [
+              50.0,
+              100.0,
+              200.0,
+              300.0
+            ],
+            "selected_region": [
+              20.0,
+              50.0,
+              100.0,
+              200.0,
+              300.0
+            ]
+          },
+          "whole_shared_node_density_error_peak": {
+            "radius_kpc": 0.58984375,
+            "time_myr": 300.0,
+            "absolute_difference": 9.609269203470076e-05
+          },
+          "time_step_refinement": {
+            "coarse": {
+              "whole_domain": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.6725662286425332e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.3145835556986846e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              }
+            },
+            "fine": {
+              "whole_domain": {
+                "max_U_difference": 3.397188966992929e-09,
+                "max_V_difference": 1.1018607219885844e-09,
+                "max_S_difference": 3.37108534901805e-10
+              },
+              "selected_region": {
+                "max_U_difference": 3.397188966992929e-09,
+                "max_V_difference": 1.0820696688405043e-09,
+                "max_S_difference": 3.37108534901805e-10
+              }
+            }
+          }
+        }
+      },
+      "artifact": {
+        "file": "refined257_513_summary.json",
+        "sha256": "8db7c943442c2b42ebf3b488e7ed57218a517c0a6e65307d384c8299f4471530"
+      }
+    }
+  },
+  "cowling_diagnosis": {
+    "nodes": [
+      129,
+      257,
+      513,
+      1025,
+      2049
+    ],
+    "cases": {
+      "static": {
+        "129_to_257": {
+          "whole_passing_horizons_myr": [],
+          "whole_density_relative_errors": {
+            "20": 0.14313187219973786,
+            "50": 0.16434184333580892,
+            "100": 0.3347432292037184,
+            "200": 0.2461805886005367,
+            "300": 0.15034305254318395
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.10138586823121953,
+          "selected_density_relative_error_through300Myr": 0.06419281135963073,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.0027305833470676858,
+            "relative_to_full_fine_horizon_peak": 0.10910772892715546,
+            "relative_to_method_node_horizon_peak": 0.11021262877828393,
+            "error_time_myr": 166.0,
+            "error_radius_kpc": 0.6796875,
+            "coarse_abs_S_at_error": 0.0015214618231449344,
+            "fine_abs_S_at_error": 0.0012221955689120272,
+            "passes_density_2percent_only": false,
+            "radial_samples": 129
+          }
+        },
+        "257_to_513": {
+          "whole_passing_horizons_myr": [
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.07744389866152813,
+            "50": 0.06485481041919942,
+            "100": 0.02654736330279293,
+            "200": 0.012454160681878887,
+            "300": 0.016359816557006673
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.010902979861532805,
+          "selected_density_relative_error_through300Myr": 0.0058300546958850175,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.00037445276922408173,
+            "relative_to_full_fine_horizon_peak": 0.014839595213878735,
+            "relative_to_method_node_horizon_peak": 0.01496598294935124,
+            "error_time_myr": 300.0,
+            "error_radius_kpc": 0.58984375,
+            "coarse_abs_S_at_error": 0.015105429331790493,
+            "fine_abs_S_at_error": 0.01477284527357256,
+            "passes_density_2percent_only": true,
+            "radial_samples": 257
+          }
+        },
+        "513_to_1025": {
+          "whole_passing_horizons_myr": [
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.020702879310491397,
+            "50": 0.0068134223838139775,
+            "100": 0.003137927765340088,
+            "200": 0.0014652408584278757,
+            "300": 0.0020133131639731502
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.0013719114729853182,
+          "selected_density_relative_error_through300Myr": 0.0005596497677555776,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 4.186521689516834e-05,
+            "relative_to_full_fine_horizon_peak": 0.0016588247582927213,
+            "relative_to_method_node_horizon_peak": 0.0016588247582927213,
+            "error_time_myr": 300.0,
+            "error_radius_kpc": 0.544921875,
+            "coarse_abs_S_at_error": 0.007294850232675349,
+            "fine_abs_S_at_error": 0.00725369808142173,
+            "passes_density_2percent_only": true,
+            "radial_samples": 513
+          }
+        },
+        "1025_to_2049": {
+          "whole_passing_horizons_myr": [
+            20.0,
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.00304826960652216,
+            "50": 0.0008603651166399459,
+            "100": 0.0003946054102031684,
+            "200": 0.0001829349650484284,
+            "300": 0.0002200000251281511
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.0001774331292485627,
+          "selected_density_relative_error_through300Myr": 6.651388179020569e-05,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 4.486621051059626e-06,
+            "relative_to_full_fine_horizon_peak": 0.0001776643286320913,
+            "relative_to_method_node_horizon_peak": 0.00017777924491395506,
+            "error_time_myr": 298.0,
+            "error_radius_kpc": 0.5224609375,
+            "coarse_abs_S_at_error": 0.003515663742598134,
+            "fine_abs_S_at_error": 0.0035111900931336293,
+            "passes_density_2percent_only": true,
+            "radial_samples": 1025
+          }
+        }
+      },
+      "tw_sensitivity": {
+        "129_to_257": {
+          "whole_passing_horizons_myr": [],
+          "whole_density_relative_errors": {
+            "20": 0.11293008505581013,
+            "50": 0.07453654478893859,
+            "100": 0.14773357495016295,
+            "200": 0.11809052858562438,
+            "300": 0.14990298015157863
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.06711827412291024,
+          "selected_density_relative_error_through300Myr": 0.047518683854516824,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.002463898362017454,
+            "relative_to_full_fine_horizon_peak": 0.14990298015157863,
+            "relative_to_method_node_horizon_peak": 0.14990298015157863,
+            "error_time_myr": 296.0,
+            "error_radius_kpc": 0.6796875,
+            "coarse_abs_S_at_error": 0.01406330264616154,
+            "fine_abs_S_at_error": 0.011618509688840846,
+            "passes_density_2percent_only": false,
+            "radial_samples": 129
+          }
+        },
+        "257_to_513": {
+          "whole_passing_horizons_myr": [
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.05487158024135736,
+            "50": 0.026318974715551134,
+            "100": 0.007525204254199192,
+            "200": 0.006455514804459918,
+            "300": 0.012478456276968948
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.013866022700868327,
+          "selected_density_relative_error_through300Myr": 0.007084317676170466,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.00016800577663870266,
+            "relative_to_full_fine_horizon_peak": 0.010216267751411648,
+            "relative_to_method_node_horizon_peak": 0.010242214593119674,
+            "error_time_myr": 300.0,
+            "error_radius_kpc": 0.58984375,
+            "coarse_abs_S_at_error": 0.0045317003159360365,
+            "fine_abs_S_at_error": 0.004365261734959959,
+            "passes_density_2percent_only": true,
+            "radial_samples": 257
+          }
+        },
+        "513_to_1025": {
+          "whole_passing_horizons_myr": [
+            20.0,
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.015068405942087262,
+            "50": 0.0027264744559460995,
+            "100": 0.0010235968316925621,
+            "200": 0.0009107013849360537,
+            "300": 0.0014415928980126753
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.0017470108514470555,
+          "selected_density_relative_error_through300Myr": 0.0005660285514528127,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 2.066523231998447e-05,
+            "relative_to_full_fine_horizon_peak": 0.0012561667616075797,
+            "relative_to_method_node_horizon_peak": 0.0012561667616075797,
+            "error_time_myr": 260.0,
+            "error_radius_kpc": 0.544921875,
+            "coarse_abs_S_at_error": 0.0014685926340522824,
+            "fine_abs_S_at_error": 0.0014563742320317288,
+            "passes_density_2percent_only": true,
+            "radial_samples": 513
+          }
+        },
+        "1025_to_2049": {
+          "whole_passing_horizons_myr": [
+            20.0,
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.002578356693316449,
+            "50": 0.00036114612108780283,
+            "100": 0.00016207027679505752,
+            "200": 0.0001350562225966835,
+            "300": 0.0001878200898798463
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.00023125503549442026,
+          "selected_density_relative_error_through300Myr": 4.507351354846044e-05,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 2.5981853545618217e-06,
+            "relative_to_full_fine_horizon_peak": 0.00015789298130211528,
+            "relative_to_method_node_horizon_peak": 0.00015793875629635079,
+            "error_time_myr": 254.0,
+            "error_radius_kpc": 0.5224609375,
+            "coarse_abs_S_at_error": 0.000697059074618776,
+            "fine_abs_S_at_error": 0.0006969292146389159,
+            "passes_density_2percent_only": true,
+            "radial_samples": 1025
+          }
+        }
+      },
+      "offset_sensitivity": {
+        "129_to_257": {
+          "whole_passing_horizons_myr": [],
+          "whole_density_relative_errors": {
+            "20": 0.1018757736380817,
+            "50": 0.058503934217908116,
+            "100": 0.13121852128522726,
+            "200": 0.10054902544458737,
+            "300": 0.10452800226026204
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.027924167559629877,
+          "selected_density_relative_error_through300Myr": 0.024610426802984725,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.0013902284280569762,
+            "relative_to_full_fine_horizon_peak": 0.10452800226026204,
+            "relative_to_method_node_horizon_peak": 0.1045660249990976,
+            "error_time_myr": 294.0,
+            "error_radius_kpc": 0.6796875,
+            "coarse_abs_S_at_error": 0.008671271039141544,
+            "fine_abs_S_at_error": 0.007283988113853467,
+            "passes_density_2percent_only": false,
+            "radial_samples": 129
+          }
+        },
+        "257_to_513": {
+          "whole_passing_horizons_myr": [
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.04685673138152227,
+            "50": 0.015297372748739574,
+            "100": 0.005723213159203413,
+            "200": 0.008297365285863546,
+            "300": 0.010778681821207335
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.005464202023112773,
+          "selected_density_relative_error_through300Myr": 0.005751764508092456,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 0.00010609846187764237,
+            "relative_to_full_fine_horizon_peak": 0.00797658523455829,
+            "relative_to_method_node_horizon_peak": 0.007977153649161194,
+            "error_time_myr": 300.0,
+            "error_radius_kpc": 0.58984375,
+            "coarse_abs_S_at_error": 0.0027271478231258852,
+            "fine_abs_S_at_error": 0.0026297547705066717,
+            "passes_density_2percent_only": true,
+            "radial_samples": 257
+          }
+        },
+        "513_to_1025": {
+          "whole_passing_horizons_myr": [
+            20.0,
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.013702614502640284,
+            "50": 0.0017455251905054935,
+            "100": 0.0009561023288031056,
+            "200": 0.0010461189417099027,
+            "300": 0.0013596300774137218
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 0.0007035171151720879,
+          "selected_density_relative_error_through300Myr": 0.0004946195726581093,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 1.5067455392563265e-05,
+            "relative_to_full_fine_horizon_peak": 0.0011327543619819537,
+            "relative_to_method_node_horizon_peak": 0.001132783749956047,
+            "error_time_myr": 294.0,
+            "error_radius_kpc": 0.544921875,
+            "coarse_abs_S_at_error": 0.0009691933353913234,
+            "fine_abs_S_at_error": 0.0009584794637273211,
+            "passes_density_2percent_only": true,
+            "radial_samples": 513
+          }
+        },
+        "1025_to_2049": {
+          "whole_passing_horizons_myr": [
+            20.0,
+            50.0,
+            100.0,
+            200.0,
+            300.0
+          ],
+          "whole_density_relative_errors": {
+            "20": 0.002584566714578374,
+            "50": 0.00032099995419029154,
+            "100": 0.00015413079960785488,
+            "200": 0.00015792440360108028,
+            "300": 0.00018419191051986399
+          },
+          "whole_maximum_velocity_difference_kms_through300Myr": 9.332264214262745e-05,
+          "selected_density_relative_error_through300Myr": 6.549242384219511e-05,
+          "shared_node_density_through300Myr": {
+            "maximum_absolute_density_error": 1.984766080929139e-06,
+            "relative_to_full_fine_horizon_peak": 0.0001492120972068648,
+            "relative_to_method_node_horizon_peak": 0.00014921242375152909,
+            "error_time_myr": 290.0,
+            "error_radius_kpc": 0.5224609375,
+            "coarse_abs_S_at_error": 0.0004343729583172151,
+            "fine_abs_S_at_error": 0.0004335957637197574,
+            "passes_density_2percent_only": true,
+            "radial_samples": 1025
+          }
+        }
+      }
+    },
+    "artifact": {
+      "file": "cowling_refinement.json",
+      "sha256": "75a17b6b888876b4c85a533de72af214c9ac8ebac1403b81edfa063a9cd6cd80"
+    },
+    "interpretation": "The coarse-grid inner error persists when J[S]=0; perturbed gas self-gravity is therefore not necessary to produce that error. Cowling refinement isolates fluid/forcing/boundary discretization but cannot certify the fully coupled trajectory or the physical boundary.",
+    "acoustic_travel_time_inner_edge_to2kpc_myr": 146.66883325211836,
+    "travel_time_scope": "1.5 kpc divided by 10 km/s. This scale can contextualize later propagation into the selected region, but is not a proof of the error mechanism or a travel-time bound for the instantaneous full gravity coupling."
+  },
+  "boundary_sensitivity": {
+    "inner_radii_kpc": [
+      0.5,
+      0.2529296875
+    ],
+    "region_kpc": [
+      2.0,
+      4.5
+    ],
+    "grid_pairs": [
+      [
+        1025,
+        1047,
+        22
+      ],
+      [
+        2049,
+        2093,
+        44
+      ]
+    ],
+    "cases": {
+      "static": {
+        "20": {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "50": {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "100": {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 5.424085253625639e-08,
+            "V": 1.3817971225031566e-08,
+            "S": 5.269815587403293e-09
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 2.552485596826354e-07,
+            "V": 6.994509838111811e-08,
+            "S": 2.010738383129282e-06
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "200": {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.0005436758576010657,
+            "V": 0.00022215372270805098,
+            "S": 5.09151937127524e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0014849784710936809,
+            "V": 0.0006506796676132493,
+            "S": 0.006682634660557798
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "300": {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.010185752847788812,
+            "V": 0.006855699563501266,
+            "S": 0.0007763761201473617
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.027338345421717165,
+            "V": 0.019657117090797982,
+            "S": 0.062234927219718045
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        }
+      },
+      "tw_sensitivity": {
+        "20": {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "50": {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "100": {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 3.676536822438008e-08,
+            "V": 1.0525836548655844e-08,
+            "S": 3.5340455829812242e-09
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 1.7718182139371348e-07,
+            "V": 7.304148349582956e-08,
+            "S": 1.0608018634374918e-06
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "200": {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.00025151607383722195,
+            "V": 0.00011091730382576183,
+            "S": 2.2695151741579112e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0009588323269248425,
+            "V": 0.0006777879004538928,
+            "S": 0.0051568670483901
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "300": {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.0036412947560588364,
+            "V": 0.0025985958300145263,
+            "S": 0.0002635762067710006
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.013881383685365197,
+            "V": 0.0158793691426234,
+            "S": 0.05989065289864656
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        }
+      },
+      "offset_sensitivity": {
+        "20": {
+          "through_myr": 20.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "50": {
+          "through_myr": 50.0,
+          "maximum_difference": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0,
+            "V": 0.0,
+            "S": 0.0
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "100": {
+          "through_myr": 100.0,
+          "maximum_difference": {
+            "U": 2.98939768655123e-08,
+            "V": 9.022180048182793e-09,
+            "S": 2.8659149785605597e-09
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 1.9986417553324755e-07,
+            "V": 1.0071958076597634e-07,
+            "S": 6.195295663447562e-07
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "200": {
+          "through_myr": 200.0,
+          "maximum_difference": {
+            "U": 0.00016256435172635412,
+            "V": 8.446443538773503e-05,
+            "S": 1.4842540919642502e-05
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.0010471508368551856,
+            "V": 0.0009429231600849126,
+            "S": 0.0027576844492983523
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        },
+        "300": {
+          "through_myr": 300.0,
+          "maximum_difference": {
+            "U": 0.002294499163449115,
+            "V": 0.0016388163588431381,
+            "S": 0.000164465631941483
+          },
+          "relative_difference_over_fine_peak": {
+            "U": 0.013252426372087145,
+            "V": 0.017685621754111404,
+            "S": 0.026746850006851355
+          },
+          "local_numerical_controls": {
+            "new_spatial": true,
+            "new_temporal": true,
+            "old_spatial": true,
+            "old_temporal": true
+          },
+          "local_controls_pass": true,
+          "interpretation": "Domain-condition sensitivity, not an observational residual or a numerical-error gate."
+        }
+      }
+    },
+    "local_controls_all_pass": true,
+    "artifact": {
+      "file": "cowling_boundary.json",
+      "sha256": "9d5e95603040b9e09bdd6e5f7122ab1aa9ce698285bdf78797218880e51a6d6f"
+    },
+    "scope": "Cowling boundary sensitivity only: J[S]=0, with the same saved continuous background and stellar potential. Move Rin from .5 to .2529296875kpc, keep S=0 and matching radial steps; no new gravity calculation. Fixed-region numerical convergence precedes interpretation of boundary differences. Neither a physical galactic boundary nor the full self-gravitating trajectory is validated."
+  },
+  "projection_audit": {
+    "file": "physics_projection_audit.json",
+    "sha256": "d804efdf294c83ee03c5e32aa3dac90d1ed511b708aae12f9e160a63df331a5e"
+  },
+  "same_fluid_grid_previous_to_refined_gravity_change": {
+    "129": {
+      "static": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 2.8234755498609783e-09,
+                "V": 2.352574471301099e-09,
+                "S": 3.289750266214843e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.5219647044688408e-07,
+                "V": 1.4364271499380216e-07,
+                "S": 1.3733026125944266e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.6124169950075535e-08,
+                "V": 1.9039429322194962e-08,
+                "S": 2.0101460789817246e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.4939056192096107e-07,
+                "V": 1.222318513473719e-07,
+                "S": 1.0517775656219541e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 1.5586526737168408e-07,
+                "V": 7.725558502952536e-08,
+                "S": 1.1220419519989678e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.5651492698881973e-07,
+                "V": 2.09519672162669e-07,
+                "S": 1.7191136120522802e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 2.557549420483178e-07,
+                "V": 2.3295496391862466e-07,
+                "S": 2.063577770137398e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.714500930476901e-07,
+                "V": 5.174785177496277e-07,
+                "S": 1.4760856789379605e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 4.2708297780664396e-07,
+                "V": 3.412521617521955e-07,
+                "S": 2.143522998394338e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.963616559305855e-07,
+                "V": 4.637140927683987e-07,
+                "S": 8.624506446593865e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 2.1671887614314433e-11,
+                "V": 4.820832309924841e-11,
+                "S": 4.661702291049273e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.939332126589015e-09,
+                "V": 4.723274373755633e-09,
+                "S": 6.5386386648318245e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 9.715381490001948e-10,
+                "V": 1.9728271842586835e-09,
+                "S": 1.0114431680030034e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.310391712869376e-08,
+                "V": 2.7960864912233766e-08,
+                "S": 1.1902401786490605e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 4.294196316060538e-09,
+                "V": 5.948182091254765e-09,
+                "S": 7.257917538212295e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.0552160810758122e-08,
+                "V": 3.0608551351778936e-08,
+                "S": 2.630231018579179e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 1.4245390311277539e-08,
+                "V": 1.0497832082488297e-08,
+                "S": 1.3547889993717598e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.108239693344225e-08,
+                "V": 3.255117695547052e-08,
+                "S": 1.6563245401996207e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 3.196785780544413e-08,
+                "V": 2.526522852818303e-08,
+                "S": 2.78541318561978e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 9.192487857851259e-08,
+                "V": 7.756449924914525e-08,
+                "S": 2.3354205983191763e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "718b48b0ebe8dc3e7686e031e571a7b20cb62d2e0fbdd2f58b0e6e570865e292",
+            "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "d38312df2388029d3886dd632f2c44454c2db03d333e7cd1a0bfb80220eb2608",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 1.525813587315857e-08,
+                "max_V_difference": 1.0991023680201402e-08,
+                "max_S_difference": 1.0526743782346987e-09
+              },
+              "selected_region": {
+                "max_U_difference": 4.8033384078410655e-09,
+                "max_V_difference": 2.0984623621557828e-09,
+                "max_S_difference": 4.5463259295073876e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_quadrature_static_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "04c2ce05c2be9c3a6ef7de4611b18e8eac2a457f48c8145d63bf5ef9d3392e4b",
+            "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "2d003f8f8c4654ec15bbdd9efba05eaa38de67cc3e76d300d070b1d436fc480f",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 1.525816254817968e-08,
+                "max_V_difference": 1.0991037560204072e-08,
+                "max_S_difference": 1.0526725931287641e-09
+              },
+              "selected_region": {
+                "max_U_difference": 4.8033388442556655e-09,
+                "max_V_difference": 2.0984625169216865e-09,
+                "max_S_difference": 4.546327013541932e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_refined_static_sbp42"
+          }
+        }
+      },
+      "tw_sensitivity": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 3.3546617307646715e-09,
+                "V": 2.8489863521596604e-09,
+                "S": 3.4998467538890245e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.7477322269192145e-07,
+                "V": 1.8098749868223097e-07,
+                "S": 1.3025399071348493e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.6251638303138583e-08,
+                "V": 2.1235744517397708e-08,
+                "S": 2.570119124359751e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.457959987505433e-07,
+                "V": 1.39721194388571e-07,
+                "S": 1.1438745052039347e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 1.4884157816967206e-07,
+                "V": 7.839511734781188e-08,
+                "S": 1.189833862754226e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.844854525925867e-07,
+                "V": 1.9150325065501992e-07,
+                "S": 1.4342287608084081e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 3.481852292862999e-07,
+                "V": 3.551397411482494e-07,
+                "S": 2.331851868048343e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.483955829529847e-07,
+                "V": 4.351870023880272e-07,
+                "S": 1.2824849408110095e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 7.593381557440934e-07,
+                "V": 7.329568344403915e-07,
+                "S": 2.348379076749463e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 7.055615504620985e-07,
+                "V": 8.332768231558556e-07,
+                "S": 1.250073935615973e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 2.344671061895367e-11,
+                "V": 4.925927889353983e-11,
+                "S": 4.583153774977963e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.2136457959016684e-09,
+                "V": 4.677097350998801e-09,
+                "S": 6.108208710756559e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 1.1393505689731287e-09,
+                "V": 2.3969300215640716e-09,
+                "S": 1.1867891116023587e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.3382859489752372e-08,
+                "V": 4.077091228086506e-08,
+                "S": 1.0256638102280716e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 4.811612616471709e-09,
+                "V": 1.2000917284608769e-08,
+                "S": 1.2213011320158855e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.27056394306187e-08,
+                "V": 8.198302606787057e-08,
+                "S": 3.184007822958723e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 1.1640220851294455e-08,
+                "V": 1.2945811484590222e-08,
+                "S": 1.4003772569442204e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.9920411656944174e-08,
+                "V": 7.461869297871709e-08,
+                "S": 2.6534080494291175e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 1.3556066873229935e-08,
+                "V": 1.2945811484590222e-08,
+                "S": 1.44786665604652e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.649085072713399e-08,
+                "V": 7.461869297871709e-08,
+                "S": 2.533587141949522e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "3a5a9355f8bc8941402c95a161d7c7aff5f34508a45cbebcbbc9b79351b731fd",
+            "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "df361ec8ae501a5be140fadbd8562698c5d67119ce5fd178d9cb329fc8e120a6",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 8.076056518304571e-09,
+                "max_V_difference": 7.804540987513284e-09,
+                "max_S_difference": 5.197491447416038e-10
+              },
+              "selected_region": {
+                "max_U_difference": 2.8287835661087085e-09,
+                "max_V_difference": 1.209751264518715e-09,
+                "max_S_difference": 2.538165542191366e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_quadrature_tw_sensitivity_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "cbf67e2075ca6ef9a1bd84b4fd6c171fb34b7e69bc8e5a4bf9e7df4527404801",
+            "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "42875c11a88f0c5091ba48556817cee2b0ca670372f5e02360c6880df3570611",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 8.07604740465115e-09,
+                "max_V_difference": 7.804514729261261e-09,
+                "max_S_difference": 5.197481112253856e-10
+              },
+              "selected_region": {
+                "max_U_difference": 2.828785003921642e-09,
+                "max_V_difference": 1.2097515191496956e-09,
+                "max_S_difference": 2.538166256897077e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_refined_tw_sensitivity_sbp42"
+          }
+        }
+      },
+      "offset_sensitivity": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 3.5912710461776225e-09,
+                "V": 3.0689302790789394e-09,
+                "S": 3.648411672612251e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.858127438613212e-07,
+                "V": 2.0066747080161667e-07,
+                "S": 1.3017638547786852e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.5146099993842134e-08,
+                "V": 2.1935787822400336e-08,
+                "S": 2.772813969760023e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.4423147071939432e-07,
+                "V": 1.5573465631356006e-07,
+                "S": 1.1716210473518866e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 1.1365165099860243e-07,
+                "V": 6.586768625630444e-08,
+                "S": 9.0772835513116e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.850617361475524e-07,
+                "V": 2.165471471426826e-07,
+                "S": 1.4053029684814985e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 1.277991177844394e-07,
+                "V": 1.328914170705659e-07,
+                "S": 1.0473902120161428e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.1043306178043413e-07,
+                "V": 4.191918064653278e-07,
+                "S": 1.0451095489558374e-06
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 2.996370092222304e-07,
+                "V": 3.0404474041873985e-07,
+                "S": 1.0473902120161428e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 5.569778766703322e-07,
+                "V": 7.110199528520579e-07,
+                "S": 5.310828421866457e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 2.4083887862376428e-11,
+                "V": 4.929962148555339e-11,
+                "S": 4.507362767866081e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.349916101984461e-09,
+                "V": 4.649858071566495e-09,
+                "S": 5.929242198623504e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 1.1686782023820676e-09,
+                "V": 2.4751265651690904e-09,
+                "S": 1.2247759737012176e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.343240813136274e-08,
+                "V": 4.694722416664349e-08,
+                "S": 9.541236863694263e-08
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 4.134932709257426e-09,
+                "V": 1.3608533158309516e-08,
+                "S": 1.3404375843464095e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.5745029434686905e-08,
+                "V": 1.4419617024975837e-07,
+                "S": 2.4105293934655254e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 5.019461905517212e-09,
+                "V": 1.9379491489748222e-08,
+                "S": 1.5523788243920121e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.060274373546219e-08,
+                "V": 2.0534530957167548e-07,
+                "S": 2.045034816107981e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 8.30781384914435e-09,
+                "V": 1.9824168454184486e-08,
+                "S": 1.5523788243920121e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.628000450269276e-08,
+                "V": 2.1005711168319435e-07,
+                "S": 1.907475135044036e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "26d31a69998ee881ac3ebb3101a570976b797668ed19df63e9c8f4aa47fe4faa",
+            "kernel_npz_sha256": "05e6d9e18eb49b5658d8d3f738e696e0de1d954a2ff02dfb0a52c19ee9ada65f",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "6cf81580eaa7295bc7047a1352c5cbe51de190bef809f8b0fa619fa833beeec1",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 8.922340636097091e-09,
+                "max_V_difference": 5.335735314669153e-09,
+                "max_S_difference": 5.582861305264899e-10
+              },
+              "selected_region": {
+                "max_U_difference": 1.802071509414201e-09,
+                "max_V_difference": 7.802428554037629e-10,
+                "max_S_difference": 1.599930163399824e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_quadrature_offset_sensitivity_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "7f35f822187521cb9aa6af9ff0de4ec3d29a85d72040620fb8b35e4cf91ff4b6",
+            "kernel_npz_sha256": "734eebbcd0aa03ab9bc40b8dd85f02f7eb107bf48d4380a6c3f48d1a082c1531",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "31f1489f879c6f973ae83aa4d4c961394ee44d0a0562f1cbcb585fbbae21219e",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 129,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 8.922365974964794e-09,
+                "max_V_difference": 5.335734205154787e-09,
+                "max_S_difference": 5.582874150002835e-10
+              },
+              "selected_region": {
+                "max_U_difference": 1.8020725123022907e-09,
+                "max_V_difference": 7.802434149049486e-10,
+                "max_S_difference": 1.5999303413298015e-10
+              }
+            },
+            "name": "evolution_n129_outer12p0_refined_offset_sensitivity_sbp42"
+          }
+        }
+      }
+    },
+    "257": {
+      "static": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 4.5393956581704985e-09,
+                "V": 3.856180112413271e-09,
+                "S": 5.2482695083801947e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.4328968427833743e-07,
+                "V": 2.402435805162534e-07,
+                "S": 2.1509068787101685e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 2.0998212326160567e-08,
+                "V": 1.504679254770948e-08,
+                "S": 1.4334060316695077e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.2186685451828214e-07,
+                "V": 1.0052986747336085e-07,
+                "S": 7.05992899249735e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 8.301164161032367e-08,
+                "V": 6.93574432216849e-08,
+                "S": 4.462472690774717e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.9297431391894214e-07,
+                "V": 1.8937891452934633e-07,
+                "S": 7.181923337549413e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 3.0684016400410755e-07,
+                "V": 2.2551964573122084e-07,
+                "S": 7.903310765951793e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 6.001268188734191e-07,
+                "V": 5.184849054023782e-07,
+                "S": 5.507319771763242e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 4.742929616024264e-07,
+                "V": 4.3664769623336413e-07,
+                "S": 1.075668652134131e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 5.755439345378338e-07,
+                "V": 6.212222650761426e-07,
+                "S": 4.4009458949189293e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 3.141449522710731e-11,
+                "V": 5.064915811822112e-11,
+                "S": 6.395572159145578e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 5.709810109259646e-09,
+                "V": 4.962401321600012e-09,
+                "S": 8.971954843474546e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 7.961446404336844e-10,
+                "V": 2.0727695704953447e-09,
+                "S": 7.901336231284865e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.0740050895754944e-08,
+                "V": 2.9381686106192306e-08,
+                "S": 9.304512323059608e-08
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 4.6977364248714975e-09,
+                "V": 6.702515051503285e-09,
+                "S": 5.200914363001661e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.2494288345583333e-08,
+                "V": 3.4508734634526816e-08,
+                "S": 1.891730277999418e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 1.0633310274627035e-08,
+                "V": 1.0230651822580314e-08,
+                "S": 1.0721386360456169e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 3.047726337160882e-08,
+                "V": 3.156576690119158e-08,
+                "S": 1.3093356488323845e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 1.648605630568958e-08,
+                "V": 1.2012907280829548e-08,
+                "S": 1.4426913343244473e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.691201635333824e-08,
+                "V": 3.666152369308018e-08,
+                "S": 1.2440703542901113e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "e6bc7e80619bf3052568bad759b4597facc4e0b42bf558995ce5d35f7d3cac96",
+            "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "80c2152453a243d5420ffde0f09ffc435cc6988a1f7ffebe2cf9d8f34a29e1dc",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 6.616332166975032e-09,
+                "max_V_difference": 2.378299128920397e-09,
+                "max_S_difference": 6.412654533698393e-10
+              },
+              "selected_region": {
+                "max_U_difference": 6.616332166975032e-09,
+                "max_V_difference": 2.378299128920397e-09,
+                "max_S_difference": 6.412654533698393e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_quadrature_static_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "43bac51b08ea97c1320cfe53e8a2939bd67e500ee0a7804da44c2f0b8e015aa7",
+            "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "5503e0bbc4d8bd180bd3c704725167ed06382e6165a9a3b2dd25fec465c2967f",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 0.0,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              },
+              "selected_region": {
+                "max_U_difference": 6.6163308830416625e-09,
+                "max_V_difference": 2.3782995912880244e-09,
+                "max_S_difference": 6.412653297427824e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_refined_static_sbp42"
+          }
+        }
+      },
+      "tw_sensitivity": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 5.4077737837812615e-09,
+                "V": 4.713094026606061e-09,
+                "S": 5.842392376212172e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.7998831332460836e-07,
+                "V": 3.026268346958476e-07,
+                "S": 2.130207447107024e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 1.635828164480485e-08,
+                "V": 2.1308866171896386e-08,
+                "S": 1.7046703296688263e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 8.956063997270792e-08,
+                "V": 1.4287575506681616e-07,
+                "S": 7.655382587263707e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 6.85883409204273e-08,
+                "V": 5.4885828164316634e-08,
+                "S": 4.720833714460349e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.3352028476428761e-07,
+                "V": 1.342906867603916e-07,
+                "S": 5.79880953084823e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 2.5569463413979735e-07,
+                "V": 2.706313111581257e-07,
+                "S": 1.0444118666095846e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.5635063327407753e-07,
+                "V": 3.3469301601332623e-07,
+                "S": 5.771833673006329e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 6.049348856248441e-07,
+                "V": 5.807460781598916e-07,
+                "S": 1.2095853581956578e-08
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 5.742482509960873e-07,
+                "V": 6.618493764799846e-07,
+                "S": 6.405062759311267e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 3.447759588179311e-11,
+                "V": 5.164889304753113e-11,
+                "S": 6.33162510991023e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 6.1957707931079546e-09,
+                "V": 4.90396264390223e-09,
+                "S": 8.439883502682043e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 8.913436905829187e-10,
+                "V": 2.5069947606161205e-09,
+                "S": 9.373212222730453e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.0472313256970063e-08,
+                "V": 4.264354621845773e-08,
+                "S": 8.108955953546242e-08
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 4.43946049940635e-09,
+                "V": 1.3785339031314647e-08,
+                "S": 8.536147881986752e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.096902369410431e-08,
+                "V": 9.397898340019364e-08,
+                "S": 2.221300600739971e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 7.790095917496058e-09,
+                "V": 1.5245187257575806e-08,
+                "S": 1.000437616626216e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.672141417430288e-08,
+                "V": 8.78058686931198e-08,
+                "S": 1.88137385836058e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 8.028445074188554e-09,
+                "V": 1.5245187257575806e-08,
+                "S": 1.0452564763595076e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.7538994163243916e-08,
+                "V": 8.78058686931198e-08,
+                "S": 1.7967393627461597e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "69114515c8c500c10d511cea60eed49a098b9509c579411162de20a03161a425",
+            "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "6eb395b3206427c6ff8fb40812a8c083e82f48b4440c032c1f49f6c8c976bab0",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.796157588633591e-09,
+                "max_V_difference": 2.191637412940417e-09,
+                "max_S_difference": 4.6531060391488775e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.796157588633591e-09,
+                "max_V_difference": 1.5146428032643255e-09,
+                "max_S_difference": 4.6531060391488775e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_quadrature_tw_sensitivity_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "d16862fc4f36ac4a28e72351dcb55728de5d4a799758acceb0855beb359946d2",
+            "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "47d89d84edac581cdaf9314c7be88a264129cb72beb23a1853b8a08a5d941eaf",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 21.3467,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 2.191659032257394e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.796160083969043e-09,
+                "max_V_difference": 1.5146437581759818e-09,
+                "max_S_difference": 4.6531087381571465e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_refined_tw_sensitivity_sbp42"
+          }
+        }
+      },
+      "offset_sensitivity": {
+        "regions": {
+          "whole_domain": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 5.819412787708194e-09,
+                "V": 5.100835485641335e-09,
+                "S": 6.10957768870531e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.990879960462761e-07,
+                "V": 3.3406712657666006e-07,
+                "S": 2.133526148613571e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 1.500378390193693e-08,
+                "V": 2.315169569799514e-08,
+                "S": 1.7615262168159663e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 8.520953609055295e-08,
+                "V": 1.6549609209508755e-07,
+                "S": 7.484397386312201e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 5.165008783778209e-08,
+                "V": 4.5439247827410056e-08,
+                "S": 3.923891213406656e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.3162786144155223e-07,
+                "V": 1.4939828989399295e-07,
+                "S": 6.132577384702061e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 1.086669975914578e-07,
+                "V": 1.1456429321815062e-07,
+                "S": 5.028014370344755e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.6761033760696507e-07,
+                "V": 3.654646092839697e-07,
+                "S": 5.016221255844159e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 2.450303637081466e-07,
+                "V": 2.4434515297405176e-07,
+                "S": 6.588563006715853e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 4.5639821222884147e-07,
+                "V": 5.564582055509826e-07,
+                "S": 3.338868205284727e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ],
+          "selected_region": [
+            {
+              "through_myr": 20.0,
+              "maximum_difference": {
+                "U": 3.564315930338502e-11,
+                "V": 5.1637951174953135e-11,
+                "S": 6.238923886321541e-13
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 6.437551363611974e-09,
+                "V": 4.870376211774742e-09,
+                "S": 8.208469366467634e-09
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 50.0,
+              "maximum_difference": {
+                "U": 9.177123137445018e-10,
+                "V": 2.6637162492149746e-09,
+                "S": 9.69629037317439e-11
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 1.055076066983801e-08,
+                "V": 5.050879636199306e-08,
+                "S": 7.559815225710671e-08
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 100.0,
+              "maximum_difference": {
+                "U": 3.567607905504556e-09,
+                "V": 1.5661685272163618e-08,
+                "S": 9.172199903755949e-10
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.2205227630742742e-08,
+                "V": 1.6512042789935632e-07,
+                "S": 1.6425574371822081e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 200.0,
+              "maximum_difference": {
+                "U": 3.989690966506286e-09,
+                "V": 2.1663312183736362e-08,
+                "S": 1.160868729668123e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.4351294201652203e-08,
+                "V": 2.2839530454960595e-07,
+                "S": 1.527493332889481e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            },
+            {
+              "through_myr": 300.0,
+              "maximum_difference": {
+                "U": 4.954431639653183e-09,
+                "V": 2.288415767125613e-08,
+                "S": 1.2163353999688888e-09
+              },
+              "relative_difference_over_fine_peak": {
+                "U": 2.7726705268557152e-08,
+                "V": 2.4126662240558104e-07,
+                "S": 1.5008514684171656e-07
+              },
+              "passes_weak_control_target": true,
+              "target": {
+                "velocity_kms": 0.02,
+                "density_relative_to_horizon_peak": 0.02
+              }
+            }
+          ]
+        },
+        "inputs": {
+          "before": {
+            "arrays_sha256": "1ee5e2835483dd78adc0ae17a35b92c67ec223e8afb07579e7658c198dc09655",
+            "kernel_npz_sha256": "3b04a3f97e9c84802161a45166c0d7439761d6d5fc9e115f987666378e33e2f3",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "9ffc29c738f426ea7b41c736fd7175e9471cd87b0a7719dd27755e0de144433c",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.003125
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.506984995737964e-09,
+                "max_V_difference": 1.6725473815158371e-09,
+                "max_S_difference": 4.3208043435492816e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.506984995737964e-09,
+                "max_V_difference": 1.3145827205881109e-09,
+                "max_S_difference": 4.3208043435492816e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_quadrature_offset_sensitivity_sbp42"
+          },
+          "after": {
+            "arrays_sha256": "70d25ef7dbbd21fb66d468aa80622cb25e752d6f4dd1537b890ef30c33cc518d",
+            "kernel_npz_sha256": "87fe1f0351f7dfb61765ff1d814506519c01c661c4780162afbf896ac40323c9",
+            "fluid_scheme": "SBP(4,2)",
+            "fluid_operator_sha256": "ef6c0c2fd247aa85ad3b7767dc4a798616b206c6d60a7b73b2c3c9b4f4ce1d83",
+            "settings": {
+              "inner_kpc": 0.5,
+              "outer_kpc": 12.0,
+              "sound_kms": 10.0,
+              "mode": 2,
+              "nodes": 257,
+              "stellar_strength": 0.005,
+              "ramp_myr": 50.0,
+              "duration_myr": 300.0,
+              "source_spacing_kpc": 0.0015625
+            },
+            "pattern_kms_kpc": 30.9965,
+            "step_myr": 0.25,
+            "time_step_refinement": {
+              "whole_domain": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.6725662286425332e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              },
+              "selected_region": {
+                "max_U_difference": 4.50698805967904e-09,
+                "max_V_difference": 1.3145835556986846e-09,
+                "max_S_difference": 4.3208072829757195e-10
+              }
+            },
+            "name": "evolution_n257_outer12p0_refined_offset_sensitivity_sbp42"
+          }
+        }
+      }
+    }
+  },
+  "independent_diagnostics": {
+    "cowling_refinement": {
+      "file": "cowling_refinement.json",
+      "sha256": "75a17b6b888876b4c85a533de72af214c9ac8ebac1403b81edfa063a9cd6cd80"
+    },
+    "cowling_boundary": {
+      "file": "cowling_boundary.json",
+      "sha256": "9d5e95603040b9e09bdd6e5f7122ab1aa9ce698285bdf78797218880e51a6d6f"
+    },
+    "physics_projection_audit": {
+      "file": "physics_projection_audit.json",
+      "sha256": "d804efdf294c83ee03c5e32aa3dac90d1ed511b708aae12f9e160a63df331a5e"
+    },
+    "Newtonian_projection_control": {
+      "file": "Newtonian_projection_control.json",
+      "sha256": "f45b89b195ed57324f9327e7e73ca8ef27eadbf82cbb09aa052fc4361f29c6b3"
+    },
+    "three_grid_refinement": {
+      "file": "three_grid_refinement.json",
+      "sha256": "7a2bd92fd44d070f6d3ed6d299bc541e1a9151e995e6b5dea82f3ede9e06c493"
+    },
+    "refinement_validation_manifest": {
+      "file": "refinement_validation_manifest.json",
+      "sha256": "eeb84bcace01f001c92e40c61d29d35e57492de0da496940a4016e7c675bcd13"
+    }
+  },
+  "next_stage": [
+    {
+      "task": "Implement and verify the same-action three-dimensional gas-height receiving projection before promoting a planar gravity model.",
+      "condition": "The chain-rule audit and independent Newtonian height controls provide the baseline. The GQ solver still needs gas-height averaged potential and cylindrical force, an adjoint source/receiver pairing, and joint rebuilding of background, stellar forcing and gas gravity. No posthoc matrix symmetrization."
+    },
+    {
+      "task": "Resolve the remaining fluid boundary/propagation error before interpreting the full annulus as numerically converged.",
+      "condition": "Keep the 2% density and 0.02 km/s targets and explicit boundaries. The converged Cowling boundary-location sensitivity must also be checked in the fully coupled model; grid convergence does not identify the physical boundary."
+    },
+    {
+      "task": "Identify the physical stellar pattern and deprojection geometry from independent observations.",
+      "condition": "Pattern speeds remain sensitivity parameters; the measured IRAC m2 may include geometry effects."
+    },
+    {
+      "task": "Check vertical balance for the prescribed gas height.",
+      "condition": "Even a consistent constrained height projection does not establish vertical hydrostatic or perturbation balance."
+    },
+    {
+      "task": "Develop positive-density conservative nonlinear evolution with updated same-action gravity.",
+      "condition": "The present 0.005-strength linear controls do not predict the measured-strength galaxy."
+    }
+  ],
+  "figure": "refinement_diagnostics.png",
+  "Cowling_error_map": "cowling_error_localization.png",
+  "scope": "Conditional 0.1 pc GQUMOND, prescribed vertical heights, fixed observed mass and shape, stellar strength 0.005, pressure S=0 boundaries and 300 Myr evolution. Gravity and source are shared exactly between nested fluid grids. Cowling removes only the gas perturbation gravity and is a separate diagnostic. Selected-direction gravity controls, finite-horizon fluid comparison and physical validity remain distinct."
+}

@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "relative_max_density_fixedpoint_residual": 0.010754532873277087,
+  "absolute_surface_fraction_residual": 0.0017508233632196656,
+  "current_max_fraction": 0.16279864349758227,
+  "target_max_fraction": 0.16176834456879413,
+  "scope": "Diagnostic fluid target for the stored full nonlinear fine action field, not a replacement candidate."
+}

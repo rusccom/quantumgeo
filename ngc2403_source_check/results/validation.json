@@ -1,0 +1,122 @@
+{
+  "star_mass_export_over_prior_total": 0.9999670110877253,
+  "gas_mass_export_over_prior_total": 0.9915271284814876,
+  "max_harmonic_design_condition_core": 4.512812298697628,
+  "sector_jackknife_complex_fraction_scatter_core_quantiles": [
+    0.053610282473624676,
+    0.1404636309623688,
+    0.2691667060902284
+  ],
+  "uncertainty_scope": "Jackknife and alternatives are descriptive structure/masking/sampling sensitivity; no formal total error or independently measured stellar mass is claimed.",
+  "primary_csv_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "alternatives": {
+    "larger_foreground_mask": {
+      "core_r2to4_complex_fraction_change_rms": 0.05586266969414356,
+      "core_r2to4_complex_fraction_change_max": 0.0912569888666545,
+      "core_r2to4_phase_change_max_deg": 3.0929107376476974,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.33808811757275736,
+        0.4095452915457272,
+        0.471107894912921
+      ]
+    },
+    "sky_plane": {
+      "core_r2to4_complex_fraction_change_rms": 0.0008815507007629193,
+      "core_r2to4_complex_fraction_change_max": 0.0015198662147213142,
+      "core_r2to4_phase_change_max_deg": 0.0028362001319027596,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.2535880504235199,
+        0.39364037733910934,
+        0.46230100539433144
+      ]
+    },
+    "dust_bright_veto": {
+      "core_r2to4_complex_fraction_change_rms": 0.022818483617768948,
+      "core_r2to4_complex_fraction_change_max": 0.0373215126284365,
+      "core_r2to4_phase_change_max_deg": 1.34551431815303,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.23951348091436062,
+        0.37256630704030086,
+        0.4495495508705854
+      ]
+    },
+    "inclination63": {
+      "core_r2to4_complex_fraction_change_rms": 0.10824923321565749,
+      "core_r2to4_complex_fraction_change_max": 0.21307715018098705,
+      "core_r2to4_phase_change_max_deg": 5.77627803878237,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.1561296130377633,
+        0.2952226013002629,
+        0.3533975057258984
+      ]
+    }
+  },
+  "numerical": {
+    "native_sampling": {
+      "core_r2to4_complex_fraction_change_rms": 0.006793580098575988,
+      "core_r2to4_complex_fraction_change_max": 0.011222240712277554,
+      "core_r2to4_phase_change_max_deg": 0.8602103465347318,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.2454310670417802,
+        0.38922671901216027,
+        0.4610279050144703
+      ],
+      "regularization": {
+        "radial_gaussian_sigma_kpc": 0.3,
+        "inner_regularizer_scale_kpc": 0.30000000000000004,
+        "inner_regularizer": "6x^2-8x^3+3x^4 for x=R/first_measured_radius below1; equals1 above; C2 and O(R^2).",
+        "outer_taper_start_kpc": 7.0,
+        "outer_taper_end_kpc": 8.5,
+        "amplitude_before_positivity_scale": 0.48201925547477176,
+        "global_positivity_scale": 1.0,
+        "max_chosen_fraction2": 0.48201925547477176,
+        "reliable_ring_count": 39
+      }
+    },
+    "smoothing0.2": {
+      "core_r2to4_complex_fraction_change_rms": 0.01208654510879077,
+      "core_r2to4_complex_fraction_change_max": 0.02402747323232875,
+      "core_r2to4_phase_change_max_deg": 1.5712111986757096,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.25952353624938684,
+        0.4034226638017753,
+        0.464658731477678
+      ],
+      "regularization": {
+        "radial_gaussian_sigma_kpc": 0.2,
+        "inner_regularizer_scale_kpc": 0.9,
+        "inner_regularizer": "6x^2-8x^3+3x^4 for x=R/first_measured_radius below1; equals1 above; C2 and O(R^2).",
+        "outer_taper_start_kpc": 7.0,
+        "outer_taper_end_kpc": 8.5,
+        "amplitude_before_positivity_scale": 0.4892460913140651,
+        "global_positivity_scale": 1.0,
+        "max_chosen_fraction2": 0.4892460913140651,
+        "reliable_ring_count": 38
+      }
+    },
+    "smoothing0.4": {
+      "core_r2to4_complex_fraction_change_rms": 0.010850903514140696,
+      "core_r2to4_complex_fraction_change_max": 0.018682535502732415,
+      "core_r2to4_phase_change_max_deg": 1.217467004060826,
+      "core_r2to4_fraction_amplitude_quantiles": [
+        0.2539647750208299,
+        0.3852912119049675,
+        0.4556788292204095
+      ],
+      "regularization": {
+        "radial_gaussian_sigma_kpc": 0.4,
+        "inner_regularizer_scale_kpc": 0.9,
+        "inner_regularizer": "6x^2-8x^3+3x^4 for x=R/first_measured_radius below1; equals1 above; C2 and O(R^2).",
+        "outer_taper_start_kpc": 7.0,
+        "outer_taper_end_kpc": 8.5,
+        "amplitude_before_positivity_scale": 0.4722633694254801,
+        "global_positivity_scale": 1.0,
+        "max_chosen_fraction2": 0.4722633694254801,
+        "reliable_ring_count": 38
+      }
+    }
+  },
+  "star_mass_with_solver_exponential_tail_over_prior_total": 1.0000000205489423,
+  "gas_mass_with_solver_exponential_tail_over_prior_total": 1.0000094602826146,
+  "tail_scope": "The table ends at30 physical kpc; gravity uses the existing positive log spline and terminal exponential monopole tail. Stellar m2 has already tapered to zero at8.5 kpc and must not receive another taper."
+}

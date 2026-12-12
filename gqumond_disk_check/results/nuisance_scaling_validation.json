@@ -1,0 +1,2031 @@
+{
+  "settings": {
+    "r_min": 1e-07,
+    "r_max": 1000.0,
+    "radial_count": 601,
+    "max_degree": 128,
+    "angular_count": 256,
+    "height_factor": 1.0
+  },
+  "parameters": {
+    "a0": 5024.737087344805,
+    "ell": 0.0001,
+    "a0_m_s2": 1.628406388757005e-10,
+    "ell_pc": 0.1,
+    "distance_inclination": "Fixed to adopted SPARC values",
+    "galaxy_external_field": "Isolated boundary condition"
+  },
+  "scope": "Numerical identities at a deliberately modest spatial resolution, not absolute convergence or a galaxy fit.",
+  "diagnostic_length": "ell=0.05 kpc deliberately magnifies Hessian terms to reveal an omitted ell/D rescaling; it is not the fitted screening length.",
+  "height_convention": "All vertical heights and radial lengths scale linearly with distance.",
+  "inclination_identity": "Uses deterministic perturbed model speeds only to compare two algebraically identical residual conventions; no observational fit is made.",
+  "galaxies": [
+    {
+      "name": "DDO154",
+      "cases": [
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 3.993250174971763e-12,
+                  "relative_to_expected_peak": 1.4093404102300986e-14,
+                  "rms_absolute": 7.156531618959622e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.176126028847648e-12,
+                  "relative_to_expected_peak": 1.7069317922004748e-14,
+                  "rms_absolute": 6.591526155175628e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.1132215149700642e-09,
+                  "relative_to_expected_peak": 2.2425401691830926e-13,
+                  "rms_absolute": 2.9803283839950606e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 8.383267413591966e-10,
+                  "relative_to_expected_peak": 6.731200288108127e-13,
+                  "rms_absolute": 2.6995243650290743e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.1168594937771559e-09,
+                  "relative_to_expected_peak": 4.037849425979028e-13,
+                  "rms_absolute": 2.983524725033261e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 5.629772203974426e-10,
+                  "relative_to_expected_peak": 6.780421418837582e-13,
+                  "rms_absolute": 2.5450692972159107e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.2026824808563106e-12,
+                "relative_to_expected_peak": 1.065289557428136e-14,
+                "rms_absolute": 6.678186902898757e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 2.9842794901924208e-12,
+                  "relative_to_expected_peak": 1.7434835633377038e-14,
+                  "rms_absolute": 5.670653928756936e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 2.3803181647963356e-12,
+                  "relative_to_expected_peak": 1.7343481691029888e-14,
+                  "rms_absolute": 5.239560211925896e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 5.461515684146434e-10,
+                  "relative_to_expected_peak": 2.575378043416425e-13,
+                  "rms_absolute": 1.4640048398801232e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 4.049525159643963e-10,
+                  "relative_to_expected_peak": 6.953657374342564e-13,
+                  "rms_absolute": 1.3264990786756668e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 5.398987923399545e-10,
+                  "relative_to_expected_peak": 4.4089780681220475e-13,
+                  "rms_absolute": 1.466345652450813e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 2.7114310796605423e-10,
+                  "relative_to_expected_peak": 6.98384235196793e-13,
+                  "rms_absolute": 1.2502589248788554e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 1.6697754290362354e-12,
+                "relative_to_expected_peak": 2.0610171234307975e-14,
+                "rms_absolute": 5.477755565280045e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 5.960464477539063e-08,
+                "relative_to_expected_peak": 2.1480857862025976e-16,
+                "rms_absolute": 5.960464477539063e-08,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 8.526512829121202e-14,
+                "relative_to_expected_peak": 1.6794415567433026e-15,
+                "rms_absolute": 5.19514784235844e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 8.526512829121202e-14,
+                "relative_to_expected_peak": 1.6794415603014763e-15,
+                "rms_absolute": 5.2983893855081163e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.9807490581058573e-07,
+                "relative_to_expected_peak": 3.9014217803230715e-09,
+                "rms_absolute": 9.528792307178452e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 8.526512829121202e-14,
+                "relative_to_expected_peak": 1.6794415567433026e-15,
+                "rms_absolute": 5.19514784235844e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.0658141036401503e-13,
+                "relative_to_expected_peak": 2.100328210354795e-15,
+                "rms_absolute": 5.889723553692365e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.018650369519164656,
+                "relative_to_expected_peak": 0.00036746889481593606,
+                "rms_absolute": 0.010902944816176255,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 4.092726157978177e-12,
+                  "relative_to_expected_peak": 1.4444485343283573e-14,
+                  "rms_absolute": 7.302896925197711e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.254285729781259e-12,
+                  "relative_to_expected_peak": 1.74893682511816e-14,
+                  "rms_absolute": 6.709282350970686e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 7.453309081029147e-10,
+                  "relative_to_expected_peak": 2.2521589076538533e-13,
+                  "rms_absolute": 1.987604318156716e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.602487362921238e-10,
+                  "relative_to_expected_peak": 6.747631208258105e-13,
+                  "rms_absolute": 1.8005794748110128e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 7.473772711819038e-10,
+                  "relative_to_expected_peak": 4.0530571243464164e-13,
+                  "rms_absolute": 1.9897437157973342e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.7562131183221936e-10,
+                  "relative_to_expected_peak": 6.785898334361682e-13,
+                  "rms_absolute": 1.6970678520398308e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.1813661987835076e-12,
+                "relative_to_expected_peak": 1.0549803036465733e-14,
+                "rms_absolute": 6.710116963202492e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.4901161193847656e-08,
+                "relative_to_expected_peak": 2.0077575895638628e-16,
+                "rms_absolute": 1.4901161193847656e-08,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 3.0411229090532288e-12,
+                  "relative_to_expected_peak": 1.776692774067946e-14,
+                  "rms_absolute": 5.765777650062088e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 2.4726887204451486e-12,
+                  "relative_to_expected_peak": 1.801651232381612e-14,
+                  "rms_absolute": 5.346415664878287e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 3.61524143954739e-10,
+                  "relative_to_expected_peak": 2.557150971502154e-13,
+                  "rms_absolute": 9.759415660116741e-11,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 2.702336132642813e-10,
+                  "relative_to_expected_peak": 6.960489996692422e-13,
+                  "rms_absolute": 8.838821181021025e-11,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 3.608420229284093e-10,
+                  "relative_to_expected_peak": 4.4201188844660076e-13,
+                  "rms_absolute": 9.77116712480475e-11,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.809326022339519e-10,
+                  "relative_to_expected_peak": 6.990430882488653e-13,
+                  "rms_absolute": 8.327709229024095e-11,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 1.6910917111090384e-12,
+                "relative_to_expected_peak": 2.0873279803256588e-14,
+                "rms_absolute": 5.584463162514656e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 2.384185791015625e-07,
+                "relative_to_expected_peak": 3.8188191754712863e-16,
+                "rms_absolute": 2.384185791015625e-07,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.0658141036401503e-13,
+                "relative_to_expected_peak": 1.7140728611860553e-15,
+                "rms_absolute": 6.02653765244816e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 9.947598300641403e-14,
+                "relative_to_expected_peak": 1.5998013386134042e-15,
+                "rms_absolute": 6.376766431961612e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.3178921420831102e-07,
+                "relative_to_expected_peak": 2.119472007419353e-09,
+                "rms_absolute": 6.33965676565172e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.0658141036401503e-13,
+                "relative_to_expected_peak": 1.7140728611860553e-15,
+                "rms_absolute": 6.02653765244816e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.6697754290362354e-13,
+                "relative_to_expected_peak": 2.6859901273418674e-15,
+                "rms_absolute": 7.268606768769507e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.013150739258470878,
+                "relative_to_expected_peak": 0.00021156200771953298,
+                "rms_absolute": 0.008361602128794806,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.3,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 5.258016244624741e-12,
+                  "relative_to_expected_peak": 1.427473177621507e-14,
+                  "rms_absolute": 9.081245907319932e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 4.078515303262975e-12,
+                  "relative_to_expected_peak": 1.6860761464860994e-14,
+                  "rms_absolute": 8.43238566393494e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.446096575818956e-09,
+                  "relative_to_expected_peak": 2.2408489624190026e-13,
+                  "rms_absolute": 3.860646541222507e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.089574652723968e-09,
+                  "relative_to_expected_peak": 6.729655500743599e-13,
+                  "rms_absolute": 3.5037590534953643e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.45200829138048e-09,
+                  "relative_to_expected_peak": 4.038102360671209e-13,
+                  "rms_absolute": 3.8663613321684274e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 7.307789928745478e-10,
+                  "relative_to_expected_peak": 6.770310190177701e-13,
+                  "rms_absolute": 3.3172572257020005e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.8812507935072063e-12,
+                "relative_to_expected_peak": 1.071898053441958e-14,
+                "rms_absolute": 8.767730977445194e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 5.960464477539063e-08,
+                "relative_to_expected_peak": 1.3899860235442127e-15,
+                "rms_absolute": 5.960464477539063e-08,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 4.007461029686965e-12,
+                  "relative_to_expected_peak": 1.800961043447738e-14,
+                  "rms_absolute": 7.394180393414842e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.154809746774845e-12,
+                  "relative_to_expected_peak": 1.7681988222312904e-14,
+                  "rms_absolute": 6.846321892620538e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 7.09405867382884e-10,
+                  "relative_to_expected_peak": 2.5732336820147463e-13,
+                  "rms_absolute": 1.903799494065397e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.264837454888038e-10,
+                  "relative_to_expected_peak": 6.954258044439254e-13,
+                  "rms_absolute": 1.724465345796475e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 7.025846571195871e-10,
+                  "relative_to_expected_peak": 4.413477243953262e-13,
+                  "rms_absolute": 1.9066022993009624e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.533386916387826e-10,
+                  "relative_to_expected_peak": 7.000736019969786e-13,
+                  "rms_absolute": 1.624488312314167e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.190247982980509e-12,
+                "relative_to_expected_peak": 2.079569650728456e-14,
+                "rms_absolute": 7.133409405636263e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.1920928955078125e-07,
+                "relative_to_expected_peak": 3.304747363388612e-16,
+                "rms_absolute": 1.1920928955078125e-07,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 9.059419880941277e-14,
+                "relative_to_expected_peak": 1.6703393519282125e-15,
+                "rms_absolute": 4.290615805628334e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 8.881784197001252e-14,
+                "relative_to_expected_peak": 1.6375876033929646e-15,
+                "rms_absolute": 3.9441522601134903e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 2.1066243682810182e-07,
+                "relative_to_expected_peak": 3.884109173740936e-09,
+                "rms_absolute": 1.0135735214152193e-07,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 9.059419880941277e-14,
+                "relative_to_expected_peak": 1.6703393519282125e-15,
+                "rms_absolute": 4.290615805628334e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 7.815970093361102e-14,
+                "relative_to_expected_peak": 1.4417802981078673e-15,
+                "rms_absolute": 3.969736937123804e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.01988119603613825,
+                "relative_to_expected_peak": 0.0003666792022461922,
+                "rms_absolute": 0.011591320219740572,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 0.7,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 2.9984903449076228e-12,
+                  "relative_to_expected_peak": 1.5117988132107313e-14,
+                  "rms_absolute": 5.154845459840984e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 2.2524204723595176e-12,
+                  "relative_to_expected_peak": 1.7292981084293717e-14,
+                  "rms_absolute": 4.693531890299934e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 5.234142008703202e-10,
+                  "relative_to_expected_peak": 2.2594220367032034e-13,
+                  "rms_absolute": 1.3949843579884062e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 3.9267433749046177e-10,
+                  "relative_to_expected_peak": 6.756237880717617e-13,
+                  "rms_absolute": 1.2622874521697514e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 5.225047061685473e-10,
+                  "relative_to_expected_peak": 4.0479487469025446e-13,
+                  "rms_absolute": 1.3957639532463263e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 2.630144990689587e-10,
+                  "relative_to_expected_peak": 6.78795217768322e-13,
+                  "rms_absolute": 1.1868876363705968e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 1.4779288903810084e-12,
+                "relative_to_expected_peak": 1.021107041221439e-14,
+                "rms_absolute": 4.62362232193989e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 7.450580596923828e-09,
+                "relative_to_expected_peak": 1.4341125639741877e-16,
+                "rms_absolute": 7.450580596923828e-09,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 2.2026824808563106e-12,
+                  "relative_to_expected_peak": 1.8383670225669668e-14,
+                  "rms_absolute": 4.0566452778381975e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 1.7053025658242404e-12,
+                  "relative_to_expected_peak": 1.7750258447109477e-14,
+                  "rms_absolute": 3.709346886690288e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 2.5352164811920375e-10,
+                  "relative_to_expected_peak": 2.5617460316486087e-13,
+                  "rms_absolute": 6.847806835311703e-11,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.894022716442123e-10,
+                  "relative_to_expected_peak": 6.969274796856527e-13,
+                  "rms_absolute": 6.198883700053127e-11,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 2.526121534174308e-10,
+                  "relative_to_expected_peak": 4.420516770764006e-13,
+                  "rms_absolute": 6.858633646814663e-11,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.270166194444755e-10,
+                  "relative_to_expected_peak": 7.010510213599433e-13,
+                  "rms_absolute": 5.829220088044142e-11,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 1.1324274851176597e-12,
+                "relative_to_expected_peak": 1.9968061036278625e-14,
+                "rms_absolute": 3.7418476486767657e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 5.960464477539063e-08,
+                "relative_to_expected_peak": 1.363863991239745e-16,
+                "rms_absolute": 5.960464477539063e-08,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 9.947598300641403e-14,
+                "relative_to_expected_peak": 1.7498258370844802e-15,
+                "rms_absolute": 5.756054031998179e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 8.704148513061227e-14,
+                "relative_to_expected_peak": 1.5310976088932043e-15,
+                "rms_absolute": 5.350000296987753e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.210240405669083e-07,
+                "relative_to_expected_peak": 2.128865551058101e-09,
+                "rms_absolute": 5.821028952659332e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 9.947598300641403e-14,
+                "relative_to_expected_peak": 1.7498258370844802e-15,
+                "rms_absolute": 5.756054031998179e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.0658141036401503e-13,
+                "relative_to_expected_peak": 1.8752395527467436e-15,
+                "rms_absolute": 5.403795071515122e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.012048689680234759,
+                "relative_to_expected_peak": 0.00021201000304980487,
+                "rms_absolute": 0.0076659285929237,
+                "all_finite": true
+              }
+            }
+          ]
+        }
+      ],
+      "projected_likelihood": [
+        {
+          "inclination_deg": 58.0,
+          "residual_identity": {
+            "max_absolute": 1.7583157152500917e-14,
+            "relative_to_expected_peak": 2.1302584494147065e-15,
+            "rms_absolute": 6.398218327106571e-15,
+            "all_finite": true
+          },
+          "chi2_projected": 180.23752820976011,
+          "chi2_deprojected": 180.23752820976
+        },
+        {
+          "inclination_deg": 70.0,
+          "residual_identity": {
+            "max_absolute": 1.4210854715202004e-14,
+            "relative_to_expected_peak": 6.598746219446365e-16,
+            "rms_absolute": 5.6332199069478605e-15,
+            "all_finite": true
+          },
+          "chi2_projected": 1480.6624588692919,
+          "chi2_deprojected": 1480.6624588692923
+        }
+      ]
+    },
+    {
+      "name": "NGC2403",
+      "cases": [
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 1.0550138540565968e-10,
+                  "relative_to_expected_peak": 9.107143540242912e-15,
+                  "rms_absolute": 1.894327796233747e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 8.253664418589324e-11,
+                  "relative_to_expected_peak": 1.8716766261947306e-14,
+                  "rms_absolute": 1.728587827173534e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.641456037759781e-08,
+                  "relative_to_expected_peak": 1.3365561682221426e-13,
+                  "rms_absolute": 4.4714411614473475e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.2307282304391265e-08,
+                  "relative_to_expected_peak": 6.954302444733924e-13,
+                  "rms_absolute": 4.049681620195087e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.64181983564049e-08,
+                  "relative_to_expected_peak": 2.897233757317221e-13,
+                  "rms_absolute": 4.473298960205468e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 8.269125828519464e-09,
+                  "relative_to_expected_peak": 3.7373307832303607e-13,
+                  "rms_absolute": 3.820269046469698e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 5.4569682106375694e-11,
+                "relative_to_expected_peak": 8.004506143319185e-15,
+                "rms_absolute": 1.679258324987459e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 9.5367431640625e-07,
+                "relative_to_expected_peak": 1.4847229098896423e-16,
+                "rms_absolute": 9.5367431640625e-07,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 4.035882739117369e-12,
+                  "relative_to_expected_peak": 2.2054709333182988e-14,
+                  "rms_absolute": 8.361600856509881e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.311129148642067e-12,
+                  "relative_to_expected_peak": 1.5135798317141403e-14,
+                  "rms_absolute": 7.764835653310527e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 5.197762220632285e-10,
+                  "relative_to_expected_peak": 3.2623690598437174e-13,
+                  "rms_absolute": 1.4282380155037436e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 3.9096903492463753e-10,
+                  "relative_to_expected_peak": 7.099046053149547e-13,
+                  "rms_absolute": 1.2937939495913422e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 5.218225851422176e-10,
+                  "relative_to_expected_peak": 3.340428624578517e-13,
+                  "rms_absolute": 1.4297278986638013e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 2.617639438540209e-10,
+                  "relative_to_expected_peak": 7.129418812027171e-13,
+                  "rms_absolute": 1.2195198192737568e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.4158453015843406e-12,
+                "relative_to_expected_peak": 2.1046812815447918e-14,
+                "rms_absolute": 8.553035573851928e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.7053025658242404e-13,
+                "relative_to_expected_peak": 1.5450454361824425e-15,
+                "rms_absolute": 5.597445300547792e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.6697754290362354e-13,
+                "relative_to_expected_peak": 1.5128569904797158e-15,
+                "rms_absolute": 5.636231406164676e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 4.2489667606560033e-07,
+                "relative_to_expected_peak": 3.849666819287038e-09,
+                "rms_absolute": 9.65810598250217e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.7053025658242404e-13,
+                "relative_to_expected_peak": 1.5450454361824425e-15,
+                "rms_absolute": 5.597445300547792e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.4210854715202004e-13,
+                "relative_to_expected_peak": 1.287725466868556e-15,
+                "rms_absolute": 5.5295403456178536e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.06953460814509071,
+                "relative_to_expected_peak": 0.0006300592075984747,
+                "rms_absolute": 0.018562774417800538,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 1.064108801074326e-10,
+                  "relative_to_expected_peak": 9.185653398348453e-15,
+                  "rms_absolute": 1.9056551465840875e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 8.208189683500677e-11,
+                  "relative_to_expected_peak": 1.861364358281812e-14,
+                  "rms_absolute": 1.7282298421635555e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.1030351743102074e-08,
+                  "relative_to_expected_peak": 1.3472201802026381e-13,
+                  "rms_absolute": 2.993347836905292e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 8.249116945080459e-09,
+                  "relative_to_expected_peak": 6.991818264898391e-13,
+                  "rms_absolute": 2.711767767892091e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.0997609933838248e-08,
+                  "relative_to_expected_peak": 2.911036222591389e-13,
+                  "rms_absolute": 2.9954491247059904e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 5.5315467761829495e-09,
+                  "relative_to_expected_peak": 3.750073552068916e-13,
+                  "rms_absolute": 2.556292446645567e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 5.2295945351943374e-11,
+                "relative_to_expected_peak": 7.67098505401422e-15,
+                "rms_absolute": 1.6410454710960653e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 3.814697265625e-06,
+                "relative_to_expected_peak": 2.639507395359365e-16,
+                "rms_absolute": 3.814697265625e-06,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 4.035882739117369e-12,
+                  "relative_to_expected_peak": 2.2054709333182988e-14,
+                  "rms_absolute": 8.328314216275232e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.311129148642067e-12,
+                  "relative_to_expected_peak": 1.5135798317141403e-14,
+                  "rms_absolute": 7.757868790141685e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 3.476543497527018e-10,
+                  "relative_to_expected_peak": 3.2730723704075085e-13,
+                  "rms_absolute": 9.539145360019662e-11,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 2.6051338863908313e-10,
+                  "relative_to_expected_peak": 7.095433569697087e-13,
+                  "rms_absolute": 8.641178076431884e-11,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 3.480522536847275e-10,
+                  "relative_to_expected_peak": 3.342066089590565e-13,
+                  "rms_absolute": 9.550384208182407e-11,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.7462298274040222e-10,
+                  "relative_to_expected_peak": 7.13406338454315e-13,
+                  "rms_absolute": 8.142290754643972e-11,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.4229507289419416e-12,
+                "relative_to_expected_peak": 2.110871520608159e-14,
+                "rms_absolute": 8.548083260757512e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.9073486328125e-06,
+                "relative_to_expected_peak": 3.8202461651190315e-16,
+                "rms_absolute": 1.9073486328125e-06,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.0605739337042905e-13,
+                "relative_to_expected_peak": 1.5243418818586497e-15,
+                "rms_absolute": 7.553287342328955e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.1316282072803006e-13,
+                "relative_to_expected_peak": 1.5769053954359001e-15,
+                "rms_absolute": 7.626072855385465e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 2.826812774969767e-07,
+                "relative_to_expected_peak": 2.091179081803356e-09,
+                "rms_absolute": 6.42549516001478e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.0605739337042905e-13,
+                "relative_to_expected_peak": 1.5243418818586497e-15,
+                "rms_absolute": 7.553287342328955e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.0605739337042905e-13,
+                "relative_to_expected_peak": 1.524440761646684e-15,
+                "rms_absolute": 7.774270426471083e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.05050156443518716,
+                "relative_to_expected_peak": 0.0003736281189561022,
+                "rms_absolute": 0.013089276081894629,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.3,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 1.4915713109076023e-10,
+                  "relative_to_expected_peak": 9.90432056100688e-15,
+                  "rms_absolute": 2.558929441513771e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 1.014086592476815e-10,
+                  "relative_to_expected_peak": 1.7689505727545028e-14,
+                  "rms_absolute": 2.181627386225e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 2.1827872842550278e-08,
+                  "relative_to_expected_peak": 1.3671810231404896e-13,
+                  "rms_absolute": 5.848668495245619e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.607622834853828e-08,
+                  "relative_to_expected_peak": 6.987667410191048e-13,
+                  "rms_absolute": 5.273558931737872e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 2.1442247088998556e-08,
+                  "relative_to_expected_peak": 2.9106164696224076e-13,
+                  "rms_absolute": 5.8542812874142255e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.0812073014676571e-08,
+                  "relative_to_expected_peak": 3.7589587085047323e-13,
+                  "rms_absolute": 4.9188422410059166e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 5.729816621169448e-11,
+                "relative_to_expected_peak": 6.4651780388347265e-15,
+                "rms_absolute": 1.9225606029261244e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 2.86102294921875e-06,
+                "relative_to_expected_peak": 3.426283638206867e-16,
+                "rms_absolute": 2.86102294921875e-06,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 5.314859663485549e-12,
+                  "relative_to_expected_peak": 2.234144444910736e-14,
+                  "rms_absolute": 1.0825447224130006e-12,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 4.277467269275803e-12,
+                  "relative_to_expected_peak": 1.5040856036512255e-14,
+                  "rms_absolute": 1.0057340029083397e-12,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 6.789377948734909e-10,
+                  "relative_to_expected_peak": 3.2779574711263676e-13,
+                  "rms_absolute": 1.8628083898446074e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.092033461551182e-10,
+                  "relative_to_expected_peak": 7.112225663107975e-13,
+                  "rms_absolute": 1.687404671344354e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 6.790514817112125e-10,
+                  "relative_to_expected_peak": 3.343787527167334e-13,
+                  "rms_absolute": 1.8648847795098901e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.4088998290826567e-10,
+                  "relative_to_expected_peak": 7.141923430339421e-13,
+                  "rms_absolute": 1.5900785743245693e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 3.1583624604536453e-12,
+                "relative_to_expected_peak": 2.1165855874358822e-14,
+                "rms_absolute": 1.1347955699557929e-12,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.7408297026122455e-13,
+                "relative_to_expected_peak": 1.4755786128641893e-15,
+                "rms_absolute": 6.7639736093153e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.7408297026122455e-13,
+                "relative_to_expected_peak": 1.4755786137237456e-15,
+                "rms_absolute": 6.710593918795311e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 4.0833891290503743e-07,
+                "relative_to_expected_peak": 3.461201092808615e-09,
+                "rms_absolute": 9.363116546639053e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.7408297026122455e-13,
+                "relative_to_expected_peak": 1.4755786128641893e-15,
+                "rms_absolute": 6.7639736093153e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.9184653865522705e-13,
+                "relative_to_expected_peak": 1.6263839602017126e-15,
+                "rms_absolute": 6.694212907217931e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.06489438741269993,
+                "relative_to_expected_peak": 0.0005501151408427911,
+                "rms_absolute": 0.018130445866440616,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 0.7,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 8.094502845779061e-11,
+                  "relative_to_expected_peak": 9.981967673418956e-15,
+                  "rms_absolute": 1.3556551592653422e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 5.661604518536478e-11,
+                  "relative_to_expected_peak": 1.8341105073690984e-14,
+                  "rms_absolute": 1.1955200545532047e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 7.792550604790449e-09,
+                  "relative_to_expected_peak": 1.3596615275132166e-13,
+                  "rms_absolute": 2.096625051043723e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.7734723668545485e-09,
+                  "relative_to_expected_peak": 6.990717017731137e-13,
+                  "rms_absolute": 1.8955452998457104e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 7.705239113420248e-09,
+                  "relative_to_expected_peak": 2.913649978473873e-13,
+                  "rms_absolute": 2.0969177940097383e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.881723387166858e-09,
+                  "relative_to_expected_peak": 3.7594104195589166e-13,
+                  "rms_absolute": 1.778965564750439e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 3.637978807091713e-11,
+                "relative_to_expected_peak": 7.62333918411351e-15,
+                "rms_absolute": 1.1129550085914221e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.9073486328125e-06,
+                "relative_to_expected_peak": 1.885362425256689e-16,
+                "rms_absolute": 1.9073486328125e-06,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 2.8705926524708048e-12,
+                  "relative_to_expected_peak": 2.240971471480364e-14,
+                  "rms_absolute": 5.828158093815282e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 2.3447910280083306e-12,
+                  "relative_to_expected_peak": 1.5312119695452678e-14,
+                  "rms_absolute": 5.452651209051066e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 2.4294877221109346e-10,
+                  "relative_to_expected_peak": 3.2675678106889876e-13,
+                  "rms_absolute": 6.684212720674838e-11,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.82978965312941e-10,
+                  "relative_to_expected_peak": 7.119541367430853e-13,
+                  "rms_absolute": 6.059864959319827e-11,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 2.440856405883096e-10,
+                  "relative_to_expected_peak": 3.3482260770168417e-13,
+                  "rms_absolute": 6.693655498354209e-11,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.2255441106390208e-10,
+                  "relative_to_expected_peak": 7.152641674607064e-13,
+                  "rms_absolute": 5.718453326527067e-11,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 1.7479351299698465e-12,
+                "relative_to_expected_peak": 2.1754268708404152e-14,
+                "rms_absolute": 6.135174831943734e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 4.76837158203125e-07,
+                "relative_to_expected_peak": 1.364373630399654e-16,
+                "rms_absolute": 4.76837158203125e-07,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.8474111129762605e-13,
+                "relative_to_expected_peak": 1.4956539409745815e-15,
+                "rms_absolute": 7.582530994846785e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 1.9184653865522705e-13,
+                "relative_to_expected_peak": 1.5531790929555063e-15,
+                "rms_absolute": 7.550997912310816e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 2.868877686523774e-07,
+                "relative_to_expected_peak": 2.322627697481833e-09,
+                "rms_absolute": 6.470907885825532e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 1.8474111129762605e-13,
+                "relative_to_expected_peak": 1.4956539409745815e-15,
+                "rms_absolute": 7.582530994846785e-14,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.0605739337042905e-13,
+                "relative_to_expected_peak": 1.6683379932931405e-15,
+                "rms_absolute": 7.513811959709778e-14,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.052336197670832973,
+                "relative_to_expected_peak": 0.00042375069156194527,
+                "rms_absolute": 0.013047447556429961,
+                "all_finite": true
+              }
+            }
+          ]
+        }
+      ],
+      "projected_likelihood": [
+        {
+          "inclination_deg": 57.0,
+          "residual_identity": {
+            "max_absolute": 7.105427357601002e-14,
+            "relative_to_expected_peak": 4.9628275779879786e-15,
+            "rms_absolute": 1.1686279260444324e-14,
+            "all_finite": true
+          },
+          "chi2_projected": 974.7914515850163,
+          "chi2_deprojected": 974.7914515850143
+        },
+        {
+          "inclination_deg": 69.0,
+          "residual_identity": {
+            "max_absolute": 4.263256414560601e-14,
+            "relative_to_expected_peak": 6.422635513481835e-16,
+            "rms_absolute": 9.134987716966346e-15,
+            "all_finite": true
+          },
+          "chi2_projected": 14350.572977264788,
+          "chi2_deprojected": 14350.572977264776
+        }
+      ]
+    },
+    {
+      "name": "NGC3198",
+      "cases": [
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 8.185452315956354e-11,
+                  "relative_to_expected_peak": 8.552592588147348e-15,
+                  "rms_absolute": 1.4298488701269204e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 6.184563972055912e-11,
+                  "relative_to_expected_peak": 1.74716239390836e-14,
+                  "rms_absolute": 1.317492578372033e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 6.955815479159355e-09,
+                  "relative_to_expected_peak": 1.0277099288350986e-13,
+                  "rms_absolute": 1.9008587669889378e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.165929906070232e-09,
+                  "relative_to_expected_peak": 7.198193858446606e-13,
+                  "rms_absolute": 1.7209668412437e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 6.89215085003525e-09,
+                  "relative_to_expected_peak": 2.3815130037274957e-13,
+                  "rms_absolute": 1.901277232514617e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.459717845544219e-09,
+                  "relative_to_expected_peak": 2.1648950705746178e-13,
+                  "rms_absolute": 1.6228087853500297e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 4.638422979041934e-11,
+                "relative_to_expected_peak": 8.17943974775101e-15,
+                "rms_absolute": 1.3660589804344402e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 7.62939453125e-06,
+                "relative_to_expected_peak": 3.148112968012854e-16,
+                "rms_absolute": 7.62939453125e-06,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 5.9685589803848416e-12,
+                  "relative_to_expected_peak": 1.7618752950461402e-14,
+                  "rms_absolute": 1.1802043904777247e-12,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 4.789058039023075e-12,
+                  "relative_to_expected_peak": 1.8893432904347664e-14,
+                  "rms_absolute": 1.0961532533268703e-12,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.0841176845133305e-09,
+                  "relative_to_expected_peak": 2.5337569830255674e-13,
+                  "rms_absolute": 2.9320563211691746e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 8.099050319287926e-10,
+                  "relative_to_expected_peak": 6.928832580614215e-13,
+                  "rms_absolute": 2.656310542900074e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.0813892004080117e-09,
+                  "relative_to_expected_peak": 4.3829789057710446e-13,
+                  "rms_absolute": 2.935452056545713e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 5.431957106338814e-10,
+                  "relative_to_expected_peak": 6.97058092437172e-13,
+                  "rms_absolute": 2.5042944514855517e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 3.382183422218077e-12,
+                "relative_to_expected_peak": 2.4256328918476518e-14,
+                "rms_absolute": 1.1888889611708777e-12,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.2026824808563106e-13,
+                "relative_to_expected_peak": 1.392476104662426e-15,
+                "rms_absolute": 1.031852731786889e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.2026824808563106e-13,
+                "relative_to_expected_peak": 1.3924761049133641e-15,
+                "rms_absolute": 1.03860101623275e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 2.0029076353011988e-07,
+                "relative_to_expected_peak": 1.266183867427077e-09,
+                "rms_absolute": 5.3504780564503226e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.2026824808563106e-13,
+                "relative_to_expected_peak": 1.392476104662426e-15,
+                "rms_absolute": 1.031852731786889e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.2026824808563106e-13,
+                "relative_to_expected_peak": 1.3925387625816266e-15,
+                "rms_absolute": 1.0623936033633143e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.042111688679632664,
+                "relative_to_expected_peak": 0.00026622634078255023,
+                "rms_absolute": 0.010443800933840714,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 1.0,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 7.821654435247183e-11,
+                  "relative_to_expected_peak": 8.172477362007467e-15,
+                  "rms_absolute": 1.4264604023300159e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 6.02540239924565e-11,
+                  "relative_to_expected_peak": 1.702198655829836e-14,
+                  "rms_absolute": 1.3167109614822064e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 4.634785000234842e-09,
+                  "relative_to_expected_peak": 1.0271724236421932e-13,
+                  "rms_absolute": 1.2624136345327841e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 3.4424374462105334e-09,
+                  "relative_to_expected_peak": 7.195025639318769e-13,
+                  "rms_absolute": 1.143217529324962e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 4.579305823426694e-09,
+                  "relative_to_expected_peak": 2.3734992030419517e-13,
+                  "rms_absolute": 1.2630053285540739e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 2.2992026060819626e-09,
+                  "relative_to_expected_peak": 2.1580657485854235e-13,
+                  "rms_absolute": 1.0783722988125832e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 4.638422979041934e-11,
+                "relative_to_expected_peak": 8.17943974775101e-15,
+                "rms_absolute": 1.382754501255292e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 5.9685589803848416e-12,
+                  "relative_to_expected_peak": 1.7618752950461402e-14,
+                  "rms_absolute": 1.18229994873595e-12,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 4.831690603168681e-12,
+                  "relative_to_expected_peak": 1.9061623701715742e-14,
+                  "rms_absolute": 1.0963271835212431e-12,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 7.248672773130238e-10,
+                  "relative_to_expected_peak": 2.541196705710626e-13,
+                  "rms_absolute": 1.9626023853096043e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 5.419451554189436e-10,
+                  "relative_to_expected_peak": 6.954606592880676e-13,
+                  "rms_absolute": 1.7774916672210774e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 7.225935405585915e-10,
+                  "relative_to_expected_peak": 4.393116157235191e-13,
+                  "rms_absolute": 1.9645536992757953e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 3.6277469916967675e-10,
+                  "relative_to_expected_peak": 6.982981497384939e-13,
+                  "rms_absolute": 1.674989384257261e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 3.325340003357269e-12,
+                "relative_to_expected_peak": 2.3848659524888677e-14,
+                "rms_absolute": 1.1746914753958705e-12,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 3.126388037344441e-13,
+                "relative_to_expected_peak": 1.6137382920367379e-15,
+                "rms_absolute": 1.430719501366504e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.984279490192421e-13,
+                "relative_to_expected_peak": 1.5403865516129884e-15,
+                "rms_absolute": 1.3658109542461646e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.3325182379730904e-07,
+                "relative_to_expected_peak": 6.878019235030739e-10,
+                "rms_absolute": 3.559641733445565e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 5024.737087344805,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 3.126388037344441e-13,
+                "relative_to_expected_peak": 1.6137382920367379e-15,
+                "rms_absolute": 1.430719501366504e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.984279490192421e-13,
+                "relative_to_expected_peak": 1.5404173783885153e-15,
+                "rms_absolute": 1.4318679490612674e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.029304847308694093,
+                "relative_to_expected_peak": 0.00015126630528043035,
+                "rms_absolute": 0.007101138717094627,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 0.8,
+          "surface_amplitude": 1.3,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 9.731593308970332e-11,
+                  "relative_to_expected_peak": 7.821601768647576e-15,
+                  "rms_absolute": 1.773711963278476e-11,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 7.867129170335829e-11,
+                  "relative_to_expected_peak": 1.7096102610076148e-14,
+                  "rms_absolute": 1.7050208166428706e-11,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 8.978531695902348e-09,
+                  "relative_to_expected_peak": 1.0204329354542258e-13,
+                  "rms_absolute": 2.460178525412525e-09,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 6.728441803716123e-09,
+                  "relative_to_expected_peak": 7.211841571612674e-13,
+                  "rms_absolute": 2.2377751190786352e-09,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 8.980350685305893e-09,
+                  "relative_to_expected_peak": 2.3869764093230697e-13,
+                  "rms_absolute": 2.4617712207752936e-09,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 4.513822204899043e-09,
+                  "relative_to_expected_peak": 2.172687502075109e-13,
+                  "rms_absolute": 2.136059434184229e-09,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 7.912603905424476e-11,
+                "relative_to_expected_peak": 1.0733201478949288e-14,
+                "rms_absolute": 2.081816745940385e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.1444091796875e-05,
+                "relative_to_expected_peak": 3.6324380400148315e-16,
+                "rms_absolute": 1.1444091796875e-05,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 8.29913915367797e-12,
+                  "relative_to_expected_peak": 1.884496652576824e-14,
+                  "rms_absolute": 1.6382982164235408e-12,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 6.423306331271306e-12,
+                  "relative_to_expected_peak": 1.9492882156505693e-14,
+                  "rms_absolute": 1.500015029485006e-12,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 1.419721229467541e-09,
+                  "relative_to_expected_peak": 2.5523971673353836e-13,
+                  "rms_absolute": 3.838021040606155e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 1.0577423381619155e-09,
+                  "relative_to_expected_peak": 6.960853704707236e-13,
+                  "rms_absolute": 3.469901321797182e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 1.4106262824498117e-09,
+                  "relative_to_expected_peak": 4.398007558291318e-13,
+                  "rms_absolute": 3.841546453864793e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 7.086100595188327e-10,
+                  "relative_to_expected_peak": 6.994820958497108e-13,
+                  "rms_absolute": 3.256190668699569e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 4.366285111245816e-12,
+                "relative_to_expected_peak": 2.4087773303820004e-14,
+                "rms_absolute": 1.4851421985221699e-12,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 1.9073486328125e-06,
+                "relative_to_expected_peak": 1.657999426123175e-16,
+                "rms_absolute": 1.9073486328125e-06,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 0.000125,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.7232634642160656e-15,
+                "rms_absolute": 1.2761279081719514e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.7232634645257292e-15,
+                "rms_absolute": 1.2589450502564292e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.9244208715463174e-07,
+                "relative_to_expected_peak": 1.138354892432149e-09,
+                "rms_absolute": 5.2996024952981365e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.0625,
+              "effective_a0": 3865.182374880619,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.7232634642160656e-15,
+                "rms_absolute": 1.2761279081719514e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.8421709430404007e-13,
+                "relative_to_expected_peak": 1.6813080833887025e-15,
+                "rms_absolute": 1.261507150842399e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.03998618305980983,
+                "relative_to_expected_peak": 0.00023653752396622134,
+                "rms_absolute": 0.010417949484954425,
+                "all_finite": true
+              }
+            }
+          ]
+        },
+        {
+          "distance_ratio": 1.2,
+          "surface_amplitude": 0.7,
+          "newtonian": {
+            "stars": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 5.275069270282984e-11,
+                  "relative_to_expected_peak": 7.873815398611846e-15,
+                  "rms_absolute": 9.576439482522808e-12,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 4.5702108764089644e-11,
+                  "relative_to_expected_peak": 1.844430888527208e-14,
+                  "rms_absolute": 9.544290183933319e-12,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 3.1977833714336157e-09,
+                  "relative_to_expected_peak": 1.0124294240653596e-13,
+                  "rms_absolute": 8.791276156047305e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 2.4174369173124433e-09,
+                  "relative_to_expected_peak": 7.218108378678726e-13,
+                  "rms_absolute": 8.033067891609981e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 3.220520738977939e-09,
+                  "relative_to_expected_peak": 2.384610775421067e-13,
+                  "rms_absolute": 8.807550095248192e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 1.6227090782194864e-09,
+                  "relative_to_expected_peak": 2.1758555226063828e-13,
+                  "rms_absolute": 7.743091658548757e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 4.6838977141305804e-11,
+                "relative_to_expected_peak": 1.1799471905018965e-14,
+                "rms_absolute": 1.1853598211714489e-11,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 0.0,
+                "relative_to_expected_peak": 0.0,
+                "rms_absolute": 0.0,
+                "all_finite": true
+              }
+            },
+            "gas": {
+              "jet": {
+                "p_r": {
+                  "max_absolute": 4.405364961712621e-12,
+                  "relative_to_expected_peak": 1.8577596648445698e-14,
+                  "rms_absolute": 8.498756698833843e-13,
+                  "all_finite": true
+                },
+                "p_theta": {
+                  "max_absolute": 3.439026841078885e-12,
+                  "relative_to_expected_peak": 1.9381987125273993e-14,
+                  "rms_absolute": 7.877234623118402e-13,
+                  "all_finite": true
+                },
+                "H_rr": {
+                  "max_absolute": 5.054516805103049e-10,
+                  "relative_to_expected_peak": 2.5314036013598857e-13,
+                  "rms_absolute": 1.3712976525115766e-10,
+                  "all_finite": true
+                },
+                "H_rtheta": {
+                  "max_absolute": 3.7846348277525976e-10,
+                  "relative_to_expected_peak": 6.938141792591858e-13,
+                  "rms_absolute": 1.241118735878088e-10,
+                  "all_finite": true
+                },
+                "H_thetatheta": {
+                  "max_absolute": 5.047695594839752e-10,
+                  "relative_to_expected_peak": 4.384032126702384e-13,
+                  "rms_absolute": 1.3726866801267296e-10,
+                  "all_finite": true
+                },
+                "H_phiphi": {
+                  "max_absolute": 2.5369217837578617e-10,
+                  "relative_to_expected_peak": 6.976103868654919e-13,
+                  "rms_absolute": 1.1673903717501483e-10,
+                  "all_finite": true
+                }
+              },
+              "force": {
+                "max_absolute": 2.3785418079569354e-12,
+                "relative_to_expected_peak": 2.4369165982773152e-14,
+                "rms_absolute": 8.102454643572166e-13,
+                "all_finite": true
+              },
+              "mass": {
+                "max_absolute": 7.62939453125e-06,
+                "relative_to_expected_peak": 5.474029851327309e-16,
+                "rms_absolute": 7.62939453125e-06,
+                "all_finite": true
+              }
+            }
+          },
+          "rotation_curves": [
+            {
+              "ell_kpc": 0.0001,
+              "effective_ell_kpc": 8.333333333333334e-05,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.6453646381135132e-15,
+                "rms_absolute": 1.3363511232459808e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.984279490192421e-13,
+                "relative_to_expected_peak": 1.685495483080933e-15,
+                "rms_absolute": 1.382440641602664e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 1.3499653306325854e-07,
+                "relative_to_expected_peak": 7.624488506037301e-10,
+                "rms_absolute": 3.509056677055421e-08,
+                "all_finite": true
+              }
+            },
+            {
+              "ell_kpc": 0.05,
+              "effective_ell_kpc": 0.04166666666666667,
+              "effective_a0": 7178.195839064008,
+              "velocity_units": "km/s",
+              "qumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.6453646381135132e-15,
+                "rms_absolute": 1.3363511232459808e-13,
+                "all_finite": true
+              },
+              "gqumond": {
+                "max_absolute": 2.913225216616411e-13,
+                "relative_to_expected_peak": 1.645397659994561e-15,
+                "rms_absolute": 1.3866383455195536e-13,
+                "all_finite": true
+              },
+              "if_ell_not_rescaled": {
+                "max_absolute": 0.02991848362208316,
+                "relative_to_expected_peak": 0.00016898191401731248,
+                "rms_absolute": 0.006994726548047889,
+                "all_finite": true
+              }
+            }
+          ]
+        }
+      ],
+      "projected_likelihood": [
+        {
+          "inclination_deg": 67.0,
+          "residual_identity": {
+            "max_absolute": 1.709743457922741e-14,
+            "relative_to_expected_peak": 4.095162076833678e-15,
+            "rms_absolute": 5.796515154396264e-15,
+            "all_finite": true
+          },
+          "chi2_projected": 148.37218623100816,
+          "chi2_deprojected": 148.3721862310082
+        },
+        {
+          "inclination_deg": 79.0,
+          "residual_identity": {
+            "max_absolute": 1.9539925233402755e-14,
+            "relative_to_expected_peak": 2.1390982758486387e-15,
+            "rms_absolute": 5.6672276000962955e-15,
+            "all_finite": true
+          },
+          "chi2_projected": 1097.5935536135046,
+          "chi2_deprojected": 1097.5935536135044
+        }
+      ]
+    }
+  ]
+}

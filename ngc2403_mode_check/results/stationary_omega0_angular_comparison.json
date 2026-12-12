@@ -1,0 +1,13 @@
+{
+  "from": "stationary_omega0_arnoldi40",
+  "to": "stationary_omega0_angular",
+  "steps": 40,
+  "nearest_ritz_eigenvalue_change": 6.477071901045409e-08,
+  "distance_to_one_relative_change": 1.9815913134935137e-05,
+  "restricted_sigma_min_relative_change": 1.9859418756040803e-05,
+  "forced_gain_relative_change": 1.9692364290557762e-05,
+  "nearest_mode_weighted_overlap": 0.9999999999999731,
+  "nearest_mode_phase_aligned_weighted_difference": 2.3359110717082114e-07,
+  "source_grid_unchanged": true,
+  "scope": "Spatial refinement of the same stationary finite-annulus control. No temporal growth-rate or observed-galaxy stability inference."
+}

@@ -1,0 +1,333 @@
+{
+  "status": "completed_height_background_controls",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 513,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625,
+    "receiver_order": 64,
+    "background_spacing_kpc": 0.005
+  },
+  "gravity": {
+    "r_min_kpc": 1e-06,
+    "r_max_kpc": 300.0,
+    "radial_count": 1801,
+    "max_degree": 512,
+    "angular_count": 768,
+    "azimuth_count": 16,
+    "a0_kms2_kpc": 5307.022501902667,
+    "ell_kpc": 0.0001,
+    "radial_refinement": {
+      "inner_kpc": 0.25,
+      "outer_kpc": 12.5,
+      "step_kpc": 0.0025
+    }
+  },
+  "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+  "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+  "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+  "source_invariance": {
+    "star": {
+      "max_relative_surface_change_through300kpc": 6.824052434240002e-11,
+      "original_tail_slope": -0.5414663020632292,
+      "refined_tail_slope": -0.5414663020629765,
+      "relative_total_mass_change": 2.220446049250313e-16,
+      "mass_quadrature12_vs24_relative_change": 2.220446049250313e-16,
+      "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+    },
+    "gas": {
+      "max_relative_surface_change_through300kpc": 1.6551293668953804e-10,
+      "original_tail_slope": -0.2492588638498846,
+      "refined_tail_slope": -0.2492588638492716,
+      "relative_total_mass_change": 2.3314683517128287e-14,
+      "mass_quadrature12_vs24_relative_change": 0.0,
+      "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+    },
+    "stellar_ratio_max_absolute_change": 1.6883057536160646e-16
+  },
+  "gas_height_kpc": 0.19724576426847062,
+  "code_sha256_start": {
+    "ngc2403_evolution_check/kernel.py": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b",
+    "ngc2403_evolution_check/source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check/provenance.py": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3",
+    "ngc2403_evolution_check/config.py": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5",
+    "ngc2403_gravity_response/__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_gravity_response/inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response/solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response/action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response/harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response/newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response/weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response/linear.py": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de",
+    "ngc2403_gravity_response/receiver.py": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+    "ngc2403_evolution_check/height_fields.py": "e288e1c860ceb9cad5a101b467b50c3eb585f3389a26b303f1940c8f26b7718f",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "gqumond_disk_check/density_profile.py": "0cbd0424a7ad0982d1a3fd999197f08e75e765824d11b39cd16976a2d50bb637",
+    "gqumond_disk_check/disk_model.py": "75b3e314b95756241b566f02d14b961a33a127ea6a442803a38e81366fda0cca",
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "gqumond_screening_check/response.py": "8a445f602fa2cd12082c4f95f6d13c7b5bbdb89e68be9c0da2c01b83a48413f1",
+    "qumond_efe_check/quadrupole.py": "34a91ea152d54dccea9b7f8e5dbf09e57a4adfa6384724363c6a1715f0ca0a93",
+    "ngc2403_evolution_check/height_background_controls.py": "25a81e731a4f1fb53952a6dc81044e6d5c4f27ee4b67dd0520a7eb1dce002e09",
+    "ngc2403_evolution_check/dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2"
+  },
+  "cases": {
+    "candidate": {
+      "receiver_order": 64,
+      "background_spacing_kpc": 0.005
+    },
+    "vertical_refined": {
+      "receiver_order": 128,
+      "background_spacing_kpc": 0.005
+    },
+    "mesh_refined": {
+      "receiver_order": 128,
+      "background_spacing_kpc": 0.0025
+    }
+  },
+  "prespecified_targets": {
+    "force0": 0.001,
+    "omega_squared": 0.001,
+    "kappa_squared": 0.001,
+    "star_phi": 0.001,
+    "star_first": 0.005
+  },
+  "fluid_radius_kpc": [
+    0.5,
+    12.0
+  ],
+  "fluid_nodes": 513,
+  "scope": "One axisymmetric 3D action solve and one stellar analytic tangent; only the gas-height receiver order and dense cylindrical background grid vary. Omega and kappa include the unchanged isothermal pressure correction. No self-gravity matrix, time evolution, vertical balance or observational validation is established.",
+  "comparisons": {
+    "vertical_order": {
+      "components": {
+        "force0": {
+          "relative_difference": 2.1794734732675695e-09,
+          "radius_kpc": 0.7919921875,
+          "maximum_absolute_difference": 1.1257601727265865e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "omega_squared": {
+          "relative_difference": 2.2883464913095474e-09,
+          "radius_kpc": 0.7919921875,
+          "maximum_absolute_difference": 1.4214282600732986e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "kappa_squared": {
+          "relative_difference": 5.4448181650502385e-08,
+          "radius_kpc": 0.6572265625,
+          "maximum_absolute_difference": 0.0011897314616362564,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "star_phi": {
+          "relative_difference": 1.1347637104935161e-12,
+          "radius_kpc": 0.814453125,
+          "maximum_absolute_difference": 1.1055278432462107e-09,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "star_first": {
+          "relative_difference": 5.019413490434419e-09,
+          "radius_kpc": 0.7919921875,
+          "maximum_absolute_difference": 3.961761181187912e-06,
+          "target": 0.005,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        }
+      },
+      "all_pass": true,
+      "positive_omega_squared": true,
+      "positive_kappa_squared": true
+    },
+    "cylindrical_background_mesh": {
+      "components": {
+        "force0": {
+          "relative_difference": 2.6661078116144613e-09,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 1.3771206795354374e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "omega_squared": {
+          "relative_difference": 2.7636316702364e-09,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 1.8433615878166165e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "kappa_squared": {
+          "relative_difference": 2.8155819830619914e-07,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 0.005212659292737953,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "star_phi": {
+          "relative_difference": 9.073077916931006e-11,
+          "radius_kpc": 0.6572265625,
+          "maximum_absolute_difference": 8.839320616577925e-08,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "star_first": {
+          "relative_difference": 4.923255226525073e-09,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 3.885864649066686e-06,
+          "target": 0.005,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        }
+      },
+      "all_pass": true,
+      "positive_omega_squared": true,
+      "positive_kappa_squared": true
+    },
+    "combined": {
+      "components": {
+        "force0": {
+          "relative_difference": 2.6372351933461108e-09,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 1.3622071492136456e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "omega_squared": {
+          "relative_difference": 2.7337025168079723e-09,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 1.8233986338600516e-05,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "kappa_squared": {
+          "relative_difference": 2.838292750753889e-07,
+          "radius_kpc": 0.7470703125,
+          "maximum_absolute_difference": 0.00525470512729953,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "pointwise positive refined value"
+        },
+        "star_phi": {
+          "relative_difference": 9.120752111957385e-11,
+          "radius_kpc": 0.6572265625,
+          "maximum_absolute_difference": 8.88576654141552e-08,
+          "target": 0.001,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        },
+        "star_first": {
+          "relative_difference": 6.061288080595002e-09,
+          "radius_kpc": 0.7919921875,
+          "maximum_absolute_difference": 4.784099949418585e-06,
+          "target": 0.005,
+          "passes": true,
+          "normalization": "refined whole-domain peak"
+        }
+      },
+      "all_pass": true,
+      "positive_omega_squared": true,
+      "positive_kappa_squared": true
+    }
+  },
+  "physical_hypothesis_validated": false,
+  "runtime_seconds": 145.3397354000008,
+  "same_3D_field_height_change": {
+    "components": {
+      "force0": {
+        "relative_difference": 0.07597041066707336,
+        "radius_kpc": 0.5,
+        "maximum_absolute_difference": 392.4088260852732,
+        "normalization": "refined whole-domain peak"
+      },
+      "omega_squared": {
+        "relative_difference": 0.07706458900947488,
+        "radius_kpc": 0.5,
+        "maximum_absolute_difference": 784.8176521705464,
+        "normalization": "pointwise positive refined value"
+      },
+      "kappa_squared": {
+        "relative_difference": 0.055693179195254364,
+        "radius_kpc": 0.5,
+        "maximum_absolute_difference": 1860.709023288473,
+        "normalization": "pointwise positive refined value"
+      },
+      "star_phi": {
+        "relative_difference": 0.04884857046249948,
+        "radius_kpc": 0.6796875,
+        "maximum_absolute_difference": 47.590043856417765,
+        "normalization": "refined whole-domain peak"
+      },
+      "star_first": {
+        "relative_difference": 0.03132563696057801,
+        "radius_kpc": 1.0390625,
+        "maximum_absolute_difference": 24.724938949398183,
+        "normalization": "refined whole-domain peak"
+      }
+    },
+    "maximum_rotation_speed_change_kms": 1.908167921010687,
+    "minimum_rotation_speed_change_kms": -1.908167921010687,
+    "maximum_signed_rotation_speed_change_kms": -0.056715174961180115,
+    "scope": "Height-averaged versus midplane observables of the same computed 3D field, same mass, geometry, height and sound speed. These changes are not numerical-error gates, observations, refits or evidence of an observed-galaxy correction."
+  },
+  "minimum_background_values": {
+    "candidate": {
+      "omega_squared": 110.10612367414882,
+      "kappa_squared": 221.61441011029552
+    },
+    "vertical_refined": {
+      "omega_squared": 110.106123674108,
+      "kappa_squared": 221.61441017970924
+    },
+    "mesh_refined": {
+      "omega_squared": 110.106123674108,
+      "kappa_squared": 221.61441019232842
+    },
+    "midplane": {
+      "omega_squared": 110.42204207967633,
+      "kappa_squared": 223.82075891159934
+    }
+  },
+  "arrays_sha256": "5dc4f48b35ef604b6cd1329fc6bead36c4ad9faf168ea216e1d1b91e5fdfa063",
+  "code_sha256_at_save": {
+    "ngc2403_evolution_check/kernel.py": "93ff2633b1646ff2058e72f3b9987a6e2ed167487591c6db332160e5fea7218b",
+    "ngc2403_evolution_check/source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check/provenance.py": "926af95dc14fa4cb3833b7692571409993ac51b38662cef73c36428a045bebd3",
+    "ngc2403_evolution_check/config.py": "1d99f290115c3219559d6bd00f9a5a128a40d9747be9dc411bf6ca85554a6cb5",
+    "ngc2403_gravity_response/__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_gravity_response/inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response/solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response/action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response/harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response/newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response/weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response/linear.py": "601d1d35a0295eb39d54ef47aece1fde17f2c83c5408f91206b54ad810ab95de",
+    "ngc2403_gravity_response/receiver.py": "7728c094d7a29b9d61585341e49c5e41edda2a851f8553d7e2b24056fa897647",
+    "ngc2403_evolution_check/height_fields.py": "e288e1c860ceb9cad5a101b467b50c3eb585f3389a26b303f1940c8f26b7718f",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "gqumond_disk_check/density_profile.py": "0cbd0424a7ad0982d1a3fd999197f08e75e765824d11b39cd16976a2d50bb637",
+    "gqumond_disk_check/disk_model.py": "75b3e314b95756241b566f02d14b961a33a127ea6a442803a38e81366fda0cca",
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "gqumond_screening_check/response.py": "8a445f602fa2cd12082c4f95f6d13c7b5bbdb89e68be9c0da2c01b83a48413f1",
+    "qumond_efe_check/quadrupole.py": "34a91ea152d54dccea9b7f8e5dbf09e57a4adfa6384724363c6a1715f0ca0a93",
+    "ngc2403_evolution_check/height_background_controls.py": "25a81e731a4f1fb53952a6dc81044e6d5c4f27ee4b67dd0520a7eb1dce002e09",
+    "ngc2403_evolution_check/dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2"
+  },
+  "implementation_unchanged_during_run": true,
+  "all_pass": true
+}

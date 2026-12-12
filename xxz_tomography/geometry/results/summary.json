@@ -1,0 +1,262 @@
+{
+  "model_count": 18,
+  "conclusions_ru": [
+    "На свободном кольце из 160 спинов отношение длин из энтропии равно 1.41424086. Отношение времён прихода при основном пороге равно 2.054980.",
+    "При L=160 условие четырёх точек нарушено энтропийным расстоянием на 12600 из 26294360 четвёрок. Максимальный избыток над единицей составляет 4.7976%. При разнесении точек хотя бы на L/8 он падает до 0.00388%.",
+    "Указанные скорости распространения относятся к спиновому кольцу. Для гравитационного ускорения галактики нужна отдельная связь с распределением барионной массы."
+  ],
+  "largest_rings": [
+    {
+      "size": 160,
+      "delta": 0.0,
+      "entropy_ratio": 1.4142408637889086,
+      "time_ratio": 2.0549797074006655,
+      "time_quarter": 37.480916209921006,
+      "time_half": 77.02252222617233,
+      "time_ratio_low": 1.9496845739350783,
+      "time_ratio_high": 2.0898030631801463,
+      "front_velocity": 1.0131233746295454,
+      "bethe_velocity": 1.0,
+      "fit_time_rms": 0.010464607237812236,
+      "entropy_arc_rms": 0.20834255038608804,
+      "entropy_chord_rms": 0.00020778468619660174,
+      "time_arc_rms": 0.03094661693902541,
+      "time_chord_rms": 0.23426166440208246,
+      "step_ratio_change": 1.764272019366686e-05,
+      "step_max_time_change": 0.0005013663875956809,
+      "point_time_ratio": null,
+      "point_antipode_peak": 9.210151365169531e-30,
+      "wave_velocity": 0.9999357459967968,
+      "wave_half_period": 80.00514065056363,
+      "wave_relative_sine_residual": 1.2087623306321141e-11
+    },
+    {
+      "size": 24,
+      "delta": 0.5,
+      "entropy_ratio": 1.416085014485074,
+      "time_ratio": 2.409111095688118,
+      "time_quarter": 3.051394799953967,
+      "time_half": 7.351149069894127,
+      "time_ratio_low": 2.1895339700422904,
+      "time_ratio_high": 2.677152195524314,
+      "front_velocity": 1.4161198902338628,
+      "bethe_velocity": 1.2990381056766578,
+      "fit_time_rms": 0.08311898738978109,
+      "entropy_arc_rms": 0.2466261708263871,
+      "entropy_chord_rms": 0.003747513615286406,
+      "time_arc_rms": 0.24745080782073398,
+      "time_chord_rms": 0.4815710891797149,
+      "step_ratio_change": 0.00016068705275396056,
+      "step_max_time_change": 0.0005330282882782811,
+      "point_time_ratio": 1.6228427365984996,
+      "point_antipode_peak": 0.14999021062364717,
+      "wave_velocity": 1.2930083183642629,
+      "wave_half_period": 9.280682753209783,
+      "wave_relative_sine_residual": 0.0004956624844594048
+    },
+    {
+      "size": 24,
+      "delta": 0.8,
+      "entropy_ratio": 1.4175851238290136,
+      "time_ratio": 2.424862412456844,
+      "time_quarter": 2.687194184296287,
+      "time_half": 6.516076172472696,
+      "time_ratio_low": 2.424862412456844,
+      "time_ratio_high": 2.709244792211935,
+      "front_velocity": 1.6027016648501584,
+      "bethe_velocity": 1.4646094360960853,
+      "fit_time_rms": 0.0984109080643374,
+      "entropy_arc_rms": 0.24575849087257465,
+      "entropy_chord_rms": 0.0047555574538039195,
+      "time_arc_rms": 0.2619774493256337,
+      "time_chord_rms": 0.4961012266598216,
+      "step_ratio_change": 0.00024744016478805975,
+      "step_max_time_change": 0.00042397954730777343,
+      "point_time_ratio": 1.7608012810164415,
+      "point_antipode_peak": 0.22978372938974306,
+      "wave_velocity": 1.4640356011692621,
+      "wave_half_period": 8.196521990596484,
+      "wave_relative_sine_residual": 0.0032448021908670507
+    }
+  ],
+  "original_tomography": [
+    {
+      "size": 20,
+      "delta": 0.0,
+      "block": 6,
+      "modular_velocity": 0.9781852822537699,
+      "wave_velocity": 0.9958927369661487,
+      "bethe_velocity": 1.0,
+      "modular_fit_error": 0.009259255514424032,
+      "relative_difference_modular_to_wave": -0.01778048383636388,
+      "relative_difference_wave_to_bethe": -0.004107263033851338,
+      "density_min_eigenvalue": 1.2560092430685948e-12,
+      "velocity_floor_sensitivity": 0.0
+    },
+    {
+      "size": 20,
+      "delta": 0.5,
+      "block": 6,
+      "modular_velocity": 1.2128438555276744,
+      "wave_velocity": 1.2902145117532824,
+      "bethe_velocity": 1.2990381056766578,
+      "modular_fit_error": 0.044688197643147264,
+      "relative_difference_modular_to_wave": -0.059967281037994535,
+      "relative_difference_wave_to_bethe": -0.006792405769174281,
+      "density_min_eigenvalue": 1.3548060962274033e-10,
+      "velocity_floor_sensitivity": 0.0
+    },
+    {
+      "size": 20,
+      "delta": 0.8,
+      "block": 6,
+      "modular_velocity": 1.37107467274702,
+      "wave_velocity": 1.461386253195903,
+      "bethe_velocity": 1.4646094360960853,
+      "modular_fit_error": 0.04428391066339955,
+      "relative_difference_modular_to_wave": -0.06179856985200238,
+      "relative_difference_wave_to_bethe": -0.0022007115485843665,
+      "density_min_eigenvalue": 9.888232009666394e-10,
+      "velocity_floor_sensitivity": 0.0
+    }
+  ],
+  "numerical_controls": {
+    "full_space_12_sites_absolute_errors": {
+      "0.0": {
+        "energy": 4.440892098500626e-16,
+        "entropy": 2.220446049250313e-15,
+        "response": 2.706168622523819e-15
+      },
+      "0.5": {
+        "energy": 6.217248937900877e-15,
+        "entropy": 2.042810365310288e-14,
+        "response": 1.3260226250366713e-14
+      },
+      "0.8": {
+        "energy": 2.6645352591003757e-15,
+        "entropy": 2.2648549702353193e-14,
+        "response": 1.086630785351872e-14
+      }
+    },
+    "chord_controls_pass": true,
+    "exact_free_wave_max_error": 1.0817620132996808e-08,
+    "quartet_counts_checked": true,
+    "max_grid_decimation_ratio_change": 0.00048202280718534496,
+    "max_grid_decimation_time_change": 0.0005867405922543867,
+    "max_ground_residual": 1.0076590685247274e-12,
+    "max_krylov_difference": 4.544715298537838e-13,
+    "max_total_spin_response": 8.110179194886769e-14
+  },
+  "model": {
+    "hamiltonian": "H=J sum_j (Sx_j Sx_j+1 + Sy_j Sy_j+1 + Delta Sz_j Sz_j+1). Periodic spin-1/2 ring, zero field, ground state at zero total Sz.",
+    "units": "Spin spacing a=1, exchange J=1, hbar=1. Times use hbar/J and speeds use Ja/hbar.",
+    "free": "Half-filled free fermions with antiperiodic momenta for even fermion parity. Block entropies use the occupied projector. A local phase on each site cancels from its eigenvalues. The density response uses occupied and empty propagators.",
+    "interacting": "Sparse diagonalization in the zero-magnetization sector. Charge-resolved Schmidt spectra for every contiguous interval. Lanczos evolution of Sz_0|ground> for the real-time response at every separation.",
+    "free_sizes": [
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      64,
+      80,
+      120,
+      160
+    ],
+    "interacting_sizes": [
+      12,
+      16,
+      20,
+      24
+    ],
+    "interactions": [
+      0.5,
+      0.8
+    ]
+  },
+  "measurements": {
+    "entropy": "Natural-log von Neumann S(r) of r consecutive spins. Calabrese-Cardy c=1 gives the candidate d_S(r)/d_S(L/4)=exp(3*(S(r)-S(L/4))) for r>0. The coincident length is assigned zero. Spin ordering and interval cuts are inputs.",
+    "operator": "Source and detector at interval cuts both use B_j=(Sz_j+Sz_(j+1))/2. The susceptibility is -i <[B_r(t),B_0]>. Adjacent probes overlap at r=1. The raw point_chi uses Sz instead of B.",
+    "arrival": "First linear-interpolated crossing of a fraction of the largest absolute response at that receiver within the chosen window. Thresholds on one common reference use the peak at r=2. A peak below 1e-12 or an unreached threshold gives an undefined time. The coincident distance is set to zero.",
+    "window": "Window endpoint w*L/v_Bethe is included by interpolation. The Bethe speed sets the observation horizon only. Shaded bands in the figure span the nine local threshold/window combinations.",
+    "time_step": 0.025,
+    "primary_fraction_and_window": [
+      0.25,
+      0.75
+    ],
+    "fractions": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "windows": [
+      0.65,
+      0.75,
+      0.85
+    ],
+    "common_r2_fractions": [
+      0.01,
+      0.025,
+      0.05
+    ],
+    "front_velocity": "Reciprocal slope of t(r) versus r with a fitted intercept, max(2,ceil(L/8)) <= r <= floor(3L/8). This velocity depends on the receiver and threshold.",
+    "wave_velocity": "At q=2*pi/L Fourier transform the longitudinal point response in space. Its first zero after t=0 gives half-period t0 and v_wave=L/(2*t0). A sine residual quantifies departures from a single frequency in the recorded window.",
+    "modular_velocity": "Original project calibration at L=20 and block length 6. Fit the traceless modular Hamiltonian of the ground state to the five open interval bond energies, then fit that profile to the prescribed conformal chord. Compare its velocity with the lowest nonzero momentum response of the same ring.",
+    "shape_rms": "Unweighted RMS of differences between profiles normalized at L/4 over disjoint receivers 2 <= r <= L/2. Ideal references are arc r and chord (L/pi)*sin(pi*r/L)."
+  },
+  "geometry": {
+    "quartets": "For each unordered quartet, maximize the sum of opposite-side squares divided by the sum of the four other squares over all three pairings. A value above 1+1e-9 violates (4.5). Counts include all translations and count each quartet once.",
+    "witness_pairing": "For sites a,b,c,d in ascending order, indices 0,1,2 denote the numerator pair ab+cd, ac+bd, ad+bc with squared lengths throughout.",
+    "coarse": "Keep quartets whose four successive cyclic gaps are all at least ceil(L/8) sites. Apply the same three-pairing check and numerical tolerance.",
+    "gram": "Eigenvalues of the doubly centered squared-distance matrix times -1/2. Translation invariance diagonalizes it by Fourier modes. Positive and negative ranks use 1e-9 times max(1,spectral radius). A negative eigenvalue rules out exact Euclidean embedding.",
+    "triangles": "For each unordered triangle compare its largest side to the sum of the other two. Tolerance for counting is a relative 1e-9."
+  },
+  "scope": {
+    "dimension": "The ring and its factorization into spins are supplied. The paper permits Euclidean placements in arbitrary finite dimension. This calculation tests candidate lengths on a specified ring.",
+    "tensors": "Only the stated shared-label tensors and independent wires receive exact placed-tensor prices here. Entropy- or detector-derived distances are candidates for the necessary inequalities.",
+    "ngc2403": "H and lambda*H for lambda>0 have identical ground-state entropies but all response times rescale by 1/lambda. The spin model supplies no coupling from a baryonic mass distribution to a gravitational potential. Neither a0 nor a rotation curve is identifiable from these inputs.",
+    "continuum": "Only the listed finite sizes were computed. The scale cut distinguishes nearby lattice sites from quartets with separations that grow with L."
+  },
+  "placed_tensor_examples": {
+    "geometry": "Indices placed at the vertices of a Euclidean square of side 1.",
+    "binary_pair_edge": 1.0,
+    "binary_pair_diagonal": 1.4142135623730951,
+    "three_consecutive_vertices_one_label": 1.7071067811865475,
+    "three_independent_triangle_wires": 3.414213562373095,
+    "all_four_one_label": 2.0,
+    "all_four_independent_perimeter_wires": 4.0,
+    "general": "For any finite set of points on this plane the binary diagonal costs half the perimeter of its convex hull, with a segment costing its length. For q labels multiply by log2(q)."
+  },
+  "sources": {
+    "tensor_prices": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex",
+    "four_points": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/curvature.tex",
+    "entropy_eq_19": "https://arxiv.org/abs/hep-th/0405152",
+    "xxz_response": "https://arxiv.org/abs/hep-th/0407108"
+  },
+  "raw_sha256": {
+    "ring_12_delta_0.0.npz": "fe0420382c45bc19b77e99b08ed516741f4735eff4387fadca8d3d6692063bd7",
+    "ring_16_delta_0.0.npz": "c60f9be2357f722f8da84ef64ec8f6be2c8595a737144cf0e10ca8d2f4b1a8e7",
+    "ring_20_delta_0.0.npz": "2e69782273d505ccbb1de058b1459a44fa3167ce10176cce07abbc1ebf1f260c",
+    "ring_24_delta_0.0.npz": "e4424071fe8750b35cee6d8f19bbc47f4c59edca08335471b321951675d18011",
+    "ring_32_delta_0.0.npz": "17a966e4a1e246be4f11cc4f802af84a8401c3c7549e7cfa5129aa9c97b70298",
+    "ring_40_delta_0.0.npz": "ab440e748604acd25520fdbbf8ae746a338ad8d81205f5bd54adc0709ec81728",
+    "ring_64_delta_0.0.npz": "57cbd3b6b46fd1ed57803be0213f0ef880e1a39065f662b228baaed70c1804aa",
+    "ring_80_delta_0.0.npz": "2311e64aae7dcf1c2c478f9cc1a59b42e5d33fa21fa8ac5b2df0fde480a7ee09",
+    "ring_120_delta_0.0.npz": "17bbc0552b37ff5ba3c51e4a2abfac45ac0653ba1f69f163138f71dee3e4da84",
+    "ring_160_delta_0.0.npz": "48f8d43897caf46f6935a7f04df32d784b14ee696c09aab237a9caf3a4804320",
+    "ring_12_delta_0.5.npz": "5935a5a255594baa34fe9212d4eaa39c0959ce233689685f9f433113dcf179d8",
+    "ring_12_delta_0.8.npz": "26562d3414f2bb072d783a6e453667807d21973aadcdea74e9790967c9c011b5",
+    "ring_16_delta_0.5.npz": "9a01aa07a794c4266faa4f4295063c6cd3ec31d8962d50cf8b613d34f01adbd3",
+    "ring_16_delta_0.8.npz": "e3a0b0a20e2c774b66014a076c880fb6ec0ea37b4295ecc26f80373b53941b5b",
+    "ring_20_delta_0.5.npz": "0f96553c6904fbf3728af59ecdcaa09f744c4a7162b67bab967989778d37a5b3",
+    "ring_20_delta_0.8.npz": "304e1703d436589ce427ee7030067f9f85bddeaa799c5d2a8e2a4aa708c5d48f",
+    "ring_24_delta_0.5.npz": "e6a98ba8540520308a00ea0ccaca3210ad61758216e6407f6cbad56abe23564b",
+    "ring_24_delta_0.8.npz": "2b106bd498cbe63efd30ceb2723c9786e4d8208a818ec6d592691c0d3eaa64e2"
+  },
+  "environment": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  }
+}

@@ -1,0 +1,4866 @@
+[
+  {
+    "scenario": "nominal_layers",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21457198814621847,
+    "max_abs_sample_los_bias_kms": 0.4295338552967394,
+    "los_residual_rms_kms": 7.347629005929879,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.16396807507556,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4485340219413274,
+        "model_minus_observed_c1_kms": 4.985551409838422
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.56493202429249,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.30294172779882445,
+        "model_minus_observed_c1_kms": 5.39713443775382
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.12133157552628,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.2748601173431382,
+        "model_minus_observed_c1_kms": 3.8385013038199816
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.5144471463726,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.22223189191352333,
+        "model_minus_observed_c1_kms": 2.829557984166655
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.38232633138351,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.2084569359993651,
+        "model_minus_observed_c1_kms": 0.4433962700356773
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.9284267646942,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.19958974808650964,
+        "model_minus_observed_c1_kms": -2.306240043983692
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4485340219413274,
+    "ring_bias_range_kms": [
+      -0.4485340219413274,
+      -0.19958974808650964
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0027468214238602,
+      1.3842590807273532,
+      1.9715746562469108
+    ],
+    "aligned_profile_rms_noise_median": 1.3842590807273532,
+    "profile_background_delta_quantiles_noise": [
+      -1.6525341434157337,
+      -0.6106354955224201,
+      0.793739991803632
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.159300910510085,
+      10.273381293792825,
+      10.472217101718607
+    ],
+    "width_difference_quantiles_kms": [
+      -3.884034613576448,
+      0.4184455648601517,
+      3.2499143804233737
+    ],
+    "width_absolute_difference_median_kms": 1.9233904178233683,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.030655407260953643,
+    "wing_asymmetry_absolute_difference_median": 0.0906478915098031,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07126335847945055,
+      "away": 0.040679947791304696
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "nominal_layers",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.15375904132167761,
+    "max_abs_sample_los_bias_kms": 0.7680577473748826,
+    "los_residual_rms_kms": 6.8275807223675855,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.29183703809744,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.32763050997864696,
+        "model_minus_observed_c1_kms": 0.11342037286030404
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.11910726590283,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.2648562039180149,
+        "model_minus_observed_c1_kms": -0.048690320635842
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.18458175926084,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1467801860715241,
+        "model_minus_observed_c1_kms": -1.0982485124454655
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.88958278255517,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.1825662626022364,
+        "model_minus_observed_c1_kms": -0.795306379650782
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.03818807627492,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.03889552368399052,
+        "model_minus_observed_c1_kms": -0.9007419850729121
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.88942820484567,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.03536295012720814,
+        "model_minus_observed_c1_kms": 0.6547613961677854
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.32763050997864696,
+    "ring_bias_range_kms": [
+      -0.32763050997864696,
+      0.03536295012720814
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.997830292754346,
+      1.3848006832776727,
+      1.9669961700794822
+    ],
+    "aligned_profile_rms_noise_median": 1.3848006832776727,
+    "profile_background_delta_quantiles_noise": [
+      -1.6548253689134929,
+      -0.6068473334007869,
+      0.8054068145961968
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.147206543264145,
+      10.20416949459004,
+      10.45394894505447
+    ],
+    "width_difference_quantiles_kms": [
+      -3.939439569567637,
+      0.3856996502594203,
+      3.194898832602639
+    ],
+    "width_absolute_difference_median_kms": 1.89282976898091,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.028650217289953227,
+    "wing_asymmetry_absolute_difference_median": 0.08929435431548814,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06936087862452339,
+      "away": 0.04109536163633705
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "cold_midplane",
+    "parameters": {
+      "thin_fwhm_kpc": 0.0,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.0,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -9.37397035727372e-06,
+    "max_abs_sample_los_bias_kms": 6.630080490310775e-05,
+    "los_residual_rms_kms": 7.4020394846129856,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.6124956497026,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -6.447314291335715e-06,
+        "model_minus_observed_c1_kms": 5.434078984465458
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.86787759938447,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": 3.84729315783261e-06,
+        "model_minus_observed_c1_kms": 5.7000800128458025
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.3961941097913,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": 2.416921873305e-06,
+        "model_minus_observed_c1_kms": 4.113363838084993
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.73667641467183,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -2.6236142929292328e-06,
+        "model_minus_observed_c1_kms": 3.0517872524658856
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.59078353001405,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 2.626311754738708e-07,
+        "model_minus_observed_c1_kms": 0.6518534686662179
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 113.12801695643343,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 4.436527234474852e-07,
+        "model_minus_observed_c1_kms": -2.106649852244459
+      }
+    ],
+    "max_abs_ring_bias_kms": 6.447314291335715e-06,
+    "ring_bias_range_kms": [
+      -6.447314291335715e-06,
+      3.84729315783261e-06
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9986445781621377,
+      1.4008170707109002,
+      2.006765337110983
+    ],
+    "aligned_profile_rms_noise_median": 1.4008170707109002,
+    "profile_background_delta_quantiles_noise": [
+      -1.3987516597013725,
+      -0.39446746027521334,
+      1.0373667110990683
+    ],
+    "profile_background_bound_fraction": 0.0038314176245210726,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.111877991409715,
+      10.11355557988545,
+      10.114257288070585
+    ],
+    "width_difference_quantiles_kms": [
+      -4.120162821109996,
+      0.2826759596518471,
+      3.0603461080406613
+    ],
+    "width_absolute_difference_median_kms": 1.8382798545660783,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": -0.0005660531572861463,
+    "wing_asymmetry_absolute_difference_median": 0.09475328592108936,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.02690359521128649,
+      "away": 0.027192070521781405
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "cold_midplane",
+    "parameters": {
+      "thin_fwhm_kpc": 0.0,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.0,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -9.439661880605854e-06,
+    "max_abs_sample_los_bias_kms": 6.633218063711865e-05,
+    "los_residual_rms_kms": 6.852307581128012,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.61946666761708,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -8.804590123645539e-07,
+        "model_minus_observed_c1_kms": 0.44105000237993863
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.38396189220231,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -1.5776185335880655e-06,
+        "model_minus_observed_c1_kms": 0.2161643056636393
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.33136966724042,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": 7.721908062308103e-06,
+        "model_minus_observed_c1_kms": -0.9514606044658791
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 104.07214918937188,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": 1.4421448213397525e-07,
+        "model_minus_observed_c1_kms": -0.6127399728340635
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.07708726241782,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 3.6624589085931802e-06,
+        "model_minus_observed_c1_kms": -0.861842798930013
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.85406156645448,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -3.688263987555729e-06,
+        "model_minus_observed_c1_kms": 0.6193947577765897
+      }
+    ],
+    "max_abs_ring_bias_kms": 7.721908062308103e-06,
+    "ring_bias_range_kms": [
+      -3.688263987555729e-06,
+      7.721908062308103e-06
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9915779843120252,
+      1.398938076988379,
+      2.0000322760772202
+    ],
+    "aligned_profile_rms_noise_median": 1.398938076988379,
+    "profile_background_delta_quantiles_noise": [
+      -1.4087243074514775,
+      -0.4007061139359796,
+      1.0139464896536128
+    ],
+    "profile_background_bound_fraction": 0.0038314176245210726,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.112006123226315,
+      10.113589534014254,
+      10.114285545506949
+    ],
+    "width_difference_quantiles_kms": [
+      -4.119045577590239,
+      0.28256632272857374,
+      3.061199806629979
+    ],
+    "width_absolute_difference_median_kms": 1.8373797143304529,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": -0.00030951344082882914,
+    "wing_asymmetry_absolute_difference_median": 0.09469104797415953,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.026802213200385717,
+      "away": 0.027202015799443983
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "cold_finite",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.0,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.07170309473317005,
+    "max_abs_sample_los_bias_kms": 0.28144189714728896,
+    "los_residual_rms_kms": 7.36137327029875,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.35280718732358,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.2596949096933088,
+        "model_minus_observed_c1_kms": 5.174390522086441
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.75008772940924,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.11778602268206839,
+        "model_minus_observed_c1_kms": 5.582290142870576
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.29617235111951,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.10001934174991334,
+        "model_minus_observed_c1_kms": 4.013342079413206
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.68468572124229,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.051993317043837806,
+        "model_minus_observed_c1_kms": 2.9997965590363407
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.55134882454728,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.03943444283559927,
+        "model_minus_observed_c1_kms": 0.6124187631994431
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 113.09739113870586,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.030625374074844558,
+        "model_minus_observed_c1_kms": -2.137275669972027
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.2596949096933088,
+    "ring_bias_range_kms": [
+      -0.2596949096933088,
+      -0.030625374074844558
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9993945158217383,
+      1.3938088452313937,
+      2.01328164849769
+    ],
+    "aligned_profile_rms_noise_median": 1.3938088452313937,
+    "profile_background_delta_quantiles_noise": [
+      -1.4526819959073434,
+      -0.4253324555399825,
+      0.991350675137652
+    ],
+    "profile_background_bound_fraction": 0.002554278416347382,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.11981005794299,
+      10.234204979462527,
+      10.43082057902264
+    ],
+    "width_difference_quantiles_kms": [
+      -3.959689184773084,
+      0.3826721426029742,
+      3.198306414307034
+    ],
+    "width_absolute_difference_median_kms": 1.9034326107889665,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": -0.0006829512816419539,
+    "wing_asymmetry_absolute_difference_median": 0.09490654523099706,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.029137325773596588,
+      "away": 0.029456320055851457
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "cold_finite",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.0,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.018739181799219295,
+    "max_abs_sample_los_bias_kms": 0.8835085205631117,
+    "los_residual_rms_kms": 6.818950752255506,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.46971453423537,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.14975301384072282,
+        "model_minus_observed_c1_kms": 0.2912978689982282
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.2904761195959,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.09348735022494736,
+        "model_minus_observed_c1_kms": 0.12267853305722554
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.34958506818354,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": 0.01822312285118244,
+        "model_minus_observed_c1_kms": -0.933245203522759
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 104.05229997730149,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.019849067855915337,
+        "model_minus_observed_c1_kms": -0.6325891849044609
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.20168577343654,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.12460217347762637,
+        "model_minus_observed_c1_kms": -0.7372442879112953
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 116.05819099545205,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.2041257407335877,
+        "model_minus_observed_c1_kms": 0.823524186774165
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.2041257407335877,
+    "ring_bias_range_kms": [
+      -0.14975301384072282,
+      0.2041257407335877
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9950739931130139,
+      1.3939446885875635,
+      2.0102572465051214
+    ],
+    "aligned_profile_rms_noise_median": 1.3939446885875635,
+    "profile_background_delta_quantiles_noise": [
+      -1.4290242539064786,
+      -0.4269937400352384,
+      0.9916423566092497
+    ],
+    "profile_background_bound_fraction": 0.002554278416347382,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.11497533853236,
+      10.153157184182794,
+      10.41698710063347
+    ],
+    "width_difference_quantiles_kms": [
+      -4.014481069454267,
+      0.3301735661461578,
+      3.145395473555045
+    ],
+    "width_absolute_difference_median_kms": 1.8593306943008887,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": -0.00039624360452775176,
+    "wing_asymmetry_absolute_difference_median": 0.0944819813790451,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.028145043244513383,
+      "away": 0.028726688861433515
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_fraction_0.05",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.05,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.13971188397142953,
+    "max_abs_sample_los_bias_kms": 0.3514736584171487,
+    "los_residual_rms_kms": 7.354635618109962,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.2634522143536,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3490498826632802,
+        "model_minus_observed_c1_kms": 5.085035549116469
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.66246777056834,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.20540598152297207,
+        "model_minus_observed_c1_kms": 5.4946701840296726
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.21343951513926,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1827521777301655,
+        "model_minus_observed_c1_kms": 3.9306092434329543
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.60410231617831,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.1325767221078138,
+        "model_minus_observed_c1_kms": 2.9192131539723647
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.47136567831579,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.11941758906708344,
+        "model_minus_observed_c1_kms": 0.5324356169679589
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 113.017443862714,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.11057265006670036,
+        "model_minus_observed_c1_kms": -2.217222945963883
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3490498826632802,
+    "ring_bias_range_kms": [
+      -0.3490498826632802,
+      -0.11057265006670036
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9990896070218354,
+      1.38528627101036,
+      1.990564143122529
+    ],
+    "aligned_profile_rms_noise_median": 1.38528627101036,
+    "profile_background_delta_quantiles_noise": [
+      -1.5591759441663264,
+      -0.5152966682310381,
+      0.8900002283129207
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.145236234124535,
+      10.253795538927857,
+      10.453642869087792
+    ],
+    "width_difference_quantiles_kms": [
+      -3.927231269831472,
+      0.39364254951303757,
+      3.2223077225805987
+    ],
+    "width_absolute_difference_median_kms": 1.9110066482333892,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.014004799557788446,
+    "wing_asymmetry_absolute_difference_median": 0.09329429516061369,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.05009186930288014,
+      "away": 0.03493052716666289
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_fraction_0.05",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.05,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.08094248813685567,
+    "max_abs_sample_los_bias_kms": 0.8288997696645879,
+    "los_residual_rms_kms": 6.822800469996823,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.38553958974428,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.23392795833180458,
+        "model_minus_observed_c1_kms": 0.20712292450714642
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.20938082585263,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.17458264396820766,
+        "model_minus_observed_c1_kms": 0.04158323931396524
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.27151457392517,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.05984737140718721,
+        "model_minus_observed_c1_kms": -1.0113156977811286
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.97532443471819,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.09682461043921364,
+        "model_minus_observed_c1_kms": -0.7095647274877592
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.12434242848711,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.04725882852820007,
+        "model_minus_observed_c1_kms": -0.8145876328607216
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.97835352271491,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.1242882679964481,
+        "model_minus_observed_c1_kms": 0.7436867140370254
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.23392795833180458,
+    "ring_bias_range_kms": [
+      -0.23392795833180458,
+      0.1242882679964481
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9963741434929527,
+      1.387499531392741,
+      1.9851420951307814
+    ],
+    "aligned_profile_rms_noise_median": 1.387499531392741,
+    "profile_background_delta_quantiles_noise": [
+      -1.5348903317023423,
+      -0.5157552101803525,
+      0.897873556469897
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.132580471514496,
+      10.174866451871281,
+      10.433860232144445
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9791281202060653,
+      0.3560667618753701,
+      3.1607630504844053
+    ],
+    "width_absolute_difference_median_kms": 1.8800430310559069,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.013419626022251968,
+    "wing_asymmetry_absolute_difference_median": 0.09250847592767594,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.048082495496372335,
+      "away": 0.03436315154946714
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_fraction_0.2",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.2,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.39405409340967523,
+    "max_abs_sample_los_bias_kms": 0.6197180074082098,
+    "los_residual_rms_kms": 7.33307269494688,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 100.92726428446922,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.685237812547669,
+        "model_minus_observed_c1_kms": 4.74884761923208
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.33217817581661,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.5356955762747049,
+        "model_minus_observed_c1_kms": 5.16438058927794
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 104.90159741827962,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.4945942745898009,
+        "model_minus_observed_c1_kms": 3.618767146573319
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.30057334406,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.43610569422612855,
+        "model_minus_observed_c1_kms": 2.61568418185405
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.16983910653718,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.42094416084569275,
+        "model_minus_observed_c1_kms": 0.23090904518934963
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.71593067317875,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.4120858396019571,
+        "model_minus_observed_c1_kms": -2.5187361354991396
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.685237812547669,
+    "ring_bias_range_kms": [
+      -0.685237812547669,
+      -0.4120858396019571
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0086485978416386,
+      1.3828360935063473,
+      1.9521207787602024
+    ],
+    "aligned_profile_rms_noise_median": 1.3828360935063473,
+    "profile_background_delta_quantiles_noise": [
+      -1.9392488341506997,
+      -0.8123598930848089,
+      0.5936177916803075
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.185068677685951,
+      10.3331819489496,
+      10.53258843405292
+    ],
+    "width_difference_quantiles_kms": [
+      -3.798798369610021,
+      0.4721921855974056,
+      3.313539517803134
+    ],
+    "width_absolute_difference_median_kms": 1.9325586213453967,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.06686065956527354,
+    "wing_asymmetry_absolute_difference_median": 0.09527037724777951,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.11971238282962834,
+      "away": 0.052864340814217696
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_fraction_0.2",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.2,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.33093156890720365,
+    "max_abs_sample_los_bias_kms": 0.7995388029548849,
+    "los_residual_rms_kms": 6.84108536440721,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.06819686573928,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.5512706823368063,
+        "model_minus_observed_c1_kms": -0.11021979949785532
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 97.9037053555209,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.4802581142999429,
+        "model_minus_observed_c1_kms": -0.26409223101777
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 99.97695138405736,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.35441056127500303,
+        "model_minus_observed_c1_kms": -1.3058788876489444
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.68483445995831,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.3873145851990927,
+        "model_minus_observed_c1_kms": -1.0000547022476383
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 108.83247174104497,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.24461185891394166,
+        "model_minus_observed_c1_kms": -1.1064583203028633
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.67706950602967,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.17699574868879608,
+        "model_minus_observed_c1_kms": 0.44240269735178117
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.5512706823368063,
+    "ring_bias_range_kms": [
+      -0.5512706823368063,
+      -0.17699574868879608
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9946592910223727,
+      1.3782819704233642,
+      1.936470662931924
+    ],
+    "aligned_profile_rms_noise_median": 1.3782819704233642,
+    "profile_background_delta_quantiles_noise": [
+      -1.9338764961151782,
+      -0.8125637490512855,
+      0.598908161480444
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.177863598059503,
+      10.280540320189553,
+      10.517013238667984
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8607136444556254,
+      0.443094143287583,
+      3.2646674477815205
+    ],
+    "width_absolute_difference_median_kms": 1.9178615041969937,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.062471750273611265,
+    "wing_asymmetry_absolute_difference_median": 0.09376597771903294,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.11742461893885607,
+      "away": 0.05439418718809322
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_fwhm_kpc_1",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 1.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21905464243700834,
+    "max_abs_sample_los_bias_kms": 0.4262208256043891,
+    "los_residual_rms_kms": 7.350146389101486,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.15906856646308,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4534335305538093,
+        "model_minus_observed_c1_kms": 4.98065190122594
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.56275192565059,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.3051218264407254,
+        "model_minus_observed_c1_kms": 5.394954339111919
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.11672823022849,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.27946346264093336,
+        "model_minus_observed_c1_kms": 3.8338979585221864
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.5094025951565,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.22727644312962525,
+        "model_minus_observed_c1_kms": 2.8245134329505532
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.37696354057957,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.21381972680330819,
+        "model_minus_observed_c1_kms": 0.4380334792317342
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.92286862124797,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.20514789153273227,
+        "model_minus_observed_c1_kms": -2.3117981874299147
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4534335305538093,
+    "ring_bias_range_kms": [
+      -0.4534335305538093,
+      -0.20514789153273227
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0018572525934195,
+      1.381792189288088,
+      1.9713274236991372
+    ],
+    "aligned_profile_rms_noise_median": 1.381792189288088,
+    "profile_background_delta_quantiles_noise": [
+      -1.655593143385949,
+      -0.6127094936218844,
+      0.7931235030739051
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.166884828032565,
+      10.277677280769902,
+      10.473137355800795
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8831356785637836,
+      0.4214458626259745,
+      3.2523523666821714
+    ],
+    "width_absolute_difference_median_kms": 1.9224106879200864,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.03079033350119989,
+    "wing_asymmetry_absolute_difference_median": 0.0906445952820513,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07176435293605087,
+      "away": 0.04078748296530774
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_fwhm_kpc_1",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 1.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.15800419829579226,
+    "max_abs_sample_los_bias_kms": 0.7826349883323189,
+    "los_residual_rms_kms": 6.832163439044966,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.28245411681362,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.33701343126246286,
+        "model_minus_observed_c1_kms": 0.10403745157648814
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.11083710175818,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.27312636806266255,
+        "model_minus_observed_c1_kms": -0.05696048478048965
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.17615197725212,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1552099680802428,
+        "model_minus_observed_c1_kms": -1.1066782944541842
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.88226698647271,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.1898820586846881,
+        "model_minus_observed_c1_kms": -0.8026221757332337
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.0331212604748,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.04396233948411066,
+        "model_minus_observed_c1_kms": -0.9058088008730323
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.88737988739327,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.03331463267480217,
+        "model_minus_observed_c1_kms": 0.6527130787153794
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.33701343126246286,
+    "ring_bias_range_kms": [
+      -0.33701343126246286,
+      0.03331463267480217
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.99542942910763,
+      1.3796710373361591,
+      1.9635021922162055
+    ],
+    "aligned_profile_rms_noise_median": 1.3796710373361591,
+    "profile_background_delta_quantiles_noise": [
+      -1.6553112243098291,
+      -0.6069448280706404,
+      0.8050645822962478
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.14548739515223,
+      10.205945916525167,
+      10.456330035398203
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9363189343647944,
+      0.3867635413491399,
+      3.19116100615816
+    ],
+    "width_absolute_difference_median_kms": 1.8943568622301221,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.029510120129356165,
+    "wing_asymmetry_absolute_difference_median": 0.08951922394578854,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06996746256061764,
+      "away": 0.04023454947692606
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_fwhm_kpc_3",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 3.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21123391885268106,
+    "max_abs_sample_los_bias_kms": 0.4291855740497965,
+    "los_residual_rms_kms": 7.346186588296615,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.16921800928313,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.44328408773375827,
+        "model_minus_observed_c1_kms": 4.990801344045991
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.56611665026143,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.30175710182987814,
+        "model_minus_observed_c1_kms": 5.3983190637227665
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.12322099177617,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.27297070109325716,
+        "model_minus_observed_c1_kms": 3.8403907200698626
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.5176614071606,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2190176311255243,
+        "model_minus_observed_c1_kms": 2.832772244954654
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.38592652514455,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.20485674223832007,
+        "model_minus_observed_c1_kms": 0.4469964637967223
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.93251247456432,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.1955040382163844,
+        "model_minus_observed_c1_kms": -2.302154334113567
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.44328408773375827,
+    "ring_bias_range_kms": [
+      -0.44328408773375827,
+      -0.1955040382163844
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0040289736787766,
+      1.3869865621388775,
+      1.9709089508605662
+    ],
+    "aligned_profile_rms_noise_median": 1.3869865621388775,
+    "profile_background_delta_quantiles_noise": [
+      -1.6498944459421534,
+      -0.6101131128056223,
+      0.7951044801021112
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.154329318980905,
+      10.271179212707677,
+      10.46887885295316
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8848771280908285,
+      0.41304692715189617,
+      3.2402703319140933
+    ],
+    "width_absolute_difference_median_kms": 1.9233296998904734,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.0302248694724484,
+    "wing_asymmetry_absolute_difference_median": 0.09103848390722383,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07075716170972216,
+      "away": 0.04080630162140293
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_fwhm_kpc_3",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 3.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.15202127086687156,
+    "max_abs_sample_los_bias_kms": 0.759492700847801,
+    "los_residual_rms_kms": 6.824558749032972,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.29453622404247,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3249313240336136,
+        "model_minus_observed_c1_kms": 0.11611955880533742
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.11974955663155,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.26421391318929466,
+        "model_minus_observed_c1_kms": -0.04804802990712176
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.18722921398128,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1441327313510783,
+        "model_minus_observed_c1_kms": -1.0956010577250197
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.89213534152304,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.18001370363435854,
+        "model_minus_observed_c1_kms": -0.7927538206829041
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.04000051103908,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.03708308891982881,
+        "model_minus_observed_c1_kms": -0.8989295503087504
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.89137978949455,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.037314534776086816,
+        "model_minus_observed_c1_kms": 0.6567129808166641
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3249313240336136,
+    "ring_bias_range_kms": [
+      -0.3249313240336136,
+      0.037314534776086816
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9981964143170612,
+      1.3854900124726455,
+      1.9689175159980796
+    ],
+    "aligned_profile_rms_noise_median": 1.3854900124726455,
+    "profile_background_delta_quantiles_noise": [
+      -1.6540856083379174,
+      -0.60664366500809,
+      0.8064191187947598
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.145139158976948,
+      10.20155214009921,
+      10.449942755021162
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9452933127419203,
+      0.3859537704673208,
+      3.1939114070358374
+    ],
+    "width_absolute_difference_median_kms": 1.8934805799014072,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.02757194775923113,
+    "wing_asymmetry_absolute_difference_median": 0.09020220330128867,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.0692585690795107,
+      "away": 0.04127478612129487
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "lag_kms_25",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 25.0,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.19621228457782536,
+    "max_abs_sample_los_bias_kms": 0.40812804168967887,
+    "los_residual_rms_kms": 7.348374127116032,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.19087295071479,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.42162914630209514,
+        "model_minus_observed_c1_kms": 5.012456285477654
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.60093389639194,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.26693985569937695,
+        "model_minus_observed_c1_kms": 5.433136309853268
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.15710792688621,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.23908376598321013,
+        "model_minus_observed_c1_kms": 3.8742776551799096
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.54794811054443,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.18873092774170175,
+        "model_minus_observed_c1_kms": 2.8630589483384767
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.41635257002316,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.1744306973597105,
+        "model_minus_observed_c1_kms": 0.47742250867533187
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.96368516416868,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.16433134861202348,
+        "model_minus_observed_c1_kms": -2.270981644509206
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.42162914630209514,
+    "ring_bias_range_kms": [
+      -0.42162914630209514,
+      -0.16433134861202348
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0018623121508752,
+      1.3855267261950712,
+      1.9765352066644488
+    ],
+    "aligned_profile_rms_noise_median": 1.3855267261950712,
+    "profile_background_delta_quantiles_noise": [
+      -1.6557735921748944,
+      -0.6161397298766279,
+      0.7919416800621067
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.178339384048545,
+      10.286433549954813,
+      10.48828946811578
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8866292812693586,
+      0.432317585242993,
+      3.261293055920239
+    ],
+    "width_absolute_difference_median_kms": 1.9267541700930622,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.022249683302608403,
+    "wing_asymmetry_absolute_difference_median": 0.0892961159683956,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06736500201597248,
+      "away": 0.04452794221515237
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "lag_kms_25",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 25.0,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.13081677499710054,
+    "max_abs_sample_los_bias_kms": 0.8111973844333704,
+    "los_residual_rms_kms": 6.826076442925278,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.32261347828022,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.29685406979587015,
+        "model_minus_observed_c1_kms": 0.14419681304308085
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.15794542990758,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.22601803991325653,
+        "model_minus_observed_c1_kms": -0.00985215663108363
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.22371666984093,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.10764527549143565,
+        "model_minus_observed_c1_kms": -1.059113601865377
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.92761196512224,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.14453708003516397,
+        "model_minus_observed_c1_kms": -0.7572771970837096
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.07723243926804,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.0001488393091335638,
+        "model_minus_observed_c1_kms": -0.8616976220797881
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.92892916373853,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.0748639090200669,
+        "model_minus_observed_c1_kms": 0.6942623550606442
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.29685406979587015,
+    "ring_bias_range_kms": [
+      -0.29685406979587015,
+      0.0748639090200669
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9937390961145038,
+      1.384475964710092,
+      1.9664127990874498
+    ],
+    "aligned_profile_rms_noise_median": 1.384475964710092,
+    "profile_background_delta_quantiles_noise": [
+      -1.6553053280299905,
+      -0.6063616830207195,
+      0.8049762171100424
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.170081293480235,
+      10.21386776335529,
+      10.471542441168603
+    ],
+    "width_difference_quantiles_kms": [
+      -3.931481031064241,
+      0.39048743209563597,
+      3.201814345810218
+    ],
+    "width_absolute_difference_median_kms": 1.896846013500447,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.019996976579019193,
+    "wing_asymmetry_absolute_difference_median": 0.08980675102800253,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.0648922516482496,
+      "away": 0.04535725652742777
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "lag_kms_50",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 50.0,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.2144173278757897,
+    "max_abs_sample_los_bias_kms": 0.43891560107712735,
+    "los_residual_rms_kms": 7.350339654777083,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.15793016363136,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.45457193338552315,
+        "model_minus_observed_c1_kms": 4.979513498394226
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.550032004509,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.31784174758230677,
+        "model_minus_observed_c1_kms": 5.382234417970338
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.10637140652089,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.2898202863485295,
+        "model_minus_observed_c1_kms": 3.8235411348145902
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.50308666752505,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2335923707610732,
+        "model_minus_observed_c1_kms": 2.8181975053191053
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.37136983852577,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.21941342885710924,
+        "model_minus_observed_c1_kms": 0.43243977717793314
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.91686638289697,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.21115012988373394,
+        "model_minus_observed_c1_kms": -2.3178004257809164
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.45457193338552315,
+    "ring_bias_range_kms": [
+      -0.45457193338552315,
+      -0.21115012988373394
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0016677972924555,
+      1.3894100641620468,
+      1.9701921185855162
+    ],
+    "aligned_profile_rms_noise_median": 1.3894100641620468,
+    "profile_background_delta_quantiles_noise": [
+      -1.6453339545121184,
+      -0.6031803602266037,
+      0.7982454589323056
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.137616743376158,
+      10.260676635263241,
+      10.45446176118144
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8849052286676278,
+      0.41090357453301074,
+      3.227749206552838
+    ],
+    "width_absolute_difference_median_kms": 1.9186567601651952,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.03645967700043889,
+    "wing_asymmetry_absolute_difference_median": 0.0929299301039623,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07369850264121378,
+      "away": 0.0377272643678131
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "lag_kms_50",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 50.0,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.16141575657900376,
+    "max_abs_sample_los_bias_kms": 0.743227224402375,
+    "los_residual_rms_kms": 6.830164867153288,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.28010719748299,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3393603505930969,
+        "model_minus_observed_c1_kms": 0.10169053224585411
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.09984722249862,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.28411624732221696,
+        "model_minus_observed_c1_kms": -0.06795036404004406
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.16588979440627,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.16547215092609235,
+        "model_minus_observed_c1_kms": -1.1169404773000338
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.87415932640539,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.19798971875201232,
+        "model_minus_observed_c1_kms": -0.8107298358005579
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.02308235985818,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.05400124010073171,
+        "model_minus_observed_c1_kms": -0.9158477014896533
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.87504304850101,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.02097779378254927,
+        "model_minus_observed_c1_kms": 0.6403762398231265
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3393603505930969,
+    "ring_bias_range_kms": [
+      -0.3393603505930969,
+      0.02097779378254927
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9967619223139379,
+      1.3834241241227139,
+      1.9688205667876817
+    ],
+    "aligned_profile_rms_noise_median": 1.3834241241227139,
+    "profile_background_delta_quantiles_noise": [
+      -1.65082295019096,
+      -0.6038702851452011,
+      0.8090140913744723
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.121014431821868,
+      10.195694655200636,
+      10.443074185823702
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9551998163386846,
+      0.37150018937523654,
+      3.1748701531103056
+    ],
+    "width_absolute_difference_median_kms": 1.8864610445808143,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.03473478417021858,
+    "wing_asymmetry_absolute_difference_median": 0.09291227596555823,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07243671710274531,
+      "away": 0.038010800471367415
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "radial_kms_0",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": 0.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21990274732669945,
+    "max_abs_sample_los_bias_kms": 0.43526237226760145,
+    "los_residual_rms_kms": 7.343138591458725,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.15736587533283,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4551362216840573,
+        "model_minus_observed_c1_kms": 4.978949210095692
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.55197768883785,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.31589606325346153,
+        "model_minus_observed_c1_kms": 5.384180102299183
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.10928208317979,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.28690960968963,
+        "model_minus_observed_c1_kms": 3.82645181147349
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.50443972495195,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.23223931333417625,
+        "model_minus_observed_c1_kms": 2.8195505627460022
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.37226027899573,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.21852298838715,
+        "model_minus_observed_c1_kms": 0.43333021764789237
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.91838346654767,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.20963304623303713,
+        "model_minus_observed_c1_kms": -2.3162833421302196
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4551362216840573,
+    "ring_bias_range_kms": [
+      -0.4551362216840573,
+      -0.20963304623303713
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0001934053711652,
+      1.384813070418858,
+      1.9775735292458727
+    ],
+    "aligned_profile_rms_noise_median": 1.384813070418858,
+    "profile_background_delta_quantiles_noise": [
+      -1.6519747359691586,
+      -0.6097302088844697,
+      0.7970489990872748
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.160870567997158,
+      10.278335911678472,
+      10.474209104121604
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8916158009146593,
+      0.4381773928055104,
+      3.2377628931924365
+    ],
+    "width_absolute_difference_median_kms": 1.9260016925381809,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.02936932558635711,
+    "wing_asymmetry_absolute_difference_median": 0.09409523416645145,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07099800975800324,
+      "away": 0.040888573228140164
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "radial_kms_0",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": 0.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.1576115638144131,
+    "max_abs_sample_los_bias_kms": 0.7801246543500753,
+    "los_residual_rms_kms": 6.820635509160502,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.2856794741172,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.33378807395888543,
+        "model_minus_observed_c1_kms": 0.10726280888006556
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.105787024828,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.27817644499283745,
+        "model_minus_observed_c1_kms": -0.06201056171066455
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.17274512675161,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.15861681858075372,
+        "model_minus_observed_c1_kms": -1.1100851449546951
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.879348064944,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.19280098021340564,
+        "model_minus_observed_c1_kms": -0.8055410972619512
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.02760365576164,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.049479944197273085,
+        "model_minus_observed_c1_kms": -0.9113264055861947
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.87840781970361,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.02434256498514742,
+        "model_minus_observed_c1_kms": 0.6437410110257247
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.33378807395888543,
+    "ring_bias_range_kms": [
+      -0.33378807395888543,
+      0.02434256498514742
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.999803695768076,
+      1.3842091853172538,
+      1.976614534905212
+    ],
+    "aligned_profile_rms_noise_median": 1.3842091853172538,
+    "profile_background_delta_quantiles_noise": [
+      -1.6580737329687423,
+      -0.6067353989609751,
+      0.8071269684237603
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.148706159552896,
+      10.208828114831778,
+      10.463939849491885
+    ],
+    "width_difference_quantiles_kms": [
+      -3.961952331742402,
+      0.3953221996961567,
+      3.193827492299286
+    ],
+    "width_absolute_difference_median_kms": 1.9031889158930486,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.027230006563815752,
+    "wing_asymmetry_absolute_difference_median": 0.09489574172781207,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06911375354496141,
+      "away": 0.041051857111793405
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "radial_kms_-10",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -10.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21726226902431733,
+    "max_abs_sample_los_bias_kms": 0.4335106581058028,
+    "los_residual_rms_kms": 7.346340114691473,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.15889692418968,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4536051728272099,
+        "model_minus_observed_c1_kms": 4.980480258952539
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.55758898286027,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.3102847692310462,
+        "model_minus_observed_c1_kms": 5.389791396321598
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.11457504691613,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.2816166459532923,
+        "model_minus_observed_c1_kms": 3.8317447752098275
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.50879170601115,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2278873322749746,
+        "model_minus_observed_c1_kms": 2.823902543805204
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.3768184162122,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.21396485117067243,
+        "model_minus_observed_c1_kms": 0.43788835486436994
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.92299746648246,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.20501904629824708,
+        "model_minus_observed_c1_kms": -2.3116693421954295
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4536051728272099,
+    "ring_bias_range_kms": [
+      -0.4536051728272099,
+      -0.20501904629824708
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.003965441821419,
+      1.3837690378502128,
+      1.9706892673892527
+    ],
+    "aligned_profile_rms_noise_median": 1.3837690378502128,
+    "profile_background_delta_quantiles_noise": [
+      -1.6527912302268326,
+      -0.6103387395223885,
+      0.7944813749076087
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.159332792997724,
+      10.276050009771092,
+      10.473646811827946
+    ],
+    "width_difference_quantiles_kms": [
+      -3.88155927671495,
+      0.41777833958052035,
+      3.245314844087394
+    ],
+    "width_absolute_difference_median_kms": 1.921019134621135,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.03041354152655408,
+    "wing_asymmetry_absolute_difference_median": 0.09185696651139895,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07123288129460661,
+      "away": 0.04096676444293347
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "radial_kms_-10",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -10.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.15530798908996957,
+    "max_abs_sample_los_bias_kms": 0.7581051669829435,
+    "los_residual_rms_kms": 6.825747200446553,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.28679425576347,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3326732923126201,
+        "model_minus_observed_c1_kms": 0.10837759052633089
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.11157175110306,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.27239171871778467,
+        "model_minus_observed_c1_kms": -0.05622583543561177
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.17782156393842,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.15354038139393822,
+        "model_minus_observed_c1_kms": -1.1050087077678796
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.88377795153137,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.18837109362603144,
+        "model_minus_observed_c1_kms": -0.801111210674577
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.03240995338,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.04467364657891437,
+        "model_minus_observed_c1_kms": -0.906520107967836
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.88347328677138,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.029408032052913313,
+        "model_minus_observed_c1_kms": 0.6488064780934906
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3326732923126201,
+    "ring_bias_range_kms": [
+      -0.3326732923126201,
+      0.029408032052913313
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.997889892978608,
+      1.3841955741077305,
+      1.9705956672991132
+    ],
+    "aligned_profile_rms_noise_median": 1.3841955741077305,
+    "profile_background_delta_quantiles_noise": [
+      -1.6560860054934878,
+      -0.607009334208054,
+      0.8056546194482577
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.14720249484001,
+      10.205612092522744,
+      10.455771900960688
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9457697639097242,
+      0.39260870319890273,
+      3.198266117474101
+    ],
+    "width_absolute_difference_median_kms": 1.89482934161704,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.028038786219498034,
+    "wing_asymmetry_absolute_difference_median": 0.09040923996884552,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06992820664366706,
+      "away": 0.04095471695124823
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "radial_kms_-20",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -20.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.21020427977304834,
+    "max_abs_sample_los_bias_kms": 0.42485153341692694,
+    "los_residual_rms_kms": 7.348768552976016,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.17167287132739,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4408292256894981,
+        "model_minus_observed_c1_kms": 4.993256206090251
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.57498681898853,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.29288693310277836,
+        "model_minus_observed_c1_kms": 5.407189232449866
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.13051167652478,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.2656800163446462,
+        "model_minus_observed_c1_kms": 3.8476814048184735
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.52216989085798,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.21450914742814575,
+        "model_minus_observed_c1_kms": 2.8372807286520327
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.38975071500134,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.20103255238153395,
+        "model_minus_observed_c1_kms": 0.45082065365350843
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.93570449497699,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.1923120178037152,
+        "model_minus_observed_c1_kms": -2.2989623137008977
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4408292256894981,
+    "ring_bias_range_kms": [
+      -0.4408292256894981,
+      -0.1923120178037152
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0030623013562747,
+      1.3839105167330519,
+      1.972665231043107
+    ],
+    "aligned_profile_rms_noise_median": 1.3839105167330519,
+    "profile_background_delta_quantiles_noise": [
+      -1.6512309579120343,
+      -0.6107766832091921,
+      0.7939021010030066
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.159690695102155,
+      10.27295793265549,
+      10.471367187013298
+    ],
+    "width_difference_quantiles_kms": [
+      -3.889380448083902,
+      0.41423213394965863,
+      3.250841960659145
+    ],
+    "width_absolute_difference_median_kms": 1.9208276406077402,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.029914367899443274,
+    "wing_asymmetry_absolute_difference_median": 0.08922727601627983,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07095091856730598,
+      "away": 0.04102697586974126
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "radial_kms_-20",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -20.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.15064189141210704,
+    "max_abs_sample_los_bias_kms": 0.7798377448401652,
+    "los_residual_rms_kms": 6.828955092871763,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.2996202275093,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.31984732056679377,
+        "model_minus_observed_c1_kms": 0.12120356227215723
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.12937497746674,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.2545884923541024,
+        "model_minus_observed_c1_kms": -0.038422609071929514
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.193800419749,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1375615255833651,
+        "model_minus_observed_c1_kms": -1.0890298519573065
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.89750013318725,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.1746489119701522,
+        "model_minus_observed_c1_kms": -0.7873890290186978
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.04594356181948,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.03114003813942645,
+        "model_minus_observed_c1_kms": -0.8929864995283481
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.89738929231024,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.04332403759177339,
+        "model_minus_observed_c1_kms": 0.6627224836323506
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.31984732056679377,
+    "ring_bias_range_kms": [
+      -0.31984732056679377,
+      0.04332403759177339
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9963832469712179,
+      1.383522185657293,
+      1.9641936670669633
+    ],
+    "aligned_profile_rms_noise_median": 1.383522185657293,
+    "profile_background_delta_quantiles_noise": [
+      -1.6525600158264158,
+      -0.6065930245932113,
+      0.8053684953545667
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.145843344043708,
+      10.201126795483487,
+      10.456337959387522
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9353059243391724,
+      0.38120690619978426,
+      3.191584484432878
+    ],
+    "width_absolute_difference_median_kms": 1.8942951857969295,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.028392364413050264,
+    "wing_asymmetry_absolute_difference_median": 0.08888999145114855,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06892648634268551,
+      "away": 0.0414648155581101
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_sigma_kms_20",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 20.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.3731465704107677,
+    "max_abs_sample_los_bias_kms": 0.656656986946814,
+    "los_residual_rms_kms": 7.3364847190202624,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 100.94613381876819,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.6663682782486973,
+        "model_minus_observed_c1_kms": 4.767717153531052
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.32097085429263,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.5469028977986881,
+        "model_minus_observed_c1_kms": 5.153173267753957
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 104.89484227431595,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.5013494185534739,
+        "model_minus_observed_c1_kms": 3.612012002609646
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.29833951425469,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.4383395240314343,
+        "model_minus_observed_c1_kms": 2.613450352048744
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.16576380761957,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.42501945976330546,
+        "model_minus_observed_c1_kms": 0.2268337462717369
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.70873805905458,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.4192784537261218,
+        "model_minus_observed_c1_kms": -2.5259287496233043
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.6663682782486973,
+    "ring_bias_range_kms": [
+      -0.6663682782486973,
+      -0.4192784537261218
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.99790420387524,
+      1.37451235366396,
+      1.9547428555752782
+    ],
+    "aligned_profile_rms_noise_median": 1.37451235366396,
+    "profile_background_delta_quantiles_noise": [
+      -1.68302633043255,
+      -0.6330582230917124,
+      0.8052562537161274
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.100934015121231,
+      10.307219626445127,
+      10.511049512162845
+    ],
+    "width_difference_quantiles_kms": [
+      -3.7987634016011316,
+      0.4707652358877361,
+      3.2642736511482586
+    ],
+    "width_absolute_difference_median_kms": 1.923730521274038,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.052227092731144134,
+    "wing_asymmetry_absolute_difference_median": 0.09142721937385914,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.08532183901051445,
+      "away": 0.03405654106777286
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_sigma_kms_20",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 20.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.34473672315728265,
+    "max_abs_sample_los_bias_kms": 0.8836933238949172,
+    "los_residual_rms_kms": 6.839644602832464,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.07598274661869,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.5434848014573959,
+        "model_minus_observed_c1_kms": -0.10243391861844486
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 97.8800322548181,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.5039312150027371,
+        "model_minus_observed_c1_kms": -0.2877653317205642
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 99.94902624454053,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.38233570079182755,
+        "model_minus_observed_c1_kms": -1.333804027165769
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.65278551496779,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.4193635301896137,
+        "model_minus_observed_c1_kms": -1.0321036472381593
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 108.79521465925755,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.28186894070135793,
+        "model_minus_observed_c1_kms": -1.1437154020902796
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.63461102366396,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.2194542310544989,
+        "model_minus_observed_c1_kms": 0.39994421498607835
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.5434848014573959,
+    "ring_bias_range_kms": [
+      -0.5434848014573959,
+      -0.2194542310544989
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9894796760749555,
+      1.3661857868463556,
+      1.9434395886471645
+    ],
+    "aligned_profile_rms_noise_median": 1.3661857868463556,
+    "profile_background_delta_quantiles_noise": [
+      -1.6890233953213691,
+      -0.6191350091971186,
+      0.8151969205434333
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.101482123334014,
+      10.274795480372104,
+      10.491626686464356
+    ],
+    "width_difference_quantiles_kms": [
+      -3.8656070915093297,
+      0.4327190354538555,
+      3.1894651551694158
+    ],
+    "width_absolute_difference_median_kms": 1.9198380140877394,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.04985672754300676,
+    "wing_asymmetry_absolute_difference_median": 0.08840439375084039,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.08267819434182966,
+      "away": 0.03361083343857078
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "halo_sigma_kms_50",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 50.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.1391377362470081,
+    "max_abs_sample_los_bias_kms": 0.34636119658068765,
+    "los_residual_rms_kms": 7.354503946753246,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.2642838948682,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3482182021486864,
+        "model_minus_observed_c1_kms": 5.085867229631063
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.66493783488674,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.20293591720457016,
+        "model_minus_observed_c1_kms": 5.4971402483480745
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.21592421814066,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.18026747472876536,
+        "model_minus_observed_c1_kms": 3.9330939464343544
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.60687468005871,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.12980435822741754,
+        "model_minus_observed_c1_kms": 2.921985517852761
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.4744107993226,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.1163724680602769,
+        "model_minus_observed_c1_kms": 0.5354807379747655
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 113.02076272596096,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.10725378681974007,
+        "model_minus_observed_c1_kms": -2.2139040827169225
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3482182021486864,
+    "ring_bias_range_kms": [
+      -0.3482182021486864,
+      -0.10725378681974007
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0011810509764005,
+      1.389471941524449,
+      1.9908151528446862
+    ],
+    "aligned_profile_rms_noise_median": 1.389471941524449,
+    "profile_background_delta_quantiles_noise": [
+      -1.6297488749116462,
+      -0.5882600247321881,
+      0.8132039069823273
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.145393336409342,
+      10.257363169812708,
+      10.458204351315258
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9310201642064264,
+      0.3955880056825336,
+      3.221567773071185
+    ],
+    "width_absolute_difference_median_kms": 1.9169832800175755,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.016880286224991076,
+    "wing_asymmetry_absolute_difference_median": 0.0937520567204427,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.062136701308154976,
+      "away": 0.04519993493693693
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "halo_sigma_kms_50",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 50.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.07654891420943954,
+    "max_abs_sample_los_bias_kms": 0.8376075716043658,
+    "los_residual_rms_kms": 6.822624195537803,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.38774650130192,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.23172104677416883,
+        "model_minus_observed_c1_kms": 0.20932983606478217
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.21368215622104,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.17028131359980136,
+        "model_minus_observed_c1_kms": 0.045884569682371534
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.27643417855651,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.05492776677584743,
+        "model_minus_observed_c1_kms": -1.0063960931497888
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.98086501312643,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.0912840320309698,
+        "model_minus_observed_c1_kms": -0.7040241490795154
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.1303268458386,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.053243245879684764,
+        "model_minus_observed_c1_kms": -0.8086032155092369
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.98475203281755,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.1306867780990899,
+        "model_minus_observed_c1_kms": 0.7500852241396672
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.23172104677416883,
+    "ring_bias_range_kms": [
+      -0.23172104677416883,
+      0.1306867780990899
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9975539693044492,
+      1.3896608499058307,
+      1.979179296922817
+    ],
+    "aligned_profile_rms_noise_median": 1.3896608499058307,
+    "profile_background_delta_quantiles_noise": [
+      -1.6300002533900253,
+      -0.5888973786896152,
+      0.8253342367448657
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.13918363049962,
+      10.178311141183842,
+      10.440000499072081
+    ],
+    "width_difference_quantiles_kms": [
+      -3.9823640466338897,
+      0.35826418483842026,
+      3.158292243093938
+    ],
+    "width_absolute_difference_median_kms": 1.8789009209568661,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.015891570743758583,
+    "wing_asymmetry_absolute_difference_median": 0.09194843886901388,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.060251814659281144,
+      "away": 0.04530275071366639
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "thin_sigma_kms_8",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 8.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.14956990588665064,
+    "max_abs_sample_los_bias_kms": 0.3559218780237643,
+    "los_residual_rms_kms": 7.354125880001794,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.25380109310706,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.35870100390982884,
+        "model_minus_observed_c1_kms": 5.0753844278699205
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.64554007115677,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.22233368093453976,
+        "model_minus_observed_c1_kms": 5.477742484618105
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.19596559770284,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.20022609516658463,
+        "model_minus_observed_c1_kms": 3.913135325996535
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.59038666558332,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.1462923727028027,
+        "model_minus_observed_c1_kms": 2.905497503377376
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.45945905351338,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.13132421386949034,
+        "model_minus_observed_c1_kms": 0.520528992165552
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 113.00548569755107,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.12253081522963782,
+        "model_minus_observed_c1_kms": -2.2291811111268203
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.35870100390982884,
+    "ring_bias_range_kms": [
+      -0.35870100390982884,
+      -0.12253081522963782
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0363815052964842,
+      1.5059594265326381,
+      2.1125661539840004
+    ],
+    "aligned_profile_rms_noise_median": 1.5059594265326381,
+    "profile_background_delta_quantiles_noise": [
+      -1.004397409799223,
+      -0.06462074679136559,
+      1.394776894209784
+    ],
+    "profile_background_bound_fraction": 0.005108556832694764,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      8.184987149411139,
+      8.321260792778899,
+      8.567803860436236
+    ],
+    "width_difference_quantiles_kms": [
+      -5.830230594224223,
+      -1.5450284199571023,
+      1.3048635248108613
+    ],
+    "width_absolute_difference_median_kms": 1.7392352634521284,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.0310803219502725,
+    "wing_asymmetry_absolute_difference_median": 0.09098234763156454,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.05196892917304751,
+      "away": 0.020350774871162422
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "thin_sigma_kms_8",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 8.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.09418608619833435,
+    "max_abs_sample_los_bias_kms": 0.8162913798650493,
+    "los_residual_rms_kms": 6.8240669892668855,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.37105085997075,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.2484166881053369,
+        "model_minus_observed_c1_kms": 0.1926341947336141
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.1935984109162,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.1903650589046464,
+        "model_minus_observed_c1_kms": 0.02580082437752651
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.25474344568482,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.07661849964753742,
+        "model_minus_observed_c1_kms": -1.0280868260214788
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.96330548801382,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.10884355714358662,
+        "model_minus_observed_c1_kms": -0.7215836741921322
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.11268612657658,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.03560252661766583,
+        "model_minus_observed_c1_kms": -0.8262439347712558
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.96614803197733,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.11208277725886262,
+        "model_minus_observed_c1_kms": 0.7314812232994399
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.2484166881053369,
+    "ring_bias_range_kms": [
+      -0.2484166881053369,
+      0.11208277725886262
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0258508934369053,
+      1.5127861924804522,
+      2.136283835915045
+    ],
+    "aligned_profile_rms_noise_median": 1.5127861924804522,
+    "profile_background_delta_quantiles_noise": [
+      -0.9876380835058468,
+      -0.06803404332823465,
+      1.391371698161448
+    ],
+    "profile_background_bound_fraction": 0.005108556832694764,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      8.166919349498299,
+      8.223116013588431,
+      8.541053019638989
+    ],
+    "width_difference_quantiles_kms": [
+      -5.893530823255256,
+      -1.5939866012161197,
+      1.2355555335876514
+    ],
+    "width_absolute_difference_median_kms": 1.7636767769261947,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.02926747765592695,
+    "wing_asymmetry_absolute_difference_median": 0.09112697185702653,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.050687058761881676,
+      "away": 0.020930904382515693
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "thin_sigma_kms_12",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 12.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.3022422747550735,
+    "max_abs_sample_los_bias_kms": 0.5237096904913017,
+    "los_residual_rms_kms": 7.339666743617963,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.04575919815447,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.5667428988624152,
+        "model_minus_observed_c1_kms": 4.867342532917334
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.45488347661744,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.4129902754738737,
+        "model_minus_observed_c1_kms": 5.287085890078771
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.01672458866528,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.37946710420413865,
+        "model_minus_observed_c1_kms": 3.733894316958981
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.40939375873394,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.32728527955218567,
+        "model_minus_observed_c1_kms": 2.724504596527993
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.27654117558394,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.31424209179893126,
+        "model_minus_observed_c1_kms": 0.3376111142361111
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.82279354444472,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.3052229683359826,
+        "model_minus_observed_c1_kms": -2.411873264233165
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.5667428988624152,
+    "ring_bias_range_kms": [
+      -0.5667428988624152,
+      -0.3052229683359826
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9983725723540428,
+      1.4261046439421363,
+      2.194744841437302
+    ],
+    "aligned_profile_rms_noise_median": 1.4261046439421363,
+    "profile_background_delta_quantiles_noise": [
+      -2.3937516972260178,
+      -1.139488023752621,
+      0.32491071212828887
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      12.149211430990135,
+      12.251746627126886,
+      12.418699467361026
+    ],
+    "width_difference_quantiles_kms": [
+      -1.8928769178299465,
+      2.405425157633781,
+      5.213307586565518
+    ],
+    "width_absolute_difference_median_kms": 2.8892652345509013,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.030084458670203762,
+    "wing_asymmetry_absolute_difference_median": 0.09400882708161701,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.10099846860994847,
+      "away": 0.07114732971895342
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "thin_sigma_kms_12",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 12.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.24295548702093583,
+    "max_abs_sample_los_bias_kms": 0.7250363368314936,
+    "los_residual_rms_kms": 6.833384946153087,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.1843884588543,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.4350790892217873,
+        "model_minus_observed_c1_kms": 0.005971793617163712
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.01695981591277,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.3670036539080712,
+        "model_minus_observed_c1_kms": -0.15083777062589832
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.0854738187728,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.2458881265595636,
+        "model_minus_observed_c1_kms": -1.197356452933505
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.78783967585319,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2843093693042107,
+        "model_minus_observed_c1_kms": -0.8970494863527563
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 108.93548836367714,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.1415952362817734,
+        "model_minus_observed_c1_kms": -1.003441697670695
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.78327427719205,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.07079097752641417,
+        "model_minus_observed_c1_kms": 0.5486074685141631
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.4350790892217873,
+    "ring_bias_range_kms": [
+      -0.4350790892217873,
+      -0.07079097752641417
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9999700394600295,
+      1.4243946681009765,
+      2.1854687444009584
+    ],
+    "aligned_profile_rms_noise_median": 1.4243946681009765,
+    "profile_background_delta_quantiles_noise": [
+      -2.380320215699625,
+      -1.1399849597388532,
+      0.3262570563456522
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      12.136933772967359,
+      12.201102146240864,
+      12.408892029314323
+    ],
+    "width_difference_quantiles_kms": [
+      -1.9536860444126982,
+      2.3842017938324176,
+      5.158763445079851
+    ],
+    "width_absolute_difference_median_kms": 2.8840303650293,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.02812216692682422,
+    "wing_asymmetry_absolute_difference_median": 0.09166221035173955,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.09900758966725802,
+      "away": 0.071462444567494
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "thin_fwhm_kpc_0.1",
+    "parameters": {
+      "thin_fwhm_kpc": 0.1,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.1562718056920538,
+    "max_abs_sample_los_bias_kms": 0.23521828125822708,
+    "los_residual_rms_kms": 7.377466834748923,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.36273436427754,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.24976773273934327,
+        "model_minus_observed_c1_kms": 5.184317699040406
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.66779349335103,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.2000802587402859,
+        "model_minus_observed_c1_kms": 5.499995906812359
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.20125204203849,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.194939650830932,
+        "model_minus_observed_c1_kms": 3.9184217703321877
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.55815145499449,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.17852758329163976,
+        "model_minus_observed_c1_kms": 2.8732622927885387
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.4150920605488,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.1756912068340739,
+        "model_minus_observed_c1_kms": 0.47616199920096847
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.9541197204131,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.17389679236760003,
+        "model_minus_observed_c1_kms": -2.2805470882647825
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.24976773273934327,
+    "ring_bias_range_kms": [
+      -0.24976773273934327,
+      -0.17389679236760003
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9955941851270095,
+      1.3873640778447829,
+      1.9637975314470302
+    ],
+    "aligned_profile_rms_noise_median": 1.3873640778447829,
+    "profile_background_delta_quantiles_noise": [
+      -1.6129590022715499,
+      -0.5906547431416357,
+      0.8361542609298338
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.133136266484136,
+      10.188400921760419,
+      10.239519622842174
+    ],
+    "width_difference_quantiles_kms": [
+      -4.036387656851017,
+      0.3527361138712184,
+      3.1186090816389664
+    ],
+    "width_absolute_difference_median_kms": 1.8759246408890409,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.03083113916981583,
+    "wing_asymmetry_absolute_difference_median": 0.0909710347689144,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06926753070435433,
+      "away": 0.03893616926751194
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "thin_fwhm_kpc_0.1",
+    "parameters": {
+      "thin_fwhm_kpc": 0.1,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.14394984916197018,
+    "max_abs_sample_los_bias_kms": 0.31050249361680926,
+    "los_residual_rms_kms": 6.8519606195380485,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.40843646259344,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.21103108548264515,
+        "model_minus_observed_c1_kms": 0.23001979735630584
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.19727107143873,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.18669239838210672,
+        "model_minus_observed_c1_kms": 0.029473484900066182
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.18026714702363,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.1510947983087334,
+        "model_minus_observed_c1_kms": -1.1025631246826748
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.90327992749565,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.16886911766175672,
+        "model_minus_observed_c1_kms": -0.7816092347103023
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 108.94692957672854,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.13015402323037506,
+        "model_minus_observed_c1_kms": -0.9920004846192967
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.74484337215331,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.10922188256515142,
+        "model_minus_observed_c1_kms": 0.5101765634754258
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.21103108548264515,
+    "ring_bias_range_kms": [
+      -0.21103108548264515,
+      -0.10922188256515142
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9901440094299123,
+      1.383999746042341,
+      1.9620445700731874
+    ],
+    "aligned_profile_rms_noise_median": 1.383999746042341,
+    "profile_background_delta_quantiles_noise": [
+      -1.6230759237689347,
+      -0.5910329495930083,
+      0.8347385425805832
+    ],
+    "profile_background_bound_fraction": 0.001277139208173691,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.134510745163865,
+      10.180165999777122,
+      10.232376492151383
+    ],
+    "width_difference_quantiles_kms": [
+      -4.035614682164187,
+      0.3515083383640327,
+      3.1128136415873606
+    ],
+    "width_absolute_difference_median_kms": 1.8613408540005754,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.028797762201402073,
+    "wing_asymmetry_absolute_difference_median": 0.08967030895426281,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.06852677954777008,
+      "away": 0.0401683470214057
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "thin_fwhm_kpc_0.4",
+    "parameters": {
+      "thin_fwhm_kpc": 0.4,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.43885841337922216,
+    "max_abs_sample_los_bias_kms": 1.0901995960972783,
+    "los_residual_rms_kms": 7.244453133960847,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 100.52953231748823,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -1.0829697795286535,
+        "model_minus_observed_c1_kms": 4.351115652251096
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.11988417907065,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.7479895730206607,
+        "model_minus_observed_c1_kms": 4.952086592531984
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 104.8366575721212,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.559534120748225,
+        "model_minus_observed_c1_kms": 3.553827300414895
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.32165656459061,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.41502247369551526,
+        "model_minus_observed_c1_kms": 2.6367674023846632
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.25389500230689,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.33688826507598435,
+        "model_minus_observed_c1_kms": 0.314964940959058
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.85648320226375,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.2715333105169577,
+        "model_minus_observed_c1_kms": -2.37818360641414
+      }
+    ],
+    "max_abs_ring_bias_kms": 1.0829697795286535,
+    "ring_bias_range_kms": [
+      -1.0829697795286535,
+      -0.2715333105169577
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.007714809731443,
+      1.3759284660655584,
+      2.0073073787955007
+    ],
+    "aligned_profile_rms_noise_median": 1.3759284660655584,
+    "profile_background_delta_quantiles_noise": [
+      -1.8359177241657927,
+      -0.7114259820986782,
+      0.7244262844505577
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.193649908684382,
+      10.622520701455695,
+      11.336171873048233
+    ],
+    "width_difference_quantiles_kms": [
+      -3.4956426809432943,
+      0.9027782093977432,
+      3.683322520027295
+    ],
+    "width_absolute_difference_median_kms": 2.0080475972034524,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.029392291032866745,
+    "wing_asymmetry_absolute_difference_median": 0.09032047951922108,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07711383162767228,
+      "away": 0.04784100178673061
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "thin_fwhm_kpc_0.4",
+    "parameters": {
+      "thin_fwhm_kpc": 0.4,
+      "halo_fwhm_kpc": 2.0,
+      "halo_fraction": 0.1,
+      "lag_kms": 37.5,
+      "radial_kms": -15.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 35.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.18559911933624562,
+    "max_abs_sample_los_bias_kms": 1.4962254311162724,
+    "los_residual_rms_kms": 6.75644213347548,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 95.88320378331,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.7362637647660932,
+        "model_minus_observed_c1_kms": -0.29521288192714223
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 97.81562172519057,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.5683417446302741,
+        "model_minus_observed_c1_kms": -0.3521758613481012
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.135789558967,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.195572386365356,
+        "model_minus_observed_c1_kms": -1.1470407127392974
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.9091389632701,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.16301008188730748,
+        "model_minus_observed_c1_kms": -0.7757501989358531
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.33562489744916,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": 0.2585412974902539,
+        "model_minus_observed_c1_kms": -0.6033051638986677
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 116.26223737017541,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.4081721154569493,
+        "model_minus_observed_c1_kms": 1.0275705614975266
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.7362637647660932,
+    "ring_bias_range_kms": [
+      -0.7362637647660932,
+      0.4081721154569493
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      0.9993733739649825,
+      1.3879322793109425,
+      1.9788533708079203
+    ],
+    "aligned_profile_rms_noise_median": 1.3879322793109425,
+    "profile_background_delta_quantiles_noise": [
+      -1.755846404687416,
+      -0.6690410274731816,
+      0.770456578483205
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.175759113303773,
+      10.284722204211192,
+      11.213549864565055
+    ],
+    "width_difference_quantiles_kms": [
+      -3.6842503119055574,
+      0.6178359185785496,
+      3.512402526504188
+    ],
+    "width_absolute_difference_median_kms": 1.979233449257455,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.02704384013941684,
+    "wing_asymmetry_absolute_difference_median": 0.08888810775693966,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.07297853286065437,
+      "away": 0.0458360167402454
+    },
+    "curve": "empirical_control"
+  },
+  {
+    "scenario": "strong_layers",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 3.0,
+      "halo_fraction": 0.2,
+      "lag_kms": 50.0,
+      "radial_kms": -20.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 50.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.2363240464881784,
+    "max_abs_sample_los_bias_kms": 0.4486245485076381,
+    "los_residual_rms_kms": 7.34592135858234,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 101.13573304319513,
+        "midplane_c1_kms": 101.61250209701689,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.47676905382175505,
+        "model_minus_observed_c1_kms": 4.957316377957994
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 103.53257838979299,
+        "midplane_c1_kms": 103.86787375209131,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.335295362298325,
+        "model_minus_observed_c1_kms": 5.36478080325432
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 105.08956339335049,
+        "midplane_c1_kms": 105.39619169286942,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.306628299518934,
+        "model_minus_observed_c1_kms": 3.8067331216441858
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 107.4855941991616,
+        "midplane_c1_kms": 107.73667903828613,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2510848391245304,
+        "model_minus_observed_c1_kms": 2.800705036955648
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 110.35401980140155,
+        "midplane_c1_kms": 110.59078326738288,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.23676346598132625,
+        "model_minus_observed_c1_kms": 0.4150897400537161
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 112.90006637730686,
+        "midplane_c1_kms": 113.1280165127807,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": -0.22795013547384713,
+        "model_minus_observed_c1_kms": -2.3346004313710296
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.47676905382175505,
+    "ring_bias_range_kms": [
+      -0.47676905382175505,
+      -0.22795013547384713
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0127543944748876,
+      1.3849864491551545,
+      1.9741988973898559
+    ],
+    "aligned_profile_rms_noise_median": 1.3849864491551545,
+    "profile_background_delta_quantiles_noise": [
+      -1.8613482475589325,
+      -0.7563151901441003,
+      0.6473302501885566
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.164408752491589,
+      10.271331097724426,
+      10.471687602939305
+    ],
+    "width_difference_quantiles_kms": [
+      -3.889972385079287,
+      0.42130249864701774,
+      3.244628238388803
+    ],
+    "width_absolute_difference_median_kms": 1.9233089197146427,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.04468137932762086,
+    "wing_asymmetry_absolute_difference_median": 0.09217776524306827,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.1011139834783378,
+      "away": 0.05668444246959888
+    },
+    "curve": "fixed_gravity"
+  },
+  {
+    "scenario": "strong_layers",
+    "parameters": {
+      "thin_fwhm_kpc": 0.2,
+      "halo_fwhm_kpc": 3.0,
+      "halo_fraction": 0.2,
+      "lag_kms": 50.0,
+      "radial_kms": -20.0,
+      "thin_sigma_kms": 10.0,
+      "halo_sigma_kms": 50.0
+    },
+    "numerics": {
+      "order": 33,
+      "step": 0.5
+    },
+    "median_signed_tangential_los_bias_kms": -0.17169740067581785,
+    "max_abs_sample_los_bias_kms": 0.7477397091824685,
+    "los_residual_rms_kms": 6.829035883867657,
+    "major_selection": "abs(midplaneLOS-vsys)>60km/s; signed negative means toward systemic",
+    "rings": [
+      {
+        "ring_index": 6,
+        "radius_nominal_kpc": 2.2980168484592007,
+        "model_c1_kms": 96.26327929409028,
+        "midplane_c1_kms": 96.61946754807609,
+        "observed_c1_kms": 96.17841666523714,
+        "peak_minus_midplane_c1_kms": -0.3561882539858061,
+        "model_minus_observed_c1_kms": 0.08486262885314488
+      },
+      {
+        "ring_index": 7,
+        "radius_nominal_kpc": 2.604419094920427,
+        "model_c1_kms": 98.0903519310835,
+        "midplane_c1_kms": 98.38396346982084,
+        "observed_c1_kms": 98.16779758653867,
+        "peak_minus_midplane_c1_kms": -0.2936115387373377,
+        "model_minus_observed_c1_kms": -0.0774456554551648
+      },
+      {
+        "ring_index": 8,
+        "radius_nominal_kpc": 2.910821341381654,
+        "model_c1_kms": 100.15865415871987,
+        "midplane_c1_kms": 100.33136194533236,
+        "observed_c1_kms": 101.2828302717063,
+        "peak_minus_midplane_c1_kms": -0.17270778661249153,
+        "model_minus_observed_c1_kms": -1.124176112986433
+      },
+      {
+        "ring_index": 9,
+        "radius_nominal_kpc": 3.2172235878428808,
+        "model_c1_kms": 103.86563269600421,
+        "midplane_c1_kms": 104.0721490451574,
+        "observed_c1_kms": 104.68488916220595,
+        "peak_minus_midplane_c1_kms": -0.2065163491531905,
+        "model_minus_observed_c1_kms": -0.8192564662017361
+      },
+      {
+        "ring_index": 10,
+        "radius_nominal_kpc": 3.5236258343041076,
+        "model_c1_kms": 109.01375011073755,
+        "midplane_c1_kms": 109.07708359995891,
+        "observed_c1_kms": 109.93893006134783,
+        "peak_minus_midplane_c1_kms": -0.06333348922136395,
+        "model_minus_observed_c1_kms": -0.9251799506102856
+      },
+      {
+        "ring_index": 11,
+        "radius_nominal_kpc": 3.8300280807653344,
+        "model_c1_kms": 115.86521093421746,
+        "midplane_c1_kms": 115.85406525471846,
+        "observed_c1_kms": 115.23466680867789,
+        "peak_minus_midplane_c1_kms": 0.01114567949899481,
+        "model_minus_observed_c1_kms": 0.6305441255395721
+      }
+    ],
+    "max_abs_ring_bias_kms": 0.3561882539858061,
+    "ring_bias_range_kms": [
+      -0.3561882539858061,
+      0.01114567949899481
+    ],
+    "aligned_profile_rms_noise_quantiles": [
+      1.0062951563074103,
+      1.390001101579101,
+      1.9701791304819893
+    ],
+    "aligned_profile_rms_noise_median": 1.390001101579101,
+    "profile_background_delta_quantiles_noise": [
+      -1.8607971003550965,
+      -0.7455435266001497,
+      0.6613995801295561
+    ],
+    "profile_background_bound_fraction": 0.0,
+    "observed_width_quantiles_kms": [
+      7.05227874858214,
+      9.83057332295645,
+      14.232882284173526
+    ],
+    "model_width_quantiles_kms": [
+      10.14838934759718,
+      10.199730737700248,
+      10.457417330856975
+    ],
+    "width_difference_quantiles_kms": [
+      -3.951088439977019,
+      0.3843394196036769,
+      3.1911218934571184
+    ],
+    "width_absolute_difference_median_kms": 1.8917435800036753,
+    "wing_sample_count": 575,
+    "wing_definition": "Signed20-60 km/s wing area / +/-20 km/s core; positive direction is toward systemic; no noise clipping",
+    "observed_toward_minus_away_median": 0.03959183018022418,
+    "model_toward_minus_away_median": 0.041838528009269634,
+    "wing_asymmetry_absolute_difference_median": 0.09313796664826089,
+    "observed_wing_medians": {
+      "toward": 0.007041687413990009,
+      "away": -0.04101264531526743
+    },
+    "observed_wing_medians_before_fitted_background": {
+      "toward": 0.12344216776073376,
+      "away": 0.08781102291302875
+    },
+    "observed_asymmetry_before_fitted_background": 0.03543668815597005,
+    "model_wing_medians": {
+      "toward": 0.09963591729556104,
+      "away": 0.05862798948839072
+    },
+    "curve": "empirical_control"
+  }
+]

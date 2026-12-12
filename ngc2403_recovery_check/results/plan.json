@@ -1,0 +1,54 @@
+{
+  "status": "completed_with_adaptive_decision",
+  "steps": [
+    {
+      "step": 1,
+      "action": "Specify an exact isothermal Euler/continuity solution and its inverse problem",
+      "criterion": "Positive density and restoring potential; independently verified equation residuals",
+      "status": "completed",
+      "outcome": "Euler and continuity verified analytically and numerically"
+    },
+    {
+      "step": 2,
+      "action": "Measure released-cube noise and construct an explicit positive covariance approximation",
+      "criterion": "Retain masks, pair support, empirical discrepancies and alternative noise models",
+      "status": "completed",
+      "outcome": "Actual-cube noise measured; PSD covariance scenarios and empirical limitations retained"
+    },
+    {
+      "step": 3,
+      "action": "Inject analytic brightness and velocities through the actual sky positions, beam and channels",
+      "criterion": "Independent spatial quadrature agrees; conditional known-geometry recovery is calibrated",
+      "status": "completed",
+      "outcome": "Noiseless recovery and spatial quadrature passed; finite noise ensemble reported without a precise coverage claim"
+    },
+    {
+      "step": 4,
+      "action": "Vary inclination and intrinsic density shape together while enforcing fluid equations",
+      "criterion": "Quantify potential separation, spectral distance, inverse rank and external geometry precision",
+      "status": "completed",
+      "outcome": "Exact unknown-geometry null direction demonstrated; independent-geometry sensitivity quantified"
+    },
+    {
+      "step": 5,
+      "action": "Check necessary dynamical conditions for the previously fitted real-galaxy flows",
+      "criterion": "Separate failure of a stationary flow interpretation from exclusion of a gravity theory",
+      "status": "completed",
+      "outcome": "Real fitted profiles checked for necessary conservative-force and conditional continuity consistency"
+    },
+    {
+      "step": 6,
+      "action": "Choose the next inference stage using identifiability results",
+      "criterion": "Do not start an unconstrained joint gravity fit if allowed configurations are observationally identical",
+      "status": "completed",
+      "outcome": "General joint inference deferred in favor of independent geometry and source-constrained dynamics"
+    }
+  ],
+  "decision": {
+    "exact_geometry_degeneracy_demonstrated": true,
+    "next_step": "constrain_geometry_and_intrinsic_shape_before_general_joint_fit",
+    "galaxy_gravity_law_excluded": false,
+    "interpretation": "The chosen fluid equations alone are insufficient for unconditional potential recovery. The real-galaxy follow-up requires independent geometry/source constraints and a dynamics model appropriate to its rotation curve."
+  },
+  "limit": "This completes a bounded identifiability experiment and dynamical audit, not a proof or exclusion of GQUMOND."
+}

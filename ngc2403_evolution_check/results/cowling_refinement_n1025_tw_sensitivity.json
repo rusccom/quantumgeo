@@ -1,0 +1,140 @@
+{
+  "fluid_operator_sha256": "6f5b250c04b319fd5efffd34d3568ac1f1b351bd881b09773a76053d7bf516d2",
+  "assembled_fluid_operator_sha256": "c6ed7d0ca48ab7c4187c8a0684a2d695a0a952798f2934d64c35cbb4929f524c",
+  "csr_conversion": {
+    "matrix_entries_identical": true,
+    "complex_matvec_relative_difference": 7.888815344228725e-17,
+    "nonzeros": 15345,
+    "dimension": 3073,
+    "coefficient_truncation": false
+  },
+  "model": "Cowling_J_equal_zero",
+  "scope": "Cowling numerical experiment: J[S] is identically zero; the axisymmetric stellar+gas background, stellar m2 forcing, sound speed, ramp, S=0 endpoints and SBP(4,2) equations are unchanged. No conclusion about full perturbed self-gravity, nonlinear galaxy validity or a physical boundary follows.",
+  "settings": {
+    "inner_kpc": 0.5,
+    "outer_kpc": 12.0,
+    "sound_kms": 10.0,
+    "mode": 2,
+    "nodes": 1025,
+    "stellar_strength": 0.005,
+    "ramp_myr": 50.0,
+    "duration_myr": 300.0,
+    "source_spacing_kpc": 0.0015625
+  },
+  "pattern_kms_kpc": 21.3467,
+  "fluid_scheme": "SBP(4,2)",
+  "step_myr": 0.25,
+  "kernel": {
+    "model": "Cowling_J_equal_zero",
+    "settings": {
+      "inner_kpc": 0.5,
+      "outer_kpc": 12.0,
+      "sound_kms": 10.0,
+      "mode": 2,
+      "nodes": 1025,
+      "stellar_strength": 0.005,
+      "ramp_myr": 50.0,
+      "duration_myr": 300.0,
+      "source_spacing_kpc": 0.0015625
+    },
+    "gravity": {
+      "radial_count": 1801,
+      "max_degree": 512,
+      "angular_count": 768,
+      "ell_kpc": 0.0001,
+      "a0_kms2_kpc": 5307.022501902667,
+      "radial_refinement": {
+        "inner_kpc": 0.25,
+        "outer_kpc": 12.5,
+        "step_kpc": 0.0025
+      }
+    },
+    "scope": "Cowling numerical experiment: J[S] is identically zero; the axisymmetric stellar+gas background, stellar m2 forcing, sound speed, ramp, S=0 endpoints and SBP(4,2) equations are unchanged. No conclusion about full perturbed self-gravity, nonlinear galaxy validity or a physical boundary follows.",
+    "shared_background": {
+      "source_sha256": "ea9e7980e1737e6dd5e8e4d4659305b02076fa266f1031bfb580ba8af213589f",
+      "metadata_sha256": "cd39455774825bb47f7c23b590812671d9192c82d8d6524b75f6d9bd3c84e918",
+      "source_sampling": {
+        "spacing_kpc": 0.0015625,
+        "input_nodes": 1201,
+        "derived_nodes": 19201,
+        "invariance": {
+          "star": {
+            "max_relative_surface_change_through300kpc": 6.824052434240002e-11,
+            "original_tail_slope": -0.5414663020632292,
+            "refined_tail_slope": -0.5414663020629765,
+            "relative_total_mass_change": 2.220446049250313e-16,
+            "mass_quadrature12_vs24_relative_change": 2.220446049250313e-16,
+            "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+          },
+          "gas": {
+            "max_relative_surface_change_through300kpc": 1.6551293668953804e-10,
+            "original_tail_slope": -0.2492588638498846,
+            "refined_tail_slope": -0.2492588638492716,
+            "relative_total_mass_change": 2.3314683517128287e-14,
+            "mass_quadrature12_vs24_relative_change": 0.0,
+            "mass_method": "Gauss quadrature per original radial cell plus exact exponential tail."
+          },
+          "stellar_ratio_max_absolute_change": 1.6883057536160646e-16
+        },
+        "scope": "Nested samples of unchanged continuous profiles; not new observations. Original CSV and metadata hashes identify provenance, not these derived arrays."
+      },
+      "derived_source_sha256": "7ab26d54f5a32ce0e61a8918c0d0615a80c8f3340b6dd11af2eaf36f3e18bbb3",
+      "arrays_file": "cowling_refinement_shared_background.npz",
+      "arrays_sha256": "8f804236e8e166fc6f030e4d5b00e8deab45abd3fb60e32d3950d54f500d9dc3",
+      "gravity": {
+        "r_min_kpc": 1e-06,
+        "r_max_kpc": 300.0,
+        "radial_count": 1801,
+        "max_degree": 512,
+        "angular_count": 768,
+        "azimuth_count": 16,
+        "a0_kms2_kpc": 5307.022501902667,
+        "ell_kpc": 0.0001,
+        "radial_refinement": {
+          "inner_kpc": 0.25,
+          "outer_kpc": 12.5,
+          "step_kpc": 0.0025
+        }
+      }
+    },
+    "kernel_is_exactly_zero": true,
+    "arrays_file": "cowling_refinement_kernel_n1025.npz",
+    "arrays_sha256": "c3162384920ca8723a6b26b258a0ea26384d2d2e520277e711bda883cb02bef2"
+  },
+  "runtime_seconds": 0.5485803999999916,
+  "code_sha256_start": {
+    "ngc2403_evolution_check/kernel.py": "e3cc89f487df7fcab06df0cc28fc386208f6b4ce9c7498b39dc0862c5afa9360",
+    "ngc2403_evolution_check/source_sampling.py": "5ea5e4d1cd793d5fb8e0b374a4bb425d23b1854054f16cfca98d03c391afb23f",
+    "ngc2403_evolution_check/provenance.py": "64a1692ce49e63037c55ceb6676709dccd430da31f9267ad8b4004af814cbfd0",
+    "ngc2403_evolution_check/config.py": "650668efb035c8e20615bf7035981d7bc0a97d72f1a1a1623fbf74203c7602a1",
+    "ngc2403_gravity_response/__init__.py": "0b3df335c7f78f2c438dc75db095fca2e5aef81c3dc3ce765b74db84a6a6f4a2",
+    "ngc2403_gravity_response/inputs.py": "951b5994a43ce581144a7bd118f1bff29e5dd66192f0c4cd0ae1a4f7b243640c",
+    "ngc2403_gravity_response/solver.py": "0d46b72af09212da0783daf16959f3f4fe183de569c273d072501a8e31969af1",
+    "ngc2403_gravity_response/action.py": "55d4e6a21cc15f678b1c69ef081fc02bff2aefd50011cd066cdd9dbd580b0001",
+    "ngc2403_gravity_response/harmonics.py": "736a826b47396a5748633a76bb52feeb413fe1045fa5928178259c369c1cf11d",
+    "ngc2403_gravity_response/newtonian.py": "925c4ec1643717e02a83922043571ff5036ad5b866d877bf48c91739aa9132ae",
+    "ngc2403_gravity_response/weak.py": "0ac19cd93a57273bfd0ec3398afd92e6b88c45ff1bdea7069779101083e94a36",
+    "ngc2403_gravity_response/linear.py": "ee64eddc4a9e67283b44fb32842edc353f16148e02b94b17f81ea8326fd714ea",
+    "ngc2403_gravity_response/radial_grid.py": "704620f11aecf674a421def4f27f7a196073fa0fa62cbdf9be1cd1c01ed35737",
+    "gqumond_disk_check/density_profile.py": "0cbd0424a7ad0982d1a3fd999197f08e75e765824d11b39cd16976a2d50bb637",
+    "gqumond_disk_check/disk_model.py": "75b3e314b95756241b566f02d14b961a33a127ea6a442803a38e81366fda0cca",
+    "gqumond_disk_check/multipoles.py": "94df82ad115e36a9a33d00d620eb13dfece1c99c0b149b582e1c5a57bc6e019d",
+    "gqumond_screening_check/response.py": "8a445f602fa2cd12082c4f95f6d13c7b5bbdb89e68be9c0da2c01b83a48413f1",
+    "qumond_efe_check/quadrupole.py": "34a91ea152d54dccea9b7f8e5dbf09e57a4adfa6384724363c6a1715f0ca0a93",
+    "ngc2403_evolution_check/cowling_refinement.py": "98f05e46d51ec85abd164f82311feadb41feccc339360f83b09b53e55dcbcc0f",
+    "ngc2403_evolution_check/dynamics.py": "df81e3ef33f7ef78dfef5333451ae5f562e1a8b965622b798c37835fad53cff2",
+    "ngc2403_evolution_check/radial_derivative.py": "a58407816e18531bf1e0afdc424cbecb3dc66de1cc0db05e8cfe5a9c896db7ca",
+    "ngc2403_evolution_check/convergence.py": "6d2457b80311982449e9cbe8585f69e19f2c05fe2449ed1856fe1d3ffd170559",
+    "ngc2403_evolution_check/spatial_error_localization.py": "61a20f91c27673381aa640caf9958584b0dc5a4182d3d2bcd7a0604e76bb1215",
+    "ngc2403_evolution_check/diagnostics.py": "1f8bbcd4571207d6afb1c14cba9de04fbe1fa9e8b0e585ab683019854f8d9af3",
+    "ngc2403_evolution_check/run.py": "911ea68a6b1c1134dda8f02805b71c79464bb096157fe183ea412c954a40491f"
+  },
+  "arrays_sha256": "2ba818b2ee2bfb1e4a5849032cba8386a6f8c70e0340c793dc83bd00ce8dd3ab",
+  "peak_amplitudes": {
+    "max_density_fraction": 0.016451026210515342,
+    "max_velocity_fraction": 0.016785683549424484,
+    "selected_max_density_fraction": 0.004400975887181319,
+    "selected_max_U_kms": 0.262300796182246,
+    "selected_max_V_kms": 0.16364546996800644
+  }
+}
