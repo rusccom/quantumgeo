@@ -1,0 +1,82 @@
+{
+  "n_galaxies": 144,
+  "n_points": 2681,
+  "method": {
+    "models": {
+      "m16": "McGaugh et al. (2016)",
+      "dt": "ΔT",
+      "t": "полная T"
+    },
+    "split": "По очереди исключаем все точки одной галактики из выборки build_rar().",
+    "selection": "i > 30°, Q ≤ 2, σV/V < 0,1. Для диска принято M/L = 0,5, для балджа M/L = 0,7.",
+    "fit": "Для каждой модели подбираем один масштаб по всем оставшимся точкам с равными весами.",
+    "residual": "log10(g_pred) − log10(g_obs). Смещение равно среднему остатку в dex.",
+    "point_rms_dex": "Корень из среднего квадрата остатков по всем исключённым точкам.",
+    "equal_galaxy_rms_dex": "Каждая галактика имеет равный вес при усреднении квадратов RMS.",
+    "limitations": [
+      "Формы моделей уже изучались на тех же данных SPARC. Независимой внешней выборки здесь нет.",
+      "Обучающие выборки перекрываются. Подсчёт галактик с меньшей ошибкой служит для сравнения.",
+      "Наблюдательные ковариации не оценивались. Вывод о значимости различий не делается."
+    ]
+  },
+  "models": {
+    "m16": {
+      "point_rms_dex": 0.13326638055914597,
+      "equal_galaxy_rms_dex": 0.15345548611735252,
+      "mean_galaxy_rms_dex": 0.12905124949536584,
+      "median_galaxy_rms_dex": 0.09993316199947697
+    },
+    "dt": {
+      "point_rms_dex": 0.13525945943189327,
+      "equal_galaxy_rms_dex": 0.15561224259876763,
+      "mean_galaxy_rms_dex": 0.13092292276149153,
+      "median_galaxy_rms_dex": 0.10305559452041854
+    },
+    "t": {
+      "point_rms_dex": 0.13945952737268494,
+      "equal_galaxy_rms_dex": 0.15866561453971992,
+      "mean_galaxy_rms_dex": 0.1340934110541263,
+      "median_galaxy_rms_dex": 0.10904046741565415
+    }
+  },
+  "comparisons": [
+    {
+      "first": "m16",
+      "second": "dt",
+      "first_lower_rms": 85,
+      "second_lower_rms": 59,
+      "equal_rms": 0,
+      "median_first_minus_second_rms_dex": -0.003391442958823359
+    },
+    {
+      "first": "m16",
+      "second": "t",
+      "first_lower_rms": 89,
+      "second_lower_rms": 55,
+      "equal_rms": 0,
+      "median_first_minus_second_rms_dex": -0.009490554631609483
+    },
+    {
+      "first": "dt",
+      "second": "t",
+      "first_lower_rms": 92,
+      "second_lower_rms": 52,
+      "equal_rms": 0,
+      "median_first_minus_second_rms_dex": -0.006141308057428366
+    }
+  ],
+  "input_sha256": {
+    "dm_paper/data/MassModels_Lelli2016c.mrt": "9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c",
+    "dm_paper/data/SPARC_Lelli2016c.mrt": "5aa0501f6b0d881fa579030e315e7b5b6ef561a5bd3a07472f9929c7e5728243",
+    "dm_paper/code/forms.py": "d88fa69d17bb5f7ad207b908d8ea3ed37448b074d425155f49a171510aed1d8c",
+    "dm_paper/code/sparc.py": "ba3bb90e63a8f87934a14f2ed8fcda119e45ca487948395889c7c386756a47af",
+    "dm_paper/code/holdout.py": "411a6e0e39b57b7f88fbad259c1e7ad6fe1f177b1ed1d791b242bf670a6f4edc"
+  },
+  "runtime": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  },
+  "per_galaxy_csv": "dm_paper/results/galaxy_holdout.csv",
+  "csv_sha256": "84c866ddbff5feb0545dfe0f38e48613ba4a98b7310c1fcf331c71fcfb947b51"
+}
