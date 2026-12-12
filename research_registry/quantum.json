@@ -231,6 +231,13 @@
     "evidence": ["signal_geometry/robustness/adjustment.json", "signal_geometry/robustness/adjustment.py", "signal_geometry/results/robustness/adjusted.csv", "signal_geometry/results/robustness/adjustment.png"]
   },
   {
+    "id": "single_output_time_order",
+    "status": "proved",
+    "claim": "В окне 0≤t≤L/2 при фиксированном локальном шуме e>0 и p<1/2 для одного выхода после дерева соседних вращений compile_mode оптимальный порядок общего времени для 95% равен Θ(L^(7/3)). В класс включено чтение одного спина без ворот. Для произвольной глубины соседних сохраняющих число гауссовых вращений нижняя граница Ω(L^(7/3)/ln² L), верхняя O(L^(7/3)).",
+    "limit": "Та же пара A и B. На каждой независимой копии один импульс, заданное ожидание и одно бинарное считывание из блока длиной до L/2. Бюджет последовательный по худшей истории, допускается выбор следующих схем по результатам. Оценка не запрещает улучшить постоянный множитель. Верхняя оценка использует точную установку времени. CNOT и многобитные протоколы исключены.",
+    "evidence": ["signal_geometry/robustness/duration.py", "signal_geometry/robustness/bound.py", "signal_geometry/active/argument.py", "signal_geometry/results/robustness/summary.json"]
+  },
+  {
     "id": "modular_continuum",
     "status": "open",
     "claim": "На одной паре волновых пакетов при t=0,18 относительная ошибка на 64 узлах равна 11,67%. При t=0,50 она равна 64,60%. Общая сходимость по Моско для меняющихся пространств пока не показана.",

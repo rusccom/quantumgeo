@@ -12,7 +12,7 @@ from geometry_prediction.reporting import digest, table
 from xxz_tomography.geometry.storage import write_json
 
 from ..resources.run import inputs as prior_inputs
-from . import adjustment, analysis, argument, bound, controls, figure, scaling_figure
+from . import adjustment, analysis, argument, bound, controls, duration, figure, scaling_figure
 from .settings import BASE, RULE, TABLES, receivers
 
 
@@ -49,12 +49,13 @@ def summary(data, checks):
                 contrasts=argument.channels(), strings=argument.strings(), interval_method=argument.timing(),
                 contraction=bound.contraction(), propagation=bound.propagation(), copy_bound=bound.cost(),
                 inverse_width=bound.scaling(), controls=checks, cases=len(rows),
+                time_window=duration.dispersion() + duration.coefficients() + duration.budget(),
                 worst_gap=max(r["upper"] - r["lower"] for r in rows),
                 uncertain_counts=sum(r["n_low"] != r["n_high"] for r in rows),
                 unchanged=list(analysis.overview(rows, data["comparisons"])),
                 follow_up=adjustment.EXTRA, adjustments=list(changes(data["adjusted"])),
                 versions=dict(python=platform.python_version(), numpy=np.__version__, scipy=scipy.__version__),
-                references=RULE["background"])
+                references=RULE["background"] + ["https://dlmf.nist.gov/10.19#E8"])
 
 
 def run(folder):
