@@ -37,6 +37,7 @@ quantumgeo-resources = "signal_geometry.resources.run:main"
 quantumgeo-robustness = "signal_geometry.robustness.run:main"
 quantumgeo-dephasing = "signal_geometry.dephasing.run:main"
 quantumgeo-irregular = "signal_geometry.irregular.run:main"
+quantumgeo-precision = "signal_geometry.precision.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -62,11 +63,12 @@ include = [
     "signal_geometry.robustness",
     "signal_geometry.dephasing",
     "signal_geometry.irregular",
+    "signal_geometry.precision",
 ]
 
 [tool.setuptools.package-data]
 geometry_prediction = ["protocol.json"]
-signal_geometry = ["protocol.json", "results/resources/joint.csv", "results/resources/grouped.csv"]
+signal_geometry = ["protocol.json", "results/resources/joint.csv", "results/resources/grouped.csv", "results/irregular/solutions.json"]
 "signal_geometry.winding" = ["protocol.json"]
 "signal_geometry.current" = ["protocol.json"]
 "signal_geometry.current.persistence" = ["protocol.json"]
@@ -77,6 +79,7 @@ signal_geometry = ["protocol.json", "results/resources/joint.csv", "results/reso
 "signal_geometry.robustness" = ["protocol.json", "adjustment.json"]
 "signal_geometry.dephasing" = ["protocol.json"]
 "signal_geometry.irregular" = ["protocol.json"]
+"signal_geometry.precision" = ["protocol.json", "followup.json", "parity.json"]
 "xxz_tomography.geometry" = ["results/raw/ring_*.npz"]
 
 [tool.ruff]
