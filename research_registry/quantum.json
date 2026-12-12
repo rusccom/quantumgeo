@@ -301,6 +301,41 @@
     "evidence": ["signal_geometry/irregular/protocol.json", "signal_geometry/irregular/search.py", "signal_geometry/results/irregular/gains.csv", "signal_geometry/results/irregular/starts.csv", "signal_geometry/results/irregular/solutions.json", "signal_geometry/results/irregular/gains.png"]
   },
   {
+    "id": "growing_angle_precision",
+    "status": "proved",
+    "claim": "В условиях weak_dephasing_counterexample достаточно r=r(L)→∞ бит на угол на двоичной сетке, как бы медленно ни росло r. При точном исполнении узлов сетки достижимо время Oₑ(L^(7/3)/min(ln r, ln ln ln L)^(2β)) для 95%. Если сверх этого каждая пара имеет заранее заданную ошибку исполнения по операторной норме до ζ(L)→0, в тройном логарифме достаточно заменить L на min(L,1/ζ).",
+    "limit": "Сетка содержит кратные π/2. Достаточность не устанавливает минимально необходимое число бит. Все цены, независимость шума и ограничение на один выход те же, что в weak_dephasing_counterexample. Настройка углов не оплачивается. За пределами асимптотики формула не оценивает достижимую экономию.",
+    "evidence": ["signal_geometry/precision/resolution.py", "signal_geometry/irregular/construction.py", "signal_geometry/irregular/time_law.py", "signal_geometry/results/precision/summary.json"]
+  },
+  {
+    "id": "fixed_angle_error",
+    "status": "proved",
+    "claim": "При ошибке смешивания ±δ с независимыми равновероятными знаками, 0<δ<π/2, старая конкретная конструкция weak_dephasing_counterexample теряет асимптотическое ускорение. Прямое округление её углов на фиксированную двоичную сетку от двух бит в пределе оставляет B=1. Для всех расписаний достаточно условия q²(1+g+g²)<1, где q=1−e и g=cos(2δ), чтобы B было ограничено и T*=Θ(L^(7/3)).",
+    "limit": "Знаки скрыты и на каждой копии новые. Фазы задаются без ошибок. Условие для всех схем достаточное. Вне него результат для старой программы не исключает успеха других схем. Сведение канала с ошибкой угла к смеси конечного набора поворотов при меньшей дефазировке оставляет вопрос об ограниченности B для этого набора открытым.",
+    "evidence": ["signal_geometry/precision/jitter.py", "signal_geometry/irregular/construction.py", "signal_geometry/results/precision/summary.json"]
+  },
+  {
+    "id": "fixed_mixing_cascade",
+    "status": "proved",
+    "claim": "При фиксированном 0<e<1 заменим каждый слабый контакт в прежнем каскаде смешивающим поворотом, у которого модули всех четырёх элементов не меньше s>0. При сохранении всех обменов и порядка операций B ограничено константой, зависящей лишь от e,s. Оценка охватывает произвольные высоты, число уровней рекурсии и порядок распределения по подзадачам.",
+    "limit": "Требуется исходная структура двоичного диспетчера, четверичных поддеревьев и переноса на свободные места. Пропуски контактов и подстановка обменов вместо части смесителей не допускаются в этом выводе. Единая оценка для произвольных схем с фиксированным конечным набором поворотов при слабой дефазировке пока не получена.",
+    "evidence": ["signal_geometry/precision/obstruction.py", "signal_geometry/precision/resolution.py", "signal_geometry/irregular/cascade.py", "signal_geometry/results/precision/summary.json"]
+  },
+  {
+    "id": "rounded_probe_response",
+    "status": "numerical",
+    "claim": "После округления прежних программ rounds без подстройки в 84 из 360 сравнений отклик H превысил отклик округлённого дерева более чем на 10⁻⁷. В 64 случаях превышен и непрерывный максимум дерева. При ошибке угла ±0,01 или ±0,05 радиана выигрышей на этой сетке не осталось.",
+    "limit": "Рассмотрены шесть сеток от 4 до 16 бит, пять ширин, три вероятности дефазировки и четыре уровня ошибки исполнения. Считается отклик на вектор единиц без стоимости операций. Отдельная проверка физического времени приведена в discrete_receiver_time.",
+    "evidence": ["signal_geometry/precision/protocol.json", "signal_geometry/irregular/protocol.json", "signal_geometry/results/irregular/solutions.json", "signal_geometry/results/precision/frozen.csv"]
+  },
+  {
+    "id": "discrete_receiver_time",
+    "status": "numerical",
+    "claim": "На исходной сетке из 648 сочетаний L,b,e,r,δ дополнительная операция к дереву сократила время для 95% в 17 случаях при фиксированной ширине. После независимого выбора ширины из 8,16,32 она выиграла 2 из 216 сравнений. При дополнительной проверке всех ширин 3,…,32 выигрышей стало 9 из 216, все при L=4096, e=0,25 и b=13. Наибольшая экономия 0,02221%.",
+    "limit": "Сравнения ширин сверх исходных трёх проведены после просмотра данных. Это результаты локального поиска на дискретных сетках при одном времени t_A, одном положении и заданной цене глубины, без измерений на устройстве. Минимальное нечётное число копий меняется скачками. Доли на сетке не оценивают вероятность выигрыша на практике.",
+    "evidence": ["signal_geometry/precision/protocol.json", "signal_geometry/precision/followup.json", "signal_geometry/precision/parity.json", "signal_geometry/precision/physical.py", "signal_geometry/precision/checks.py", "signal_geometry/results/precision/costs.csv", "signal_geometry/results/precision/widths.csv", "signal_geometry/results/precision/all_widths.csv", "signal_geometry/results/precision/selected.csv", "signal_geometry/results/precision/precision.png"]
+  },
+  {
     "id": "modular_continuum",
     "status": "open",
     "claim": "На одной паре волновых пакетов при t=0,18 относительная ошибка на 64 узлах равна 11,67%. При t=0,50 она равна 64,60%. Общая сходимость по Моско для меняющихся пространств пока не показана.",
