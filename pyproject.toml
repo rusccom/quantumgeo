@@ -33,6 +33,7 @@ quantumgeo-persistence = "signal_geometry.current.persistence.run:main"
 quantumgeo-local = "signal_geometry.local_information.run:main"
 quantumgeo-active = "signal_geometry.active.run:main"
 quantumgeo-parity = "signal_geometry.active.parity.run:main"
+quantumgeo-resources = "signal_geometry.resources.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -53,6 +54,7 @@ include = [
     "signal_geometry.local_information",
     "signal_geometry.active",
     "signal_geometry.active.parity",
+    "signal_geometry.resources",
 ]
 
 [tool.setuptools.package-data]
@@ -63,6 +65,7 @@ signal_geometry = ["protocol.json"]
 "signal_geometry.current.persistence" = ["protocol.json"]
 "signal_geometry.active" = ["protocol.json"]
 "signal_geometry.active.parity" = ["protocol.json"]
+"signal_geometry.resources" = ["protocol.json"]
 "xxz_tomography.geometry" = ["results/raw/ring_*.npz"]
 
 [tool.ruff]
