@@ -1,0 +1,65 @@
+{
+  "note": "Разбор после основного сравнения. Порядок задаётся пиками двух образов на кольце 3L.",
+  "tolerance": 0.05,
+  "example": {
+    "size": 80,
+    "mode": 1,
+    "amplitude": 0.3,
+    "new": true,
+    "epsilon": 0.0001,
+    "stride": 1,
+    "primary": true,
+    "r": 30,
+    "gap": 0.4091699068426495,
+    "prediction": 29.313755994210617,
+    "local": 29.539815471743186,
+    "right": 29.539815471743186,
+    "left": 58.09176412175928,
+    "right_confirm": 1183,
+    "left_confirm": 2325,
+    "raw": 23.905429463367188,
+    "raw_right": 29.539815471743186,
+    "raw_left": 23.905429463367188,
+    "ring": 29.701927747008785,
+    "flux": 29.30085026792183,
+    "image_right": 29.690094869843023,
+    "image_left": 66.88242035964194,
+    "image_middle": null,
+    "first": 29.690094869843023,
+    "summed": 29.69009486989806,
+    "close": false
+  },
+  "first_with_reference": 248,
+  "ordered": {
+    "pairs": 186,
+    "earlier": {
+      "within": 171,
+      "missing": 2,
+      "early": 5,
+      "late": 8
+    },
+    "later": {
+      "early": 122,
+      "within": 56,
+      "late": 7,
+      "missing": 1
+    }
+  },
+  "close": {
+    "pairs": 36,
+    "earlier": {
+      "missing": 2,
+      "early": 5,
+      "within": 24,
+      "late": 5
+    },
+    "later": {
+      "within": 28,
+      "late": 5,
+      "early": 2,
+      "missing": 1
+    }
+  },
+  "pair_matches": 41,
+  "first_matches": 235
+}
