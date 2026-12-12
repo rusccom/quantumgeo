@@ -1,0 +1,13 @@
+new,epsilon,stride,primary,cases,points,pairs,gained,lost,improved,joint,base_matched,base_pair_pass,base_precise,base_missed,base_unpaired,base_missing,base_first_matches,base_later_early,base_later_missing,held_matched,held_pair_pass,held_precise,held_missed,held_unpaired,held_missing,held_first_matches,held_later_early,held_later_missing,all_pass
+True,1e-05,1,False,8,316,237,42,5,5,0,57,0,6,2,79,0,305,163,0,94,0,6,2,79,0,305,120,0,False
+True,1e-05,2,False,8,316,237,42,5,5,0,57,0,6,2,79,0,305,163,0,94,0,6,2,79,0,305,120,0,False
+True,0.0001,1,True,8,316,237,42,5,5,0,58,0,6,2,79,0,306,162,0,95,0,6,2,79,0,306,119,0,False
+True,0.0001,2,False,8,316,237,42,5,5,0,58,0,6,2,79,0,306,162,0,95,0,6,2,79,0,306,119,0,False
+True,0.001,1,False,8,316,237,42,5,5,0,58,0,8,2,79,0,311,157,0,95,0,8,2,79,0,311,114,0,False
+True,0.001,2,False,8,316,237,42,5,5,0,58,0,8,2,79,0,311,157,0,95,0,8,2,79,0,311,114,0,False
+False,1e-05,1,False,8,248,186,33,5,5,0,41,0,5,3,62,0,234,123,1,69,0,5,3,62,0,234,89,1,False
+False,1e-05,2,False,8,248,186,33,5,5,0,41,0,5,3,62,0,234,123,1,69,0,5,3,62,0,234,89,1,False
+False,0.0001,1,True,8,248,186,33,5,5,0,41,0,5,3,62,0,235,122,1,69,0,5,3,62,0,235,88,1,False
+False,0.0001,2,False,8,248,186,33,5,5,0,41,0,5,3,62,0,235,122,1,69,0,5,3,62,0,235,88,1,False
+False,0.001,1,False,8,248,186,32,5,5,0,42,0,5,3,62,0,237,119,1,69,0,5,3,62,0,237,86,1,False
+False,0.001,2,False,8,248,186,32,5,5,0,42,0,5,3,62,0,237,119,1,69,0,5,3,62,0,237,86,1,False

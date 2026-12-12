@@ -29,6 +29,7 @@ quantumgeo-phase = "phase_kick.run:main"
 quantumgeo-signals = "signal_geometry.run:main"
 quantumgeo-winding = "signal_geometry.winding.run:main"
 quantumgeo-current = "signal_geometry.current.run:main"
+quantumgeo-persistence = "signal_geometry.current.persistence.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -45,6 +46,7 @@ include = [
     "signal_geometry",
     "signal_geometry.winding",
     "signal_geometry.current",
+    "signal_geometry.current.persistence",
 ]
 
 [tool.setuptools.package-data]
@@ -52,6 +54,7 @@ geometry_prediction = ["protocol.json"]
 signal_geometry = ["protocol.json"]
 "signal_geometry.winding" = ["protocol.json"]
 "signal_geometry.current" = ["protocol.json"]
+"signal_geometry.current.persistence" = ["protocol.json"]
 "xxz_tomography.geometry" = ["results/raw/ring_*.npz"]
 
 [tool.ruff]
