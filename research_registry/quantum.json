@@ -273,6 +273,34 @@
     "evidence": ["signal_geometry/dephasing/protocol.json", "signal_geometry/dephasing/reference.py", "signal_geometry/results/dephasing/schedules.csv", "signal_geometry/results/dephasing/coherence.png"]
   },
   {
+    "id": "irregular_output_bound",
+    "status": "proved",
+    "claim": "Для произвольного расписания при фиксированной дефазировке 0<e<1 одночастичный отклик B=max z†Wz при |zᵢ|≤1 ограничен величиной Oₑ(1+ln(1+E(W))), где E(W) — энтропия фон Неймана и E(W)≤ln b. В условиях dephasing_entropy_bound для 95% необходимо время Ωₑ(L^(7/3)/(1+ln(1+ln L))²). Это усиливает прежнюю нижнюю оценку через сумму модулей S.",
+    "limit": "Доказательство использует одну пару за шаг, что охватывает произвольные слои из непересекающихся пар. Разрешено адаптивно выбирать настройку для каждой свежей копии. Оценка относится к худшей истории, не устанавливает точный порядок и не гарантирует улучшения численных констант на малых L.",
+    "evidence": ["signal_geometry/irregular/transport.py", "signal_geometry/irregular/balance.py", "signal_geometry/dephasing/entropy.py", "signal_geometry/robustness/duration.py", "signal_geometry/results/irregular/summary.json"]
+  },
+  {
+    "id": "irregular_sweeps",
+    "status": "proved",
+    "claim": "Пусть в каждом проходе ребро используется не более одного раза, а проходы с участием данного узла образуют непрерывный интервал номеров. Тогда B ограничено при любом числе проходов и любой фиксированной дефазировке e>0. Для класса с доступным одноузловым считыванием оптимальное время равно Θₑ(L^(7/3)). Класс включает обе серии из irregular/protocol.json.",
+    "limit": "Длина простоя между операциями и число использований связи могут расти без границы. Существенно существование указанного разбиения на проходы. Для e=1 применяется результат dephasing_subspace_decay.",
+    "evidence": ["signal_geometry/irregular/transport.py", "signal_geometry/dephasing/traffic.py", "signal_geometry/irregular/protocol.json"]
+  },
+  {
+    "id": "weak_dephasing_counterexample",
+    "status": "proved",
+    "claim": "При 0<e<1−2^(−1/5)≈0,12945 общий отклик B не ограничен константой. Для q=1−e и β=log₂(q²+q⁴)>0 построены нерегулярные схемы с одним выходом и временем Oₑ(L^(7/3)/(ln ln ln L)^(2β)) для 95%. Следовательно, универсальная нижняя граница Ω(L^(7/3)) при слабой дефазировке в этой модели неверна.",
+    "limit": "Те же условия, что в irregular_output_bound. Углы сколь угодно точны, при простое нет шума, цена парной операции ограничена, ошибка чтения фиксирована и меньше 1/2. Глубина и ширина могут быть огромными. Это асимптотическое утверждение, без доказательства осуществимости на оборудовании, точного порога или оптимальности полученного порядка.",
+    "evidence": ["signal_geometry/irregular/construction.py", "signal_geometry/irregular/time_law.py", "signal_geometry/irregular/cascade.py", "signal_geometry/irregular/paths.py", "signal_geometry/irregular/verification.py", "signal_geometry/results/irregular/summary.json"]
+  },
+  {
+    "id": "irregular_angle_search",
+    "status": "numerical",
+    "claim": "При b от 8 до 128 и вероятностях дефазировки 1%, 10% и 25% найдены 15 из 15 схем со случайными раундами перед деревом в обратном порядке, где H выше максимума для самого дерева compile_mode более чем на 10⁻⁷. Наибольший относительный выигрыш 0,05246% при b=32 и e=25%. В серии расширяющихся проходов такого выигрыша не найдено.",
+    "limit": "Сравнивается отклик H на вектор единиц без платы за время. У дерева оптимизируется мода при заданной форме. На расписание взяты две начальные точки, в 44 из 60 запусков достигнут лимит итераций. Эта проверка отделена от асимптотического контрпримера.",
+    "evidence": ["signal_geometry/irregular/protocol.json", "signal_geometry/irregular/search.py", "signal_geometry/results/irregular/gains.csv", "signal_geometry/results/irregular/starts.csv", "signal_geometry/results/irregular/solutions.json", "signal_geometry/results/irregular/gains.png"]
+  },
+  {
     "id": "modular_continuum",
     "status": "open",
     "claim": "На одной паре волновых пакетов при t=0,18 относительная ошибка на 64 узлах равна 11,67%. При t=0,50 она равна 64,60%. Общая сходимость по Моско для меняющихся пространств пока не показана.",
