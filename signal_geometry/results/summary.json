@@ -1,0 +1,217 @@
+{
+  "question": "Можно ли перенести время прохождения одной связи с однородного кольца на неоднородное и предсказать приход спинового сигнала и энергии?",
+  "cases": 39,
+  "homogeneous": {
+    "interacting": {
+      "outcomes": {
+        "entropy": {
+          "chord": 10
+        },
+        "point": {
+          "chord": 4,
+          "arc": 6
+        },
+        "bond": {
+          "arc": 10
+        }
+      },
+      "all_pass": false,
+      "exceptions": [
+        {
+          "size": 16,
+          "delta": 0.5,
+          "channel": "point",
+          "winner": "chord",
+          "arc_slope": -0.7711966871766758,
+          "arc_rmse": 5.902402290374229,
+          "chord_rmse": 5.245695929760894
+        },
+        {
+          "size": 18,
+          "delta": 0.5,
+          "channel": "point",
+          "winner": "chord",
+          "arc_slope": -0.880137273854035,
+          "arc_rmse": 7.243457236501517,
+          "chord_rmse": 6.635845993972636
+        },
+        {
+          "size": 18,
+          "delta": 0.8,
+          "channel": "point",
+          "winner": "chord",
+          "arc_slope": 1.8797300510222763,
+          "arc_rmse": 2.960118700963161,
+          "chord_rmse": 1.6161936455588188
+        },
+        {
+          "size": 24,
+          "delta": 0.8,
+          "channel": "point",
+          "winner": "chord",
+          "arc_slope": 1.011206193519702,
+          "arc_rmse": 0.6964986429878391,
+          "chord_rmse": 0.5171245831622164
+        }
+      ]
+    },
+    "uniform_xx": {
+      "outcomes": {
+        "entropy": {
+          "chord": 5
+        },
+        "point": {
+          "arc": 5
+        },
+        "bond": {
+          "arc": 5
+        }
+      },
+      "all_pass": true,
+      "exceptions": []
+    }
+  },
+  "first_harmonic": {
+    "total": 36,
+    "complete": 35,
+    "wins": 35,
+    "within_tolerance": 23,
+    "both": 23,
+    "all_pass": false,
+    "channels": {
+      "point": {
+        "total": 12,
+        "complete": 12,
+        "wins": 12,
+        "within_tolerance": 9,
+        "both": 9,
+        "all_pass": false,
+        "median_relative": 0.02377442325910196,
+        "max_relative": 0.08850508960166839
+      },
+      "bond": {
+        "total": 12,
+        "complete": 12,
+        "wins": 12,
+        "within_tolerance": 12,
+        "both": 12,
+        "all_pass": true,
+        "median_relative": 0.009052092820047528,
+        "max_relative": 0.024389381354536294
+      },
+      "energy": {
+        "total": 12,
+        "complete": 11,
+        "wins": 11,
+        "within_tolerance": 2,
+        "both": 2,
+        "all_pass": false,
+        "median_relative": 0.07221598062696771,
+        "max_relative": 0.20301385962868068
+      }
+    }
+  },
+  "second_harmonic": {
+    "total": 18,
+    "complete": 18,
+    "wins": 18,
+    "within_tolerance": 16,
+    "both": 16,
+    "all_pass": false,
+    "channels": {
+      "point": {
+        "total": 6,
+        "complete": 6,
+        "wins": 6,
+        "within_tolerance": 6,
+        "both": 6,
+        "all_pass": true,
+        "median_relative": 0.009471193207820148,
+        "max_relative": 0.024813029493945673
+      },
+      "bond": {
+        "total": 6,
+        "complete": 6,
+        "wins": 6,
+        "within_tolerance": 6,
+        "both": 6,
+        "all_pass": true,
+        "median_relative": 0.0038130968935333473,
+        "max_relative": 0.010050285192929151
+      },
+      "energy": {
+        "total": 6,
+        "complete": 6,
+        "wins": 6,
+        "within_tolerance": 4,
+        "both": 4,
+        "all_pass": false,
+        "median_relative": 0.036503806462032204,
+        "max_relative": 0.07377395201268415
+      }
+    }
+  },
+  "projectors_within_tolerance": {
+    "first_harmonic": 12,
+    "second_harmonic": 0
+  },
+  "checks": {
+    "max_errors": {
+      "spin_error": 6.696032617270475e-16,
+      "total_spin_error": 7.924216838262055e-14,
+      "prefix_error": 0.0,
+      "energy_error": 2.886579864025407e-15,
+      "krylov_error": 5.856426454897701e-15
+    },
+    "max_full_space_difference": 3.597122599785507e-14,
+    "primary_index": 2
+  },
+  "metric": "На дальних точках обоих направлений RMSE делится на среднее наблюдаемое время. Медиана и максимум берутся по полным сравнениям. Неполные остаются в общем числе.",
+  "tolerance": 0.05,
+  "limits": [
+    "Связи, гамильтониан и порядок узлов заданы. Измеряется первый разрешённый пик, а не строгая скорость причинного фронта. Системы с неоднородностью и с взаимодействием изучаются по отдельности. Модель не выводит гравитацию.",
+    "Радиусы подбора и прогноза раздельны. При L=16 крайние пары имеют общий узел, при L=18 калибровка использует две точки. Числа побед не задают вероятностей.",
+    "Зеркальный профиль отражается относительно узла 0. Индекс подтверждения пика в peaks.npz относится к сетке выбранного шага. Сравнение по обрезанной записи сделано в основном режиме."
+  ],
+  "input_sha256": {
+    "signal_geometry/detector.py": "979b43af70dc9a0ecba53bcccaeed230b429ee8d3b7cef93fa9bc46fe2a26716",
+    "signal_geometry/acquisition.py": "d017c5c8df49e761c77726a1083ba04a623a6ec29044247d775a155ffe067065",
+    "signal_geometry/inhomogeneous.py": "ca77508f0017b2d0f1af678a2b20e69bea725919e046272ac9efb8cc4fe7dbeb",
+    "signal_geometry/spin_control.py": "0abade549059fb1c08638dcf904bfede2139dec6b0e67396b4acba54a25efee4",
+    "signal_geometry/protocol.json": "5647134d983557975f6db6edf33052fa478b128a8925be0e82f5887f74895538",
+    "signal_geometry/interacting.py": "2792282bb80c6c67ae0f32cc4de1b5e903d2a5bc1add4980f344735a42a09ff4",
+    "geometry_prediction/prediction.py": "13d3835b56763d3f6b512db7ca697c2d99fc36ddae5f9e7c404efe408d9eabd9",
+    "geometry_prediction/protocol.json": "360d75f98c42b7fb6fba66c864cecbabc5c280182b625cb30dc6cffa2ebb92b6",
+    "xxz_tomography/geometry/arrival.py": "b50862b9d2c8aa36a8ce7a4a4a9996ca8e0ade13b17cfdd3e0510a12499e63e2",
+    "xxz_tomography/geometry/entropy.py": "0f7efa951b9e0b5d318526e3f3f45ff864cc4054ebc239df60691ff35829cf70",
+    "xxz_tomography/geometry/response.py": "8cf4b4959eb88a8250359950c149c6c15649d1dc252d1cd5b4278b042797856b",
+    "xxz_tomography/geometry/settings.py": "9329ce5006ec63bd4dddb5cc3ab1fc0dade3daa1e65d75bd3b68e8e49e1da67d",
+    "xxz_tomography/geometry/spin_sector.py": "d560046c9e0651c824f1060c911c882ee8354134ddee4ef8a941113f71b7f0bc",
+    "xxz_tomography/geometry/free_ring.py": "72177b0539c02c98f793eefb46b32a50430ab8daa6723ff1d57241a74036d818",
+    "xxz_tomography/geometry/validation.py": "4a45c58d2e766845b188febf4bea5adac0d20f50bbbd5e6473701fa8de111d91",
+    "xxz_tomography/xxz.py": "13c1639cf8d442b2410b6af5af2906e0721bc3792830951194e87289a077d7fb",
+    "xxz_tomography/tomography.py": "1b81b0da4ab98b4ea6260dae762c596c3e288edde0484a179f63e282059e9db8",
+    "geometry_prediction/reporting.py": "b4693d49280e384235ae4c44f27c551e1fe269167ed89c80e2bdd051a0cd8e43",
+    "signal_geometry/__init__.py": "d6c7c25fc2546ff63e41b8f86abe6c8ffde42d6b58251c068e89d7b0d657d4d4",
+    "signal_geometry/analysis.py": "18c12589e3fc6b84b036654a339c833eb0efc430f2fc0481f004c1652bea5ace",
+    "signal_geometry/diagnostics.py": "d18a22a0a02b71be6965d49238317c6a0daaef9db992836b05f5003eb4cc5983",
+    "signal_geometry/figure.py": "e1928e89b8b98d787a7e69a9d3063508afa1f2c1bc9a9abca28fc0864e1b088c",
+    "signal_geometry/profiles.py": "4067e85ac24cb2354728ebd1dc56b59a9ab95e18df189e8104db4d78e403f28a",
+    "signal_geometry/run.py": "755691304ca213a00f861000c692b40d13f5cf1a77cd548bd5130fc72f634106",
+    "signal_geometry/state_identity.py": "eb96d1fcf65498ba9f4dfdd1d709279f6e7f1f396fb23492da51c7da54319f8c",
+    "signal_geometry/transport.py": "2eb10f942b730354029a6b39890af51543461cca65c15ba2dde22678ab1e5a0e",
+    "xxz_tomography/geometry/storage.py": "ab0908525e1b93f6ea4c23593f2352307103009a944b5ca4e31a0322f5da80e2"
+  },
+  "output_sha256": {
+    "acquisition.json": "227979778046c500b03d5b8538d4461b197d491eaf5a8c34dad2be979d55cc4a",
+    "peaks.npz": "585d4b09fff731c4f61f6cd51084df6a1a9555273bcfe7984b5da726cad71a1e",
+    "state.json": "117aaf559ae7ef2763f39155604f3073f9d4ca05dd8b79d42eb75f5c87ebb901",
+    "diagnostics.json": "a9d18dbba7a901ba53c90c976e1e80feb575c365265c4a018d38345338b9d018",
+    "forecast.png": "ada8852ee9d04d30b68412fde2679531f2ba796c8bfb63abc30133f9c4b6967f",
+    "homogeneous.csv": "45de4b3394d0a683e9fb9824f9be394e30ec05742816b2cb57b4bd990f8be701",
+    "homogeneous_sites.csv": "8b165b0f8e992032ed0a3350cbef9f2cd5f909e79c5f488f22c82057fd1918f0",
+    "transport.csv": "db50c66cb8f3559283ef3a5b4478eecfeb3c7d7ec5959a3c1344a3a8e51c8f94",
+    "transport_sites.csv": "b5aff1b41943dc3d7c40a3beb138147d52f1b9065e1ab1ad896b93578b64907e",
+    "sensitivity.csv": "e60c4dc4ab57e463b23dcedb0a6bb348328e1f35b55df5a9292a55562c86628b"
+  }
+}

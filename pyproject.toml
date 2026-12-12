@@ -26,6 +26,7 @@ diamond-ibm-qpu = "null_cone_mosco_bridge.ibm_qpu_runner:main"
 quantumgeo-xxz = "xxz_tomography.run_geometry:main"
 quantumgeo-predict = "geometry_prediction.run:main"
 quantumgeo-phase = "phase_kick.run:main"
+quantumgeo-signals = "signal_geometry.run:main"
 
 [tool.setuptools]
 include-package-data = false
@@ -39,10 +40,12 @@ include = [
     "xxz_tomography.geometry",
     "geometry_prediction",
     "phase_kick",
+    "signal_geometry",
 ]
 
 [tool.setuptools.package-data]
 geometry_prediction = ["protocol.json"]
+signal_geometry = ["protocol.json"]
 "xxz_tomography.geometry" = ["results/raw/ring_*.npz"]
 
 [tool.ruff]

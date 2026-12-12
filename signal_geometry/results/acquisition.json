@@ -1,0 +1,739 @@
+{
+  "input_sha256": {
+    "signal_geometry/detector.py": "979b43af70dc9a0ecba53bcccaeed230b429ee8d3b7cef93fa9bc46fe2a26716",
+    "signal_geometry/acquisition.py": "d017c5c8df49e761c77726a1083ba04a623a6ec29044247d775a155ffe067065",
+    "signal_geometry/inhomogeneous.py": "ca77508f0017b2d0f1af678a2b20e69bea725919e046272ac9efb8cc4fe7dbeb",
+    "signal_geometry/spin_control.py": "0abade549059fb1c08638dcf904bfede2139dec6b0e67396b4acba54a25efee4",
+    "signal_geometry/protocol.json": "5647134d983557975f6db6edf33052fa478b128a8925be0e82f5887f74895538",
+    "signal_geometry/interacting.py": "2792282bb80c6c67ae0f32cc4de1b5e903d2a5bc1add4980f344735a42a09ff4",
+    "geometry_prediction/prediction.py": "13d3835b56763d3f6b512db7ca697c2d99fc36ddae5f9e7c404efe408d9eabd9",
+    "geometry_prediction/protocol.json": "360d75f98c42b7fb6fba66c864cecbabc5c280182b625cb30dc6cffa2ebb92b6",
+    "xxz_tomography/geometry/arrival.py": "b50862b9d2c8aa36a8ce7a4a4a9996ca8e0ade13b17cfdd3e0510a12499e63e2",
+    "xxz_tomography/geometry/entropy.py": "0f7efa951b9e0b5d318526e3f3f45ff864cc4054ebc239df60691ff35829cf70",
+    "xxz_tomography/geometry/response.py": "8cf4b4959eb88a8250359950c149c6c15649d1dc252d1cd5b4278b042797856b",
+    "xxz_tomography/geometry/settings.py": "9329ce5006ec63bd4dddb5cc3ab1fc0dade3daa1e65d75bd3b68e8e49e1da67d",
+    "xxz_tomography/geometry/spin_sector.py": "d560046c9e0651c824f1060c911c882ee8354134ddee4ef8a941113f71b7f0bc",
+    "xxz_tomography/geometry/free_ring.py": "72177b0539c02c98f793eefb46b32a50430ab8daa6723ff1d57241a74036d818",
+    "xxz_tomography/geometry/validation.py": "4a45c58d2e766845b188febf4bea5adac0d20f50bbbd5e6473701fa8de111d91",
+    "xxz_tomography/xxz.py": "13c1639cf8d442b2410b6af5af2906e0721bc3792830951194e87289a077d7fb",
+    "xxz_tomography/tomography.py": "1b81b0da4ab98b4ea6260dae762c596c3e288edde0484a179f63e282059e9db8"
+  },
+  "checks": {
+    "interacting": [
+      {
+        "size": 10,
+        "delta": 0.5,
+        "energy_error": 3.1086244689504383e-15,
+        "entropy_error": 1.3988810110276972e-14,
+        "point_error": 8.326672684688674e-15,
+        "bond_error": 2.671474153004283e-15,
+        "ground_residual": 1.817427570947174e-13,
+        "norm_error": 1.1102230246251565e-15,
+        "total_spin_error": 3.552713678800501e-15,
+        "krylov_error": 6.938893903907228e-16,
+        "bond_krylov_error": 3.191891195797325e-16
+      },
+      {
+        "size": 10,
+        "delta": 0.8,
+        "energy_error": 0.0,
+        "entropy_error": 3.597122599785507e-14,
+        "point_error": 1.16157083951407e-14,
+        "bond_error": 6.6145006138995655e-15,
+        "ground_residual": 2.2486771689610117e-13,
+        "norm_error": 0.0,
+        "total_spin_error": 3.552713678800501e-14,
+        "krylov_error": 9.454242944073599e-16,
+        "bond_krylov_error": 3.608224830031759e-16
+      },
+      {
+        "size": 12,
+        "delta": 0.5,
+        "energy_error": 6.217248937900877e-15,
+        "entropy_error": 2.042810365310288e-14,
+        "point_error": 1.404432126150823e-14,
+        "bond_error": 3.299444051307887e-15,
+        "ground_residual": 6.127799554864446e-14,
+        "norm_error": 1.5543122344752192e-15,
+        "total_spin_error": 3.41740524767431e-15,
+        "krylov_error": 1.096345236817342e-15,
+        "bond_krylov_error": 3.608224830031759e-16
+      },
+      {
+        "size": 12,
+        "delta": 0.8,
+        "energy_error": 2.6645352591003757e-15,
+        "entropy_error": 2.2648549702353193e-14,
+        "point_error": 1.049160758270773e-14,
+        "bond_error": 3.060919573361076e-15,
+        "ground_residual": 2.2003125065978215e-14,
+        "norm_error": 6.661338147750939e-16,
+        "total_spin_error": 1.0685896612017132e-15,
+        "krylov_error": 9.159339953157541e-16,
+        "bond_krylov_error": 4.163336342344337e-16
+      }
+    ],
+    "inhomogeneous": [
+      {
+        "size": 10,
+        "max_absolute_errors": {
+          "point": 3.982057739104761e-15,
+          "bond": 2.095545958979983e-15,
+          "energy": 7.16093850883226e-15,
+          "ground_energy": 3.1086244689504383e-15,
+          "uniform_point": 1.3739009929736312e-15,
+          "uniform_bond": 2.498001805406602e-16
+        },
+        "diagnostics": {
+          "gap": 0.4513456239021427,
+          "projector_error": 6.106226635438361e-16,
+          "excess_energy": 1.2944271909999145,
+          "ground_energy": -3.2360679774997894,
+          "projector_distance_to_uniform": 2.491689212505754e-15,
+          "commutator_with_uniform": 7.949231154829846e-16,
+          "spin_error": 3.3306690738754696e-16,
+          "energy_error": 1.1102230246251565e-15
+        }
+      },
+      {
+        "size": 12,
+        "max_absolute_errors": {
+          "point": 1.5591694602079542e-14,
+          "bond": 2.3141211169530607e-15,
+          "energy": 1.0935696792557792e-14,
+          "ground_energy": 4.440892098500626e-15,
+          "uniform_point": 1.27675647831893e-15,
+          "uniform_bond": 2.914335439641036e-16
+        },
+        "diagnostics": {
+          "gap": 0.39460778380397576,
+          "projector_error": 3.3306690738754696e-16,
+          "excess_energy": 1.2879011017187576,
+          "ground_energy": -3.8637033051562737,
+          "projector_distance_to_uniform": 4.309439744545283e-15,
+          "commutator_with_uniform": 3.1086969028455684e-15,
+          "spin_error": 7.424616477180734e-16,
+          "energy_error": 2.220446049250313e-15
+        }
+      }
+    ]
+  },
+  "cases": [
+    {
+      "family": "homogeneous",
+      "size": 16,
+      "delta": 0,
+      "diagnostics": {
+        "total_spin_error": 2.8449465006019636e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 16,
+      "delta": 0.5,
+      "diagnostics": {
+        "ground_residual": 2.2476940549731784e-14,
+        "norm_error": 0.0,
+        "total_spin_error": 3.969047313034935e-15,
+        "krylov_error": 1.0755285551056204e-15,
+        "bond_krylov_error": 4.371503159461554e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 16,
+      "delta": 0.8,
+      "diagnostics": {
+        "ground_residual": 1.634307565020622e-14,
+        "norm_error": 1.1102230246251565e-15,
+        "total_spin_error": 2.4147350785597155e-15,
+        "krylov_error": 9.853229343548264e-16,
+        "bond_krylov_error": 3.7816971776294395e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 18,
+      "delta": 0,
+      "diagnostics": {
+        "total_spin_error": 2.636779683484747e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 18,
+      "delta": 0.5,
+      "diagnostics": {
+        "ground_residual": 2.1890329433601937e-14,
+        "norm_error": 0.0,
+        "total_spin_error": 3.165870343657673e-15,
+        "krylov_error": 9.150666335777657e-16,
+        "bond_krylov_error": 3.0531133177191805e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 18,
+      "delta": 0.8,
+      "diagnostics": {
+        "ground_residual": 5.012736672823513e-14,
+        "norm_error": 3.1086244689504383e-15,
+        "total_spin_error": 3.2404634531246757e-15,
+        "krylov_error": 2.123301534595612e-15,
+        "bond_krylov_error": 9.159339953157541e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 20,
+      "delta": 0,
+      "diagnostics": {
+        "total_spin_error": 2.194425197110661e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 20,
+      "delta": 0.5,
+      "diagnostics": {
+        "ground_residual": 1.6817220247440662e-14,
+        "norm_error": 1.7763568394002505e-15,
+        "total_spin_error": 3.941291737419306e-15,
+        "krylov_error": 1.7468665403086447e-15,
+        "bond_krylov_error": 3.0531133177191805e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 20,
+      "delta": 0.8,
+      "diagnostics": {
+        "ground_residual": 1.0085196118517344e-12,
+        "norm_error": 2.4424906541753444e-15,
+        "total_spin_error": 7.924216838262055e-14,
+        "krylov_error": 9.43689570931383e-16,
+        "bond_krylov_error": 3.191891195797325e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 22,
+      "delta": 0,
+      "diagnostics": {
+        "total_spin_error": 2.7755575615628914e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 22,
+      "delta": 0.5,
+      "diagnostics": {
+        "ground_residual": 5.499508956731235e-13,
+        "norm_error": 2.220446049250313e-16,
+        "total_spin_error": 7.680141245192118e-14,
+        "krylov_error": 2.588207426157396e-15,
+        "bond_krylov_error": 3.920475055707584e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 22,
+      "delta": 0.8,
+      "diagnostics": {
+        "ground_residual": 3.8535167453613795e-13,
+        "norm_error": 2.4424906541753444e-15,
+        "total_spin_error": 3.835126660689525e-14,
+        "krylov_error": 1.0859368959614812e-15,
+        "bond_krylov_error": 4.891920202254596e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 24,
+      "delta": 0,
+      "diagnostics": {
+        "total_spin_error": 4.718447854656915e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 24,
+      "delta": 0.5,
+      "diagnostics": {
+        "ground_residual": 3.9747187263182507e-13,
+        "norm_error": 5.995204332975845e-15,
+        "total_spin_error": 5.175027073534011e-14,
+        "krylov_error": 5.856426454897701e-15,
+        "bond_krylov_error": 8.205242041370298e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "homogeneous",
+      "size": 24,
+      "delta": 0.8,
+      "diagnostics": {
+        "ground_residual": 8.001789434469528e-13,
+        "norm_error": 6.772360450213455e-15,
+        "total_spin_error": 1.890154699424329e-14,
+        "krylov_error": 1.9116652705264414e-15,
+        "bond_krylov_error": 5.412337245047638e-16,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 48,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.13080625846028587,
+        "projector_error": 4.440892098500626e-16,
+        "excess_energy": 1.2741490248898755,
+        "ground_energy": -15.289788298678513,
+        "projector_distance_to_uniform": 2.4672355139461974e-14,
+        "commutator_with_uniform": 2.118546330945073e-14,
+        "spin_error": 3.469446951953614e-16,
+        "energy_error": 2.4424906541753444e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 48,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.1247545750379527,
+        "projector_error": 6.661338147750939e-16,
+        "excess_energy": 1.2741490248898764,
+        "ground_energy": -15.289788298678513,
+        "projector_distance_to_uniform": 2.6396330149527778e-14,
+        "commutator_with_uniform": 2.0803169233794572e-14,
+        "spin_error": 5.273559366969494e-16,
+        "energy_error": 1.7763568394002505e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 48,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.10451747156656693,
+        "projector_error": 9.992007221626409e-16,
+        "excess_energy": 1.2741490248898764,
+        "ground_energy": -15.289788298678515,
+        "projector_distance_to_uniform": 2.6051736558329934e-14,
+        "commutator_with_uniform": 2.2137138269905526e-14,
+        "spin_error": 3.885780586188048e-16,
+        "energy_error": 2.886579864025407e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 48,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.12471389098574809,
+        "projector_error": 4.440892098500626e-16,
+        "excess_energy": 1.274393718307695,
+        "ground_energy": -15.291301069796814,
+        "projector_distance_to_uniform": 0.10966134724882029,
+        "commutator_with_uniform": 0.0277481977136727,
+        "spin_error": 5.898059818321144e-16,
+        "energy_error": 2.6645352591003757e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 50,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.12558103905862666,
+        "projector_error": 4.440892098500626e-16,
+        "excess_energy": 1.274077688792692,
+        "ground_energy": -15.92597110990865,
+        "projector_distance_to_uniform": 2.4747461007312546e-14,
+        "commutator_with_uniform": 2.2210993422800957e-14,
+        "spin_error": 5.551115123125783e-16,
+        "energy_error": 1.7763568394002505e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 50,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.11977311774683466,
+        "projector_error": 5.551115123125783e-16,
+        "excess_energy": 1.2740776887926921,
+        "ground_energy": -15.925971109908652,
+        "projector_distance_to_uniform": 2.5085507910982163e-14,
+        "commutator_with_uniform": 2.1059729801522254e-14,
+        "spin_error": 5.28656979303932e-16,
+        "energy_error": 1.7763568394002505e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 50,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.10035209315074348,
+        "projector_error": 8.881784197001252e-16,
+        "excess_energy": 1.2740776887926915,
+        "ground_energy": -15.925971109908653,
+        "projector_distance_to_uniform": 2.5001941688527127e-14,
+        "commutator_with_uniform": 2.130246166242254e-14,
+        "spin_error": 5.551115123125783e-16,
+        "energy_error": 2.886579864025407e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 50,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.11973719444432593,
+        "projector_error": 4.440892098500626e-16,
+        "excess_energy": 1.2743032532219982,
+        "ground_energy": -15.927422960060447,
+        "projector_distance_to_uniform": 0.10962298989668054,
+        "commutator_with_uniform": 0.026639761292042333,
+        "spin_error": 4.579669976578771e-16,
+        "energy_error": 2.886579864025407e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 96,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.06543816564355234,
+        "projector_error": 4.440892098500626e-16,
+        "excess_energy": 1.2734668295449731,
+        "ground_energy": -30.563203909079366,
+        "projector_distance_to_uniform": 7.533002753866441e-14,
+        "commutator_with_uniform": 5.99028195222679e-14,
+        "spin_error": 5.412337245047638e-16,
+        "energy_error": 2.4424906541753444e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 96,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.0624207191203876,
+        "projector_error": 4.996003610813204e-16,
+        "excess_energy": 1.2734668295449731,
+        "ground_energy": -30.563203909079366,
+        "projector_distance_to_uniform": 7.509759610716427e-14,
+        "commutator_with_uniform": 5.879519914325017e-14,
+        "spin_error": 4.163336342344337e-16,
+        "energy_error": 1.3322676295501878e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 96,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.05233471973777615,
+        "projector_error": 6.661338147750939e-16,
+        "excess_energy": 1.2734668295449747,
+        "ground_energy": -30.563203909079366,
+        "projector_distance_to_uniform": 7.555607311419873e-14,
+        "commutator_with_uniform": 6.36867094373861e-14,
+        "spin_error": 6.38378239159465e-16,
+        "energy_error": 2.4424906541753444e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 96,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.062415728611980664,
+        "projector_error": 5.551115123125783e-16,
+        "excess_energy": 1.2735281431937744,
+        "ground_energy": -30.563958255079235,
+        "projector_distance_to_uniform": 0.10929532297613283,
+        "commutator_with_uniform": 0.01388153120248936,
+        "spin_error": 4.996003610813204e-16,
+        "energy_error": 2.6645352591003757e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 98,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.06410315514331012,
+        "projector_error": 6.106226635438361e-16,
+        "excess_energy": 1.2734576461755256,
+        "ground_energy": -31.19971233130035,
+        "projector_distance_to_uniform": 7.804794348364429e-14,
+        "commutator_with_uniform": 6.307803872698754e-14,
+        "spin_error": 3.608224830031759e-16,
+        "energy_error": 2.4424906541753444e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 98,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.06114739918264083,
+        "projector_error": 5.551115123125783e-16,
+        "excess_energy": 1.273457646175525,
+        "ground_energy": -31.19971233130036,
+        "projector_distance_to_uniform": 7.865783395890999e-14,
+        "commutator_with_uniform": 6.099030921366405e-14,
+        "spin_error": 5.342948306008566e-16,
+        "energy_error": 1.9984014443252818e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 98,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.051267661452627324,
+        "projector_error": 6.106226635438361e-16,
+        "excess_energy": 1.2734576461755256,
+        "ground_energy": -31.19971233130036,
+        "projector_distance_to_uniform": 7.843231720738188e-14,
+        "commutator_with_uniform": 6.412852501472023e-14,
+        "spin_error": 4.3021142204224816e-16,
+        "energy_error": 2.886579864025407e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 98,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.06114270920218075,
+        "projector_error": 4.996003610813204e-16,
+        "excess_energy": 1.2735164845413025,
+        "ground_energy": -31.200451255635926,
+        "projector_distance_to_uniform": 0.10929040774097692,
+        "commutator_with_uniform": 0.013598332709186466,
+        "spin_error": 4.926614671774132e-16,
+        "energy_error": 1.5543122344752192e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 192,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.032723463252973345,
+        "projector_error": 5.551115123125783e-16,
+        "excess_energy": 1.2732963606130667,
+        "ground_energy": -61.11822530942721,
+        "projector_distance_to_uniform": 2.3019463646628677e-13,
+        "commutator_with_uniform": 1.7035843886234448e-13,
+        "spin_error": 4.996003610813204e-16,
+        "energy_error": 2.220446049250313e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.031215780915672127,
+        "projector_error": 6.97647735867527e-16,
+        "excess_energy": 1.2732963606130672,
+        "ground_energy": -61.11822530942721,
+        "projector_distance_to_uniform": 2.304769645656786e-13,
+        "commutator_with_uniform": 1.6657468959890572e-13,
+        "spin_error": 4.85722573273506e-16,
+        "energy_error": 2.6645352591003757e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.026176797963551664,
+        "projector_error": 7.771561172376096e-16,
+        "excess_energy": 1.273296360613067,
+        "ground_energy": -61.1182253094272,
+        "projector_distance_to_uniform": 2.3045331232521264e-13,
+        "commutator_with_uniform": 1.8163133664509275e-13,
+        "spin_error": 4.371503159461554e-16,
+        "energy_error": 1.9984014443252818e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 192,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.031215160001726215,
+        "projector_error": 1.1102230246251565e-15,
+        "excess_energy": 1.273311697585943,
+        "ground_energy": -61.118602228153044,
+        "projector_distance_to_uniform": 0.10920413411669443,
+        "commutator_with_uniform": 0.0069416948310258905,
+        "spin_error": 5.551115123125783e-16,
+        "energy_error": 1.3322676295501878e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 194,
+      "mode": 0,
+      "amplitude": 0.0,
+      "diagnostics": {
+        "gap": 0.032386137605002974,
+        "projector_error": 7.771561172376096e-16,
+        "excess_energy": 1.2732951951544709,
+        "ground_energy": -61.754816964991846,
+        "projector_distance_to_uniform": 2.278664967116344e-13,
+        "commutator_with_uniform": 1.713438082571082e-13,
+        "spin_error": 4.371503159461554e-16,
+        "energy_error": 1.3322676295501878e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 194,
+      "mode": 1,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.030894005417002546,
+        "projector_error": 8.881784197001252e-16,
+        "excess_energy": 1.2732951951544706,
+        "ground_energy": -61.754816964991846,
+        "projector_distance_to_uniform": 2.276345970780368e-13,
+        "commutator_with_uniform": 1.6834078256275392e-13,
+        "spin_error": 4.579669976578771e-16,
+        "energy_error": 1.9984014443252818e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 194,
+      "mode": 1,
+      "amplitude": 0.6,
+      "diagnostics": {
+        "gap": 0.02590699785395869,
+        "projector_error": 6.661338147750939e-16,
+        "excess_energy": 1.2732951951544715,
+        "ground_energy": -61.75481696499185,
+        "projector_distance_to_uniform": 2.2758170880122676e-13,
+        "commutator_with_uniform": 1.8217140704693957e-13,
+        "spin_error": 4.0245584642661925e-16,
+        "energy_error": 2.4424906541753444e-15,
+        "prefix_error": 0.0
+      }
+    },
+    {
+      "family": "transport",
+      "size": 194,
+      "mode": 2,
+      "amplitude": 0.3,
+      "diagnostics": {
+        "gap": 0.030893403528416248,
+        "projector_error": 7.771561172376096e-16,
+        "excess_energy": 1.2733102175881854,
+        "ground_energy": -61.755189996237874,
+        "projector_distance_to_uniform": 0.10920351105348139,
+        "commutator_with_uniform": 0.0068701372550814075,
+        "spin_error": 6.696032617270475e-16,
+        "energy_error": 1.3322676295501878e-15,
+        "prefix_error": 0.0
+      }
+    }
+  ],
+  "runtime": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  },
+  "layout": "case index + probe, variant × [peak time, confirmation index, peak height] × site",
+  "variants": [
+    [
+      1e-05,
+      1
+    ],
+    [
+      1e-05,
+      2
+    ],
+    [
+      0.0001,
+      1
+    ],
+    [
+      0.0001,
+      2
+    ],
+    [
+      0.001,
+      1
+    ],
+    [
+      0.001,
+      2
+    ]
+  ],
+  "peaks_sha256": "585d4b09fff731c4f61f6cd51084df6a1a9555273bcfe7984b5da726cad71a1e"
+}

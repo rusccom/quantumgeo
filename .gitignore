@@ -27,6 +27,7 @@ dm_paper/novelty/*.pdf
 # Local large intermediates and reports containing workstation paths
 *.npz
 !xxz_tomography/geometry/results/raw/*.npz
+!signal_geometry/results/peaks.npz
 ngc2403_evolution_check/results/height_gravity_controls.json
 ngc2403_evolution_check/results/height_receiver_controls.json
 ngc2403_evolution_check/results/kernel_n*_outer12p0_*.json

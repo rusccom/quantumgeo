@@ -1,0 +1,171 @@
+{
+  "note": "Дополнительный анализ после основного сравнения. Группировка по точкам, без изменения критерия. Пропуски не заполняются. Ошибки времени даны в ℏ/J₀.",
+  "illustration": [
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "point",
+      "r": 72,
+      "observed": 51.015518603867804,
+      "peak": 0.008791662033496305,
+      "calibration_radius": false,
+      "path_gap": 0.5748317418086712,
+      "weighted_distance": 51.02019098295947,
+      "arc": 72.05380308712215,
+      "chord": 63.47095728197861,
+      "weighted": 51.027811326910765,
+      "mirror": 102.68622776665396
+    },
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "point",
+      "r": -72,
+      "observed": 102.41890840927793,
+      "peak": 0.008026912244749532,
+      "calibration_radius": false,
+      "path_gap": 0.1452904850519354,
+      "weighted_distance": 102.56514179376776,
+      "arc": 72.05380308712215,
+      "chord": 63.47095728197861,
+      "weighted": 102.68622776665384,
+      "mirror": 51.02781132691087
+    },
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "bond",
+      "r": 72,
+      "observed": 50.7426356060606,
+      "peak": 0.008533772787061758,
+      "calibration_radius": false,
+      "path_gap": 0.5760179682265986,
+      "weighted_distance": 50.87784381280817,
+      "arc": 71.85506414477541,
+      "chord": 63.27221833963188,
+      "weighted": 50.686411866336265,
+      "mirror": 102.13364500597547
+    },
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "bond",
+      "r": -72,
+      "observed": 102.70871061990593,
+      "peak": 0.008639723616678951,
+      "calibration_radius": false,
+      "path_gap": 0.14209193883591512,
+      "weighted_distance": 102.9489673396902,
+      "arc": 71.85506414477541,
+      "chord": 63.27221833963188,
+      "weighted": 102.87215928338368,
+      "mirror": 50.9850024234349
+    },
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "energy",
+      "r": 72,
+      "observed": 56.72103143829983,
+      "peak": 0.02010142025949639,
+      "calibration_radius": false,
+      "path_gap": 0.5748317418086712,
+      "weighted_distance": 51.02019098295947,
+      "arc": 78.12693864630803,
+      "chord": 69.5440928411645,
+      "weighted": 57.10094688609665,
+      "mirror": 108.75936332583984
+    },
+    {
+      "size": 192,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "energy",
+      "r": -72,
+      "observed": 111.4115771075632,
+      "peak": 0.014255462253859501,
+      "calibration_radius": false,
+      "path_gap": 0.1452904850519354,
+      "weighted_distance": 102.56514179376776,
+      "arc": 78.12693864630803,
+      "chord": 69.5440928411645,
+      "weighted": 108.75936332583973,
+      "mirror": 57.10094688609676
+    }
+  ],
+  "close": "Модуль разности двух сумм 1/J, делённый на их сумму, не больше выбранного порога.",
+  "path_gap_threshold": 0.05,
+  "by_path_gap": [
+    {
+      "channel": "point",
+      "close": {
+        "total": 49,
+        "recorded": 49,
+        "median_absolute": 1.194284806118823,
+        "rmse": 2.6175288215887766
+      },
+      "other": {
+        "total": 299,
+        "recorded": 299,
+        "median_absolute": 0.0725620366329931,
+        "rmse": 0.47615166548389426
+      }
+    },
+    {
+      "channel": "bond",
+      "close": {
+        "total": 49,
+        "recorded": 49,
+        "median_absolute": 0.28648261241252726,
+        "rmse": 0.8943275414235509
+      },
+      "other": {
+        "total": 299,
+        "recorded": 299,
+        "median_absolute": 0.06247400081630339,
+        "rmse": 0.18525624180735417
+      }
+    },
+    {
+      "channel": "energy",
+      "close": {
+        "total": 49,
+        "recorded": 48,
+        "median_absolute": 5.6847786248125445,
+        "rmse": 8.963484089865306
+      },
+      "other": {
+        "total": 299,
+        "recorded": 299,
+        "median_absolute": 0.5462907301082041,
+        "rmse": 2.4984866768330796
+      }
+    }
+  ],
+  "extended": [
+    {
+      "size": 50,
+      "mode": 1,
+      "amplitude": 0.6,
+      "channel": "energy",
+      "r": -16,
+      "observed": null,
+      "peak": null,
+      "calibration_radius": false,
+      "path_gap": 0.027226055714581317,
+      "weighted_distance": 30.399185758919337,
+      "arc": 19.85831591901116,
+      "chord": 18.85303889021552,
+      "weighted": 34.42858397836451,
+      "mirror": 15.238616649278727,
+      "original_end": 50.0,
+      "extended_end": 100.0,
+      "extended_peak_time": 51.30522511506692
+    }
+  ]
+}

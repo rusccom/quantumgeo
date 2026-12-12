@@ -1,0 +1,210 @@
+{
+  "argument": {
+    "sector": "Чётное L ≥ 4, N=L/2, δ=π/L, Jⱼ=1+α sin(2δ(j+½)), |α|<1. На замыкающей связи фермионный знак (−1)^(N−1). Поэтому k=(2n+1)δ при чётном N и k=2nδ при нечётном N. Уровни ±π/2 лежат посередине между соседними k.",
+    "blocks": "Из переходов Jⱼ/2 между соседями в базисе Фурье получаем hₖₖ=cos k. Гармоника m=1 связывает только k и k±2δ с модулем элемента |α cos(k±δ)|/2. У переходов через ±π/2 он равен нулю. Подпространства cos k<0 и cos k>0 инвариантны.",
+    "bound": "Оба cos(k±δ) имеют знак cos k или равны нулю. Сумма модулей вне диагонали строки равна |α| cos δ |cos k| < |cos k|. По теореме Гершгорина блоки сохраняют знаки. Из min |cos k|=sin δ следует ε[N]−ε[N−1] ≥ 2(1−|α| cos δ) sin δ при нумерации с нуля.",
+    "state": "Все N занятых мод образуют прежнее отрицательное подпространство. Поэтому P=P₀, основное состояние в этом секторе сохраняется с точностью до общей фазы. Совпадение динамики из этого не следует.",
+    "control": "Для m=2 сдвиг равен ±4δ. Доказательство для первой гармоники на этот случай не распространяется. Обе нормы в таблицах вычислены по Фробениусу."
+  },
+  "sources": [
+    {
+      "reference": "H. Katsura (2011), Exact ground state of the sine-square deformed XY spin chain",
+      "url": "https://arxiv.org/abs/1104.1721"
+    },
+    {
+      "reference": "I. Maruyama, H. Katsura, T. Hikihara (2011), Sine-square deformation of free fermion systems in one and higher dimensions",
+      "url": "https://arxiv.org/abs/1108.2973"
+    }
+  ],
+  "projector_tolerance": 1e-09,
+  "criterion": "||P−P₀||_F < projector_tolerance. Щель и ||[h,P₀]||_F приведены отдельно.",
+  "first_harmonic": {
+    "count": 12,
+    "within_tolerance_count": 12,
+    "all_within_tolerance": true,
+    "min_projector_distance": 2.5001941688527127e-14,
+    "max_projector_distance": 2.304769645656786e-13,
+    "max_commutator": 1.8217140704693957e-13,
+    "rows": [
+      {
+        "size": 48,
+        "amplitude": 0.3,
+        "gap": 0.1247545750379527,
+        "projector_distance": 2.6396330149527778e-14,
+        "commutator": 2.0803169233794572e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.09164840079427064,
+        "gap_margin": 0.03310617424368206
+      },
+      {
+        "size": 48,
+        "amplitude": 0.6,
+        "gap": 0.10451747156656693,
+        "projector_distance": 2.6051736558329934e-14,
+        "commutator": 2.2137138269905526e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.05249054312825517,
+        "gap_margin": 0.05202692843831176
+      },
+      {
+        "size": 50,
+        "amplitude": 0.3,
+        "gap": 0.11977311774683466,
+        "projector_distance": 2.5085507910982163e-14,
+        "commutator": 2.1059729801522254e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.08798106898933547,
+        "gap_margin": 0.03179204875749919
+      },
+      {
+        "size": 50,
+        "amplitude": 0.6,
+        "gap": 0.10035209315074348,
+        "projector_distance": 2.5001941688527127e-14,
+        "commutator": 2.130246166242254e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.0503810989200442,
+        "gap_margin": 0.04997099423069928
+      },
+      {
+        "size": 96,
+        "amplitude": 0.3,
+        "gap": 0.0624207191203876,
+        "projector_distance": 7.509759610716427e-14,
+        "commutator": 5.879519914325017e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.045817226874509356,
+        "gap_margin": 0.016603492245878246
+      },
+      {
+        "size": 96,
+        "amplitude": 0.6,
+        "gap": 0.05233471973777615,
+        "projector_distance": 7.555607311419873e-14,
+        "commutator": 6.36867094373861e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.026196288105466443,
+        "gap_margin": 0.026138431632309705
+      },
+      {
+        "size": 98,
+        "amplitude": 0.3,
+        "gap": 0.06114739918264083,
+        "projector_distance": 7.865783395890999e-14,
+        "commutator": 6.099030921366405e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.04488208914909647,
+        "gap_margin": 0.01626531003354436
+      },
+      {
+        "size": 98,
+        "amplitude": 0.6,
+        "gap": 0.051267661452627324,
+        "projector_distance": 7.843231720738188e-14,
+        "commutator": 6.412852501472023e-14,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.02566102315488259,
+        "gap_margin": 0.025606638297744733
+      },
+      {
+        "size": 192,
+        "amplitude": 0.3,
+        "gap": 0.031215780915672127,
+        "projector_distance": 2.304769645656786e-13,
+        "commutator": 1.6657468959890572e-13,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.02290773840644072,
+        "gap_margin": 0.008308042509231409
+      },
+      {
+        "size": 192,
+        "amplitude": 0.6,
+        "gap": 0.026176797963551664,
+        "projector_distance": 2.3045331232521264e-13,
+        "commutator": 1.8163133664509275e-13,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.013092013559907878,
+        "gap_margin": 0.013084784403643785
+      },
+      {
+        "size": 194,
+        "amplitude": 0.3,
+        "gap": 0.030894005417002546,
+        "projector_distance": 2.276345970780368e-13,
+        "commutator": 1.6834078256275392e-13,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.02267157022899623,
+        "gap_margin": 0.008222435188006316
+      },
+      {
+        "size": 194,
+        "amplitude": 0.6,
+        "gap": 0.02590699785395869,
+        "projector_distance": 2.2758170880122676e-13,
+        "commutator": 1.8217140704693957e-13,
+        "within_tolerance": true,
+        "gap_lower_bound": 0.01295700285298946,
+        "gap_margin": 0.012949995000969229
+      }
+    ],
+    "min_gap_margin": 0.008222435188006316
+  },
+  "second_harmonic": {
+    "count": 6,
+    "within_tolerance_count": 0,
+    "all_within_tolerance": false,
+    "min_projector_distance": 0.10920351105348139,
+    "max_projector_distance": 0.10966134724882029,
+    "max_commutator": 0.0277481977136727,
+    "rows": [
+      {
+        "size": 48,
+        "amplitude": 0.3,
+        "gap": 0.12471389098574809,
+        "projector_distance": 0.10966134724882029,
+        "commutator": 0.0277481977136727,
+        "within_tolerance": false
+      },
+      {
+        "size": 50,
+        "amplitude": 0.3,
+        "gap": 0.11973719444432593,
+        "projector_distance": 0.10962298989668054,
+        "commutator": 0.026639761292042333,
+        "within_tolerance": false
+      },
+      {
+        "size": 96,
+        "amplitude": 0.3,
+        "gap": 0.062415728611980664,
+        "projector_distance": 0.10929532297613283,
+        "commutator": 0.01388153120248936,
+        "within_tolerance": false
+      },
+      {
+        "size": 98,
+        "amplitude": 0.3,
+        "gap": 0.06114270920218075,
+        "projector_distance": 0.10929040774097692,
+        "commutator": 0.013598332709186466,
+        "within_tolerance": false
+      },
+      {
+        "size": 192,
+        "amplitude": 0.3,
+        "gap": 0.031215160001726215,
+        "projector_distance": 0.10920413411669443,
+        "commutator": 0.0069416948310258905,
+        "within_tolerance": false
+      },
+      {
+        "size": 194,
+        "amplitude": 0.3,
+        "gap": 0.030893403528416248,
+        "projector_distance": 0.10920351105348139,
+        "commutator": 0.0068701372550814075,
+        "within_tolerance": false
+      }
+    ]
+  }
+}
