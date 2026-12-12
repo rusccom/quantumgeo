@@ -1,0 +1,560 @@
+{
+  "hypothesis_supported_on_all_sizes": true,
+  "full_spin_absolute_errors": [
+    {
+      "size": 10,
+      "energy": 1.3322676295501878e-15,
+      "entropy": 1.7763568394002505e-15,
+      "response": 1.5265566588595902e-15
+    },
+    {
+      "size": 12,
+      "energy": 4.440892098500626e-16,
+      "entropy": 2.220446049250313e-15,
+      "response": 2.706168622523819e-15
+    }
+  ],
+  "entropy": [
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.7860405257569264,
+      "arc_slope": 0.29624159797988353,
+      "arc_rmse": 0.0381934393723119,
+      "chord_intercept": 0.7247565109320002,
+      "chord_slope": 0.33393581536057176,
+      "chord_rmse": 0.00012855939089523826,
+      "size": 48,
+      "n_near": 7,
+      "n_far": 7
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.7922904574959566,
+      "arc_slope": 0.2944184182314325,
+      "arc_rmse": 0.03439771808431163,
+      "chord_intercept": 0.7249727205754946,
+      "chord_slope": 0.33383012779839644,
+      "chord_rmse": 9.60630907283843e-05,
+      "size": 50,
+      "n_near": 6,
+      "n_far": 6
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8137338362969051,
+      "arc_slope": 0.29564935619379057,
+      "arc_rmse": 0.0376069960842675,
+      "chord_intercept": 0.7256739648154128,
+      "chord_slope": 0.33347103233937603,
+      "chord_rmse": 2.808931046063739e-05,
+      "size": 96,
+      "n_near": 13,
+      "n_far": 13
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8173832049617893,
+      "arc_slope": 0.29476994281403524,
+      "arc_rmse": 0.03570202402023706,
+      "chord_intercept": 0.725705032006809,
+      "chord_slope": 0.3334594977694388,
+      "chord_rmse": 2.4604271375526028e-05,
+      "size": 98,
+      "n_near": 12,
+      "n_far": 12
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8406964742846547,
+      "arc_slope": 0.29545000242048963,
+      "arc_rmse": 0.03734373754860432,
+      "chord_intercept": 0.7259479971243733,
+      "chord_slope": 0.33336691514705313,
+      "chord_rmse": 6.771454272927741e-06,
+      "size": 192,
+      "n_near": 25,
+      "n_far": 25
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8428106251750934,
+      "arc_slope": 0.2950135585626887,
+      "arc_rmse": 0.036387165119080404,
+      "chord_intercept": 0.7259527621721091,
+      "chord_slope": 0.33336550210852195,
+      "chord_rmse": 6.344161054439414e-06,
+      "size": 194,
+      "n_near": 24,
+      "n_far": 24
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8673604374419435,
+      "arc_slope": 0.2953699532280694,
+      "arc_rmse": 0.037217442233614624,
+      "chord_intercept": 0.7260317391226235,
+      "chord_slope": 0.3333416535227507,
+      "chord_rmse": 1.6708690815458745e-06,
+      "size": 384,
+      "n_near": 49,
+      "n_far": 49
+    },
+    {
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "chord",
+      "arc_intercept": 0.8685661779142176,
+      "arc_slope": 0.29515211798806124,
+      "arc_rmse": 0.036737933044561445,
+      "chord_intercept": 0.7260324542550152,
+      "chord_slope": 0.33334147736593783,
+      "chord_rmse": 1.6175094377815393e-06,
+      "size": 386,
+      "n_near": 48,
+      "n_far": 48
+    }
+  ],
+  "time_primary": [
+    {
+      "size": 48,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.8056919322455667,
+      "arc_slope": 0.9779241897340938,
+      "arc_rmse": 0.062229304136151756,
+      "chord_intercept": -2.9383836094062095,
+      "chord_slope": 1.1803794916509442,
+      "chord_rmse": 2.4162333666003626,
+      "from_entropy_intercept": -2.922032694022461,
+      "from_entropy_slope": 0.13345841001327205,
+      "from_entropy_rmse": 2.418747772436245
+    },
+    {
+      "size": 50,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.7825265067494425,
+      "arc_slope": 0.9756698525864069,
+      "arc_rmse": 0.09754312997414713,
+      "chord_intercept": -3.030056798651304,
+      "chord_slope": 1.1823590256293541,
+      "chord_rmse": 2.3780167273094883,
+      "from_entropy_intercept": -3.015255298875143,
+      "from_entropy_slope": 0.13370884186701146,
+      "from_entropy_rmse": 2.3800450448490356
+    },
+    {
+      "size": 96,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.858694453444476,
+      "arc_slope": 0.9818330618945145,
+      "arc_rmse": 0.06219903692600647,
+      "chord_intercept": -4.145094797139436,
+      "chord_slope": 1.1845343848247554,
+      "chord_rmse": 4.925215415086213,
+      "from_entropy_intercept": -4.137479916093323,
+      "from_entropy_slope": 0.13409224252825316,
+      "from_entropy_rmse": 4.926278325643648
+    },
+    {
+      "size": 98,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.8594955003782863,
+      "arc_slope": 0.9818713619870804,
+      "arc_rmse": 0.05086548412055049,
+      "chord_intercept": -4.264122818480496,
+      "chord_slope": 1.1870595927338976,
+      "chord_rmse": 4.765438679865924,
+      "from_entropy_intercept": -4.2568105436755,
+      "from_entropy_slope": 0.13438103076838936,
+      "from_entropy_rmse": 4.766413851513531
+    },
+    {
+      "size": 192,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.9763791955270291,
+      "arc_slope": 0.986496570002643,
+      "arc_rmse": 0.08950156211804033,
+      "chord_intercept": -6.583756973853751,
+      "chord_slope": 1.1899029128364929,
+      "chord_rmse": 9.8073470938815,
+      "from_entropy_intercept": -6.580000967121673,
+      "from_entropy_slope": 0.1347381677099328,
+      "from_entropy_rmse": 9.807860475020357
+    },
+    {
+      "size": 194,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -1.9800513526984462,
+      "arc_slope": 0.9865875045076893,
+      "arc_rmse": 0.09698740524541984,
+      "chord_intercept": -6.706180839623515,
+      "chord_slope": 1.1912773906050236,
+      "chord_rmse": 9.658188931422004,
+      "from_entropy_intercept": -6.702497418002915,
+      "from_entropy_slope": 0.1348941675132538,
+      "from_entropy_rmse": 9.658681334979413
+    },
+    {
+      "size": 384,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -2.1779118558186314,
+      "arc_slope": 0.9905375124273875,
+      "arc_rmse": 0.13754615862112984,
+      "chord_intercept": -11.4435367229562,
+      "chord_slope": 1.1946508708541008,
+      "chord_rmse": 19.58473564838108,
+      "from_entropy_intercept": -11.44166198069528,
+      "from_entropy_slope": 0.13528521979760083,
+      "from_entropy_rmse": 19.58499040416506
+    },
+    {
+      "size": 386,
+      "probe": "bond",
+      "reference": "local",
+      "fraction": 0.25,
+      "window": 0.75,
+      "stride": 2,
+      "primary": true,
+      "missing_near": 0,
+      "missing_far": 0,
+      "winner": "arc",
+      "arc_intercept": -2.1811554639498123,
+      "arc_slope": 0.9905778764973119,
+      "arc_rmse": 0.13721375249414292,
+      "chord_intercept": -11.56570972687737,
+      "chord_slope": 1.1953385172094044,
+      "chord_rmse": 19.42940594993483,
+      "from_entropy_intercept": -11.563853038429718,
+      "from_entropy_slope": 0.13536313586793344,
+      "from_entropy_rmse": 19.429655496040876
+    }
+  ],
+  "sensitivity_counts": [
+    {
+      "probe": "bond",
+      "reference": "common",
+      "total": 144,
+      "outcomes": {
+        "arc": 144
+      }
+    },
+    {
+      "probe": "bond",
+      "reference": "local",
+      "total": 144,
+      "outcomes": {
+        "arc": 132,
+        "chord": 12
+      }
+    },
+    {
+      "probe": "point",
+      "reference": "common",
+      "total": 144,
+      "outcomes": {
+        "arc": 144
+      }
+    },
+    {
+      "probe": "point",
+      "reference": "local",
+      "total": 144,
+      "outcomes": {
+        "arc": 142,
+        "chord": 2
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "size": 48,
+      "max_total_spin_response": 1.5595164049031496e-15,
+      "point_antipode_peak": 2.9279270967871016e-30,
+      "bond_antipode_peak": 0.050851259894839726
+    },
+    {
+      "size": 50,
+      "max_total_spin_response": 1.3739009929736312e-15,
+      "point_antipode_peak": 0.124175253193313,
+      "bond_antipode_peak": 0.052428059352627454
+    },
+    {
+      "size": 96,
+      "max_total_spin_response": 1.0189874118105013e-15,
+      "point_antipode_peak": 6.844122407863558e-30,
+      "bond_antipode_peak": 0.03544552230223585
+    },
+    {
+      "size": 98,
+      "max_total_spin_response": 2.095545958979983e-15,
+      "point_antipode_peak": 0.08098793776426402,
+      "bond_antipode_peak": 0.03620975791973998
+    },
+    {
+      "size": 192,
+      "max_total_spin_response": 8.916478666520788e-16,
+      "point_antipode_peak": 9.25032176997291e-30,
+      "bond_antipode_peak": 0.023883883643718018
+    },
+    {
+      "size": 194,
+      "max_total_spin_response": 1.124100812432971e-15,
+      "point_antipode_peak": 0.052122523270319195,
+      "bond_antipode_peak": 0.024236984115679032
+    },
+    {
+      "size": 384,
+      "max_total_spin_response": 1.6523241108679088e-15,
+      "point_antipode_peak": 2.732954809832533e-29,
+      "bond_antipode_peak": 0.015719630909915353
+    },
+    {
+      "size": 386,
+      "max_total_spin_response": 7.450637329320386e-16,
+      "point_antipode_peak": 0.0332665625990141,
+      "bond_antipode_peak": 0.015876756194967714
+    }
+  ],
+  "same_ground_state": {
+    "argument": {
+      "states": "Одночастичные моды обеих моделей при общей границе — плоские волны. На этих сетках cos k ≠ 0 и cos k + cos(3k)/3 = 4 cos³ k / 3 имеет тот же знак. При половинном заполнении заняты те же моды. Основные состояния совпадают с точностью до общей фазы, поэтому совпадают все их энтропии.",
+      "observable": "Для плотности при q=2π/L ровно один переход из занятой в пустую моду соединяет k=−π/2±π/L. Разности энергий равны 2 sin(π/L) и (8/3) sin³(π/L).",
+      "result": "Отношение полупериодов равно 3/(4 sin²(π/L)) и растёт как L². Одной сменой единицы времени на всех размерах спектры не совместить.",
+      "scope": "Две конечнодальние модели свободных фермионов. Во второй есть переходы через три узла и нулевая производная дисперсии на уровне Ферми. Период моды не измеряет предельную скорость фронта. Ограничение на линейную дисперсию здесь не принято.",
+      "related": "https://arxiv.org/abs/2104.10913"
+    },
+    "rings": [
+      {
+        "size": 48,
+        "same_projector": true,
+        "linear_frequency": 0.1308062584602851,
+        "cubic_frequency": 0.0007460437828678557,
+        "half_period_ratio": 175.33321966367004,
+        "max_relative_error": 7.607248164731573e-13
+      },
+      {
+        "size": 50,
+        "same_projector": true,
+        "linear_frequency": 0.12558103905862605,
+        "cubic_frequency": 0.0006601626681436434,
+        "half_period_ratio": 190.22741684523902,
+        "max_relative_error": 3.2862601528904634e-14
+      },
+      {
+        "size": 96,
+        "same_projector": true,
+        "linear_frequency": 0.06543816564355265,
+        "cubic_frequency": 9.34054238446308e-05,
+        "half_period_ratio": 700.5820748953672,
+        "max_relative_error": 6.265987728681921e-12
+      },
+      {
+        "size": 98,
+        "same_projector": true,
+        "linear_frequency": 0.06410315514331008,
+        "cubic_frequency": 8.780453818857392e-05,
+        "half_period_ratio": 730.0665371719008,
+        "max_relative_error": 6.8237637762536e-12
+      },
+      {
+        "size": 192,
+        "same_projector": true,
+        "linear_frequency": 0.03272346325297286,
+        "cubic_frequency": 1.1680368027629229e-05,
+        "half_period_ratio": 2801.578098872177,
+        "max_relative_error": 5.0616288937987974e-11
+      },
+      {
+        "size": 194,
+        "same_projector": true,
+        "linear_frequency": 0.03238613760500301,
+        "cubic_frequency": 1.1322862037220494e-05,
+        "half_period_ratio": 2860.2430638599453,
+        "max_relative_error": 2.6295188249036983e-11
+      },
+      {
+        "size": 384,
+        "same_projector": true,
+        "linear_frequency": 0.016362279207874794,
+        "cubic_frequency": 1.4601925993999731e-06,
+        "half_period_ratio": 11205.562344719752,
+        "max_relative_error": 6.23945339839338e-14
+      },
+      {
+        "size": 386,
+        "same_projector": true,
+        "linear_frequency": 0.016277502435945515,
+        "cubic_frequency": 1.4376132018330268e-06,
+        "half_period_ratio": 11322.58831178714,
+        "max_relative_error": 4.725109192804666e-13
+      }
+    ]
+  },
+  "post_hoc": {
+    "short_window": [
+      {
+        "size": 48,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.36939838831726135,
+        "far_peaks_after_L_minus_r": 1
+      },
+      {
+        "size": 50,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.269177421011225,
+        "far_peaks_after_L_minus_r": 1
+      },
+      {
+        "size": 96,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.10134115606200567,
+        "far_peaks_after_L_minus_r": 1
+      },
+      {
+        "size": 98,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.0,
+        "far_peaks_after_L_minus_r": 0
+      },
+      {
+        "size": 192,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.0,
+        "far_peaks_after_L_minus_r": 0
+      },
+      {
+        "size": 194,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.11505310223463994,
+        "far_peaks_after_L_minus_r": 1
+      },
+      {
+        "size": 384,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.0,
+        "far_peaks_after_L_minus_r": 0
+      },
+      {
+        "size": 386,
+        "winner": "arc",
+        "window": 0.5,
+        "max_time_change": 0.03574866050192327,
+        "far_peaks_after_L_minus_r": 1
+      }
+    ],
+    "exception_peaks": "Для вариантов с выигрышем хорды указаны первые локальные максимумы выше 1% максимума в окне. Эти дополнительные проверки не меняют критерий."
+  },
+  "limitations": [
+    "Ошибки строки S измерены в натах, t в единицах ℏ/J. Сравнение только внутри строки.",
+    "from_entropy использует измеренную S и на дальних участках. Этот условный прогноз времени не участвует в выборе между дугой и хордой.",
+    "Разные пороги и сетки относятся к одним и тем же кольцам. Доли побед не являются p-значениями.",
+    "Время отсчитывается по максимуму во всём окне. Поздние пики могут изменить порог. Это не измерение предельной скорости и не детектор реального времени.",
+    "Сравниваются два заданных профиля. Универсальность метрики и происхождение гравитации не проверены."
+  ],
+  "input_sha256": {
+    "geometry_prediction/__init__.py": "3aced492d00d59826f7d3b32a14d2e81b44d07671121a7559b6fe47e0ea2f7d5",
+    "geometry_prediction/dispersion.py": "b27ae640baecc0ea93410f45e40b7d8613bb677ccc57a2ff82e1c2689bd12f5f",
+    "geometry_prediction/figure.py": "675c6f07fdcf3251f0fb800dcc02118e93de79d91f461981183f3d65555d5f2b",
+    "geometry_prediction/measurements.py": "2adead5c6c51cb10f493642c595fe06f71692e353562530f6ae369ff7633c467",
+    "geometry_prediction/prediction.py": "13d3835b56763d3f6b512db7ca697c2d99fc36ddae5f9e7c404efe408d9eabd9",
+    "geometry_prediction/protocol.json": "360d75f98c42b7fb6fba66c864cecbabc5c280182b625cb30dc6cffa2ebb92b6",
+    "geometry_prediction/reporting.py": "0c6163a9ea39ced629df0926a9a15ef70df75b04af1580a39ace227556d3cb7d",
+    "geometry_prediction/run.py": "7b85417e0c2c29cc3f6961494d8644df1a8365602667dd67b020c5fb110fed27",
+    "geometry_prediction/thresholds.py": "badbd732b54c9ae8c03ffe44fdb569303754d57e9de73b8f89fd1544385766f3",
+    "xxz_tomography/geometry/arrival.py": "b50862b9d2c8aa36a8ce7a4a4a9996ca8e0ade13b17cfdd3e0510a12499e63e2",
+    "xxz_tomography/geometry/entropy.py": "0f7efa951b9e0b5d318526e3f3f45ff864cc4054ebc239df60691ff35829cf70",
+    "xxz_tomography/geometry/free_ring.py": "72177b0539c02c98f793eefb46b32a50430ab8daa6723ff1d57241a74036d818",
+    "xxz_tomography/geometry/settings.py": "9329ce5006ec63bd4dddb5cc3ab1fc0dade3daa1e65d75bd3b68e8e49e1da67d",
+    "xxz_tomography/geometry/storage.py": "ab0908525e1b93f6ea4c23593f2352307103009a944b5ca4e31a0322f5da80e2",
+    "xxz_tomography/geometry/validation.py": "4a45c58d2e766845b188febf4bea5adac0d20f50bbbd5e6473701fa8de111d91",
+    "xxz_tomography/tomography.py": "1b81b0da4ab98b4ea6260dae762c596c3e288edde0484a179f63e282059e9db8",
+    "xxz_tomography/xxz.py": "13c1639cf8d442b2410b6af5af2906e0721bc3792830951194e87289a077d7fb"
+  },
+  "output_sha256": {
+    "profiles.csv": "0f4ba2814f0261b53d14a50c3d84ee0336651f2d0ccb72d292c54b40d086d3db",
+    "timing.csv": "303b019f5c8aa15cd66dcd63c7b6191c7496f99525aa80606b49e809db44a119",
+    "exceptions.csv": "4869ef8a5171bfc86825badfacf252509a1fa3595b8d4667e393d03babb51734",
+    "prediction.png": "14ed4891a0da9ca85b138c0691a56ee18483dc17f23e89619d90b9e0fa88e8b3"
+  },
+  "runtime": {
+    "python": "3.13.2",
+    "numpy": "2.2.6",
+    "scipy": "1.17.1"
+  }
+}
