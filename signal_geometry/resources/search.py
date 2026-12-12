@@ -4,7 +4,7 @@ import numpy as np
 from scipy.special import betaincinv
 
 from . import envelope
-from .design import ERROR, PLAN, layout, scenarios, selections, visibility
+from .design import ERROR, PLAN, layout, selections, visibility
 
 K = np.arange(1, (PLAN["max_copies"] + 1) // 2 + 1)
 CUTS = 2 * betaincinv(K, K, PLAN["target"]) - 1
@@ -65,10 +65,10 @@ def costs(times, contrast, grid, scenario):
     return times, counts, price, lower
 
 
-def review(times, contrast, grid):
+def review(times, contrast, grid, cases):
     results = []
     refine = np.zeros(len(times) - 1, dtype=bool)
-    for name, scenario in scenarios():
+    for name, scenario in cases:
         arrays = costs(times, contrast, grid, scenario)
         for group, cols in selections(grid, name):
             row, active = candidate(arrays, grid, cols)
@@ -77,12 +77,13 @@ def review(times, contrast, grid):
     return results, refine
 
 
-def solve(size):
+def solve(size, scenarios):
     grid = layout(size)
+    cases = tuple(scenarios)
     times = np.arange(0., size / 2 + PLAN["initial_step"] / 2, PLAN["initial_step"])
     contrast = np.array([envelope.at(size, t) for t in times])
     for iteration in range(32):
-        rows, refine = review(times, contrast, grid)
+        rows, refine = review(times, contrast, grid, cases)
         if not refine.any():
             stats = dict(size=size, samples=len(times), splits=iteration, min_step=float(np.min(np.diff(times))))
             return rows, stats

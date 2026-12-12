@@ -14,11 +14,13 @@ from xxz_tomography.geometry.storage import write_json
 from ..active.parity.run import inputs as active_inputs
 from . import argument, figure, modes, plans, search, validation
 from .design import BASE, ERROR, PLAN, scenarios
+from .grouped import figure as comparison
+from .grouped import report as grouped
 
 
 def inputs():
     base = Path(__file__).resolve().parent
-    files = [*base.glob("*.py"), base / "protocol.json"]
+    files = [*base.rglob("*.py"), *base.rglob("protocol.json")]
     own = {f.relative_to(base.parents[1]).as_posix(): digest(f) for f in sorted(files)}
     return {**active_inputs(), **own}
 
@@ -26,7 +28,7 @@ def inputs():
 def collect():
     results = dict(plans=[], grid=[], fixed=[], perfect=[])
     for size in PLAN["sizes"]:
-        rows, stats = search.solve(size)
+        rows, stats = search.solve(size, scenarios())
         results["grid"].append(stats)
         results["plans"].extend(plans.realize(size, r) for r in rows)
         results["fixed"].extend(validation.previous(size))
@@ -59,12 +61,14 @@ def run(folder):
     checks = validation.controls()
     results = collect()
     report = summarize(results, checks)
+    report["grouped"] = grouped.collect(results)
     for name, rows in results.items():
         table(folder / f"{name}.csv", rows)
     figure.save(folder / "resources.png", results["plans"])
+    comparison.save(folder / "grouped.png", results["grouped"])
     if inputs() != hashes:
         raise RuntimeError("Experiment sources changed during calculation")
-    names = [f"{key}.csv" for key in results] + ["resources.png"]
+    names = [f"{key}.csv" for key in results] + ["resources.png", "grouped.png"]
     report.update(input_sha256=hashes, output_sha256={k: digest(folder / k) for k in names})
     write_json(folder / "summary.json", report)
     return report
