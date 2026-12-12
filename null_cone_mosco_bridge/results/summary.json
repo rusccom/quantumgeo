@@ -1,0 +1,387 @@
+{
+  "node_1a_mosco_tomita_iris_finite_chain": {
+    "scope": "Five qubits and 81 sampled slopes. The final subalgebra is the full system.",
+    "symbolic_resolvent_lemma": {
+      "limit_0_plus": "0",
+      "limit_1_minus": "0",
+      "vanishes_at_ends": true
+    },
+    "nested_gns_exhaustion": [
+      {
+        "subalgebra_qubits_k": 1,
+        "gns_hilbert_dim": 4,
+        "takesaki_commutation_error": 6.152535607372486e-15,
+        "mosco_form_isometry_error": 0.0,
+        "iris_hausdorff_to_limit": 0.4099428839417956,
+        "araki_subalgebra_S": 0.30723789468943985,
+        "araki_coarse_graining_defect": 1.5168927880603886,
+        "chain_rule_identity_error": 4.440892098500626e-16
+      },
+      {
+        "subalgebra_qubits_k": 2,
+        "gns_hilbert_dim": 16,
+        "takesaki_commutation_error": 4.699348331028665e-15,
+        "mosco_form_isometry_error": 0.0,
+        "iris_hausdorff_to_limit": 0.24973228857952248,
+        "araki_subalgebra_S": 0.4502061819680396,
+        "araki_coarse_graining_defect": 1.3739245007817873,
+        "chain_rule_identity_error": 1.1102230246251565e-15
+      },
+      {
+        "subalgebra_qubits_k": 3,
+        "gns_hilbert_dim": 64,
+        "takesaki_commutation_error": 5.285863610804192e-15,
+        "mosco_form_isometry_error": 7.105427357601002e-15,
+        "iris_hausdorff_to_limit": 0.15449004698859548,
+        "araki_subalgebra_S": 0.8580866745461125,
+        "araki_coarse_graining_defect": 0.966044008203717,
+        "chain_rule_identity_error": 1.5543122344752192e-15
+      },
+      {
+        "subalgebra_qubits_k": 4,
+        "gns_hilbert_dim": 256,
+        "takesaki_commutation_error": 2.5298980979098755e-15,
+        "mosco_form_isometry_error": 3.552713678800501e-15,
+        "iris_hausdorff_to_limit": 0.10689423469201582,
+        "araki_subalgebra_S": 1.2596125816632902,
+        "araki_coarse_graining_defect": 0.5645181010865363,
+        "chain_rule_identity_error": 1.5543122344752192e-15
+      },
+      {
+        "subalgebra_qubits_k": 5,
+        "gns_hilbert_dim": 1024,
+        "takesaki_commutation_error": 0.0,
+        "mosco_form_isometry_error": 0.0,
+        "iris_hausdorff_to_limit": 0.0,
+        "araki_subalgebra_S": 1.824130682749828,
+        "araki_coarse_graining_defect": 0.0,
+        "chain_rule_identity_error": 0.0
+      }
+    ],
+    "max_takesaki_commutation_error": 6.152535607372486e-15,
+    "max_araki_chain_rule_error": 1.5543122344752192e-15,
+    "sampled_gaps_nonincreasing": true,
+    "full_system_gap_below_1e_13": true
+  },
+  "node_1b_chiral_xx_continuum_limit": {
+    "scope": "Finite-size evidence for one spinor. General convergence remains open.",
+    "modular_time": 0.18,
+    "time_sensitivity_at_64": [
+      {
+        "time": 0.1,
+        "relative_L2": 0.10767300444158155
+      },
+      {
+        "time": 0.3,
+        "relative_L2": 0.20661686024483875
+      },
+      {
+        "time": 0.5,
+        "relative_L2": 0.6460469790949782
+      }
+    ],
+    "scaling_sequence": [
+      {
+        "n_sites": 12,
+        "nu_min_mp95": 1.7782728597701216e-08,
+        "staggered_isometry_defect": 3.2731056222682707e-17,
+        "naive_k0_embedding_occupation": 0.9998466428244035,
+        "exact_mp95_dirac_spinor_L2_error": 0.5735728358170592,
+        "float64_clipped_spinor_L2_error": 0.5735728357935823
+      },
+      {
+        "n_sites": 16,
+        "nu_min_mp95": 1.8106411917587255e-11,
+        "staggered_isometry_defect": 3.180401321323012e-17,
+        "naive_k0_embedding_occupation": 0.9999994322336212,
+        "exact_mp95_dirac_spinor_L2_error": 0.47397220591256384,
+        "float64_clipped_spinor_L2_error": 0.47397217774484834
+      },
+      {
+        "n_sites": 24,
+        "nu_min_mp95": 1.693489419862495e-17,
+        "staggered_isometry_defect": 5.342378700991239e-17,
+        "naive_k0_embedding_occupation": 0.9999999992403543,
+        "exact_mp95_dirac_spinor_L2_error": 0.3178918906875306,
+        "float64_clipped_spinor_L2_error": 0.31794330376191376
+      },
+      {
+        "n_sites": 32,
+        "nu_min_mp95": 1.480515722657172e-23,
+        "staggered_isometry_defect": 5.052212182642849e-17,
+        "naive_k0_embedding_occupation": 0.9999999995784303,
+        "exact_mp95_dirac_spinor_L2_error": 0.2377510400382477,
+        "float64_clipped_spinor_L2_error": 0.23813235491620036
+      },
+      {
+        "n_sites": 48,
+        "nu_min_mp95": 1.0307565072322736e-35,
+        "staggered_isometry_defect": 8.578650025683541e-17,
+        "naive_k0_embedding_occupation": 0.9999999998466573,
+        "exact_mp95_dirac_spinor_L2_error": 0.15673690912383256,
+        "float64_clipped_spinor_L2_error": 0.15819561977160476
+      },
+      {
+        "n_sites": 64,
+        "nu_min_mp95": 6.738206080100924e-48,
+        "staggered_isometry_defect": 5.768173361982769e-17,
+        "naive_k0_embedding_occupation": 0.9999999999298862,
+        "exact_mp95_dirac_spinor_L2_error": 0.11665217503373998,
+        "float64_clipped_spinor_L2_error": 0.1193663831087287
+      }
+    ],
+    "power_law_convergence_exponent": -1.0229104871193193,
+    "naive_k0_occupation_above_0_999": true,
+    "passes_finite_size_thresholds": true
+  },
+  "node_1c_slepian_identities": {
+    "symbolic_commutant_all_n": {
+      "arbitrary_even_distance_residue": "0",
+      "nearest_neighbor_residue": "0",
+      "commutes_identically_for_all_n": true
+    },
+    "exact_matrix_checks": {
+      "n_4": true,
+      "n_8": true,
+      "n_12": true
+    },
+    "staggered_continuum_asymptotics": {
+      "continuum_leading_operator": "I*(x**2*Derivative(psi(x), x) + x*psi(x) - x*Derivative(psi(x), x) - psi(x)/2)",
+      "matches_weyl_symmetrized_bisognano_wichmann": true,
+      "exact_O_1_over_n_remainder_coefficient": "I*Derivative(psi(x), x)/2"
+    }
+  },
+  "node_2a_raychaudhuri_3p1_selection": {
+    "papers_bridged": [
+      "arXiv:2611.34924 (Chandrasekaran)",
+      "arXiv:2612.09766 (Casini & Saba)"
+    ],
+    "symbolic_mode_focusing": {
+      "optimal_k": "2*sqrt(2)*sqrt(j)*sqrt(j + 1)",
+      "min_focusing_cost_Q_j": "sqrt(2)*sqrt(j)*sqrt(j + 1)/(2*s)",
+      "positive_for_positive_j_and_s": true
+    },
+    "spacetime_dimension_table": [
+      {
+        "spacetime_D": 2,
+        "spatial_d": 1,
+        "null_shear_polarizations": 0,
+        "nonzero_shear_count": false,
+        "maxwell_stress_trace_factor": 2,
+        "vanishing_maxwell_trace_factor": false,
+        "passes_both_quantum_gravity_filters": false
+      },
+      {
+        "spacetime_D": 3,
+        "spatial_d": 2,
+        "null_shear_polarizations": 0,
+        "nonzero_shear_count": false,
+        "maxwell_stress_trace_factor": 1,
+        "vanishing_maxwell_trace_factor": false,
+        "passes_both_quantum_gravity_filters": false
+      },
+      {
+        "spacetime_D": 4,
+        "spatial_d": 3,
+        "null_shear_polarizations": 2,
+        "nonzero_shear_count": true,
+        "maxwell_stress_trace_factor": 0,
+        "vanishing_maxwell_trace_factor": true,
+        "passes_both_quantum_gravity_filters": true
+      },
+      {
+        "spacetime_D": 5,
+        "spatial_d": 4,
+        "null_shear_polarizations": 5,
+        "nonzero_shear_count": true,
+        "maxwell_stress_trace_factor": -1,
+        "vanishing_maxwell_trace_factor": false,
+        "passes_both_quantum_gravity_filters": false
+      },
+      {
+        "spacetime_D": 6,
+        "spatial_d": 5,
+        "null_shear_polarizations": 9,
+        "nonzero_shear_count": true,
+        "maxwell_stress_trace_factor": -2,
+        "vanishing_maxwell_trace_factor": false,
+        "passes_both_quantum_gravity_filters": false
+      }
+    ],
+    "assumption": "Requiring zero Maxwell trace factor already imposes 4-D=0.",
+    "dimensions_passing_assumed_filters": [
+      4
+    ]
+  },
+  "node_2b_14qubit_null_cone_circuit": {
+    "circuit_hardware_resources": {
+      "total_qubits": 14,
+      "single_qubit_gates": 18,
+      "controlled_phase_gates": 96
+    },
+    "regime_comparison": {
+      "flat_QFT_no_gravity_GN0": {
+        "causal_diamond_hilbert_dim": 1024,
+        "admitted_rad_modes_at_s_min": 128,
+        "von_neumann_entropy_S": 5.889661995661217,
+        "mean_bekenstein_hawking_s": 8.579292105262594,
+        "log_Z_D": -2.6896301096013775,
+        "log_Z_D1_shifted": 5.310369890398622,
+        "lorentzian_trace_identity_error": 8.881784197001252e-16
+      },
+      "JT_1p1_gravity_no_shear": {
+        "causal_diamond_hilbert_dim": 1024,
+        "admitted_rad_modes_at_s_min": 128,
+        "von_neumann_entropy_S": 5.889661995661217,
+        "mean_bekenstein_hawking_s": 8.579292105262594,
+        "log_Z_D": -2.6896301096013775,
+        "log_Z_D1_shifted": 5.310369890398622,
+        "lorentzian_trace_identity_error": 8.881784197001252e-16
+      },
+      "GR_3p1_Raychaudhuri_shear": {
+        "causal_diamond_hilbert_dim": 13,
+        "admitted_rad_modes_at_s_min": 1,
+        "von_neumann_entropy_S": 1.2258523835855186,
+        "mean_bekenstein_hawking_s": 8.71922919697973,
+        "log_Z_D": -7.49337681339421,
+        "log_Z_D1_shifted": 0.5066231866057898,
+        "lorentzian_trace_identity_error": 1.7763568394002505e-15
+      }
+    },
+    "macroscopic_area_scaling": [
+      {
+        "s_horizon": 10.0,
+        "diamond_dim": 17,
+        "S_fluct_rad_over_s_BH": 0.077301263856606
+      },
+      {
+        "s_horizon": 40.0,
+        "diamond_dim": 134,
+        "S_fluct_rad_over_s_BH": 0.07477025520765412
+      },
+      {
+        "s_horizon": 160.0,
+        "diamond_dim": 960,
+        "S_fluct_rad_over_s_BH": 0.03278644605788159
+      },
+      {
+        "s_horizon": 640.0,
+        "diamond_dim": 960,
+        "S_fluct_rad_over_s_BH": 0.008196611514470398
+      }
+    ]
+  },
+  "node_2c_noncommuting_scrambling_and_nisq": {
+    "scrambling_noncommutativity": {
+      "commutator_norm_ratio": 0.6570825131299697,
+      "otoc_z0_z2_correlator": -0.14844229264362205
+    },
+    "quantum_interference_witness": {
+      "coherent_diamond_survival": 0.4146978646871005,
+      "dephased_classical_survival": 0.45527104068937707,
+      "interference_survival_shift": 0.040573176002276556,
+      "postselected_trace_distance": 0.8737477544592271,
+      "coherent_diamond_entropy": 7.771561172376093e-16,
+      "dephased_diamond_entropy": 2.5414030955541707
+    },
+    "nisq_heron_noise_scan": [
+      {
+        "two_qubit_depol_p": 0.0,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 1.000000000000001,
+        "gr_3p1_scrambled_survival": 0.4146978646871008,
+        "truncation_contrast": 0.5853021353129003,
+        "z_score_at_4096_shots": 76.03335050992877,
+        "gr_3p1_diamond_entropy": 4.440892098500625e-16
+      },
+      {
+        "two_qubit_depol_p": 0.001,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 0.995749228285864,
+        "gr_3p1_scrambled_survival": 0.4207941785993775,
+        "truncation_contrast": 0.5749550496864865,
+        "z_score_at_4096_shots": 73.89648916133054,
+        "gr_3p1_diamond_entropy": 0.9627861576882051
+      },
+      {
+        "two_qubit_depol_p": 0.002,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 0.9915301110928916,
+        "gr_3p1_scrambled_survival": 0.4263940618519314,
+        "truncation_contrast": 0.5651360492409602,
+        "z_score_at_4096_shots": 71.91005485612484,
+        "gr_3p1_diamond_entropy": 1.5985585939271483
+      },
+      {
+        "two_qubit_depol_p": 0.005,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 0.9790606693827089,
+        "gr_3p1_scrambled_survival": 0.4406308618391757,
+        "truncation_contrast": 0.5384298075435332,
+        "z_score_at_4096_shots": 66.69185706491871,
+        "gr_3p1_diamond_entropy": 2.762926593036067
+      },
+      {
+        "two_qubit_depol_p": 0.01,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 0.9588926898351918,
+        "gr_3p1_scrambled_survival": 0.4578044229677904,
+        "truncation_contrast": 0.5010882668674015,
+        "z_score_at_4096_shots": 59.7959552125985,
+        "gr_3p1_diamond_entropy": 3.6109324404118275
+      },
+      {
+        "two_qubit_depol_p": 0.02,
+        "heron_cz_gates": 165,
+        "flat_control_survival": 0.9207734961878626,
+        "gr_3p1_scrambled_survival": 0.47738909647984773,
+        "truncation_contrast": 0.4433843997080149,
+        "z_score_at_4096_shots": 49.973181096048464,
+        "gr_3p1_diamond_entropy": 4.061645419459801
+      }
+    ],
+    "scope": "Simulated two-qubit depolarization. Scores are projected contrasts between circuits.",
+    "projected_z_above_5_at_p_0_002": true
+  },
+  "node_2d_openqasm_hardware_exports": {
+    "composer_3p1_scrambled": {
+      "file": "qasm/composer_3p1_scrambled.qasm",
+      "format": "OpenQASM 2.0 (IBM Quantum Composer)",
+      "depth": 295,
+      "gate_counts": {
+        "rz": 192,
+        "cx": 165,
+        "rx": 33,
+        "measure": 8,
+        "x": 1
+      },
+      "roundtrip_max_prob_error": 4.85722573273506e-16
+    },
+    "composer_flat_control": {
+      "file": "qasm/composer_flat_control.qasm",
+      "format": "OpenQASM 2.0 (IBM Quantum Composer)",
+      "depth": 38,
+      "gate_counts": {
+        "rz": 28,
+        "rx": 24,
+        "cx": 9,
+        "measure": 8
+      },
+      "roundtrip_max_prob_error": 8.604228440844963e-16
+    },
+    "heron_isa_3p1_scrambled": {
+      "file": "qasm/heron_isa_3p1_scrambled.qasm",
+      "format": "OpenQASM 3.0 (IBM Heron ISA)",
+      "depth": 616,
+      "gate_counts": {
+        "sx": 346,
+        "rz": 291,
+        "cz": 165,
+        "x": 22,
+        "measure": 8
+      },
+      "roundtrip_max_prob_error": 4.163336342344337e-16
+    },
+    "all_roundtrip_probability_errors_below_1e_10": true
+  }
+}

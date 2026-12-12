@@ -1,4 +1,4 @@
-"""Lattice-to-continuum variable-space limit for critical XX chain (closing Stage 2 Sec 2.1)."""
+"""Compare one pair of lattice wave packets with a continuum target at finite sizes."""
 from mpmath import eigsy, log as mplog, matrix, mp, mpf, pi as mppi, sin as mpsin
 import numpy as np
 
@@ -103,11 +103,16 @@ def run_chiral_fermion_limit():
     errs = [r["exact_mp95_dirac_spinor_L2_error"] for r in rows[2:]]
     exp_fit = float(np.polyfit(np.log(sizes[2:]), np.log(errs), 1)[0])
     return {
-        "problem_closed": "Stage 2 Sec 2.1 variable-space lattice-to-continuum modular flow",
+        "scope": "Finite-size evidence for one spinor. General convergence remains open.",
+        "modular_time": 0.18,
+        "time_sensitivity_at_64": [
+            {"time": t, "relative_L2": chiral_vs_continuum_case(64, t)["exact_mp95_dirac_spinor_L2_error"]}
+            for t in (0.10, 0.30, 0.50)
+        ],
         "scaling_sequence": rows,
         "power_law_convergence_exponent": exp_fit,
-        "naive_k0_loses_faithfulness_to_1": rows[-1]["naive_k0_embedding_occupation"] > 0.999,
-        "converges_to_continuum_bisognano_wichmann": (
+        "naive_k0_occupation_above_0_999": rows[-1]["naive_k0_embedding_occupation"] > 0.999,
+        "passes_finite_size_thresholds": (
             exp_fit < -0.95 and rows[-1]["exact_mp95_dirac_spinor_L2_error"] < 0.12
         ),
     }

@@ -30,7 +30,7 @@ def export_composer_qasm2(g_flag, filename):
     out_path.write_text(qasm_text, encoding="utf-8")
     qc_round = qasm2.loads(qasm_text)
     ops = {str(k): int(v) for k, v in qc_tr.count_ops().items()}
-    return {"file": str(out_path), "format": "OpenQASM 2.0 (IBM Quantum Composer)",
+    return {"file": f"qasm/{filename}", "format": "OpenQASM 2.0 (IBM Quantum Composer)",
             "depth": int(qc_tr.depth()), "gate_counts": ops,
             "roundtrip_max_prob_error": verify_prob_equivalence(qc_orig, qc_round)}
 
@@ -44,7 +44,7 @@ def export_heron_qasm3(g_flag, filename):
     out_path.write_text(qasm_text, encoding="utf-8")
     qc_round = qasm3.loads(qasm_text)
     ops = {str(k): int(v) for k, v in qc_tr.count_ops().items()}
-    return {"file": str(out_path), "format": "OpenQASM 3.0 (IBM Heron ISA)",
+    return {"file": f"qasm/{filename}", "format": "OpenQASM 3.0 (IBM Heron ISA)",
             "depth": int(qc_tr.depth()), "gate_counts": ops,
             "roundtrip_max_prob_error": verify_prob_equivalence(qc_orig, qc_round)}
 
@@ -60,4 +60,4 @@ def run_openqasm_export():
     return {"composer_3p1_scrambled": c_grav,
             "composer_flat_control": c_flat,
             "heron_isa_3p1_scrambled": h_grav,
-            "all_roundtrips_exact": max_err < 1e-10}
+            "all_roundtrip_probability_errors_below_1e_10": max_err < 1e-10}

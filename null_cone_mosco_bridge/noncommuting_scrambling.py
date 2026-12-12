@@ -157,4 +157,5 @@ def run_noncommuting_scrambling():
     return {"scrambling_noncommutativity": metrics,
             "quantum_interference_witness": witness,
             "nisq_heron_noise_scan": noise_rows,
-            "survives_typical_heron_noise_5sigma": noise_rows[2]["z_score_at_4096_shots"] > 5.0}
+            "scope": "Simulated two-qubit depolarization. Scores are projected contrasts between circuits.",
+            "projected_z_above_5_at_p_0_002": noise_rows[2]["z_score_at_4096_shots"] > 5.0}

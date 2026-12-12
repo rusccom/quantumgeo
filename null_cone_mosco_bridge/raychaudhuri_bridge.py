@@ -9,7 +9,7 @@ def symbolic_raychaudhuri_minimum():
     k_opt = sp.solve(dq_dk, k_sym)[0]
     q_min = sp.simplify(q_mode.subs(k_sym, k_opt))
     return {"optimal_k": str(k_opt), "min_focusing_cost_Q_j": str(q_min),
-            "strictly_positive_for_j_ge_2": bool(q_min.subs({j_sym: 2, s_sym: 1}) > 0)}
+            "positive_for_positive_j_and_s": q_min.is_positive}
 
 
 def dimension_selection_table():
@@ -24,9 +24,9 @@ def dimension_selection_table():
             "spacetime_D": dim_val,
             "spatial_d": dim_val - 1,
             "null_shear_polarizations": n_shear,
-            "finite_causal_diamond_from_shear_focusing": n_shear > 0,
+            "nonzero_shear_count": n_shear > 0,
             "maxwell_stress_trace_factor": tr_coeff,
-            "local_spherical_gauge_modular_flow": tr_coeff == 0,
+            "vanishing_maxwell_trace_factor": tr_coeff == 0,
             "passes_both_quantum_gravity_filters": (n_shear > 0) and (tr_coeff == 0),
         })
     return rows
@@ -39,5 +39,6 @@ def run_raychaudhuri_bridge():
         "papers_bridged": ["arXiv:2611.34924 (Chandrasekaran)", "arXiv:2612.09766 (Casini & Saba)"],
         "symbolic_mode_focusing": symbolic_raychaudhuri_minimum(),
         "spacetime_dimension_table": table,
-        "uniquely_selected_spacetime_D": unique_d,
+        "assumption": "Requiring zero Maxwell trace factor already imposes 4-D=0.",
+        "dimensions_passing_assumed_filters": unique_d,
     }

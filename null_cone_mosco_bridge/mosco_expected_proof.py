@@ -1,4 +1,4 @@
-"""Variable-Hilbert-space Mosco-Tomita-IRIS theorem under state-preserving expectations."""
+"""Nested subalgebras of a single five-qubit system with state-preserving expectations."""
 import numpy as np
 import sympy as sp
 
@@ -103,12 +103,14 @@ def modular_flow_and_iris_step(factors_w, phi_full, k_keep):
             "chain_rule_identity_error": abs(s_tot - (s_loss + s_sub))}
 
 
-def run_mosco_expected_proof():
+def run_finite_chain():
     factors_w, phi_full = make_faithful_chain_states(5)
     steps = [modular_flow_and_iris_step(factors_w, phi_full, k) for k in range(1, 6)]
-    return {"theorem": "Variable-space Mosco-Tomita & IRIS Martingale Convergence",
+    gaps = [step["iris_hausdorff_to_limit"] for step in steps]
+    return {"scope": "Five qubits and 81 sampled slopes. The final subalgebra is the full system.",
             "symbolic_resolvent_lemma": symbolic_resolvent_boundary_limits(),
             "nested_gns_exhaustion": steps,
             "max_takesaki_commutation_error": max(s["takesaki_commutation_error"] for s in steps),
             "max_araki_chain_rule_error": max(s["chain_rule_identity_error"] for s in steps),
-            "iris_hausdorff_monotone_to_zero": steps[-1]["iris_hausdorff_to_limit"] < 1e-13}
+            "sampled_gaps_nonincreasing": all(b <= a + 1e-13 for a, b in zip(gaps, gaps[1:])),
+            "full_system_gap_below_1e_13": gaps[-1] < 1e-13}

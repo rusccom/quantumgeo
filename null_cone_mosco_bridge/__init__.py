@@ -1,1 +1,1 @@
-"""Rigorous variable-space Mosco-Tomita-IRIS proof and null-cone quantum circuit bridge."""
+"""Finite modular-flow checks, symbolic identities and null-cone circuit simulations."""
